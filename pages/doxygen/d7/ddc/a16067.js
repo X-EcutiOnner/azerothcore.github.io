@@ -1,7 +1,7 @@
 var a16067 =
 [
-    [ "HandleDummy", "d7/ddc/a16067.html#a7657ffcc0b055b838408de4dd5f778f3", null ],
-    [ "PrepareSpellScript", "d7/ddc/a16067.html#ace2c23ec11d09cfb6f101a2dbd8b9d89", null ],
-    [ "Register", "d7/ddc/a16067.html#ae9be2e8124edf50b98824c584aaa32cf", null ],
-    [ "Validate", "d7/ddc/a16067.html#a041c84fd605abd36b8f774903a5200dc", null ]
+    [ "HandleEffectRemove", "d7/ddc/a16067.html#aa07e0bdaac9cad239bae1b24d16b433c", null ],
+    [ "PrepareAuraScript", "d7/ddc/a16067.html#a8ab8433afb22bbca79e028e8f082da2b", null ],
+    [ "Register", "d7/ddc/a16067.html#a2ee3afd6fdcb0991e419396ed65e6d4a", null ],
+    [ "AuraEffectHandleModes", "d7/ddc/a16067.html#af8a46c99290ce700e765c7ad5e8c866c", null ]
 ];

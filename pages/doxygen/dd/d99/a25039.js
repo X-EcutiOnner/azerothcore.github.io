@@ -1,6 +1,7 @@
 var a25039 =
 [
-    [ "HandleAfterCast", "dd/d99/a25039.html#a39572ebbeee6fe39bc4454088c622bcd", null ],
-    [ "PrepareSpellScript", "dd/d99/a25039.html#a602d7c920aa73a9c3c69222854093036", null ],
-    [ "Register", "dd/d99/a25039.html#addbbf508a0e1074c23ebd325dd62bbe9", null ]
+    [ "OnRemove", "dd/d99/a25039.html#aae9f02415a256ce01b81c3dd6fdafb33", null ],
+    [ "PrepareAuraScript", "dd/d99/a25039.html#ad27880f797137cae09381e860727e2f7", null ],
+    [ "Register", "dd/d99/a25039.html#a6c105609c1ee61a8f845018550b2e3ba", null ],
+    [ "Validate", "dd/d99/a25039.html#ac1f03d22c5fdb1c07a0e0859e08bd561", null ]
 ];

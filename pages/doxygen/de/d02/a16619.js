@@ -1,14 +1,7 @@
 var a16619 =
 [
-    [ "boss_baltharus_the_warbornAI", "de/d02/a16619.html#adaf6cb6ab81a461b202d40900b4b744c", null ],
-    [ "DoAction", "de/d02/a16619.html#ab22f46e2514c10ce0e8141b3f69f069d", null ],
-    [ "InitializeAI", "de/d02/a16619.html#ac188db2a727e2fb3c411f8616f8a2f41", null ],
-    [ "JustDied", "de/d02/a16619.html#aaeb3e9b1bd25464cec4a1b0adf88afbe", null ],
-    [ "JustEngagedWith", "de/d02/a16619.html#a4b670f4d89f9ed9ffeebf9d9426d79dc", null ],
-    [ "JustReachedHome", "de/d02/a16619.html#ab178ccb3ee8bfa2649f03bfc18f1e424", null ],
-    [ "JustSummoned", "de/d02/a16619.html#a7947c96290ea2cbe1b7ed6b6a8db65fe", null ],
-    [ "KilledUnit", "de/d02/a16619.html#adb1a9e2af865292215c02cc1fb959cd3", null ],
-    [ "Reset", "de/d02/a16619.html#a68e503ddac7be2f4e08d68e64aa2e725", null ],
-    [ "UpdateAI", "de/d02/a16619.html#abe2e7188e33e70d52ab1985f821fa9c5", null ],
-    [ "_introDone", "de/d02/a16619.html#a463209610cbc8e34d9839abeaf6df0e6", null ]
+    [ "HandleEffectRemove", "de/d02/a16619.html#a45ed6d3f1c80dcef3ee6c59e744f13c6", null ],
+    [ "PrepareAuraScript", "de/d02/a16619.html#a34b88963dd81e6a8855daaedb9c238d4", null ],
+    [ "Register", "de/d02/a16619.html#a7c0533650e772713233ea45b0264cbff", null ],
+    [ "Validate", "de/d02/a16619.html#a7690603bd7b01ca6da2a73ac8ed36114", null ]
 ];

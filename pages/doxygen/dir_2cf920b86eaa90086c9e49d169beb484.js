@@ -1,9 +1,9 @@
 var dir_2cf920b86eaa90086c9e49d169beb484 =
 [
-    [ "boss_forgemaster_garfrost.cpp", "d2/d6b/a04334.html", "d2/d6b/a04334" ],
-    [ "boss_krickandick.cpp", "df/d59/a04343.html", "df/d59/a04343" ],
-    [ "boss_scourgelord_tyrannus.cpp", "d9/dd1/a04340.html", "d9/dd1/a04340" ],
-    [ "instance_pit_of_saron.cpp", "de/d68/a04331.html", "de/d68/a04331" ],
-    [ "pit_of_saron.cpp", "d8/d59/a04337.html", "d8/d59/a04337" ],
-    [ "pit_of_saron.h", "d3/d69/a04328.html", "d3/d69/a04328" ]
+    [ "boss_forgemaster_garfrost.cpp", "db/d1b/a03461.html", "db/d1b/a03461" ],
+    [ "boss_krickandick.cpp", "d7/db0/a03467.html", "d7/db0/a03467" ],
+    [ "boss_scourgelord_tyrannus.cpp", "d4/d4b/a03464.html", "d4/d4b/a03464" ],
+    [ "instance_pit_of_saron.cpp", "d2/d50/a03473.html", "d2/d50/a03473" ],
+    [ "pit_of_saron.cpp", "df/d5c/a03470.html", "df/d5c/a03470" ],
+    [ "pit_of_saron.h", "d8/d01/a03458.html", "d8/d01/a03458" ]
 ];

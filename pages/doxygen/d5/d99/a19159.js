@@ -1,6 +1,7 @@
 var a19159 =
 [
-    [ "npc_captain_arnathAI", "d3/dc7/a19163.html", "d3/dc7/a19163" ],
-    [ "npc_captain_arnath", "d5/d99/a19159.html#ab96afce64a7714ea84bab932f80c9302", null ],
-    [ "GetAI", "d5/d99/a19159.html#a302ec007389e677011334d78f410207b", null ]
+    [ "FrostwingVrykulSearcher", "d5/d99/a19159.html#a10aa54184b42a0538dc4f325204399e9", null ],
+    [ "operator()", "d5/d99/a19159.html#afbf32ce600cee12930fefcf9b5e87f16", null ],
+    [ "_range", "d5/d99/a19159.html#a04b2913aae7fbf6547a960d0876d4d02", null ],
+    [ "_source", "d5/d99/a19159.html#af5d3c93f41698e71c867336d0453d40a", null ]
 ];

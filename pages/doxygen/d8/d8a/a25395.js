@@ -1,8 +1,6 @@
 var a25395 =
 [
-    [ "CheckRequirement", "d8/d8a/a25395.html#ad967ae7e2affa312fa4adbca6e86dd7c", null ],
-    [ "HandleScript", "d8/d8a/a25395.html#aa89b60b2d757ef1ceacebae38aa5d9d9", null ],
-    [ "Load", "d8/d8a/a25395.html#a9dfb5501ad6324a25966af44f233b5fb", null ],
-    [ "PrepareSpellScript", "d8/d8a/a25395.html#ace75db8a6e5628df6e2edba91cd2852f", null ],
-    [ "Register", "d8/d8a/a25395.html#a89d053e0ee793017c74188aac32d99d5", null ]
+    [ "HandleDummy", "d8/d8a/a25395.html#a80ab847f2528060b2e3e2e128cfc06af", null ],
+    [ "PrepareSpellScript", "d8/d8a/a25395.html#af310c2b28ed816b9fbe494f81c42043c", null ],
+    [ "Register", "d8/d8a/a25395.html#ae5e494ca801b35520bddb4a8a148efcd", null ]
 ];

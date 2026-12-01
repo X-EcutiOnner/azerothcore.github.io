@@ -1,10 +1,13 @@
 var a12427 =
 [
-    [ "WorldPacketList", "d3/d18/a12427.html#ac02e770af167d14f978954cf5ac74487", null ],
-    [ "WorldWorldTextBuilder", "d3/d18/a12427.html#ad5e85ced19572dcd5ae75caa7e50cbf6", null ],
-    [ "do_helper", "d3/d18/a12427.html#ae8b58ec72a6c87aee46e9fe693deab32", null ],
-    [ "lineFromMessage", "d3/d18/a12427.html#a3a71edb992528d81471d370ba3d8d211", null ],
-    [ "operator()", "d3/d18/a12427.html#ae08f4d73e048b351ae4326cc63278ae6", null ],
-    [ "i_args", "d3/d18/a12427.html#ac2ae2ce8dc49ce7469142383e6e097d4", null ],
-    [ "i_textId", "d3/d18/a12427.html#ab246baa9a8ce259d8190ac1c8318c75d", null ]
+    [ "PlayerDumpWriter", "d3/d18/a12427.html#a060152c060b37c4bf1208a99edc4a840", null ],
+    [ "AppendTable", "d3/d18/a12427.html#a7f285fddf6d33dd1664b5af801f110e9", null ],
+    [ "GetDump", "d3/d18/a12427.html#a17457008e1262c0aed284469e55841c6", null ],
+    [ "PopulateGuids", "d3/d18/a12427.html#aab122c84eefe801ac23211ec5a41e888", null ],
+    [ "WriteDumpToFile", "d3/d18/a12427.html#a81612bfc0d161595f4de1a6133d5c46d", null ],
+    [ "WriteDumpToString", "d3/d18/a12427.html#a43d30815c9b3b2608e0fecad7bba7254", null ],
+    [ "_items", "d3/d18/a12427.html#a5da825b82a09809ded2ce2c88458cc26", null ],
+    [ "_itemSets", "d3/d18/a12427.html#a33ff3a269064d883eff84ec83c394e92", null ],
+    [ "_mails", "d3/d18/a12427.html#a2863e88ee13debe77e4b1d3d0960d18a", null ],
+    [ "_pets", "d3/d18/a12427.html#a33325b0514324020bba98364a7f59de5", null ]
 ];

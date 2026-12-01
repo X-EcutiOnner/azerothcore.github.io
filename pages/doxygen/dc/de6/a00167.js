@@ -1,9 +1,12 @@
 var a00167 =
 [
-    [ "ArenaTeamTest", "db/df0/a30037.html", "db/df0/a30037" ],
-    [ "ArenaTeamFilterTest", "d3/d8f/a30041.html", "d3/d8f/a30041" ],
-    [ "ArenaTeamWithType", "dc/de6/a00167.html#a9ce4d88bf97ee463db69de183769f18e", null ],
-    [ "TEST_F", "dc/de6/a00167.html#a37c0d226ff50c702fc70274ea77f1f09", null ],
-    [ "TEST_F", "dc/de6/a00167.html#a0f9cf98a51ec8c4db75724bf81ef8c7c", null ],
-    [ "TEST_F", "dc/de6/a00167.html#a03a46ff29d075ef3207bb12d9a539b5b", null ]
+    [ "anonymous_namespace{OmenOfClarityGlyphLockTest.cpp}::TestOocPlayerScript", "d3/dea/a30199.html", "d3/dea/a30199" ],
+    [ "anonymous_namespace{OmenOfClarityGlyphLockTest.cpp}::OmenOfClarityGlyphLockTest", "d7/ddd/a30203.html", "d7/ddd/a30203" ],
+    [ "TEST_F", "dc/de6/a00167.html#a3c2cf023118b4939342706355b5e3e23", null ],
+    [ "TEST_F", "dc/de6/a00167.html#aad251365da79c581dfd771c07e08a849", null ],
+    [ "TEST_F", "dc/de6/a00167.html#a4722da81a67d7591147f462b57ebd1e5", null ],
+    [ "TEST_F", "dc/de6/a00167.html#a4dbab8c4aad98a9d7a180aa0900d811e", null ],
+    [ "TEST_F", "dc/de6/a00167.html#aa1f3de6a8cef69842c080eca3d39fd62", null ],
+    [ "OOC_LOCKED_SLOT_BIT", "dc/de6/a00167.html#a8c8ee271438dfdfb1361e57c07c7b890", null ],
+    [ "s_testOocEnabled", "dc/de6/a00167.html#a0fd5f656624a7c48c5e042c0f1572004", null ]
 ];

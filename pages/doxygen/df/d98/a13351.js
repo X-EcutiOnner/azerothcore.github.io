@@ -1,9 +1,8 @@
 var a13351 =
 [
-    [ "FilterTargets", "df/d98/a13351.html#a88b91e40b330d39bd04a7873128fb858", null ],
-    [ "HandleFinish", "df/d98/a13351.html#a762ea4cc1cd0a50a65daf22cbbf4ce9c", null ],
-    [ "PrepareSpellScript", "df/d98/a13351.html#ab4ef82283e4d651d2e5304e49970efa8", null ],
-    [ "Register", "df/d98/a13351.html#ab2008e585589cbf313170064d37c4aa9", null ],
-    [ "Validate", "df/d98/a13351.html#af4963be6c544a1706a6dc30dcbf18309", null ],
-    [ "_targets", "df/d98/a13351.html#a2f75199a90e52cff770f46bce76d5149", null ]
+    [ "npc_kernobeeAI", "df/d98/a13351.html#a9dfc478b7da1bf33463e3653aea3c4da", null ],
+    [ "SetGUID", "df/d98/a13351.html#ab704b138670279f6d731a6bb58ac6d10", null ],
+    [ "UpdateAI", "df/d98/a13351.html#ae99836a836234ad441d6ac97c60d7fc6", null ],
+    [ "checkTimer", "df/d98/a13351.html#ae4731b5dd7b92d6989b0960d88e1dc35", null ],
+    [ "playerGUID", "df/d98/a13351.html#aca1009b03ee24200f5dbad788ec5c5c8", null ]
 ];

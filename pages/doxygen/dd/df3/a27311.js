@@ -1,8 +1,7 @@
 var a27311 =
 [
-    [ "Load", "dd/df3/a27311.html#a510f81e77597ef55a87b4f77fa324b2b", null ],
-    [ "OnRemove", "dd/df3/a27311.html#a8b3a3678d1864e630173ab8eb4d504da", null ],
-    [ "PrepareAuraScript", "dd/df3/a27311.html#a1a98b0d8059d5ae47688c2c9bd0486bd", null ],
-    [ "Register", "dd/df3/a27311.html#ae7ed739883e30015e99b6ab5d6cb3f39", null ],
-    [ "Validate", "dd/df3/a27311.html#a3820e716d20809896c84c1ca781af4d1", null ]
+    [ "HandleEffectRemove", "dd/df3/a27311.html#a814687d3938e966f8721438e1a722f77", null ],
+    [ "PrepareAuraScript", "dd/df3/a27311.html#a2144b0602501471a4001883ce9de6db3", null ],
+    [ "Register", "dd/df3/a27311.html#a9d696dc7e58692216fa1cf6cc7c011a9", null ],
+    [ "AuraEffectHandleModes", "dd/df3/a27311.html#ab291f6c6f269ec7004df39a043f49efd", null ]
 ];

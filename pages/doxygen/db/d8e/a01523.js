@@ -1,5 +1,10 @@
 var a01523 =
 [
-    [ "SmartScript", "d0/d4c/a06737.html", "d0/d4c/a06737" ],
-    [ "SmartScript::SmartScriptFrame", "d2/dca/a06741.html", "d2/dca/a06741" ]
+    [ "GameEventScript", "d1/df8/a10919.html", "d1/df8/a10919" ],
+    [ "GameEventHook", "db/d8e/a01523.html#a6f634b591917b5ff2ab57f9739afa44b", [
+      [ "GAMEEVENTHOOK_ON_START", "db/d8e/a01523.html#a6f634b591917b5ff2ab57f9739afa44ba82c1717fbd1ba7a6739ce48d1fb3bab6", null ],
+      [ "GAMEEVENTHOOK_ON_STOP", "db/d8e/a01523.html#a6f634b591917b5ff2ab57f9739afa44ba598d3e2c3c0ff442208e1df830a02e5d", null ],
+      [ "GAMEEVENTHOOK_ON_EVENT_CHECK", "db/d8e/a01523.html#a6f634b591917b5ff2ab57f9739afa44ba584cbf2008c774dd76adfd51e416663f", null ],
+      [ "GAMEEVENTHOOK_END", "db/d8e/a01523.html#a6f634b591917b5ff2ab57f9739afa44baef9ad9e7c26fbfcea336dddf0e16d395", null ]
+    ] ]
 ];

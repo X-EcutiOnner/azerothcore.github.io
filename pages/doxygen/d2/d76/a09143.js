@@ -1,14 +1,8 @@
 var a09143 =
 [
-    [ "PassengerSet", "d2/d76/a09143.html#aa6421ebd51e84c819604e18e93729d27", null ],
-    [ "Transport", "d2/d76/a09143.html#a36928c178aa490c02aa25b4b12e2bf63", null ],
-    [ "AddPassenger", "d2/d76/a09143.html#ac5c328f816b0358a68265322219357c1", null ],
-    [ "CalculatePassengerOffset", "d2/d76/a09143.html#a327d37eef797c4197b8bba503bd8a3f8", null ],
-    [ "CalculatePassengerPosition", "d2/d76/a09143.html#ae4e716194ce5e9c466a8fe5c53ee0980", null ],
-    [ "DelayedUpdate", "d2/d76/a09143.html#aabc885fccc7a4a4d6a98f9ed8b39cd43", null ],
-    [ "GetPassengers", "d2/d76/a09143.html#a3f70c977ba2450d4244e54e4260f6ea1", null ],
-    [ "GetPathProgress", "d2/d76/a09143.html#a4ecab9f8617918aea3a26cc0feb9c021", null ],
-    [ "RemovePassenger", "d2/d76/a09143.html#a1d70745a16a1cbf3307a25ff4a53c75d", null ],
-    [ "SetPathProgress", "d2/d76/a09143.html#acb68e75a78fa196a4b514abd24c0e322", null ],
-    [ "_passengers", "d2/d76/a09143.html#adc2089495aadaab23414ecae3b2df180", null ]
+    [ "EnchantDuration", "d2/d76/a09143.html#a1ce5f81deaa60494c247673c113632d8", null ],
+    [ "EnchantDuration", "d2/d76/a09143.html#a52448f2bb8b788193a69fe9a2d8729f3", null ],
+    [ "item", "d2/d76/a09143.html#ae803f6a9ce9cdb0dbb133bc85b6613ab", null ],
+    [ "leftduration", "d2/d76/a09143.html#a3f4edafbc9b09cb5ab660bc68af435f3", null ],
+    [ "slot", "d2/d76/a09143.html#a3de1a8d64aea4c5c1f984a74c6bb017d", null ]
 ];

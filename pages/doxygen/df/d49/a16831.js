@@ -1,6 +1,7 @@
 var a16831 =
 [
-    [ "npc_argent_soldierAI", "d8/d13/a16835.html", "d8/d13/a16835" ],
-    [ "npc_argent_soldier", "df/d49/a16831.html#aa308b4cf1df6edf0666d06e0ddab0797", null ],
-    [ "GetAI", "df/d49/a16831.html#adfeed3d533104b9617dfbb06925a3d44", null ]
+    [ "OnApply", "df/d49/a16831.html#ad072d243dd148e1b34aea29a2e5d175e", null ],
+    [ "PrepareAuraScript", "df/d49/a16831.html#ae657ceca517aa3f725ba72c18ddbaf1c", null ],
+    [ "Register", "df/d49/a16831.html#a4eab0bd70eb884f7736e90f9001d3cc7", null ],
+    [ "Validate", "df/d49/a16831.html#a2c9e4d82bd25f439e01a05700563b122", null ]
 ];

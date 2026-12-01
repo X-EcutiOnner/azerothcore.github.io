@@ -1,6 +1,6 @@
 var a28395 =
 [
-    [ "go_brewfest_musicAI", "da/d7c/a28399.html", "da/d7c/a28399" ],
-    [ "go_brewfest_music", "d9/d07/a28395.html#a787963a5ee591933d62fdb52911f9a77", null ],
-    [ "GetAI", "d9/d07/a28395.html#a50f36a6d0a72e7188dbe1bdaa09f1888", null ]
+    [ "boss_ysondreAI", "da/d7c/a28399.html", "da/d7c/a28399" ],
+    [ "boss_ysondre", "d9/d07/a28395.html#ad12dbb728f4f0cdf2f4c0ba9cd2a167d", null ],
+    [ "GetAI", "d9/d07/a28395.html#a0da215d7bc8ee86216887e682b9335c3", null ]
 ];

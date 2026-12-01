@@ -1,12 +1,12 @@
 var a20935 =
 [
-    [ "boss_thorim_lightning_orb", "da/df2/a20935.html#a04d4de44a41e62d6c1c4c68d3064a861", null ],
-    [ "AttackStart", "da/df2/a20935.html#a8e512ec039d93b1ceb7a2b8ee556fa56", null ],
-    [ "EnterEvadeMode", "da/df2/a20935.html#a855df9994de0901e56ac6f84d71ab7e4", null ],
-    [ "InitWaypoint", "da/df2/a20935.html#a46a7a73cb200d7bbaa7f38871c765254", null ],
-    [ "MoveInLineOfSight", "da/df2/a20935.html#a3577618ff9d5bdea191d840b6c968fad", null ],
-    [ "Reset", "da/df2/a20935.html#adeefc7cd014021305b77cc9c52102ce6", null ],
-    [ "WaypointReached", "da/df2/a20935.html#a3948ca0a57befa16e15e0d6ab97a0cbe", null ],
-    [ "WaypointReached", "da/df2/a20935.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "Timer", "da/df2/a20935.html#a79c24c42364c9932199ece2775f7a7f2", null ]
+    [ "npc_razorscale_harpoon_fire_state", "da/df2/a20935.html#a5bcb95382dc80bae1f4f05c306fb52bf", null ],
+    [ "DoAction", "da/df2/a20935.html#aa7a12bae703c1a7d215dc0181f9ad532", null ],
+    [ "GetData", "da/df2/a20935.html#ae552669fbd1a66a457cc30a2ed13c8fd", null ],
+    [ "RemovePart", "da/df2/a20935.html#a94b0d5a0d04b78633fc6fb354392649c", null ],
+    [ "Reset", "da/df2/a20935.html#aad5f2d32fffaacec3485b0743f4267aa", null ],
+    [ "_gunGUID", "da/df2/a20935.html#a28aa10fbd9bf6c14c69c49bc2b038934", null ],
+    [ "_index", "da/df2/a20935.html#a6d41e56fe86b818a78188bbd58b4a702", null ],
+    [ "_propGUID", "da/df2/a20935.html#aee12db66c438a5f4e798fe7a51bc4156", null ],
+    [ "_repairProgress", "da/df2/a20935.html#af1c14d6762f9fc9f3a78f040a544bde4", null ]
 ];

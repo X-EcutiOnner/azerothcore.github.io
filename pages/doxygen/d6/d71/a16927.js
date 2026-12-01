@@ -1,6 +1,8 @@
 var a16927 =
 [
-    [ "boss_anubarak_trialAI", "d7/dcb/a16931.html", "d7/dcb/a16931" ],
-    [ "boss_anubarak_trial", "d6/d71/a16927.html#a5204e33a412608b53cc155a043356d58", null ],
-    [ "GetAI", "d6/d71/a16927.html#a9b8fe9ed3370434612cbd46e7649213d", null ]
+    [ "npc_black_knight_skeletal_gryphon", "d6/d71/a16927.html#a02815d9b74828e5522f4cfaa0b54a2db", null ],
+    [ "DoAction", "d6/d71/a16927.html#a19d8020f7c57ae4ecfbaf022eb82d385", null ],
+    [ "Reset", "d6/d71/a16927.html#a7eb927363b4ec266e2e0722b51c789f2", null ],
+    [ "WaypointReached", "d6/d71/a16927.html#aa5656dbc431609bc4f031dd3ad975cce", null ],
+    [ "WaypointReached", "d6/d71/a16927.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

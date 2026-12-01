@@ -1,7 +1,8 @@
 var a19831 =
 [
-    [ "npc_eoe_wyrmrest_skytalon", "db/d5b/a19831.html#a8a2c264c200336b9f49f2a86f6953ff6", null ],
-    [ "IsSummonedBy", "db/d5b/a19831.html#a647ba18085c9522d8075c62ed9ce5b18", null ],
-    [ "JustDied", "db/d5b/a19831.html#a65df31829e801154ee20d55ad1c15721", null ],
-    [ "PassengerBoarded", "db/d5b/a19831.html#a350828bdc56029dcbfb863efef4d9d8e", null ]
+    [ "HandleDamage", "db/d5b/a19831.html#ab8948b09b685ad970f5292ca4c5d97ba", null ],
+    [ "HandleTargets", "db/d5b/a19831.html#ac36e689bad93aa17738f390680764a7e", null ],
+    [ "PrepareSpellScript", "db/d5b/a19831.html#a149db071722ce12cded16087c8eec1df", null ],
+    [ "Register", "db/d5b/a19831.html#abd073f34a414fab7ee23ee933863f1c7", null ],
+    [ "Validate", "db/d5b/a19831.html#a177320de9c3a2c2f29120fcaa413ab13", null ]
 ];

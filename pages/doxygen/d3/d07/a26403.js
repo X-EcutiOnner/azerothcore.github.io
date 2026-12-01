@@ -1,5 +1,7 @@
 var a26403 =
 [
-    [ "PrepareSpellScript", "d3/d07/a26403.html#ad7b3235062959af1f28bb6c7b2f929c3", null ],
-    [ "Register", "d3/d07/a26403.html#ae35dad0d33ee0dd571a8f5fcccd2ce58", null ]
+    [ "HandleDummy", "d3/d07/a26403.html#ac3486a646322ef1b6098eeeedaec7d4b", null ],
+    [ "PrepareSpellScript", "d3/d07/a26403.html#a455bdb8fb98431d47b3e414dc3b59b13", null ],
+    [ "Register", "d3/d07/a26403.html#acdade97c38a75439b3da751a0c348e37", null ],
+    [ "Validate", "d3/d07/a26403.html#a2081334e6b7a4191801bc0556e26198c", null ]
 ];

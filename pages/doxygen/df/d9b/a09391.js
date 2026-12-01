@@ -1,8 +1,8 @@
 var a09391 =
 [
-    [ "target_mapId", "df/d9b/a09391.html#af6d7558707c026a6d64f2d7b65a344be", null ],
-    [ "target_Orientation", "df/d9b/a09391.html#a5f6bf883e167b683e048ce9eeebb7cb0", null ],
-    [ "target_X", "df/d9b/a09391.html#a3ef5faea7a6fd9b173ea35036b3390b2", null ],
-    [ "target_Y", "df/d9b/a09391.html#a6660d360eaa47098506f246927130e32", null ],
-    [ "target_Z", "df/d9b/a09391.html#a32fee5f497804089feb738be84548dc1", null ]
+    [ "Entry", "df/d9b/a09391.html#ac9fa29db15e06513805124a56cd073e8", null ],
+    [ "ExtendedCost", "df/d9b/a09391.html#ac826dc078ef456ed93bf23175bce243d", null ],
+    [ "Incrtime", "df/d9b/a09391.html#a95ce707d0a2b00e65c2cd4c5ddda1ea5", null ],
+    [ "Item", "df/d9b/a09391.html#aa500da847d94a9b70cb3a26b782059b3", null ],
+    [ "MaxCount", "df/d9b/a09391.html#a04534ff42e5889995b5203a3257bc864", null ]
 ];

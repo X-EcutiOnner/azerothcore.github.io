@@ -1,6 +1,7 @@
 var a24995 =
 [
-    [ "CheckCast", "d2/dac/a24995.html#a8ab8394c56201264ac4f2d859dd52092", null ],
-    [ "PrepareSpellScript", "d2/dac/a24995.html#acc6d27c8d869ec80ee5794405f6c238a", null ],
-    [ "Register", "d2/dac/a24995.html#a191085bc21ce6f5ce1d5b43d6d70f069", null ]
+    [ "HandleProc", "d2/dac/a24995.html#a393909e3765443aa4930d8036c36b132", null ],
+    [ "PrepareAuraScript", "d2/dac/a24995.html#aeaacd337fd8a02e7c19ead8912fc68d9", null ],
+    [ "Register", "d2/dac/a24995.html#af37fd1db3dc6cbbe985734853ea59109", null ],
+    [ "Validate", "d2/dac/a24995.html#a0966b67c38486fb32c3e442f388320b1", null ]
 ];

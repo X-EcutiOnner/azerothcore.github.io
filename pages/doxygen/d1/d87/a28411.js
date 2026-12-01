@@ -1,6 +1,6 @@
 var a28411 =
 [
-    [ "go_darkmoon_faire_musicAI", "d2/dc1/a28415.html", "d2/dc1/a28415" ],
-    [ "go_darkmoon_faire_music", "d1/d87/a28411.html#ab8dd92213e1c2815ff9498267b09b5f2", null ],
-    [ "GetAI", "d1/d87/a28411.html#a03be3eddefe4eeba8a0af8ee02bf2839", null ]
+    [ "npc_spirit_shadeAI", "d2/dc1/a28415.html", "d2/dc1/a28415" ],
+    [ "npc_spirit_shade", "d1/d87/a28411.html#a891ede5651789274496d6426daf9937d", null ],
+    [ "GetAI", "d1/d87/a28411.html#a166f6a9abf7c0e33374c2f998c0524c3", null ]
 ];

@@ -1,5 +1,5 @@
 var a13071 =
 [
-    [ "go_orb_of_domination", "d8/dbc/a13071.html#ad1378efcf7a54adac256a44bbdfe4357", null ],
-    [ "GossipHello", "d8/dbc/a13071.html#a95628cbeeb6b2af6a79546ff3661815e", null ]
+    [ "at_scarshield_infiltrator", "d8/dbc/a13071.html#a2d1df47353c9a7e0d506b7c54e7be58e", null ],
+    [ "OnTrigger", "d8/dbc/a13071.html#aa3af260809534e3184459dfb6f8f7cf0", null ]
 ];

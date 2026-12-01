@@ -1,7 +1,7 @@
 var a23619 =
 [
-    [ "HandleScript", "d5/d8f/a23619.html#a7c1b4d0c8d2ad153cef62ce05fef814c", null ],
-    [ "PrepareSpellScript", "d5/d8f/a23619.html#ab826f4f249679ffe87f9e6ccf6b9ecf0", null ],
-    [ "Register", "d5/d8f/a23619.html#a82da72fd4eed6773c1f3a4288caa8963", null ],
-    [ "Validate", "d5/d8f/a23619.html#a46aca18049e02d50f57579b3fdc705bd", null ]
+    [ "PeriodicTick", "d5/d8f/a23619.html#a94bee50f214d0a61fa81c4cca1b38fb2", null ],
+    [ "PrepareAuraScript", "d5/d8f/a23619.html#a2c34fbc5c12be43b1c054cf4b23542cb", null ],
+    [ "Register", "d5/d8f/a23619.html#ae1479b53d8c0575947a7ce7cae4747c4", null ],
+    [ "Validate", "d5/d8f/a23619.html#ade8d57db324f02734e1752f49976dc9d", null ]
 ];

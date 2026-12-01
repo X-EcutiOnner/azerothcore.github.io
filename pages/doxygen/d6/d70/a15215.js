@@ -1,7 +1,7 @@
 var a15215 =
 [
-    [ "HandleOnHit", "d6/d70/a15215.html#a9f1d78b4a98bc76877903b79923c1634", null ],
-    [ "PrepareSpellScript", "d6/d70/a15215.html#afb0a8a16850da30b0fbdb3d10a935f21", null ],
-    [ "Register", "d6/d70/a15215.html#ab923488eb891e1f9b1f5cb8ed61f3865", null ],
-    [ "Validate", "d6/d70/a15215.html#a57d85b1702e5c89d72972505121180ed", null ]
+    [ "HandleDummy", "d6/d70/a15215.html#a05c3589ee04eed87449f652db065f0e9", null ],
+    [ "PrepareSpellScript", "d6/d70/a15215.html#afb79a2cf5359e7ec69746cd89d8cd727", null ],
+    [ "Register", "d6/d70/a15215.html#a51207fcd4f272e120fe1af2ac78c1f80", null ],
+    [ "Validate", "d6/d70/a15215.html#a5fc6dae87ffb634cc0de389196751b22", null ]
 ];

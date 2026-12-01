@@ -1,6 +1,6 @@
 var a24239 =
 [
-    [ "go_beaconAI", "d7/d3b/a24243.html", "d7/d3b/a24243" ],
-    [ "go_beacon", "d8/dd2/a24239.html#ad4224cabdc7210d9a0a46fb1eed1a23b", null ],
-    [ "GetAI", "d8/dd2/a24239.html#abd168f0c1ac9a64cece280758f3120d4", null ]
+    [ "HandlePeriodic", "d8/dd2/a24239.html#a0838d4449351f46a1f9f485abaf35c2b", null ],
+    [ "PrepareAuraScript", "d8/dd2/a24239.html#a438425f3002028a0978e0dbab580ca03", null ],
+    [ "Register", "d8/dd2/a24239.html#af4b26607e8838b7bbbe8777f57601341", null ]
 ];

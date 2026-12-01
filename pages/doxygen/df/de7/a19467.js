@@ -1,5 +1,6 @@
 var a19467 =
 [
-    [ "at_frozen_throne_teleport", "df/de7/a19467.html#a8065b9f9b55b267be1757775f84de349", null ],
-    [ "OnTrigger", "df/de7/a19467.html#ae1f9476b7f47320f545e702e9317bd03", null ]
+    [ "npc_icc_vengeful_fleshreaperAI", "db/de5/a19471.html", "db/de5/a19471" ],
+    [ "npc_icc_vengeful_fleshreaper", "df/de7/a19467.html#aa95ec1e021f3d123e5a95c356765ac36", null ],
+    [ "GetAI", "df/de7/a19467.html#abf1903616dbf52718313c8b404b504a5", null ]
 ];

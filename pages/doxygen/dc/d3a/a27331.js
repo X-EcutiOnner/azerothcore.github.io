@@ -1,7 +1,8 @@
 var a27331 =
 [
-    [ "HandleScript", "dc/d3a/a27331.html#aa00117e677af1e236962c59b688d8a98", null ],
-    [ "Load", "dc/d3a/a27331.html#ad05b65848e35d87fb9ef1ae413de6256", null ],
-    [ "PrepareSpellScript", "dc/d3a/a27331.html#afbffeadede1cc7f08a0a52f4a7bee680", null ],
-    [ "Register", "dc/d3a/a27331.html#a52d4828ccd5430a622a32b1279943f9b", null ]
+    [ "HandleEffectRemove", "dc/d3a/a27331.html#a770b7ad0bb00114400a73f50c4aa6c81", null ],
+    [ "if", "dc/d3a/a27331.html#a7123c451bce0f95ad75e5acfbe58a135", null ],
+    [ "PrepareAuraScript", "dc/d3a/a27331.html#a531f51626ae4527282ad1e628911a9ea", null ],
+    [ "Register", "dc/d3a/a27331.html#ae68bd9a92239a4796f9d8040787a68b3", null ],
+    [ "AuraEffectHandleModes", "dc/d3a/a27331.html#a8af86c58f438e78d8bf878f79d4a27e2", null ]
 ];

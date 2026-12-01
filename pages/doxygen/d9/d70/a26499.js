@@ -1,8 +1,8 @@
 var a26499 =
 [
-    [ "HandleScript", "d9/d70/a26499.html#a181434606474535b5ed8dc6ee7c2dc29", null ],
-    [ "Load", "d9/d70/a26499.html#aee35eb07631e991dc019a2b716894237", null ],
-    [ "PrepareSpellScript", "d9/d70/a26499.html#a4c28987223d55f31aa6c5f3e349b62b7", null ],
-    [ "Register", "d9/d70/a26499.html#aad5ff8b2b71e4662e8f2f15f7c9a5bcb", null ],
-    [ "Validate", "d9/d70/a26499.html#a1541ff95bfa6ddc98748381cc2cb99f6", null ]
+    [ "HandleScript", "d9/d70/a26499.html#ad99c741ef4bf707ec4b4726a3610d827", null ],
+    [ "Load", "d9/d70/a26499.html#ab7aac5c557c76fdd195565a99d746dc9", null ],
+    [ "PrepareSpellScript", "d9/d70/a26499.html#abb6e76d537d61b5b38ce4488d230d6de", null ],
+    [ "Register", "d9/d70/a26499.html#a2f7e819dfa30f4f0d3645fde9c87408c", null ],
+    [ "Validate", "d9/d70/a26499.html#a0767c66cbc288bee6ee0eb3a4fde315f", null ]
 ];

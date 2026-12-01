@@ -1,9 +1,9 @@
 var a21127 =
 [
-    [ "boss_yoggsaron_keeper", "dd/ddb/a21127.html#ad2098933656371b1bf80ec3ea859c418", null ],
-    [ "Activate", "dd/ddb/a21127.html#a54edd78e856dbf519a0e2d76ae781ab8", null ],
-    [ "DoAction", "dd/ddb/a21127.html#a9e3d251810b55072458003356213ae15", null ],
-    [ "JustSummoned", "dd/ddb/a21127.html#a272a77cb6f147f38825cd68d54f56a9a", null ],
-    [ "UpdateAI", "dd/ddb/a21127.html#afe9c18d91443f2ba3b2fd2a2fdd7dca5", null ],
-    [ "_summons", "dd/ddb/a21127.html#aa840eff5f3d8b24225046113737936b4", null ]
+    [ "OnProc", "dd/ddb/a21127.html#a94de5901e43000e99b478e9194d59ecd", null ],
+    [ "PrepareAuraScript", "dd/ddb/a21127.html#a1b4efd5e774d4bd561a30830c3be8045", null ],
+    [ "Register", "dd/ddb/a21127.html#acc8a07807e5c306af285cb5889ef2c41", null ],
+    [ "Validate", "dd/ddb/a21127.html#ad17cfc0369da547475e43bd2970cf3f2", null ],
+    [ "_lastOrbTime", "dd/ddb/a21127.html#a4522510d836abf625b019674c1c5281f", null ],
+    [ "OrbCooldown", "dd/ddb/a21127.html#a4a0204623a0db8d1474d0e72e71226eb", null ]
 ];

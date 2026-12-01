@@ -1,7 +1,6 @@
 var a27815 =
 [
-    [ "HandleProc", "d0/d30/a27815.html#a929cf5d75df313a5e119eeb03735640c", null ],
-    [ "PrepareAuraScript", "d0/d30/a27815.html#aaeacbee6f798f25e467381aa56228355", null ],
-    [ "Register", "d0/d30/a27815.html#a111fa9ebfc9d9e8f0907635a4ce73bbb", null ],
-    [ "Validate", "d0/d30/a27815.html#a428e6d1f5e172390986ae8fd85570e21", null ]
+    [ "CheckProc", "d0/d30/a27815.html#a3b98aef2d745773a55ac10daded629e7", null ],
+    [ "PrepareAuraScript", "d0/d30/a27815.html#ab49dc1c178c4089fe8f708da3cd22bf2", null ],
+    [ "Register", "d0/d30/a27815.html#a5c0c53a39fdc770f8c6e9a86cd87c74a", null ]
 ];

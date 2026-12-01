@@ -1,7 +1,6 @@
 var a27959 =
 [
-    [ "HandleProc", "d9/daa/a27959.html#a79bcdad48c19c0db70960552f6b4e2d3", null ],
-    [ "PrepareAuraScript", "d9/daa/a27959.html#a760f228c118e9a89a3adc2767290f6f5", null ],
-    [ "Register", "d9/daa/a27959.html#ace2673bc17210f349e47586c0e626dc5", null ],
-    [ "Validate", "d9/daa/a27959.html#acdc499d8cae2de0edcfd2c19319e0175", null ]
+    [ "HandleAuraApply", "d9/daa/a27959.html#a19d8103126a6446fb5ade53d2b5d0ddb", null ],
+    [ "PrepareAuraScript", "d9/daa/a27959.html#a7596065e5ffcacf099a5984f5d940c11", null ],
+    [ "Register", "d9/daa/a27959.html#a8efa76b28dddad68fee132f37791f231", null ]
 ];

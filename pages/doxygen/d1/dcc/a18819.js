@@ -1,6 +1,6 @@
 var a18819 =
 [
-    [ "npc_raging_spiritAI", "d2/db0/a18823.html", "d2/db0/a18823" ],
-    [ "npc_raging_spirit", "d1/dcc/a18819.html#ad1a580bd394adc8c58575b600c16f9db", null ],
-    [ "GetAI", "d1/dcc/a18819.html#ab572a667f6ddd0d4051fe424c8d9e21c", null ]
+    [ "HandleScript", "d1/dcc/a18819.html#a6f9b2c00cdc050ff25ec37f5b7610c71", null ],
+    [ "PrepareSpellScript", "d1/dcc/a18819.html#a5405e4547ec6cbc05acceb72d1b16530", null ],
+    [ "Register", "d1/dcc/a18819.html#a172490b953b958df354394e947b7cfd0", null ]
 ];

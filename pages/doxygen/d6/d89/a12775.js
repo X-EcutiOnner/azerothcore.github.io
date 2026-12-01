@@ -1,22 +1,12 @@
 var a12775 =
 [
-    [ "npc_grimstone", "d6/d89/a12775.html#a03d41532eb767f0e09982ede11f0fb80", null ],
-    [ "HandleGameObject", "d6/d89/a12775.html#a66240c764417e9d5750e3dcce8167384", null ],
-    [ "JustSummoned", "d6/d89/a12775.html#aea0c13489f4f17008b44d054b9a1cf3a", null ],
-    [ "Reset", "d6/d89/a12775.html#a4d1bc515c8302157e61f8fd4ad17b701", null ],
-    [ "SpawnWave", "d6/d89/a12775.html#a85b795cfd49343d300cdd1b1f028e141", null ],
-    [ "SummonBoss", "d6/d89/a12775.html#a5129e8d6f753fa0dc2f387bce2a76c24", null ],
-    [ "SummonedCreatureDies", "d6/d89/a12775.html#a0a55b772ca85554507ed36ba620c14c4", null ],
-    [ "UpdateEscortAI", "d6/d89/a12775.html#a848b405425ef4bb3dc20a4ec4ea081af", null ],
-    [ "updateReset", "d6/d89/a12775.html#afe73a3b9a9e7c9e24ea5ba09c23c05fa", null ],
-    [ "WaypointReached", "d6/d89/a12775.html#a4d381cecdada9577012e2c7914b7c5f9", null ],
-    [ "WaypointReached", "d6/d89/a12775.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "BossSpawnId", "d6/d89/a12775.html#a145a7bbecf4e061f44355948367f33bc", null ],
-    [ "eventPhase", "d6/d89/a12775.html#a0cb794b7343a42cc55c1be563acd4e52", null ],
-    [ "eventTimer", "d6/d89/a12775.html#aa246b08433ad44365e2bfe47a9025001", null ],
-    [ "instance", "d6/d89/a12775.html#a119ff38285b880d33266a7340ff1fe53", null ],
-    [ "MobSpawnId", "d6/d89/a12775.html#a5a54226cc0ada2095dccf93b7a18bae3", null ],
-    [ "resetTimer", "d6/d89/a12775.html#a1995b112b7e0735d0ab2d367150f05d3", null ],
-    [ "summons", "d6/d89/a12775.html#a7ed3101f9d8e81d819a7d73581952508", null ],
-    [ "theldrenEvent", "d6/d89/a12775.html#a720b408aa7e1a033c7ff28e65a505eea", null ]
+    [ "rbac_commandscript", "d6/d89/a12775.html#ad5d80b189a8ddaf6b5927c81668a7d74", null ],
+    [ "GetCommands", "d6/d89/a12775.html#a79aea8dac765cfb1a2f12264b58b4227", null ],
+    [ "GetRBACData", "d6/d89/a12775.html#a00da7ed9027950938ec869e678111502", null ],
+    [ "GetSecurityLevelName", "d6/d89/a12775.html#afcfc224e4b39db42ed6efeb5e49ecc7a", null ],
+    [ "HandleRBACListPermissionsCommand", "d6/d89/a12775.html#a80f84e8eeebfd70b4ac7bc049bf4759c", null ],
+    [ "HandleRBACPermDenyCommand", "d6/d89/a12775.html#acc074437ff26c253cf91772de9117fbf", null ],
+    [ "HandleRBACPermGrantCommand", "d6/d89/a12775.html#ad4254acff93e13b7218b086281d13676", null ],
+    [ "HandleRBACPermListCommand", "d6/d89/a12775.html#a324227f3398500ca0a5b7dd141698951", null ],
+    [ "HandleRBACPermRevokeCommand", "d6/d89/a12775.html#adf8932879f77b25833cf55dc2924ac29", null ]
 ];

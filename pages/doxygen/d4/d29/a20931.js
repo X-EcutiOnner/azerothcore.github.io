@@ -1,12 +1,6 @@
 var a20931 =
 [
-    [ "boss_thorim_sif", "d4/d29/a20931.html#a9762a5d386897bcd6d42b3c36d9fc18f", null ],
-    [ "AttackStart", "d4/d29/a20931.html#a3da2809c4e7aa0c051647be354ade759", null ],
-    [ "DoAction", "d4/d29/a20931.html#a61fec6c7b91d5f34339ebabd18b94e5d", null ],
-    [ "IsSummonedBy", "d4/d29/a20931.html#a126b546655d4438bf25d0870f5c550b8", null ],
-    [ "MoveInLineOfSight", "d4/d29/a20931.html#a5c1dfc697a84d4eb3ea6074514034343", null ],
-    [ "Reset", "d4/d29/a20931.html#a3f747b6da8db72fd61c50a24096834c2", null ],
-    [ "UpdateAI", "d4/d29/a20931.html#adbe7effa0bab5046f26f8d7df0f82a04", null ],
-    [ "_allowCast", "d4/d29/a20931.html#a6081345415b9ae3892d4f150a195908c", null ],
-    [ "events", "d4/d29/a20931.html#a5d64d273a6aefdd9359b71963271b4ee", null ]
+    [ "npc_razorscale_spawner", "d4/d29/a20931.html#afbc71f46d2ac919dae274c7581357d34", null ],
+    [ "Reset", "d4/d29/a20931.html#afdfee27c6933d00f3e8d8fb1d8381e19", null ],
+    [ "UpdateAI", "d4/d29/a20931.html#a0de302ea1ace44cc2f065cae130166cb", null ]
 ];

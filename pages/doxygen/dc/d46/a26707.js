@@ -1,8 +1,7 @@
 var a26707 =
 [
-    [ "HandleDummy", "dc/d46/a26707.html#a04ff6beb930b65395ebc3df99bc53dfa", null ],
-    [ "PrepareSpellScript", "dc/d46/a26707.html#a73eabf1e68c966f31fe8d83c2fd925c1", null ],
-    [ "Register", "dc/d46/a26707.html#a6b03fbcf18612d9bb7361c3e4f022dc0", null ],
-    [ "Validate", "dc/d46/a26707.html#a9df13e3e8895854bc086fbfaccfb1b2c", null ],
-    [ "PolymorhForms", "dc/d46/a26707.html#a1443d2532a060514e697a8d5e0c21b20", null ]
+    [ "HandleProc", "dc/d46/a26707.html#adae03d8ff102215e61bbfff13c63290d", null ],
+    [ "PrepareAuraScript", "dc/d46/a26707.html#acbaa8391980af138bd53173f0b8bd243", null ],
+    [ "Register", "dc/d46/a26707.html#aec87249ec23b6b3314e5fb95fd832ad0", null ],
+    [ "Validate", "dc/d46/a26707.html#abfb835c784033a6b2eb4159a6a15221e", null ]
 ];

@@ -1,7 +1,7 @@
 var a16227 =
 [
-    [ "npc_toogaAI", "d2/d7e/a16231.html", "d2/d7e/a16231" ],
-    [ "npc_tooga", "d0/dd7/a16227.html#a6ea6a9e4dea1ab98475dae13680ceeaf", null ],
-    [ "GetAI", "d0/dd7/a16227.html#a7847577589f3bdc1c3ea5ee0f1f9232f", null ],
-    [ "OnQuestAccept", "d0/dd7/a16227.html#a45ae4f9be8d69553d557b33df9fbde3b", null ]
+    [ "npc_shenthulAI", "d2/d7e/a16231.html", "d2/d7e/a16231" ],
+    [ "npc_shenthul", "d0/dd7/a16227.html#a77815503c7d9c811fe3821232e308714", null ],
+    [ "GetAI", "d0/dd7/a16227.html#a1683f8c89add6270277c59951c74027e", null ],
+    [ "OnQuestAccept", "d0/dd7/a16227.html#a3a63fec338dca74eb7d071dfcc9c95b5", null ]
 ];

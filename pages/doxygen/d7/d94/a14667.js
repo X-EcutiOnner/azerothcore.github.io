@@ -1,6 +1,8 @@
 var a14667 =
 [
-    [ "boss_mandokirAI", "db/d91/a14671.html", "db/d91/a14671" ],
-    [ "boss_mandokir", "d7/d94/a14667.html#aad13c8302cef7fb4981f0d2178630def", null ],
-    [ "GetAI", "d7/d94/a14667.html#a215842d5ab23824ec20db64e2fa4407e", null ]
+    [ "FilterTargets", "d7/d94/a14667.html#a3405b21202d423c649e0b8d341b42d9c", null ],
+    [ "HandleWipeThreat", "d7/d94/a14667.html#a2bbcce83bffebc509e9ec54778e82639", null ],
+    [ "PrepareSpellScript", "d7/d94/a14667.html#a59948484b528cab69c695f08b39b886d", null ],
+    [ "Register", "d7/d94/a14667.html#ac4106a251bd3120e122955edbcdc8e2a", null ],
+    [ "_wipeThreat", "d7/d94/a14667.html#ab5293e50bd670c0d350f190f1c9892b3", null ]
 ];

@@ -1,13 +1,13 @@
 var a23587 =
 [
-    [ "boss_ghazan", "db/d3e/a23587.html#ae730362fcf3606c67b6b85147de98fb6", null ],
-    [ "DoAction", "db/d3e/a23587.html#ac016d5e06ca4f8f0bf2fa13ce2cd89e2", null ],
-    [ "InitializeAI", "db/d3e/a23587.html#a6b8c975a109dc5eb8a3e3fba03fe806e", null ],
-    [ "JustEngagedWith", "db/d3e/a23587.html#ad4136f0f63d267284f36756793c0efa7", null ],
-    [ "JustReachedHome", "db/d3e/a23587.html#af9f2dd854036d5c8b9c6703499836199", null ],
-    [ "MovementInform", "db/d3e/a23587.html#add9b2e60fb2ffc8a3905f063a2f3d0ae", null ],
-    [ "Reset", "db/d3e/a23587.html#afc9522a26060643f2f9d25a8a98691b7", null ],
-    [ "UpdateAI", "db/d3e/a23587.html#a40a6dd5ed2954be7df4612a7552e1bc0", null ],
-    [ "_movedToPlatform", "db/d3e/a23587.html#aa6c0c391355ac0b698d67796efd63062", null ],
-    [ "_reachedPlatform", "db/d3e/a23587.html#af3476318b4721bd52facaf735eabb1f9", null ]
+    [ "npc_ahune_bunny", "db/d3e/a23587.html#ae28e0d2dbaab082488d5582b75cd8482", null ],
+    [ "DoAction", "db/d3e/a23587.html#ad071787c47254f603ba7692889733202", null ],
+    [ "JustDied", "db/d3e/a23587.html#a8733a3e495ebf69df4f9d1213df50170", null ],
+    [ "JustSummoned", "db/d3e/a23587.html#a2c5c97b497cd15a1453bbd21d279a29b", null ],
+    [ "ResetFlameCallers", "db/d3e/a23587.html#a60a74aabbf42116079081134a332a100", null ],
+    [ "UpdateAI", "db/d3e/a23587.html#aa8dff40dde7820b1ce4e06c8d27e4ecb", null ],
+    [ "_events", "db/d3e/a23587.html#af84154fff16cbdb15586b3b07223e010", null ],
+    [ "_instance", "db/d3e/a23587.html#a9be0d062379e5a3dfa19af1eb1a4243e", null ],
+    [ "_submerged", "db/d3e/a23587.html#a15fdcc2fda18e118f398ccc055f52942", null ],
+    [ "_summons", "db/d3e/a23587.html#a8f9e25f0d8a66b18e887b061592c6950", null ]
 ];

@@ -1,4 +1,4 @@
 var a00719 =
 [
-    [ "Acore::Asio::Resolver", "dc/d46/a05293.html", "dc/d46/a05293" ]
+    [ "LockedQueue< T, StorageType >", "dd/d01/a05851.html", "dd/d01/a05851" ]
 ];

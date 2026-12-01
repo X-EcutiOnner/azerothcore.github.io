@@ -1,16 +1,19 @@
 var a23887 =
 [
-    [ "npc_millhouse_manastormAI", "d7/d08/a23887.html#ac86df4d5887c4c1b719ce47f00b32995", null ],
-    [ "AttackStart", "d7/d08/a23887.html#a032cc1ad7a07ead4ced3afe99601d94f", null ],
-    [ "DamageTaken", "d7/d08/a23887.html#a30ed336d552596211b3bfc316d223968", null ],
-    [ "InitializeAI", "d7/d08/a23887.html#a7e8f7483b7cf4ba5d87386940e632339", null ],
-    [ "JustDied", "d7/d08/a23887.html#aaa22ed7812600c1670d12d6887d316d6", null ],
-    [ "JustEngagedWith", "d7/d08/a23887.html#a5e643192572f29f954a31b7b949f6525", null ],
-    [ "KilledUnit", "d7/d08/a23887.html#ac3ba302f496d03c171d1d3f4dbf175da", null ],
-    [ "Reset", "d7/d08/a23887.html#a74076048ea382816fa9c98a0d759af46", null ],
-    [ "UpdateAI", "d7/d08/a23887.html#a7dad659c4ba1db0460c23a3dc573eff2", null ],
-    [ "_usedIceblock", "d7/d08/a23887.html#af0ce341df018dafdce89f75fcb9f0063", null ],
-    [ "events", "d7/d08/a23887.html#aa9aadd461e32cf8a65b185d77f62d838", null ],
-    [ "events2", "d7/d08/a23887.html#ac762ce5981457cbcf6ec73236bab2486", null ],
-    [ "instance", "d7/d08/a23887.html#aff28c68ed9575440f5732df855ab4372", null ]
+    [ "boss_magtheridon", "d7/d08/a23887.html#a3d718a101047cd90448577ee520adf5e", null ],
+    [ "DoAction", "d7/d08/a23887.html#a3015fd8503a0da84e7b78c551587f8a3", null ],
+    [ "EnterEvadeMode", "d7/d08/a23887.html#a0dd36d3055cd5ae410f48bf3c43764fe", null ],
+    [ "GetData", "d7/d08/a23887.html#a4b94e6295090cf45214526af9ecdbbfd", null ],
+    [ "JustDied", "d7/d08/a23887.html#adca91ab2fbfe88cc79b19aaa4bff74cf", null ],
+    [ "JustEngagedWith", "d7/d08/a23887.html#a93fb4d888ebd6273bca0a128c8303996", null ],
+    [ "JustEnteredCombat", "d7/d08/a23887.html#a8e9ea0289cc2d502217c45f11a3aff1c", null ],
+    [ "KilledUnit", "d7/d08/a23887.html#a42aa45e199f76f567bc7a677f3d3aedf", null ],
+    [ "ReleaseMagtheridon", "d7/d08/a23887.html#a20231af63e2a878064b728812e825915", null ],
+    [ "Reset", "d7/d08/a23887.html#a0999e13f434699bb14c2ef6d2467a043", null ],
+    [ "ScheduleCombatEvents", "d7/d08/a23887.html#ae9b2f0929c2309e6bd57cc1241452d61", null ],
+    [ "UpdateAI", "d7/d08/a23887.html#a656e9595b30d014c54cc456d7f81f657", null ],
+    [ "_castingQuake", "d7/d08/a23887.html#ad1c95705a7018b4eb62cbee6f20fb65a", null ],
+    [ "_currentPhase", "d7/d08/a23887.html#a2871d60efe88d3901bad9a4c5249fcfb", null ],
+    [ "_interruptScheduler", "d7/d08/a23887.html#aae56fde097d925bcf58be1d8e6bf50f4", null ],
+    [ "_magReleased", "d7/d08/a23887.html#a6dd4891771771acf5456a129113e864e", null ]
 ];

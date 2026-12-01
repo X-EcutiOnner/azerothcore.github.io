@@ -1,22 +1,20 @@
 var a01064 =
 [
-    [ "ScriptPointMove", "d3/d39/a11029.html", "d3/d39/a11029" ],
-    [ "SystemMgr", "dc/dd8/a11033.html", "dc/dd8/a11033" ],
-    [ "sScriptSystemMgr", "d9/db3/a01064.html#a95cfdf568913b08b669f19b401f888a7", null ],
-    [ "TEXT_SOURCE_RANGE", "d9/db3/a01064.html#a55d384db121a9bd513042ebdeb40e602", null ],
-    [ "ScriptPointVector", "d9/db3/a01064.html#aab50bb2bd1f4c2c015d1ed573408733a", null ],
-    [ "eEscortFaction", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476", [
-      [ "FACTION_ESCORT_A_NEUTRAL_PASSIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476ae8f5cc64dc2681d7820b83cf2706b6d9", null ],
-      [ "FACTION_ESCORT_H_NEUTRAL_PASSIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476a76f714900c0c47ea2066410f61de6bea", null ],
-      [ "FACTION_ESCORT_N_NEUTRAL_PASSIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476a19efd80bb177a094d312d3ad2c957e54", null ],
-      [ "FACTION_ESCORT_A_NEUTRAL_ACTIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476a38e0e3e6e5620e31120d084e73b63cf1", null ],
-      [ "FACTION_ESCORT_H_NEUTRAL_ACTIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476aa2786ec02fa5514ae8d0091a51d8dd04", null ],
-      [ "FACTION_ESCORT_N_NEUTRAL_ACTIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476aed8fe9002c1d3c315038f7df31c6f7ae", null ],
-      [ "FACTION_ESCORT_N_FRIEND_PASSIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476aac0cf8b8049ca4f1750637f7eaa1d96b", null ],
-      [ "FACTION_ESCORT_N_FRIEND_ACTIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476af9b814fa1617dc2a10a9764234998470", null ],
-      [ "FACTION_ESCORT_A_PASSIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476a569c2ddb2269af72a41a1a3cd525b013", null ],
-      [ "FACTION_ESCORT_H_PASSIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476ad766637f2bae4d1bbb75b2ac4ffd7e73", null ],
-      [ "FACTION_ESCORT_N_ACTIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476a088789de59f359faa6e7270fbc3282cb", null ],
-      [ "FACTION_ESCORT_H_ACTIVE", "d9/db3/a01064.html#a3c2424ea523bc5d5e44a7fa49a67f476aa84d311b43a21c70f8891649f42f48cb", null ]
-    ] ]
+    [ "Acore::Impl::ChatCommands::ContainerTag", "da/d26/a08215.html", "da/d26/a08215" ],
+    [ "Acore::Impl::ChatCommands::tag_base< T, std::enable_if_t< std::is_base_of_v< ContainerTag, T > > >", "d8/d50/a08219.html", "d8/d50/a08219" ],
+    [ "Acore::ChatCommands::ExactSequence< chars >", "d5/d3c/a08223.html", "d5/d3c/a08223" ],
+    [ "Acore::ChatCommands::Tail", "d6/da8/a08227.html", "d6/da8/a08227" ],
+    [ "Acore::ChatCommands::WTail", "d0/d37/a08231.html", "d0/d37/a08231" ],
+    [ "Acore::ChatCommands::QuotedString", "d8/d73/a08235.html", "d8/d73/a08235" ],
+    [ "Acore::ChatCommands::AccountIdentifier", "de/ded/a08239.html", "de/ded/a08239" ],
+    [ "Acore::ChatCommands::PlayerIdentifier", "dd/da9/a08243.html", "dd/da9/a08243" ],
+    [ "Acore::ChatCommands::Hyperlink< linktag >", "dc/db7/a08247.html", "dc/db7/a08247" ],
+    [ "Acore::Impl::CastToVisitor< T >", "de/dad/a08251.html", "de/dad/a08251" ],
+    [ "Acore::ChatCommands::Variant< T1, Ts >", "d8/da3/a08255.html", "d8/da3/a08255" ],
+    [ "CHATCOMMANDS_IMPL_SPLIT_LITERAL", "d9/db3/a01064.html#af98497f511ab4c536bd80e08ff605c04", null ],
+    [ "CHATCOMMANDS_IMPL_SPLIT_LITERAL_CONSTRAINED", "d9/db3/a01064.html#ae9ad890da39c16320a177ed5fbdffdf1", null ],
+    [ "CHATCOMMANDS_IMPL_SPLIT_LITERAL_EXTRACT_CHAR", "d9/db3/a01064.html#a55b2f2ab9e15f11a5b44f6d616f28e8a", null ],
+    [ "EXACT_SEQUENCE", "d9/db3/a01064.html#ac61bb0d0d29d3ccc94188eb93516adf5", null ],
+    [ "format_as", "d9/db3/a01064.html#a474622d2cd7db21b03271a0f2c3237b9", null ],
+    [ "GetChar", "d9/db3/a01064.html#ab72843264c39ce4d9aa3d4d8fbd83fc4", null ]
 ];

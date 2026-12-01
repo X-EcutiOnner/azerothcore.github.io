@@ -1,7 +1,6 @@
 var a28987 =
 [
-    [ "Id", "da/d36/a28987.html#a94843a6f0cb39332f39a9630945f1fc8", null ],
-    [ "SoundBank", "da/d36/a28987.html#a1dd2e40caf515186c831dc8cc82c095b", null ],
-    [ "SpellId", "da/d36/a28987.html#aa010947f5fbec6867b005b25728e720b", null ],
-    [ "Type", "da/d36/a28987.html#a7f610dd6a9944b4634bb981c0cb8e230", null ]
+    [ "CheckCast", "da/d36/a28987.html#a477dc7a1b91ec0d9c45f249b7b3971ab", null ],
+    [ "PrepareSpellScript", "da/d36/a28987.html#aa3c18907c79309a8924a98bce41e27f1", null ],
+    [ "Register", "da/d36/a28987.html#a6eac0b63b0b566b5cba5def85748ace3", null ]
 ];

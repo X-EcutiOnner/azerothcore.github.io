@@ -1,6 +1,10 @@
 var a14155 =
 [
-    [ "CheckProc", "d0/d80/a14155.html#af6d00234388ceb5d1c9acd8775c66788", null ],
-    [ "PrepareAuraScript", "d0/d80/a14155.html#abdbb7406693a59372fe6783fbe4fb0f1", null ],
-    [ "Register", "d0/d80/a14155.html#acad1e829a317d15e73549047ece67eda", null ]
+    [ "npc_professor_phizzlethorpeAI", "d0/d80/a14155.html#a92af4732575008c1a4f061cef0f23902", null ],
+    [ "JustEngagedWith", "d0/d80/a14155.html#a8864031e3c7a32cde57ca6efbf785d53", null ],
+    [ "JustSummoned", "d0/d80/a14155.html#af8e4e706925d8837cacdc0b5a6d1f10d", null ],
+    [ "sQuestAccept", "d0/d80/a14155.html#ad4a4bd9af581abe832933da69b18d76f", null ],
+    [ "UpdateAI", "d0/d80/a14155.html#a1c62cd07da5f0da91ef572bb00619d26", null ],
+    [ "WaypointReached", "d0/d80/a14155.html#a7be58c6ecc4e5ba23ec35cc1864f19e6", null ],
+    [ "WaypointReached", "d0/d80/a14155.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

@@ -1,6 +1,9 @@
 var a20251 =
 [
-    [ "CastRunesEvent", "db/d7e/a20251.html#aa3c5912362a4ce8a5b463da626f277b0", null ],
-    [ "Execute", "db/d7e/a20251.html#ad86f17817c8a5accb1cc90e0e5d362f3", null ],
-    [ "_owner", "db/d7e/a20251.html#a308c679c6e427e89734b5f506ad9d0d6", null ]
+    [ "npc_brann_bronzebeard_algalon", "db/d7e/a20251.html#ac00755dca7e187b55516be889386c499", null ],
+    [ "DoAction", "db/d7e/a20251.html#a6d44478868a74ed7baac757258334806", null ],
+    [ "MovementInform", "db/d7e/a20251.html#a33af1a38ab2827aec38f95e57e54f589", null ],
+    [ "UpdateAI", "db/d7e/a20251.html#ad74f8f8a31431dd2eaa4279e6a8fae36", null ],
+    [ "_currentPoint", "db/d7e/a20251.html#a5403badf59f96111aefaddf78379e65f", null ],
+    [ "events", "db/d7e/a20251.html#ae63e7d3c53c3039186221c8b59c43e3e", null ]
 ];

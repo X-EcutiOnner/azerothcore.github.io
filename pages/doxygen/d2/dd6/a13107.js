@@ -1,7 +1,7 @@
 var a13107 =
 [
-    [ "HandleAfterApply", "d2/dd6/a13107.html#a8f55616f861cccf7126f7e1a7c88f3c1", null ],
-    [ "HandleAfterRemove", "d2/dd6/a13107.html#a7970613f1668294f29f61c1f10a9ba37", null ],
-    [ "PrepareAuraScript", "d2/dd6/a13107.html#aea2f52682e723f8dacfffa20cd0f41a5", null ],
-    [ "Register", "d2/dd6/a13107.html#ae38b71adaff3b36f5d7b3007e84e620f", null ]
+    [ "HandleScript", "d2/dd6/a13107.html#ac6ef94a03f602b44a5c7c22b7e41d116", null ],
+    [ "PrepareSpellScript", "d2/dd6/a13107.html#ad92a56c23b9f15e36766fe64d1d0dd17", null ],
+    [ "Register", "d2/dd6/a13107.html#aa8ad85cbf0403d79e55bbe0ae184407b", null ],
+    [ "Validate", "d2/dd6/a13107.html#a3ad038e7bf43dceedb0fceebd4070bfa", null ]
 ];

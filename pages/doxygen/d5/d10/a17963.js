@@ -1,6 +1,6 @@
 var a17963 =
 [
-    [ "npc_saurfang_eventAI", "d9/db2/a17967.html", "d9/db2/a17967" ],
-    [ "npc_saurfang_event", "d5/d10/a17963.html#a3bfce5457466360458498833098d660c", null ],
-    [ "GetAI", "d5/d10/a17963.html#a953842d2fa3380a8331faf3a42cb3177", null ]
+    [ "BloodboltHitCheck", "d5/d10/a17963.html#a84873f1ec2c1e214e35d32954622e9af", null ],
+    [ "operator()", "d5/d10/a17963.html#a1eddfd7bbea8def20dcc080413af6364", null ],
+    [ "_ai", "d5/d10/a17963.html#a0a5d115c464b6e88bc1158cd858bcbec", null ]
 ];

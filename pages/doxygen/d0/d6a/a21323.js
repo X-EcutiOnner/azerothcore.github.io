@@ -1,6 +1,6 @@
 var a21323 =
 [
-    [ "CheckRequirement", "d0/d6a/a21323.html#ad0a1865c8f534310ec2d4c8abc698761", null ],
-    [ "PrepareSpellScript", "d0/d6a/a21323.html#a06e1b98a589717bdef6444912a7ad602", null ],
-    [ "Register", "d0/d6a/a21323.html#a089a8055517acd9ddc31bf1bd16cbf17", null ]
+    [ "achievement_yogg_saron_darkness", "d0/d6a/a21323.html#a536c7156305d47c41a062d3c1a1b16eb", null ],
+    [ "OnCheck", "d0/d6a/a21323.html#a809902fca87abaeb4334132763624ed6", null ],
+    [ "_keepersCount", "d0/d6a/a21323.html#a765ec4606bb489760ed1e15db10de1dc", null ]
 ];

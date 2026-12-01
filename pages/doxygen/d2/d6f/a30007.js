@@ -1,10 +1,12 @@
 var a30007 =
 [
-    [ "SetUp", "d2/d6f/a30007.html#a59657ac0b1eef5636d297ef3fd72f81e", null ],
-    [ "TearDown", "d2/d6f/a30007.html#a3e60f8d66a4d2ade8a844cd273079799", null ],
-    [ "_creatureA", "d2/d6f/a30007.html#a9b8fd602bcafd1e7da74d84ff650bb8d", null ],
-    [ "_creatureB", "d2/d6f/a30007.html#a013f2803435327693032f6bf23728219", null ],
-    [ "_map", "d2/d6f/a30007.html#aff1204f57b91638d6f2513bfec515b88", null ],
-    [ "_previousWorld", "d2/d6f/a30007.html#a4f5f721748aaae7fc00172049fe75639", null ],
-    [ "_worldMock", "d2/d6f/a30007.html#a3f59d709f3f43cb7b7a86b4370350982", null ]
+    [ "SetUp", "d2/d6f/a30007.html#a15e54f4d79771affa21c8728d4a70a35", null ],
+    [ "TearDown", "d2/d6f/a30007.html#a86941b0a70e73299beb5d68fd9d8d68b", null ],
+    [ "PERM_BAN", "d2/d6f/a30007.html#a309db6b83865b1f8afc92983ed4991fc", null ],
+    [ "PERM_KICK", "d2/d6f/a30007.html#ab224c843e5dac2fe11f8165ed37c325a", null ],
+    [ "PERM_SHUTDOWN", "d2/d6f/a30007.html#a385552a15b063d426557e5f87f6ba6b6", null ],
+    [ "PERM_TELEPORT", "d2/d6f/a30007.html#a61c556021598bc970927b3abe49cd68d", null ],
+    [ "rbacData", "d2/d6f/a30007.html#aa0772fd125f832a546a4a39305ec77c4", null ],
+    [ "ROLE_ADMIN", "d2/d6f/a30007.html#abfcb781ea0fdaf44b5e9d688c3b52abc", null ],
+    [ "ROLE_GM", "d2/d6f/a30007.html#a158724ae6a0c8c2f262f8de6b0e9b4dc", null ]
 ];

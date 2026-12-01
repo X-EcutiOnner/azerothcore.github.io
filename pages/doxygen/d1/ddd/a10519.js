@@ -1,6 +1,10 @@
 var a10519 =
 [
-    [ "End", "d1/ddd/a10519.html#afe0d737ea574b9695666c77f94d32bc6", null ],
-    [ "Sag", "d1/ddd/a10519.html#aa00786202657a1f09db881ad39e9e2c4", null ],
-    [ "Start", "d1/ddd/a10519.html#a6e14064080d25382a9bf5c561a5423ce", null ]
+    [ "CreateWorldPacket", "d1/ddd/a10519.html#a0acc39f8c58f6446a337e2d33f15731a", null ],
+    [ "GetMotd", "d1/ddd/a10519.html#ab589dd8bfad950e02ee716ea9005253f", null ],
+    [ "GetMotdPacket", "d1/ddd/a10519.html#a1eb1b16519bafaffe3b48b9835aab11e", null ],
+    [ "instance", "d1/ddd/a10519.html#a0eac0994f742f9a5cbd912abc308d1a7", null ],
+    [ "LoadMotd", "d1/ddd/a10519.html#a1a6ce19decdaf6cd778cf331bdc0c1ef", null ],
+    [ "LoadMotdLocale", "d1/ddd/a10519.html#a21aa89787d5b0bbf69158f799122edd5", null ],
+    [ "SetMotd", "d1/ddd/a10519.html#a7e317c2855b4ff96c2796081988bdf4f", null ]
 ];

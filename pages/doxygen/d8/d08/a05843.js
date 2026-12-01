@@ -1,10 +1,7 @@
 var a05843 =
 [
-    [ "AsyncCallbackProcessor", "d8/d08/a05843.html#aee6f273ab86fad749de85cd12ea32a98", null ],
-    [ "~AsyncCallbackProcessor", "d8/d08/a05843.html#a0a1b8fb7112485c9461387b6effcd56b", null ],
-    [ "AsyncCallbackProcessor", "d8/d08/a05843.html#af575ef04d5b2440ad3a787348e5baf9a", null ],
-    [ "AddCallback", "d8/d08/a05843.html#a47ef165fe4c31f46998f69e8e16625f1", null ],
-    [ "operator=", "d8/d08/a05843.html#ae95508c8bd67d6246279f37cbe6ca8d3", null ],
-    [ "ProcessReadyCallbacks", "d8/d08/a05843.html#a4fce127f587a9da913a9e9061ba538e7", null ],
-    [ "_callbacks", "d8/d08/a05843.html#a372d9496b9a1b3e3f718cefe50164209", null ]
+    [ "MetricStopWatch", "d8/d08/a05843.html#a2007207e0985949f478fdeee300ea0d5", null ],
+    [ "~MetricStopWatch", "d8/d08/a05843.html#a712b660e090531e69455096afeb60c4c", null ],
+    [ "_logger", "d8/d08/a05843.html#a3af6d8a1a621f5e39b2d691ffbe2375c", null ],
+    [ "_startTime", "d8/d08/a05843.html#a74ad62e26a4f6598c76ca5c2d928d3a2", null ]
 ];

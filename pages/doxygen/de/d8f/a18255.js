@@ -1,6 +1,9 @@
 var a18255 =
 [
-    [ "boss_lady_deathwhisperAI", "de/d46/a18259.html", "de/d46/a18259" ],
-    [ "boss_lady_deathwhisper", "de/d8f/a18255.html#a979411cb834611b1239f3bf9058d316d", null ],
-    [ "GetAI", "de/d8f/a18255.html#ac0b86fee1e2e9dbf794ed1b53aab11d2", null ]
+    [ "HandleApply", "de/d8f/a18255.html#a5f23d41765ec949486094a0da45be7e8", null ],
+    [ "HandleRemove", "de/d8f/a18255.html#a8737bad17bf7aa3e52cb2e0b7fbc9178", null ],
+    [ "Load", "de/d8f/a18255.html#a7c2644d06592b0d929a0b59cf8fa0f1b", null ],
+    [ "PrepareAuraScript", "de/d8f/a18255.html#aabf5fdf4578935db11e041e638fba187", null ],
+    [ "Register", "de/d8f/a18255.html#a6bdc66b6028002b5fc873803a434b6b1", null ],
+    [ "SendClientControl", "de/d8f/a18255.html#a24f79a4c59d4bf615a6de745ffa11d81", null ]
 ];

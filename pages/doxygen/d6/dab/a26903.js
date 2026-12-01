@@ -1,9 +1,8 @@
 var a26903 =
 [
-    [ "CheckCast", "d6/dab/a26903.html#ad7bfc65b26013ad259679ae8b4a5dd9a", null ],
-    [ "HandleTriggerSpellHit", "d6/dab/a26903.html#aca027bb2995456bfcedd33c06966eb88", null ],
-    [ "HandleTriggerSpellLaunch", "d6/dab/a26903.html#aa67bf9f81086a3837037d67306979072", null ],
-    [ "PrepareSpellScript", "d6/dab/a26903.html#a9247b5f3a376bebdcf857565b5049944", null ],
-    [ "Register", "d6/dab/a26903.html#aaf056806d72da6aa2e3e6e70d46d6933", null ],
-    [ "Validate", "d6/dab/a26903.html#a4fc8f6a7ecd041dcfca4fd51d71e725c", null ]
+    [ "ApplyPermafrost", "d6/dab/a26903.html#a06bb458e038b97696362681a6fd28104", null ],
+    [ "PrepareAuraScript", "d6/dab/a26903.html#a3d96d6f5f798efc92572e2a52349102d", null ],
+    [ "Register", "d6/dab/a26903.html#a613e5af53064357f4e8e4d6260c6856a", null ],
+    [ "RemovePermafrost", "d6/dab/a26903.html#a9414746a76f53a5258cf617abefd5bd6", null ],
+    [ "Validate", "d6/dab/a26903.html#addd58a0138e3cdb5cb274c8a38151a45", null ]
 ];

@@ -1,6 +1,7 @@
 var a11711 =
 [
-    [ "QuestLogRemoveQuest", "d6/d31/a11711.html#afeb3eec9774e69822f3b5f9bf7b5f905", null ],
-    [ "Read", "d6/d31/a11711.html#a22e2ff4a700f9db48518cf5a9aec18f6", null ],
-    [ "Slot", "d6/d31/a11711.html#ae1d6a81d589533b15c0358b4896afd91", null ]
+    [ "PetDismissSound", "d6/d31/a11711.html#a035aeb40e5de8b5d3d5d9703ad0f19c9", null ],
+    [ "Write", "d6/d31/a11711.html#a06f3c97d815a3e8de55bcd2b3eecdb64", null ],
+    [ "ModelId", "d6/d31/a11711.html#aba65e6547adde55978ce7b2abb779d51", null ],
+    [ "ModelPosition", "d6/d31/a11711.html#a06e6bff9d70996ba890c31ea74363dad", null ]
 ];

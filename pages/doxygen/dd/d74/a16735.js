@@ -1,7 +1,5 @@
 var a16735 =
 [
-    [ "OnApply", "dd/d74/a16735.html#a2e4fa91ed7b3270a1addb8e5b3a85d74", null ],
-    [ "OnRemove", "dd/d74/a16735.html#a781994b0be4588f4df29399fc900ec69", null ],
-    [ "PrepareAuraScript", "dd/d74/a16735.html#aee648b80e7352edffb20fd60697e1d88", null ],
-    [ "Register", "dd/d74/a16735.html#a53c56711e31500f827123c08f44072cb", null ]
+    [ "at_baltharus_plateau", "dd/d74/a16735.html#ac7acc8816b298446ac9bb8d6b82f27b6", null ],
+    [ "OnTrigger", "dd/d74/a16735.html#aea08e30eb57d5d84b78b8891c4a45afb", null ]
 ];

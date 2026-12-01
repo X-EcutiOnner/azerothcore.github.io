@@ -1,6 +1,4 @@
 var a05415 =
 [
-    [ "Read", "d8/ddb/a05415.html#a07ea1ce999e5cea578af77cb47280748", null ],
-    [ "groupsArray", "d8/ddb/a05415.html#a79b2d93c2929aaddac1004aed4ecdd85", null ],
-    [ "RootWMOID", "d8/ddb/a05415.html#a6b9058e7062c970438c79f08103c3c61", null ]
+    [ "operator()", "d8/ddb/a05415.html#a70ec58f039b03d2fed3cb7692622c4dc", null ]
 ];

@@ -1,7 +1,7 @@
 var a21727 =
 [
-    [ "npc_lurgglbrAI", "d4/db8/a21731.html", "d4/db8/a21731" ],
-    [ "npc_lurgglbr", "d5/d11/a21727.html#a7df52667e4d789391820a4c2182db8d2", null ],
-    [ "GetAI", "d5/d11/a21727.html#a2795346371e7b474c53dcacb9daf2001", null ],
-    [ "OnQuestAccept", "d5/d11/a21727.html#a1b3ba7b0782dc91ff268b7044cf13e82", null ]
+    [ "npc_azure_binder", "d5/d11/a21727.html#ae273e78765faeb3e9604b7ce89ef6e6c", null ],
+    [ "Reset", "d5/d11/a21727.html#a0a11617ac11bf6aacacc3b36ce90fdca", null ],
+    [ "UpdateAI", "d5/d11/a21727.html#add9f304212a1a10267e564cd939f3751", null ],
+    [ "_events", "d5/d11/a21727.html#a0026fdd57e09f02b46010d696bb0a5da", null ]
 ];

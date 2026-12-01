@@ -1,6 +1,6 @@
 var a14619 =
 [
-    [ "HandleOnHit", "d5/df2/a14619.html#a1f133ab9e85f80c225276bf744da6898", null ],
-    [ "PrepareSpellScript", "d5/df2/a14619.html#ae554f8be36eabc6d23f823e6d153be2b", null ],
-    [ "Register", "d5/df2/a14619.html#a1063358ed71ded8454f35f43442354ab", null ]
+    [ "npc_eagle_trash_aggro_trigger", "d5/df2/a14619.html#a9d41e8abe764fd0f8cedd888418aafb2", null ],
+    [ "MoveInLineOfSight", "d5/df2/a14619.html#aa8892e7f2bec9f26320cd9749e648ebd", null ],
+    [ "_instance", "d5/df2/a14619.html#a39a222e1eb0a3378c8fcaf1da5629547", null ]
 ];

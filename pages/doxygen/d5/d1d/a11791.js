@@ -1,8 +1,6 @@
 var a11791 =
 [
-    [ "ServerPktHeader", "d5/d1d/a11791.html#a761e294fccc02055a46bfc46656da706", null ],
-    [ "getHeaderLength", "d5/d1d/a11791.html#a75ff3550b7794fed0e69bfc4d1418dee", null ],
-    [ "isLargePacket", "d5/d1d/a11791.html#a4f4e13fc8e2a6ec6de70f4432f25ffe2", null ],
-    [ "header", "d5/d1d/a11791.html#adc69128832b16124c284c584e7540b11", null ],
-    [ "size", "d5/d1d/a11791.html#a5d5cf573cebe47a10e3f17b840c7a4e1", null ]
+    [ "QuestLogRemoveQuest", "d5/d1d/a11791.html#afeb3eec9774e69822f3b5f9bf7b5f905", null ],
+    [ "Read", "d5/d1d/a11791.html#a22e2ff4a700f9db48518cf5a9aec18f6", null ],
+    [ "Slot", "d5/d1d/a11791.html#ae1d6a81d589533b15c0358b4896afd91", null ]
 ];

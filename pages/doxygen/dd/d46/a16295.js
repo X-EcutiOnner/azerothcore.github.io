@@ -1,6 +1,7 @@
 var a16295 =
 [
-    [ "HandleDummy", "dd/d46/a16295.html#a2750ae788168e7496ea2345c5535509c", null ],
-    [ "PrepareSpellScript", "dd/d46/a16295.html#a66b4187decbfb0b5623ce5630a8fa9d3", null ],
-    [ "Register", "dd/d46/a16295.html#ab6c961d89d22761402eb4f5881cbd318", null ]
+    [ "npc_kaya_flathoofAI", "d2/dcc/a16299.html", "d2/dcc/a16299" ],
+    [ "npc_kaya_flathoof", "dd/d46/a16295.html#a588f88b1c00927a4ad6b7cd25fc1b065", null ],
+    [ "GetAI", "dd/d46/a16295.html#ad7cce0c1a30abe5bc0bffa777c40c79a", null ],
+    [ "OnQuestAccept", "dd/d46/a16295.html#acdb20ecb1ffee4417c9b39f3aebb0591", null ]
 ];

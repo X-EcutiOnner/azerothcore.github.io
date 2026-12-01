@@ -1,16 +1,13 @@
 var a17527 =
 [
-    [ "boss_ickAI", "d5/de2/a17527.html#a72c90af745b63202edc36b84b3f4df12", null ],
-    [ "CanAIAttack", "d5/de2/a17527.html#afa3a7ef19f014ed9c46be4a3adc83aa3", null ],
-    [ "DamageTaken", "d5/de2/a17527.html#a96d39b533a96503d59c41c9e7cdd4ac4", null ],
-    [ "GetKrick", "d5/de2/a17527.html#a2d6192f314e76886204c7248d141260a", null ],
-    [ "JustDied", "d5/de2/a17527.html#afd7752ee19dcc6be0b28181bb4485146", null ],
-    [ "JustEngagedWith", "d5/de2/a17527.html#a27598604e65417225acd41d6f05cc717", null ],
-    [ "JustSummoned", "d5/de2/a17527.html#abf700d993e1cfaa0cc64d90903bfa842", null ],
-    [ "KilledUnit", "d5/de2/a17527.html#a618c4e704d9a90d8bf4fac2d22bda6b3", null ],
-    [ "Reset", "d5/de2/a17527.html#a9ba668208cda4dd33fd4eacb04476e2e", null ],
-    [ "SpellHitTarget", "d5/de2/a17527.html#a5d90395d45509f8aeb244f4a4743d07d", null ],
-    [ "UpdateAI", "d5/de2/a17527.html#a74bd63ac9558ecec52affaa7440360a1", null ],
-    [ "events", "d5/de2/a17527.html#aab514bb5f930d9eb545a279181632796", null ],
-    [ "pInstance", "d5/de2/a17527.html#a1ad5a6809ffe750a5538dc650a437b81", null ]
+    [ "npc_hor_leader_secondAI", "d5/de2/a17527.html#a54a5094dc533755efc249ebc96663b62", null ],
+    [ "DamageTaken", "d5/de2/a17527.html#ae534779315b04b3dde495b13a1cb28e4", null ],
+    [ "DoAction", "d5/de2/a17527.html#a4185259006017e85fade721796851dd0", null ],
+    [ "MovementInform", "d5/de2/a17527.html#afe93165a3e96496b52a2be8de5022164", null ],
+    [ "MoveToNextStopPoint", "d5/de2/a17527.html#a6d9f65386d6f40a5cf96b09ecaf54871", null ],
+    [ "Reset", "d5/de2/a17527.html#ae5d125deab31e6425e94b4523d8251eb", null ],
+    [ "UpdateAI", "d5/de2/a17527.html#ae991e18a6729a1b088c60060802c01c2", null ],
+    [ "currentStopPoint", "d5/de2/a17527.html#ae4bf31530e701f9e0aa4f253452f9881", null ],
+    [ "events", "d5/de2/a17527.html#a3510e246908f4e5b758e05ca06a29e47", null ],
+    [ "instance", "d5/de2/a17527.html#a09cc193b1a718c06ef8349499e697f10", null ]
 ];

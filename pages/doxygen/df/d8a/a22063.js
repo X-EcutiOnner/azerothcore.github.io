@@ -1,7 +1,6 @@
 var a22063 =
 [
-    [ "OnRemove", "df/d8a/a22063.html#a335bc64860227122e0536f61144e2003", null ],
-    [ "PrepareAuraScript", "df/d8a/a22063.html#ae38bdeb74493f73bed1246c011bb2076", null ],
-    [ "Register", "df/d8a/a22063.html#ae0c02eb80cebce089d18f8465b2f8a39", null ],
-    [ "Validate", "df/d8a/a22063.html#af29efe88b5f56c5d49f2e48c3be1d8e6", null ]
+    [ "GhoulTargetCheck", "df/d8a/a22063.html#acd743b2b1407c5171fbf410a02ff07bf", null ],
+    [ "operator()", "df/d8a/a22063.html#a6722cfe5a1ceecccf2c07924b2975f46", null ],
+    [ "_alive", "df/d8a/a22063.html#ab44092ca1cd6d7c17d7c63e0a8333453", null ]
 ];

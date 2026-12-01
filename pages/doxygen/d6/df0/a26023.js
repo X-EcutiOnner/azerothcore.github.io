@@ -1,6 +1,7 @@
 var a26023 =
 [
-    [ "HandleDummy", "d6/df0/a26023.html#aafc9efb0f8070566579724853a88ab03", null ],
-    [ "PrepareSpellScript", "d6/df0/a26023.html#a248c1203a4f15b2cd60afed9fa33cb59", null ],
-    [ "Register", "d6/df0/a26023.html#a362e2ab6921aaa0c10b70795a5eda0de", null ]
+    [ "FilterTargets", "d6/df0/a26023.html#affede599b86e05e6475fd64a60268e8e", null ],
+    [ "Load", "d6/df0/a26023.html#a1343407ca8b571140ed2ecf5501bf378", null ],
+    [ "PrepareSpellScript", "d6/df0/a26023.html#a12ff05520225209b476b3ba8422de1c6", null ],
+    [ "Register", "d6/df0/a26023.html#ac99786385187e21fb02e65e9b9719400", null ]
 ];

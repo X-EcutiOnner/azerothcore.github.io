@@ -1,7 +1,7 @@
 var a25019 =
 [
-    [ "CalculateAmount", "da/d6e/a25019.html#ab705e67f7abb72a13dfd32e7a6da4561", null ],
-    [ "Load", "da/d6e/a25019.html#ac87f1c7ccb9aa9985d538c9d8611c850", null ],
-    [ "PrepareAuraScript", "da/d6e/a25019.html#ae4a75ef8bc755c8220b768d5ac87a728", null ],
-    [ "Register", "da/d6e/a25019.html#a636331452bc95a4434f1b85e85ea6e7b", null ]
+    [ "HandleProc", "da/d6e/a25019.html#a15592382213762145eb30d85bfcbd60a", null ],
+    [ "PrepareAuraScript", "da/d6e/a25019.html#a82201b03b7b642e7898889412a617712", null ],
+    [ "Register", "da/d6e/a25019.html#aba014f9b0000d19cabbc5a9c763b934b", null ],
+    [ "Validate", "da/d6e/a25019.html#af586c09b1ba0b25d37c43624d3871c4e", null ]
 ];

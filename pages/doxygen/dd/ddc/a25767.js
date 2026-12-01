@@ -1,7 +1,7 @@
 var a25767 =
 [
-    [ "HandleProc", "dd/ddc/a25767.html#a993331721d98f6d0b4c225a9c32708bd", null ],
-    [ "PrepareAuraScript", "dd/ddc/a25767.html#a71029016013dc48cf1e882a1fb520187", null ],
-    [ "Register", "dd/ddc/a25767.html#a4cd1dec02407065ffb25b230cf8df1c7", null ],
-    [ "Validate", "dd/ddc/a25767.html#a49174c98ea4fa6c4028c7ad771bbe204", null ]
+    [ "HandleScript", "dd/ddc/a25767.html#a27e2575e538732ac76add53f2f8f6832", null ],
+    [ "PrepareSpellScript", "dd/ddc/a25767.html#ad7c98be6cca23fb1484a6b77bcc7bc9d", null ],
+    [ "Register", "dd/ddc/a25767.html#a4ee74f6d8a61a8ba38ece33176c18f84", null ],
+    [ "Validate", "dd/ddc/a25767.html#aef9eef1819652e0fce1cd4b3ba9c387c", null ]
 ];

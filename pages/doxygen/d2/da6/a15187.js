@@ -1,6 +1,7 @@
 var a15187 =
 [
-    [ "HandleScriptEffect", "d2/da6/a15187.html#a3d22cc828a2aa59d45e5d648161926fd", null ],
-    [ "PrepareSpellScript", "d2/da6/a15187.html#a0ecf5662d9cc1296ebdac82233f1fe7c", null ],
-    [ "Register", "d2/da6/a15187.html#aee5d9189b6df318b57e919511a185a99", null ]
+    [ "HandleEffectApply", "d2/da6/a15187.html#a404f2134734e1d21201033b3f26e611e", null ],
+    [ "HandleEffectPeriodic", "d2/da6/a15187.html#a8ce6799e01cf8b7849386fbdd2edddb8", null ],
+    [ "PrepareAuraScript", "d2/da6/a15187.html#a1707f92d77a3ed7beefd499adc7f4a95", null ],
+    [ "Register", "d2/da6/a15187.html#ad239472c15ca0c73b053d112f538ecff", null ]
 ];

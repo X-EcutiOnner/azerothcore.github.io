@@ -1,7 +1,7 @@
 var a24775 =
 [
-    [ "CalcDamage", "d0/def/a24775.html#a5e06d1aa2864c296b2680a83a9f2187f", null ],
-    [ "PrepareSpellScript", "d0/def/a24775.html#a80a748b6a18d26004b04a4486df1ebe3", null ],
-    [ "Register", "d0/def/a24775.html#a857a010e6426e931ca872f66803b99b9", null ],
-    [ "Validate", "d0/def/a24775.html#ab64625ce305efb9dc92780c945b4fd62", null ]
+    [ "HandleEffectApply", "d0/def/a24775.html#a9923e38a2b5999d932d85be17a50ac83", null ],
+    [ "HandleEffectRemove", "d0/def/a24775.html#a4c1f611b4fd0cf33f654d59e783db32a", null ],
+    [ "PrepareAuraScript", "d0/def/a24775.html#a105df22901477c34757e62a0305006d4", null ],
+    [ "Register", "d0/def/a24775.html#a16f2daff28dc07f2cac8d53f4813909f", null ]
 ];

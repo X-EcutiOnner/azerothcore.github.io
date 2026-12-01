@@ -1,12 +1,12 @@
 var dir_665ad2249ecdd6ffa5118847b893f456 =
 [
-    [ "AsyncTask.h", "d7/d73/a02708.html", "d7/d73/a02708" ],
-    [ "TC9GroupHooks.cpp", "da/d28/a02705.html", null ],
-    [ "TC9GroupHooks.h", "d7/d94/a02702.html", "d7/d94/a02702" ],
-    [ "TC9GrpcHandler.cpp", "dd/d9a/a02699.html", null ],
-    [ "TC9GrpcHandler.h", "d6/da8/a02693.html", "d6/da8/a02693" ],
-    [ "TC9GuildHooks.cpp", "d8/dd0/a02711.html", null ],
-    [ "TC9GuildHooks.h", "df/d5e/a02690.html", "df/d5e/a02690" ],
-    [ "TC9Sidecar.cpp", "d8/da6/a02696.html", "d8/da6/a02696" ],
-    [ "TC9Sidecar.h", "d5/d25/a02687.html", "d5/d25/a02687" ]
+    [ "AsyncTask.h", "df/dbc/a01004.html", "df/dbc/a01004" ],
+    [ "TC9GroupHooks.cpp", "d6/d8d/a01007.html", null ],
+    [ "TC9GroupHooks.h", "d7/d59/a01013.html", "d7/d59/a01013" ],
+    [ "TC9GrpcHandler.cpp", "d9/d9a/a00998.html", null ],
+    [ "TC9GrpcHandler.h", "d7/d76/a00992.html", "d7/d76/a00992" ],
+    [ "TC9GuildHooks.cpp", "df/d59/a01001.html", null ],
+    [ "TC9GuildHooks.h", "dd/d48/a00995.html", "dd/d48/a00995" ],
+    [ "TC9Sidecar.cpp", "d4/d95/a00989.html", "d4/d95/a00989" ],
+    [ "TC9Sidecar.h", "d0/d2b/a01010.html", "d0/d2b/a01010" ]
 ];

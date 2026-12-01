@@ -1,7 +1,6 @@
 var a25915 =
 [
-    [ "HandlePeriodic", "dc/d5f/a25915.html#a990b88f97dbbcd68d0df8989414d08bc", null ],
-    [ "PrepareAuraScript", "dc/d5f/a25915.html#a4c8214e2fc72ceacc5822bfdec6e8380", null ],
-    [ "Register", "dc/d5f/a25915.html#ab2da1b1433184a0dd4c6dd93b798890c", null ],
-    [ "Validate", "dc/d5f/a25915.html#a55720e74edaf5eedf074738846ba6dd8", null ]
+    [ "CalculateAmount", "dc/d5f/a25915.html#ac0018b57967a3d3ae71aa81745032f15", null ],
+    [ "PrepareAuraScript", "dc/d5f/a25915.html#ab249a493050c5527eeec8913e94cfc64", null ],
+    [ "Register", "dc/d5f/a25915.html#a8f078f8370eacba197ceb2068b6a538d", null ]
 ];

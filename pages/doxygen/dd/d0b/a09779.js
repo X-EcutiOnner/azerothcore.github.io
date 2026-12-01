@@ -1,10 +1,13 @@
 var a09779 =
 [
-    [ "AnyDeadUnitSpellTargetInRangeCheck", "dd/d0b/a09779.html#a212c308a02716ff382e820e86e233ed3", null ],
-    [ "operator()", "dd/d0b/a09779.html#af328df880d17a62e2dbed0ff4231fc39", null ],
-    [ "operator()", "dd/d0b/a09779.html#adcc69b9ef03a68aa235e40449a80b701", null ],
-    [ "operator()", "dd/d0b/a09779.html#a2f2483cf7078681cb3acf28560e61184", null ],
-    [ "operator()", "dd/d0b/a09779.html#aba0bf4c320a684b68743a06e724a369e", null ],
-    [ "i_check", "dd/d0b/a09779.html#aa2223ad31acf47a1608ded6b5cbc2f03", null ],
-    [ "i_spellInfo", "dd/d0b/a09779.html#afeb889f6cee596b2c2229f86e0a8a3f1", null ]
+    [ "WorldObjectListSearcher", "dd/d0b/a09779.html#aad6ee62da3f21c7838767dd3af871ad7", null ],
+    [ "Visit", "dd/d0b/a09779.html#a154998e616ba17d66cf4899debc92ca1", null ],
+    [ "Visit", "dd/d0b/a09779.html#a64e8d7854baa93e4390703fe986f6777", null ],
+    [ "Visit", "dd/d0b/a09779.html#a28ded6ec2d69f1a1bd298a9aa11206e1", null ],
+    [ "Visit", "dd/d0b/a09779.html#a18572bc1f4cfde19476ac9df393296b2", null ],
+    [ "Visit", "dd/d0b/a09779.html#a2a8a0d1f3fd10e5254a47ed99e7e9ce7", null ],
+    [ "Visit", "dd/d0b/a09779.html#a8cebd0149bfccc4fdeb30dda9505f0c0", null ],
+    [ "i_check", "dd/d0b/a09779.html#a6ae05d2ed15201356600cda7d0d5a6c3", null ],
+    [ "i_mapTypeMask", "dd/d0b/a09779.html#a1d6dc64937ae790d7414456e4644c13b", null ],
+    [ "i_phaseMask", "dd/d0b/a09779.html#a6b29bb94ed2ec6f508b25d45c11f72fd", null ]
 ];

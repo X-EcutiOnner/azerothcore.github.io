@@ -1,5 +1,6 @@
 var a15587 =
 [
-    [ "pathId", "d2/d15/a15587.html#aefd9fa5c6e7f45047994c7cc47e5967c", null ],
-    [ "spellId", "d2/d15/a15587.html#af495f984d5b81baeaa61ddca127a9508", null ]
+    [ "instance_dire_maul_InstanceMapScript", "d4/dd9/a15591.html", "d4/dd9/a15591" ],
+    [ "instance_dire_maul", "d2/d15/a15587.html#a54ac2c7095a99481c7efbe4237533fac", null ],
+    [ "GetInstanceScript", "d2/d15/a15587.html#a7fc2511e0c9475512286006f0bbaed0b", null ]
 ];

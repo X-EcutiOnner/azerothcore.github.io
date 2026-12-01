@@ -1,6 +1,6 @@
 var a11103 =
 [
-    [ "QueryGuildInfo", "d9/dc5/a11103.html#a34b129b3c9fef61aa4211a9bc2783aef", null ],
-    [ "Read", "d9/dc5/a11103.html#a0396a58ca114706f7de91f51c5ab949d", null ],
-    [ "GuildId", "d9/dc5/a11103.html#ad221eecdb16233251306fff3d9801f38", null ]
+    [ "GetEvent", "d9/dc5/a11103.html#aabf338a9824038abbd0934a3bef0a269", null ],
+    [ "Read", "d9/dc5/a11103.html#a344db9b28e7247dc0285a3468a789721", null ],
+    [ "EventId", "d9/dc5/a11103.html#a31de21c2af87d174d139eef870cbb5fd", null ]
 ];

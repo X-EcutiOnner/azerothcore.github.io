@@ -1,13 +1,20 @@
 var a29811 =
 [
-    [ "AuraConfig", "d0/d26/a29815.html", "d0/d26/a29815" ],
-    [ "ProcRecord", "d2/dcb/a29819.html", "d2/dcb/a29819" ],
-    [ "ProcChainGuardSimulator", "d6/de9/a29811.html#ad729e5f44922b9b6c44c9a4d732818e7", null ],
-    [ "CanProc", "d6/de9/a29811.html#a267703c4a51bf3e8020e3298c85b74b3", null ],
-    [ "GetProcDeep", "d6/de9/a29811.html#afe8e4320a882c474f883347860ad4d47", null ],
-    [ "GetRecords", "d6/de9/a29811.html#ae21baa9f43fb78e30dedfc6608684e9e", null ],
-    [ "SetCantProc", "d6/de9/a29811.html#ab479d1a30e547ce04775abe397cfea14", null ],
-    [ "SimulateTriggerAurasProc", "d6/de9/a29811.html#ab0a0af1461f0f94a87273f468bc5454d", null ],
-    [ "_procDeep", "d6/de9/a29811.html#a5fd0de564b32520971082df9620d40b4", null ],
-    [ "_records", "d6/de9/a29811.html#abdecfb4d1da86f5a5d4cd7c92c228617", null ]
+    [ "RealmMap", "d6/de9/a29811.html#a6031c19ec935fbe535f60a1014483dbd", null ],
+    [ "RealmList", "d6/de9/a29811.html#abe7dfad5160a08a5852cb1436a06eaa9", null ],
+    [ "~RealmList", "d6/de9/a29811.html#a64bea5f38384143cc960840a8e84ef00", null ],
+    [ "Close", "d6/de9/a29811.html#a14a4d9b5383da24bc1ad9754cdfa2183", null ],
+    [ "GetBuildInfo", "d6/de9/a29811.html#a0f7136cb280d2461b1ec0d080645c6e0", null ],
+    [ "GetRealm", "d6/de9/a29811.html#a3e25e63168bcff88d021294559ccf0c5", null ],
+    [ "GetRealms", "d6/de9/a29811.html#afc2cbe2a4ee4d9870821dbe8d96e8fa4", null ],
+    [ "Initialize", "d6/de9/a29811.html#a70954d518dc4559e0aca0388f13db411", null ],
+    [ "Instance", "d6/de9/a29811.html#aea053134fe293fbd4a8801b25fbb44ca", null ],
+    [ "LoadBuildInfo", "d6/de9/a29811.html#a1f8866e57557beb7d69037a63e34428d", null ],
+    [ "UpdateRealm", "d6/de9/a29811.html#ae15cf59b00e8e8e561f266d5dd3e11ae", null ],
+    [ "UpdateRealms", "d6/de9/a29811.html#a0b4559e5538a02ccf5247839005d602e", null ],
+    [ "_builds", "d6/de9/a29811.html#a7c38c3c8b4fe6554c66dbc5ada26a3e0", null ],
+    [ "_realms", "d6/de9/a29811.html#a41693a01cd88ea99b54dd9ca8fe6b445", null ],
+    [ "_resolver", "d6/de9/a29811.html#a1beee0fdd1a9e61f68db925f53d373a9", null ],
+    [ "_updateInterval", "d6/de9/a29811.html#ac07fe3cd4fc18169af4f63b207902e95", null ],
+    [ "_updateTimer", "d6/de9/a29811.html#a5619be8a2649680901cfd7a3608e984a", null ]
 ];

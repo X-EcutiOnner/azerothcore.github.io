@@ -1,12 +1,19 @@
 var a00230 =
 [
-    [ "anonymous_namespace{OmenOfClarityGlyphLockTest.cpp}::TestOocPlayerScript", "d9/d57/a30117.html", "d9/d57/a30117" ],
-    [ "anonymous_namespace{OmenOfClarityGlyphLockTest.cpp}::OmenOfClarityGlyphLockTest", "d5/dd9/a30121.html", "d5/dd9/a30121" ],
-    [ "TEST_F", "d1/da8/a00230.html#a3c2cf023118b4939342706355b5e3e23", null ],
-    [ "TEST_F", "d1/da8/a00230.html#aad251365da79c581dfd771c07e08a849", null ],
-    [ "TEST_F", "d1/da8/a00230.html#a4722da81a67d7591147f462b57ebd1e5", null ],
-    [ "TEST_F", "d1/da8/a00230.html#a4dbab8c4aad98a9d7a180aa0900d811e", null ],
-    [ "TEST_F", "d1/da8/a00230.html#aa1f3de6a8cef69842c080eca3d39fd62", null ],
-    [ "OOC_LOCKED_SLOT_BIT", "d1/da8/a00230.html#a8c8ee271438dfdfb1361e57c07c7b890", null ],
-    [ "s_testOocEnabled", "d1/da8/a00230.html#a0fd5f656624a7c48c5e042c0f1572004", null ]
+    [ "SpellProcChargeTest", "d2/d86/a30295.html", "d2/d86/a30295" ],
+    [ "TEST_F", "d1/da8/a00230.html#af6b7ce5004d831afafdd960e76b497b9", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a6aad9923e77ce2183a9bfd5884fe3912", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a7502979bd6cdb7d72f8c6ce5a3e67598", null ],
+    [ "TEST_F", "d1/da8/a00230.html#af9b31ad83d3c0000b3862f4271c5a670", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a223a5cdf49fecfa7b4b80d2a0dcf1468", null ],
+    [ "TEST_F", "d1/da8/a00230.html#add201c56e63c8e3d4b9541d4b0ad8d1f", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a746f7ab811ea4ea58f21d77180c752b3", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a8cddad3956dbe3afd8a23e969ba46d05", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a89db4a2cf2935011d4e98ff3385c25d8", null ],
+    [ "TEST_F", "d1/da8/a00230.html#ab8fbc8d09d454845b486266a32ec0055", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a8ae02922feb6d525efc5203b349d36d8", null ],
+    [ "TEST_F", "d1/da8/a00230.html#ac539918ba1c029cc1ea195c532da00ad", null ],
+    [ "TEST_F", "d1/da8/a00230.html#afdc5df5f8196781ca55254eda1bd09d0", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a03704468e16a20474afaecd9dea9019f", null ],
+    [ "TEST_F", "d1/da8/a00230.html#a1d7c412fdf87bebbdfa8133166237d6c", null ]
 ];

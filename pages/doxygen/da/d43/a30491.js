@@ -1,7 +1,10 @@
 var a30491 =
 [
-    [ "Paths", "da/d43/a30491.html#aff167c694a55441bcf5504f5d1933f41", null ],
-    [ "References", "da/d43/a30491.html#a07f0d7daa9cd934768b8a603dc52bea3", null ],
-    [ "Sets", "da/d43/a30491.html#a43774f8dd70e85e16aa8d49b5c6a25b6", null ],
-    [ "Spawns", "da/d43/a30491.html#a51f24c059516683f0744b81819186c0e", null ]
+    [ "Exception", "da/d43/a30491.html#a414c3d1a58dc27f84f70db7372c71394", null ],
+    [ "~Exception", "da/d43/a30491.html#a1af5fa940a44522664bf8032b0ec164a", null ],
+    [ "Exception", "da/d43/a30491.html#a414c3d1a58dc27f84f70db7372c71394", null ],
+    [ "~Exception", "da/d43/a30491.html#a1af5fa940a44522664bf8032b0ec164a", null ],
+    [ "getMessage", "da/d43/a30491.html#abb24944d5d6ea7b18be30f8bd9741ae2", null ],
+    [ "getMessage", "da/d43/a30491.html#abb24944d5d6ea7b18be30f8bd9741ae2", null ],
+    [ "message", "da/d43/a30491.html#aeb732542a0ba63cde3d9b3bff93f4eda", null ]
 ];

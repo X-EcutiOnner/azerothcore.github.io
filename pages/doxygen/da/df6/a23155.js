@@ -1,5 +1,6 @@
 var a23155 =
 [
-    [ "npc_ashtongue_sorcerer", "da/df6/a23155.html#a0045af5cfbfcd2f26bcde2e2dffd04a6", null ],
-    [ "MovementInform", "da/df6/a23155.html#a56fa93f83e8a536b13667c8f780961b7", null ]
+    [ "HandleSharedRule", "da/df6/a23155.html#a94b783490dafae872b65e0bbfed156b9", null ],
+    [ "PrepareSpellScript", "da/df6/a23155.html#af59695af3afcc51a3c29fcc4053bbfee", null ],
+    [ "Register", "da/df6/a23155.html#a31f2d90059e62da77a719a192d62328b", null ]
 ];

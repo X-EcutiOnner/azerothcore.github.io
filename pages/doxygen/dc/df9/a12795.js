@@ -1,8 +1,11 @@
 var a12795 =
 [
-    [ "npc_burning_spirit", "dc/df9/a12795.html#acb0a685ea9aaddd23580ebeb4a0f1e45", null ],
-    [ "EnterEvadeMode", "dc/df9/a12795.html#a162d280d1fc53de0655c99efce81c539", null ],
-    [ "IsSummonedBy", "dc/df9/a12795.html#a3ef47ad5f1697f3a890469412e43c452", null ],
-    [ "MovementInform", "dc/df9/a12795.html#a4c001de653aa8b096552247f5cbf1573", null ],
-    [ "_flamelasherGUID", "dc/df9/a12795.html#aea694b777b8437b5909bd668279837b1", null ]
+    [ "spectator_commandscript", "dc/df9/a12795.html#a1bf79d739a6af02405bc268c9bb50c26", null ],
+    [ "GetCommands", "dc/df9/a12795.html#a3451bcda07b51a33fd8368cf00ac190f", null ],
+    [ "HandleSpectatorCommand", "dc/df9/a12795.html#aaf331e54c3c19b5d16d9d5f5c9d28721", null ],
+    [ "HandleSpectatorLeaveCommand", "dc/df9/a12795.html#a15e661891f4e08c3efa0bd844c3954aa", null ],
+    [ "HandleSpectatorResetCommand", "dc/df9/a12795.html#a23a1a3740609a6d0caa6e0f10c7e8653", null ],
+    [ "HandleSpectatorSpectateCommand", "dc/df9/a12795.html#ad1f117a77c0154fc25e937dfe21870a2", null ],
+    [ "HandleSpectatorVersionCommand", "dc/df9/a12795.html#aaf7c57603d263f7ab919f12d9680f058", null ],
+    [ "HandleSpectatorWatchCommand", "dc/df9/a12795.html#a1ee822e332374b375962d1ae87adbc61", null ]
 ];

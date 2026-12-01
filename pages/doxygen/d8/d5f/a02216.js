@@ -1,15 +1,8 @@
 var a02216 =
 [
-    [ "TempSummonData", "dc/d01/a08621.html", "dc/d01/a08621" ],
-    [ "GameObjectSummonData", "d5/d89/a08625.html", "d5/d89/a08625" ],
-    [ "TempSummon", "df/df7/a08629.html", "df/df7/a08629" ],
-    [ "Minion", "dc/deb/a08633.html", "dc/deb/a08633" ],
-    [ "Guardian", "d7/d14/a08637.html", "d7/d14/a08637" ],
-    [ "Puppet", "d2/d43/a08641.html", "d2/d43/a08641" ],
-    [ "ForcedUnsummonDelayEvent", "d4/dfc/a08645.html", "d4/dfc/a08645" ],
-    [ "SummonerType", "d8/d5f/a02216.html#ac8a8d6d0515f6d559068f8aaae56e188", [
-      [ "SUMMONER_TYPE_CREATURE", "d8/d5f/a02216.html#ac8a8d6d0515f6d559068f8aaae56e188a13183f62876c427760b46d785c8dba3a", null ],
-      [ "SUMMONER_TYPE_GAMEOBJECT", "d8/d5f/a02216.html#ac8a8d6d0515f6d559068f8aaae56e188aadd184039208a2f49a392958ca9a2347", null ],
-      [ "SUMMONER_TYPE_MAP", "d8/d5f/a02216.html#ac8a8d6d0515f6d559068f8aaae56e188a0550300777cb9771bd92e040ccef0270", null ]
-    ] ]
+    [ "SelectableGameObjectAI", "d9/d65/a06711.html", "d9/d65/a06711" ],
+    [ "GameObjectAIFactory< REAL_GO_AI >", "d1/d2f/a06715.html", "d1/d2f/a06715" ],
+    [ "sGameObjectAIRegistry", "d8/d5f/a02216.html#ac9d2663769f7235631c142a4346922a9", null ],
+    [ "GameObjectAICreator", "d8/d5f/a02216.html#abf0182bf1e43c6ea243acb940a03e6fa", null ],
+    [ "GameObjectAIRegistry", "d8/d5f/a02216.html#a9482a5649b9d911e3d058c099101f929", null ]
 ];

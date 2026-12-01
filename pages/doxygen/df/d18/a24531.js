@@ -1,8 +1,6 @@
 var a24531 =
 [
-    [ "npc_pet_dk_army_of_the_dead", "df/d18/a24531.html#a835f24d7b1b0b70d6345f66a8960e9cf", null ],
-    [ "CanAIAttack", "df/d18/a24531.html#a514fe49b143f57ef87359b3060911c02", null ],
-    [ "OwnerAttacked", "df/d18/a24531.html#ad5189df825dc917e59c9b19e4a84cded", null ],
-    [ "OwnerAttackedBy", "df/d18/a24531.html#a01f21e7c57f4bf7f9457c72fda4e9022", null ],
-    [ "UpdateAI", "df/d18/a24531.html#ac44836f84d172dfac90dfb3eaaeeac6a", null ]
+    [ "npc_enraged_spiritAI", "d0/ddf/a24535.html", "d0/ddf/a24535" ],
+    [ "npc_enraged_spirit", "df/d18/a24531.html#a17d9e2e5fb8f2795fdeff26567bbf85f", null ],
+    [ "GetAI", "df/d18/a24531.html#aa10d5f0147cf4064a49df735ac95575e", null ]
 ];

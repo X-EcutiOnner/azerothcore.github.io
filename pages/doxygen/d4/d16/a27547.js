@@ -1,7 +1,6 @@
 var a27547 =
 [
-    [ "HandleProc", "d4/d16/a27547.html#a297383c7eae5cc846be4a0f9e28c7e52", null ],
-    [ "PrepareAuraScript", "d4/d16/a27547.html#a00a68329e8ab03cb5e38b1ad85932a57", null ],
-    [ "Register", "d4/d16/a27547.html#a813cb759ccbe0464334890008d5e5a7a", null ],
-    [ "Validate", "d4/d16/a27547.html#a41590ae5cb30b97cdf1db02266dd2c7c", null ]
+    [ "HandleScript", "d4/d16/a27547.html#ad0885113f3bd8eea8ff3db30b55cc240", null ],
+    [ "PrepareSpellScript", "d4/d16/a27547.html#a8410b746f810eaeb7f71c3a7de607a84", null ],
+    [ "Register", "d4/d16/a27547.html#ab8f5c857ee42a6767d10277b52a7da01", null ]
 ];

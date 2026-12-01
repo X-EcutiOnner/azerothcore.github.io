@@ -1,6 +1,6 @@
 var a17671 =
 [
-    [ "entry", "df/d5c/a17671.html#af2cf5df64adf9ac1575a8217b103e738", null ],
-    [ "x", "df/d5c/a17671.html#aad21475d521921ea30cc0ae5d260ce69", null ],
-    [ "y", "df/d5c/a17671.html#abd69e1c28ad36466c82807ea0ffb0fb7", null ]
+    [ "npc_pos_freed_slaveAI", "d6/dcd/a17675.html", "d6/dcd/a17675" ],
+    [ "npc_pos_freed_slave", "df/d5c/a17671.html#a19fd79279646cb1c49c04056636615fc", null ],
+    [ "GetAI", "df/d5c/a17671.html#ac798c2584d48892162cc2bc779701e16", null ]
 ];

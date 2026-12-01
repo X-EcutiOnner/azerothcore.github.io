@@ -1,6 +1,9 @@
 var a06343 =
 [
-    [ "DirectoryEntry", "de/d0d/a06343.html#a02538aefc1b014b60957d4c67793000f", null ],
-    [ "path", "de/d0d/a06343.html#aca34dff6659f2da63f31e12bb41cf3d0", null ],
-    [ "state", "de/d0d/a06343.html#aeddd31e8fbb23e54549e985f09c4ea96", null ]
+    [ "SQLQueryHolderTask", "de/d0d/a06343.html#a017ab0275ea42132bb1e4ece7111572e", null ],
+    [ "~SQLQueryHolderTask", "de/d0d/a06343.html#a0d1122160565c8f20f9a48390352c770", null ],
+    [ "Execute", "de/d0d/a06343.html#a1dc2cdfee574ecbb8fd7bc595ca2f170", null ],
+    [ "GetFuture", "de/d0d/a06343.html#a73199c4e5805933c9f79091797dedc5d", null ],
+    [ "m_holder", "de/d0d/a06343.html#a64b624b8e77c819f5b47d592edc0979d", null ],
+    [ "m_result", "de/d0d/a06343.html#ab27ce22bdb505509662d862e92fe7e77", null ]
 ];

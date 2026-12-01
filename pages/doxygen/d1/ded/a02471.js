@@ -1,5 +1,5 @@
 var a02471 =
 [
-    [ "GetLowLevelsMinPlayersOverride", "d1/ded/a02471.html#a37cb97319fde2ce5eaaef583591063a9", null ],
-    [ "GetMinPlayersPerTeam", "d1/ded/a02471.html#ab22bdb52b0357434faced9df19db9d81", null ]
+    [ "WorldPackets::Totem::TotemDestroyed", "d6/db1/a11803.html", "d6/db1/a11803" ],
+    [ "WorldPackets::Totem::TotemCreated", "d0/dd1/a11807.html", "d0/dd1/a11807" ]
 ];

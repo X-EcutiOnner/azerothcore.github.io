@@ -1,9 +1,11 @@
 var a24543 =
 [
-    [ "npc_pet_gen_soul_trader_beacon", "de/d55/a24543.html#a58ef19b8c08aee764bdd55e480d9d750", null ],
-    [ "GetOwner", "de/d55/a24543.html#a72bfd4cf6c734d1f1070a1560131667d", null ],
-    [ "SpellHit", "de/d55/a24543.html#a0bed2e8e8dac9c1bc7763a3ad27acd22", null ],
-    [ "UpdateAI", "de/d55/a24543.html#a18c06958e6b3d4306a6fdb5f9924d7ff", null ],
-    [ "events", "de/d55/a24543.html#ae0a6d4850a0a0da4bd04227b11bae9e4", null ],
-    [ "ownerGUID", "de/d55/a24543.html#a3a42e83216c0111a740a0c89e57c6f62", null ]
+    [ "npc_shadowmoon_tuber_nodeAI", "de/d55/a24543.html#af24a8d5ead256d158c86379e032aa889", null ],
+    [ "Reset", "de/d55/a24543.html#a9bcbd0b0b6b12058a8356ce274b6a597", null ],
+    [ "SetData", "de/d55/a24543.html#aca6ad097bd7b8e5f1a0cde6bdebb23ad", null ],
+    [ "SpellHit", "de/d55/a24543.html#a14523a24042d23efbafc7924f394dd04", null ],
+    [ "UpdateAI", "de/d55/a24543.html#ae5cd38aa2a9cc1727141298323639660", null ],
+    [ "resetTimer", "de/d55/a24543.html#a0d2649de651279fa6bbe3ae2f18571bb", null ],
+    [ "tapped", "de/d55/a24543.html#af6412de701f14a7eb325e1aaf33f28cc", null ],
+    [ "tuberGUID", "de/d55/a24543.html#a2deaa1aeed26b862e93055d90c9139d6", null ]
 ];

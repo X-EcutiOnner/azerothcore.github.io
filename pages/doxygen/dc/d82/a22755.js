@@ -1,6 +1,6 @@
 var a22755 =
 [
-    [ "a", "dc/d82/a22755.html#af01321c0fa24acf26086f7dccb326640", null ],
-    [ "h", "dc/d82/a22755.html#a0b9b712fc851286077ee5bbd8136a413", null ],
-    [ "n", "dc/d82/a22755.html#aad82b0a6ff47c6997a6b8d5492748b63", null ]
+    [ "npc_released_offspring_harkoaAI", "dc/d82/a22755.html#ab1002f002987b6ea2366129afd48d65c", null ],
+    [ "MovementInform", "dc/d82/a22755.html#a56d52be3fdbc2e4176efe09ba58f55c7", null ],
+    [ "Reset", "dc/d82/a22755.html#a3ddc30ce39acef3bb5e6f8400a084393", null ]
 ];

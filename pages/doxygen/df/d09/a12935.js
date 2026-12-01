@@ -1,5 +1,7 @@
 var a12935 =
 [
-    [ "at_the_beast_room", "df/d09/a12935.html#aed5c4aae45ee2b256eb078875c5a2c47", null ],
-    [ "OnTrigger", "df/d09/a12935.html#a366c5e35c4030f998404886f1526ae37", null ]
+    [ "boss_magmus", "df/d09/a12935.html#aacd115473f44148837153a3a5842748c", null ],
+    [ "JustEngagedWith", "df/d09/a12935.html#a1579dc28ff39d4a353e00a4fd0750c2f", null ],
+    [ "Reset", "df/d09/a12935.html#af12976d66c690add0d08968799946174", null ],
+    [ "UpdateAI", "df/d09/a12935.html#ab3e7dc0c1917a67ee9fe532239125b00", null ]
 ];

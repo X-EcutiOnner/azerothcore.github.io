@@ -1,5 +1,6 @@
 var a28247 =
 [
-    [ "AreaTrigger_at_sentry_point", "dd/d68/a28247.html#a9c27f669aba3be1a83fdd1c99a8af4cf", null ],
-    [ "OnTrigger", "dd/d68/a28247.html#ab59fb74f4f988c208359855d2e4d9918", null ]
+    [ "CheckProc", "dd/d68/a28247.html#ad01d8868eb0fde3764ea32b15d900f2e", null ],
+    [ "PrepareAuraScript", "dd/d68/a28247.html#a062f20a25a59ca1cff8327bcc04793cd", null ],
+    [ "Register", "dd/d68/a28247.html#a711020634cb42e5c62e33b330ebf3e24", null ]
 ];

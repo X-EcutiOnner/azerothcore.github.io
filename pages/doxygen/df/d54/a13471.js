@@ -1,7 +1,6 @@
 var a13471 =
 [
-    [ "HandleDummy", "df/d54/a13471.html#a02b89ff0a3ea53bb2740c7deb51279c2", null ],
-    [ "PrepareSpellScript", "df/d54/a13471.html#a55a794dbaf76a549bd11fbe2a2432609", null ],
-    [ "Register", "df/d54/a13471.html#a17784359e300e9d66c0c22bc5e7b6f6c", null ],
-    [ "Validate", "df/d54/a13471.html#af12eb55064f7f1f1063ec0ce2863bc57", null ]
+    [ "npc_sanguine_spirit", "df/d54/a13471.html#a1e9a9a8dfaf5475b99d53b6b14db25f0", null ],
+    [ "Reset", "df/d54/a13471.html#ab92451fe70fd8c444a1c9d0bc318f624", null ],
+    [ "UpdateAI", "df/d54/a13471.html#abb07fe0308c3cce7ab5e239e66d65c52", null ]
 ];

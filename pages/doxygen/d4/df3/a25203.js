@@ -1,6 +1,7 @@
 var a25203 =
 [
-    [ "CheckAreaTarget", "d4/df3/a25203.html#aab7e3693e5744cf444e643f7cdfdf738", null ],
-    [ "PrepareAuraScript", "d4/df3/a25203.html#a551d8d6dd43c83d9a693c5971fa5c224", null ],
-    [ "Register", "d4/df3/a25203.html#a6647a8e35009cf8559e4957a666f037a", null ]
+    [ "HandleProc", "d4/df3/a25203.html#a17f1f652f4144bfade0072e311f579e7", null ],
+    [ "PrepareAuraScript", "d4/df3/a25203.html#a8ab8da270b52ce7be6419f5947df6566", null ],
+    [ "Register", "d4/df3/a25203.html#a660b69eb520799733f59218c919b28ed", null ],
+    [ "Validate", "d4/df3/a25203.html#a433be7a238be09e86c395a6d3625c56d", null ]
 ];

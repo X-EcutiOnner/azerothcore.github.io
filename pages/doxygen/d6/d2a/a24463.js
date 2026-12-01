@@ -1,7 +1,10 @@
 var a24463 =
 [
-    [ "HandleEffectRemove", "d6/d2a/a24463.html#a63c0fede080591df9ebf8b3de2cd2fc3", null ],
-    [ "PrepareAuraScript", "d6/d2a/a24463.html#a19ce53b5731b0789896612fa55f38849", null ],
-    [ "Register", "d6/d2a/a24463.html#a7d60c5b18bbf77a18ab683a101782ada", null ],
-    [ "Validate", "d6/d2a/a24463.html#ae3c3c1bce38882cd5de32295813b1a47", null ]
+    [ "npc_infernal_attackerAI", "d6/d2a/a24463.html#ae04c4e026f22bd650bb33940b923df9a", null ],
+    [ "IsSummonedBy", "d6/d2a/a24463.html#a926e6cd6772784872a905de7245007ac", null ],
+    [ "JustDied", "d6/d2a/a24463.html#a1822131520f98dd5f1dd637282f20ae3", null ],
+    [ "Reset", "d6/d2a/a24463.html#a6c871d05d4fd0a6f72f409285f012f9c", null ],
+    [ "SpellHit", "d6/d2a/a24463.html#a956f3fb1e341519817599df08afc2589", null ],
+    [ "UpdateAI", "d6/d2a/a24463.html#a458ba4c884a95080e1088a07a04a9cb9", null ],
+    [ "casterGUID", "d6/d2a/a24463.html#ab2e791cc0a67012bc56c3b07e3f327e9", null ]
 ];

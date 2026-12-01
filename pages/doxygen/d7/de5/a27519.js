@@ -1,6 +1,6 @@
 var a27519 =
 [
-    [ "HandleRemove", "d7/de5/a27519.html#a92eb5e02c8b165caa877d368a456e5b2", null ],
-    [ "PrepareAuraScript", "d7/de5/a27519.html#a132193c0c13a2f89b9b29391d524023a", null ],
-    [ "Register", "d7/de5/a27519.html#a246294a7b9a128a9ec464562846332fc", null ]
+    [ "PrepareSpellScript", "d7/de5/a27519.html#ac0322966abdb57fbe19c3e2117caa56b", null ],
+    [ "Register", "d7/de5/a27519.html#a7ddfa827654b6bb0a11aaddf41dc62f9", null ],
+    [ "SetDest", "d7/de5/a27519.html#ad1012e0f8ae1cf2ff18d886e10d6fca6", null ]
 ];

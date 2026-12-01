@@ -1,6 +1,8 @@
 var a14035 =
 [
-    [ "HandleSendEvent", "de/da0/a14035.html#af62c176d53589228d5e0077c9fc268a3", null ],
-    [ "PrepareSpellScript", "de/da0/a14035.html#acea8e256f267dd496e5f573e982dba5f", null ],
-    [ "Register", "de/da0/a14035.html#a0827e177a8268994bb4e63f07993a354", null ]
+    [ "HandleApply", "de/da0/a14035.html#a2c64240e8675fc76598600ae2632570f", null ],
+    [ "HandleRemove", "de/da0/a14035.html#a2a6e32bbc9b722ad7e872c6a26daa6bb", null ],
+    [ "PrepareAuraScript", "de/da0/a14035.html#a6ff74fbaf3a6ef84024d55528fd6f8e2", null ],
+    [ "Register", "de/da0/a14035.html#aebfb4b20a9b0ebefff652a0ae1727994", null ],
+    [ "Validate", "de/da0/a14035.html#abdad49fe5e0a72799847fdfcfe22eec0", null ]
 ];

@@ -1,8 +1,11 @@
 var a22983 =
 [
-    [ "Load", "dc/de1/a22983.html#a038301fbb547469574efff88455be663", null ],
-    [ "OnPeriodic", "dc/de1/a22983.html#a8df384cc329cf20ddc5ac0d7bed0345f", null ],
-    [ "PrepareAuraScript", "dc/de1/a22983.html#a386df1300e6a99b02efd13ef4968e99a", null ],
-    [ "Register", "dc/de1/a22983.html#a1b7b9bff5b3d906fa491846a4d5c6743", null ],
-    [ "Validate", "dc/de1/a22983.html#ad64a3fc1a66b9e8914099e501992f2aa", null ]
+    [ "boss_murmur", "dc/de1/a22983.html#ad89ea433764c3017a3d33b37eb9e5602", null ],
+    [ "CastSuppressionOOC", "dc/de1/a22983.html#aab66339a7436c3c483297b25f6859558", null ],
+    [ "DamageTaken", "dc/de1/a22983.html#a6446fe6c0ae5ece0cd70c8d9dbccb0f5", null ],
+    [ "EnterEvadeMode", "dc/de1/a22983.html#aa0f549c83a92302ece2323c75dd29acc", null ],
+    [ "JustEngagedWith", "dc/de1/a22983.html#a3d872beeee7bf6ecd0c4aeaa3f8c603d", null ],
+    [ "Reset", "dc/de1/a22983.html#a1f40ead1b2269b97c69bd4db808d6bae", null ],
+    [ "SetGUID", "dc/de1/a22983.html#a33ef5951ded28d26fbad832ec8c222e3", null ],
+    [ "ShouldCastResonance", "dc/de1/a22983.html#ade07217a85655a513d7a472d24589691", null ]
 ];

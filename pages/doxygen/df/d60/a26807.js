@@ -1,6 +1,7 @@
 var a26807 =
 [
-    [ "HandleRemove", "df/d60/a26807.html#a491765056e8c4d97d9cdaaea9d11a0af", null ],
-    [ "PrepareAuraScript", "df/d60/a26807.html#abe5d45b960fda879f48e3e98db9ad4ac", null ],
-    [ "Register", "df/d60/a26807.html#ab00f3119d6c1bd1ad185374144f2987e", null ]
+    [ "CalculateAmount", "df/d60/a26807.html#a0934aa8eaf442314aa6050d85304c15b", null ],
+    [ "CalculateSpellAmount", "df/d60/a26807.html#a4ec8eb1000a32fe3909e0ce32f5a83cd", null ],
+    [ "PrepareAuraScript", "df/d60/a26807.html#a627c6a88ed6ce051b0d6a06d94288498", null ],
+    [ "Register", "df/d60/a26807.html#ae1b5265f817f1f4ec011d4e2607686eb", null ]
 ];

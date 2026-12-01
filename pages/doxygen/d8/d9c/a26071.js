@@ -1,6 +1,5 @@
 var a26071 =
 [
-    [ "HandlePeriodicTick", "d8/d9c/a26071.html#a1bd15727da421fdbfc3a60136bfa9bc9", null ],
-    [ "PrepareAuraScript", "d8/d9c/a26071.html#a1c4f592511c8886d0b9a5e64eb19cda7", null ],
-    [ "Register", "d8/d9c/a26071.html#ac019a52a6f62f1251d20efcfadba1e78", null ]
+    [ "PrepareSpellScript", "d8/d9c/a26071.html#a9137654c01f41c735f477b85e4ec6d73", null ],
+    [ "Register", "d8/d9c/a26071.html#af1002e90bc0801c0759393d2d4af8778", null ]
 ];

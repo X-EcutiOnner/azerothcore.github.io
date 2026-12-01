@@ -1,5 +1,6 @@
 var a22639 =
 [
-    [ "go_finklestein_cauldron", "d6/df5/a22639.html#a8aa352319c54526069588dacd75ab883", null ],
-    [ "OnGossipHello", "d6/df5/a22639.html#aa04f55e8a6cc21cf4a1e4cdc35c6a1ae", null ]
+    [ "HandleEffectRemove", "d6/df5/a22639.html#a08c55501b95d4c92971fd5c95aaef1a7", null ],
+    [ "PrepareAuraScript", "d6/df5/a22639.html#aa0df1c7c112cf44fbe5a89894a1292b3", null ],
+    [ "Register", "d6/df5/a22639.html#a6f6ae6c012090337eb3f9ca4fd39749d", null ]
 ];

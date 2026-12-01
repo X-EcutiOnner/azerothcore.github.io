@@ -1,15 +1,10 @@
 var a09567 =
 [
-    [ "CoordPair", "dd/dfb/a09567.html#a53b5f24cfdf13b246549a0c1543924c9", null ],
-    [ "CoordPair", "dd/dfb/a09567.html#aa3b39d5ce384201907e01f95b6866b6e", null ],
-    [ "dec_x", "dd/dfb/a09567.html#a69be5b72b710722120104f0c502fbb70", null ],
-    [ "dec_y", "dd/dfb/a09567.html#aefa33f8766212bb71e5fd19a318142cc", null ],
-    [ "GetId", "dd/dfb/a09567.html#ae4f7f304faf2c2363cffe2170b4c5c97", null ],
-    [ "inc_x", "dd/dfb/a09567.html#aa6a4942253e87ae57e2d69a2563ddef1", null ],
-    [ "inc_y", "dd/dfb/a09567.html#a120946c5a8c8b49bbdf9a1ee54ded9ec", null ],
-    [ "IsCoordValid", "dd/dfb/a09567.html#a082960c54e2077df370f891c0534b44f", null ],
-    [ "normalize", "dd/dfb/a09567.html#afac8086374bfc499e3a8d74d6afc58db", null ],
-    [ "operator=", "dd/dfb/a09567.html#a68bbf6afd1600e9dd0c31a9c7ff38077", null ],
-    [ "x_coord", "dd/dfb/a09567.html#a101dd71af6a2cba18140aea2e502ef8b", null ],
-    [ "y_coord", "dd/dfb/a09567.html#aacae12844cc0c0d70e26b137ad28f700", null ]
+    [ "creatureRate", "dd/dfb/a09567.html#aa9c27c19179b8a7bdfdc11d906cd1c06", null ],
+    [ "questDailyRate", "dd/dfb/a09567.html#a1798044bdf25ce774191b00e261add1e", null ],
+    [ "questMonthlyRate", "dd/dfb/a09567.html#a0db34ed7420bc376cfe64a0d12434fea", null ],
+    [ "questRate", "dd/dfb/a09567.html#a914118aa28b3736ff4e6c5b61d738834", null ],
+    [ "questRepeatableRate", "dd/dfb/a09567.html#a2b050d4cf6555e824d59a3ffc0558b21", null ],
+    [ "questWeeklyRate", "dd/dfb/a09567.html#a0fb31ebc33d0ce11f392be845907e043", null ],
+    [ "spellRate", "dd/dfb/a09567.html#a508485f1e6833c58a11706667a2c24fd", null ]
 ];

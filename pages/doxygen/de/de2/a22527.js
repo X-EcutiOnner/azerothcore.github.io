@@ -1,7 +1,6 @@
 var a22527 =
 [
-    [ "HandleDummy", "de/de2/a22527.html#aac2e8e5e00bf25846f36f920acf98dca", null ],
-    [ "PrepareAuraScript", "de/de2/a22527.html#aefda37f79ba45361ad91bd79f4e8a486", null ],
-    [ "Register", "de/de2/a22527.html#a446c71ed3f5fa2ce653148f9567fd199", null ],
-    [ "Validate", "de/de2/a22527.html#a1a2a6547d994cdd8b375a45226b7c36f", null ]
+    [ "npc_iron_watcherAI", "d1/d66/a22531.html", "d1/d66/a22531" ],
+    [ "npc_iron_watcher", "de/de2/a22527.html#a174e19241ca6cd1619fbae074d11c8ba", null ],
+    [ "GetAI", "de/de2/a22527.html#af3b80b838e192737762ceed599b0be9a", null ]
 ];

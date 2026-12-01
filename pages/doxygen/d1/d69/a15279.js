@@ -1,7 +1,6 @@
 var a15279 =
 [
-    [ "hyjalJainaAI", "d7/d29/a15283.html", "d7/d29/a15283" ],
-    [ "npc_hyjal_jaina", "d1/d69/a15279.html#a6616aa6c38818770610259312a392a3f", null ],
-    [ "GetAI", "d1/d69/a15279.html#ab1891f5a2aacf5d9aeb9377bd92393ed", null ],
-    [ "OnGossipSelect", "d1/d69/a15279.html#a47853fa317b1a9325fcbe555867139f6", null ]
+    [ "HandleTriggerSpell", "d1/d69/a15279.html#a7e5a03d304f0f6fe8d06ed5df12259dd", null ],
+    [ "PrepareSpellScript", "d1/d69/a15279.html#a76a070da8e719198463010499f595599", null ],
+    [ "Register", "d1/d69/a15279.html#ae237c4972167a5a17b59800983496a9d", null ]
 ];

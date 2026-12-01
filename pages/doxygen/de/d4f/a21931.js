@@ -1,12 +1,9 @@
 var a21931 =
 [
-    [ "npc_wintergarde_gryphon", "de/d4f/a21931.html#ada46ecdbc8c3a33a7b3ce09296c0db72", null ],
-    [ "getVillager", "de/d4f/a21931.html#a7f20f5e124e013ad8f57ca31b9fb86d7", null ],
-    [ "IsSummonedBy", "de/d4f/a21931.html#acd7cea6226034d53b854c5ed659ff949", null ],
-    [ "JustDied", "de/d4f/a21931.html#a6c87d55ef29e14b4b8b87a0321179542", null ],
-    [ "MovementInform", "de/d4f/a21931.html#a8f2faf49533d27d971110681e050c060", null ],
-    [ "PassengerBoarded", "de/d4f/a21931.html#a16c01d26aef06358f979f59fe68c09ca", null ],
-    [ "SpellHit", "de/d4f/a21931.html#acf64143ea83321556156fde30e1a34d4", null ],
-    [ "UpdateAI", "de/d4f/a21931.html#aa161f280e7a7370696cecc27c51ee55c", null ],
-    [ "villagerGUID", "de/d4f/a21931.html#a56a7973a05061197192111ecf55ef14a", null ]
+    [ "npc_minigob_manabonk", "de/d4f/a21931.html#aade5e005b68b25ede4e653629390ceb9", null ],
+    [ "Reset", "de/d4f/a21931.html#a18b3fcf1e2ada8f0178a0efd2e206a8e", null ],
+    [ "SelectTargetInDalaran", "de/d4f/a21931.html#a74a14a6e1839d7b8cc81712d57666ec5", null ],
+    [ "SendMailToPlayer", "de/d4f/a21931.html#a1973b7885c9fce15aab9843722bf112e", null ],
+    [ "UpdateAI", "de/d4f/a21931.html#abca8214a8c13d9d9c5c03f659fef53a9", null ],
+    [ "playerGUID", "de/d4f/a21931.html#ac8dccd333691f717fdbffe22126330d5", null ]
 ];

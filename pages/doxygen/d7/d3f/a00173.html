@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/shared/Secrets/SecretMgr.cpp File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/test/server/game/Battlegrounds/ArenaHookDefaultsTest.cpp File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -106,156 +106,60 @@ $(document).ready(function(){initNavTree('d7/d3f/a00173.html','../../'); initRes
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#define-members">Macros</a> &#124;
-<a href="#enum-members">Enumerations</a> &#124;
-<a href="#func-members">Functions</a> &#124;
-<a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">SecretMgr.cpp File Reference</div></div>
+<a href="#func-members">Functions</a>  </div>
+  <div class="headertitle"><div class="title">ArenaHookDefaultsTest.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">SecretMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">AES.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Argon2.h</a>&quot;</code><br />
-<code>#include &quot;Config.h&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">CryptoGenerics.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Errors.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Log.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">QueryResult.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/ArenaScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptDefines/AllBattlegroundScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ArenaTeam.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">WorldMock.h</a>&quot;</code><br />
+<code>#include &quot;gtest/gtest.h&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d6c/a29734.html">SecretInfo</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
-Macros</h2></td></tr>
-<tr class="memitem:a7e7cfdab68c3e6a9600329d157ed30e7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a7e7cfdab68c3e6a9600329d157ed30e7">SECRET_FLAG_FOR</a>(key,  val,  server)&#160;&#160;&#160;server ## _ ## key = (val ## ull &lt;&lt; (16*SERVER_PROCESS_ ## server))</td></tr>
-<tr class="separator:a7e7cfdab68c3e6a9600329d157ed30e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a70a4d0f8c2ee51e0b67794cea19657d1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a70a4d0f8c2ee51e0b67794cea19657d1">SECRET_FLAG</a>(key,  val)&#160;&#160;&#160;SECRET_FLAG_ ## key = val, <a class="el" href="../../d7/d3f/a00173.html#a7e7cfdab68c3e6a9600329d157ed30e7">SECRET_FLAG_FOR</a>(key, val, AUTHSERVER), <a class="el" href="../../d7/d3f/a00173.html#a7e7cfdab68c3e6a9600329d157ed30e7">SECRET_FLAG_FOR</a>(key, val, WORLDSERVER)</td></tr>
-<tr class="separator:a70a4d0f8c2ee51e0b67794cea19657d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:a03463ea440a7f843bdf8415f362a49f5"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a03463ea440a7f843bdf8415f362a49f5">SecretFlags</a> : uint64 </td></tr>
-<tr class="separator:a03463ea440a7f843bdf8415f362a49f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a39b73180b1b7c528faf5774c3a2a7676"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d1/dba/a05033.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a>&lt; <a class="el" href="../../d8/d89/a05566.html">BigNumber</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a39b73180b1b7c528faf5774c3a2a7676">GetHexFromConfig</a> (char const *configKey, int bits)</td></tr>
-<tr class="separator:a39b73180b1b7c528faf5774c3a2a7676"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
-Variables</h2></td></tr>
-<tr class="memitem:a7a4c8b2d083fa8310d30aa4b21217766"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="../../d2/d6c/a29734.html">SecretInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a7a4c8b2d083fa8310d30aa4b21217766">secret_info</a> [<a class="el" href="../../d5/dcb/a00170.html#ab54b0ec728a299f0ff9e8a7796297a01a087643d0aa89a708bad0f254697489c6">NUM_SECRETS</a>]</td></tr>
-<tr class="separator:a7a4c8b2d083fa8310d30aa4b21217766"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6677d75c2b2c5b8a1b910e5b7a943867"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a6677d75c2b2c5b8a1b910e5b7a943867">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, CanSaveToDBDefaultsTrue)</td></tr>
+<tr class="separator:a6677d75c2b2c5b8a1b910e5b7a943867"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab81f733e33491c5907ae23252337725c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#ab81f733e33491c5907ae23252337725c">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, OnBeforeArenaTeamMemberUpdateDefaultsTrue)</td></tr>
+<tr class="separator:ab81f733e33491c5907ae23252337725c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acede4c371594a1fd0528b8197fcc6cbb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#acede4c371594a1fd0528b8197fcc6cbb">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, CanSaveArenaStatsForMemberDefaultsTrue)</td></tr>
+<tr class="separator:acede4c371594a1fd0528b8197fcc6cbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1e199c6e8341bb73d355eb2bf0769af"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#ab1e199c6e8341bb73d355eb2bf0769af">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, OnAddMemberLeavesMemberUntouched)</td></tr>
+<tr class="separator:ab1e199c6e8341bb73d355eb2bf0769af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a107778bcf48a658ed6e9f2a52234d6d0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#a107778bcf48a658ed6e9f2a52234d6d0">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, OnBeforeArenaCheckWinConditionsDefaultsTrue)</td></tr>
+<tr class="separator:a107778bcf48a658ed6e9f2a52234d6d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7f1863961720e96f331f17dd1d7ad7a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#af7f1863961720e96f331f17dd1d7ad7a">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, CanAddGroupToMatchingPoolDefaultsTrue)</td></tr>
+<tr class="separator:af7f1863961720e96f331f17dd1d7ad7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb810fe89abdcbd96e44ddf079e86cf3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3f/a00173.html#abb810fe89abdcbd96e44ddf079e86cf3">TEST_F</a> (<a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>, MemberUpdateCallingConventionAllowsByDefault)</td></tr>
+<tr class="separator:abb810fe89abdcbd96e44ddf079e86cf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Macro Definition Documentation</h2>
-<a id="a70a4d0f8c2ee51e0b67794cea19657d1" name="a70a4d0f8c2ee51e0b67794cea19657d1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a70a4d0f8c2ee51e0b67794cea19657d1">&#9670;&#160;</a></span>SECRET_FLAG</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SECRET_FLAG</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">key, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">val&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;SECRET_FLAG_ ## key = val, <a class="el" href="../../d7/d3f/a00173.html#a7e7cfdab68c3e6a9600329d157ed30e7">SECRET_FLAG_FOR</a>(key, val, AUTHSERVER), <a class="el" href="../../d7/d3f/a00173.html#a7e7cfdab68c3e6a9600329d157ed30e7">SECRET_FLAG_FOR</a>(key, val, WORLDSERVER)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a7e7cfdab68c3e6a9600329d157ed30e7" name="a7e7cfdab68c3e6a9600329d157ed30e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7e7cfdab68c3e6a9600329d157ed30e7">&#9670;&#160;</a></span>SECRET_FLAG_FOR</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SECRET_FLAG_FOR</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">key, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">val, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">server&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;server ## _ ## key = (val ## ull &lt;&lt; (16*SERVER_PROCESS_ ## server))</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="a03463ea440a7f843bdf8415f362a49f5" name="a03463ea440a7f843bdf8415f362a49f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a03463ea440a7f843bdf8415f362a49f5">&#9670;&#160;</a></span>SecretFlags</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../d7/d3f/a00173.html#a03463ea440a7f843bdf8415f362a49f5">SecretFlags</a> : <a class="el" href="../../d6/d8c/a04703.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_define" href="../../d7/d3f/a00173.html#a70a4d0f8c2ee51e0b67794cea19657d1">SECRET_FLAG</a>(DEFER_LOAD, 0x1)</div>
-<div class="line"><span class="lineno">   34</span>};</div>
-<div class="ttc" id="aa00173_html_a70a4d0f8c2ee51e0b67794cea19657d1"><div class="ttname"><a href="../../d7/d3f/a00173.html#a70a4d0f8c2ee51e0b67794cea19657d1">SECRET_FLAG</a></div><div class="ttdeci">#define SECRET_FLAG(key, val)</div><div class="ttdef"><b>Definition:</b> SecretMgr.cpp:30</div></div>
-</div><!-- fragment -->
-</div>
-</div>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="a39b73180b1b7c528faf5774c3a2a7676" name="a39b73180b1b7c528faf5774c3a2a7676"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39b73180b1b7c528faf5774c3a2a7676">&#9670;&#160;</a></span>GetHexFromConfig()</h2>
+<a id="af7f1863961720e96f331f17dd1d7ad7a" name="af7f1863961720e96f331f17dd1d7ad7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7f1863961720e96f331f17dd1d7ad7a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static <a class="el" href="../../d1/dba/a05033.html#aaf8f4d77efd311ec7818ab421294ef82">Optional</a>&lt; <a class="el" href="../../d8/d89/a05566.html">BigNumber</a> &gt; GetHexFromConfig </td>
+          <td class="memname">TEST_F </td>
           <td>(</td>
-          <td class="paramtype">char const *&#160;</td>
-          <td class="paramname"><em>configKey</em>, </td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>bits</em>&#160;</td>
+          <td class="paramtype">CanAddGroupToMatchingPoolDefaultsTrue&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -263,77 +167,245 @@ Variables</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   60</span>{</div>
-<div class="line"><span class="lineno">   61</span>    <a class="code hl_define" href="../../de/df4/a04844.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(bits &gt; 0);</div>
-<div class="line"><span class="lineno">   62</span>    std::string str = <a class="code hl_define" href="../../d8/d45/a31447.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(configKey, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">   63</span>    <span class="keywordflow">if</span> (str.empty())</div>
-<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">return</span> {};</div>
-<div class="line"><span class="lineno">   65</span> </div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_class" href="../../d8/d89/a05566.html">BigNumber</a> secret;</div>
-<div class="line"><span class="lineno">   67</span>    <span class="keywordflow">if</span> (!secret.<a class="code hl_function" href="../../d8/d89/a05566.html#afeefbcfb38816531e8b4879be770f730">SetHexStr</a>(str.c_str()))</div>
-<div class="line"><span class="lineno">   68</span>    {</div>
-<div class="line"><span class="lineno">   69</span>        <a class="code hl_define" href="../../db/d24/a04901.html#a0e09b50c268dc6897a1c70aa46de936e">LOG_FATAL</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Invalid value for &#39;{}&#39; - specify a hexadecimal integer of up to {} bits with no prefix.&quot;</span>, configKey, bits);</div>
-<div class="line"><span class="lineno">   70</span>        <a class="code hl_define" href="../../de/df4/a04844.html#a5376571bbf4cdc9782683635f366f89a">ABORT</a>();</div>
-<div class="line"><span class="lineno">   71</span>    }</div>
-<div class="line"><span class="lineno">   72</span> </div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_class" href="../../d8/d89/a05566.html">BigNumber</a> threshold(2);</div>
-<div class="line"><span class="lineno">   74</span>    threshold &lt;&lt;= bits;</div>
-<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">if</span> (!((<a class="code hl_class" href="../../d8/d89/a05566.html">BigNumber</a>(0) &lt;= secret) &amp;&amp; (secret &lt; threshold)))</div>
-<div class="line"><span class="lineno">   76</span>    {</div>
-<div class="line"><span class="lineno">   77</span>        <a class="code hl_define" href="../../db/d24/a04901.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;Value for &#39;{}&#39; is out of bounds (should be an integer of up to {} bits with no prefix). Truncated to {} bits.&quot;</span>, configKey, bits, bits);</div>
-<div class="line"><span class="lineno">   78</span>        secret %= threshold;</div>
-<div class="line"><span class="lineno">   79</span>    }</div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_define" href="../../de/df4/a04844.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(((<a class="code hl_class" href="../../d8/d89/a05566.html">BigNumber</a>(0) &lt;= secret) &amp;&amp; (secret &lt; threshold)));</div>
-<div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">return</span> secret;</div>
-<div class="line"><span class="lineno">   83</span>}</div>
-<div class="ttc" id="aa04844_html_a5376571bbf4cdc9782683635f366f89a"><div class="ttname"><a href="../../de/df4/a04844.html#a5376571bbf4cdc9782683635f366f89a">ABORT</a></div><div class="ttdeci">#define ABORT</div><div class="ttdef"><b>Definition:</b> Errors.h:76</div></div>
-<div class="ttc" id="aa04844_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../de/df4/a04844.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition:</b> Errors.h:68</div></div>
-<div class="ttc" id="aa04901_html_a0e09b50c268dc6897a1c70aa46de936e"><div class="ttname"><a href="../../db/d24/a04901.html#a0e09b50c268dc6897a1c70aa46de936e">LOG_FATAL</a></div><div class="ttdeci">#define LOG_FATAL(filterType__,...)</div><div class="ttdef"><b>Definition:</b> Log.h:141</div></div>
-<div class="ttc" id="aa04901_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../db/d24/a04901.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition:</b> Log.h:145</div></div>
-<div class="ttc" id="aa05566_html"><div class="ttname"><a href="../../d8/d89/a05566.html">BigNumber</a></div><div class="ttdef"><b>Definition:</b> BigNumber.h:29</div></div>
-<div class="ttc" id="aa05566_html_afeefbcfb38816531e8b4879be770f730"><div class="ttname"><a href="../../d8/d89/a05566.html#afeefbcfb38816531e8b4879be770f730">BigNumber::SetHexStr</a></div><div class="ttdeci">bool SetHexStr(char const *str)</div><div class="ttdef"><b>Definition:</b> BigNumber.cpp:65</div></div>
-<div class="ttc" id="aa31447_html_a7236988e98bdd405bf435a029b70a26f"><div class="ttname"><a href="../../d8/d45/a31447.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a></div><div class="ttdeci">#define sConfigMgr</div><div class="ttdef"><b>Definition:</b> Config.h:93</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  128</span>{</div>
+<div class="line"><span class="lineno">  129</span>    EXPECT_TRUE(<a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;CanAddGroupToMatchingPool(<span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>, 0, <span class="keyword">nullptr</span>, <a class="code hl_enumeration" href="../../d1/d60/a03032.html#a1ce5a7d59f519e0e96d66c360886e3eb">BattlegroundBracketId</a>(0)));</div>
+<div class="line"><span class="lineno">  130</span>}</div>
+<div class="ttc" id="aa01253_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition:</b> ScriptMgr.h:769</div></div>
+<div class="ttc" id="aa03032_html_a1ce5a7d59f519e0e96d66c360886e3eb"><div class="ttname"><a href="../../d1/d60/a03032.html#a1ce5a7d59f519e0e96d66c360886e3eb">BattlegroundBracketId</a></div><div class="ttdeci">BattlegroundBracketId</div><div class="ttdef"><b>Definition:</b> DBCEnums.h:46</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00076">ABORT</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00141">LOG_FATAL</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, and <a class="el" href="../../#l00065">BigNumber::SetHexStr()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="../../#l00107">SecretMgr::AttemptLoad()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
 
 </div>
 </div>
-<h2 class="groupheader">Variable Documentation</h2>
-<a id="a7a4c8b2d083fa8310d30aa4b21217766" name="a7a4c8b2d083fa8310d30aa4b21217766"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7a4c8b2d083fa8310d30aa4b21217766">&#9670;&#160;</a></span>secret_info</h2>
+<a id="acede4c371594a1fd0528b8197fcc6cbb" name="acede4c371594a1fd0528b8197fcc6cbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acede4c371594a1fd0528b8197fcc6cbb">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr <a class="el" href="../../d2/d6c/a29734.html">SecretInfo</a> secret_info[<a class="el" href="../../d5/dcb/a00170.html#ab54b0ec728a299f0ff9e8a7796297a01a087643d0aa89a708bad0f254697489c6">NUM_SECRETS</a>]</td>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CanSaveArenaStatsForMemberDefaultsTrue&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">=</div>
-<div class="line">{</div>
-<div class="line">    { <span class="stringliteral">&quot;TOTPMasterSecret&quot;</span>, <span class="stringliteral">&quot;TOTPOldMasterSecret&quot;</span>, 128, <a class="code hl_enumvalue" href="../../d4/d81/a00110.html#a54c942141fddf90562c3a37b3b505265a453a3b3aebda5fa95c7b2797da016bab">SERVER_PROCESS_AUTHSERVER</a>, WORLDSERVER_DEFER_LOAD }</div>
-<div class="line">}</div>
-<div class="ttc" id="aa00110_html_a54c942141fddf90562c3a37b3b505265a453a3b3aebda5fa95c7b2797da016bab"><div class="ttname"><a href="../../d4/d81/a00110.html#a54c942141fddf90562c3a37b3b505265a453a3b3aebda5fa95c7b2797da016bab">SERVER_PROCESS_AUTHSERVER</a></div><div class="ttdeci">@ SERVER_PROCESS_AUTHSERVER</div><div class="ttdef"><b>Definition:</b> SharedDefines.h:3994</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>{</div>
+<div class="line"><span class="lineno">   91</span>    <a class="code hl_class" href="../../d1/d33/a07815.html">ArenaTeam</a> team;</div>
+<div class="line"><span class="lineno">   92</span>    EXPECT_TRUE(<a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;CanSaveArenaStatsForMember(&amp;team, <a class="code hl_variable" href="../../d4/d51/a08983.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>));</div>
+<div class="line"><span class="lineno">   93</span>}</div>
+<div class="ttc" id="aa07815_html"><div class="ttname"><a href="../../d1/d33/a07815.html">ArenaTeam</a></div><div class="ttdef"><b>Definition:</b> ArenaTeam.h:137</div></div>
+<div class="ttc" id="aa08983_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d4/d51/a08983.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition:</b> ObjectGuid.h:123</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00107">SecretMgr::AttemptLoad()</a>, <a class="el" href="../../#l00171">SecretMgr::AttemptTransition()</a>, and <a class="el" href="../../#l00085">SecretMgr::Initialize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00123">ObjectGuid::Empty</a>, and <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
+
+</div>
+</div>
+<a id="a6677d75c2b2c5b8a1b910e5b7a943867" name="a6677d75c2b2c5b8a1b910e5b7a943867"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6677d75c2b2c5b8a1b910e5b7a943867">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CanSaveToDBDefaultsTrue&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   72</span>{</div>
+<div class="line"><span class="lineno">   73</span>    <a class="code hl_class" href="../../d1/d33/a07815.html">ArenaTeam</a> team;</div>
+<div class="line"><span class="lineno">   74</span>    EXPECT_TRUE(<a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;CanSaveToDB(&amp;team));</div>
+<div class="line"><span class="lineno">   75</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
+
+</div>
+</div>
+<a id="abb810fe89abdcbd96e44ddf079e86cf3" name="abb810fe89abdcbd96e44ddf079e86cf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb810fe89abdcbd96e44ddf079e86cf3">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MemberUpdateCallingConventionAllowsByDefault&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  140</span>{</div>
+<div class="line"><span class="lineno">  141</span>    <a class="code hl_class" href="../../d1/d33/a07815.html">ArenaTeam</a> team;</div>
+<div class="line"><span class="lineno">  142</span>    <span class="keywordtype">bool</span> hookResult = <a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnBeforeArenaTeamMemberUpdate(</div>
+<div class="line"><span class="lineno">  143</span>        &amp;team, <span class="keyword">nullptr</span>, <span class="keyword">true</span>, 1500, 0);</div>
+<div class="line"><span class="lineno">  144</span> </div>
+<div class="line"><span class="lineno">  145</span>    <span class="comment">// This simulates the condition in Arena::EndBattleground.</span></div>
+<div class="line"><span class="lineno">  146</span>    <span class="comment">// MemberWon must be called when no scripts are registered.</span></div>
+<div class="line"><span class="lineno">  147</span>    <span class="keywordtype">bool</span> memberWonWouldExecute = hookResult; <span class="comment">// NOT !hookResult</span></div>
+<div class="line"><span class="lineno">  148</span>    EXPECT_TRUE(memberWonWouldExecute)</div>
+<div class="line"><span class="lineno">  149</span>        &lt;&lt; <span class="stringliteral">&quot;MemberWon/MemberLost must execute when no scripts override &quot;</span></div>
+<div class="line"><span class="lineno">  150</span>           <span class="stringliteral">&quot;OnBeforeArenaTeamMemberUpdate. Check Arena.cpp is using &quot;</span></div>
+<div class="line"><span class="lineno">  151</span>           <span class="stringliteral">&quot;if(sScriptMgr-&gt;OnBeforeArenaTeamMemberUpdate(...)) without negation.&quot;</span>;</div>
+<div class="line"><span class="lineno">  152</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
+
+</div>
+</div>
+<a id="ab1e199c6e8341bb73d355eb2bf0769af" name="ab1e199c6e8341bb73d355eb2bf0769af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1e199c6e8341bb73d355eb2bf0769af">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OnAddMemberLeavesMemberUntouched&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   99</span>{</div>
+<div class="line"><span class="lineno">  100</span>    <a class="code hl_class" href="../../d1/d33/a07815.html">ArenaTeam</a> team;</div>
+<div class="line"><span class="lineno">  101</span> </div>
+<div class="line"><span class="lineno">  102</span>    <a class="code hl_struct" href="../../d8/ddb/a07807.html">ArenaTeamMember</a> member{};</div>
+<div class="line"><span class="lineno">  103</span>    member.<a class="code hl_variable" href="../../d8/ddb/a07807.html#a03168b1bdc8e6dac30d3b63e692ce854">PersonalRating</a> = 1000;</div>
+<div class="line"><span class="lineno">  104</span>    member.WeekGames      = 6;</div>
+<div class="line"><span class="lineno">  105</span>    member.WeekWins       = 3;</div>
+<div class="line"><span class="lineno">  106</span>    member.SeasonGames    = 40;</div>
+<div class="line"><span class="lineno">  107</span>    member.SeasonWins     = 22;</div>
+<div class="line"><span class="lineno">  108</span> </div>
+<div class="line"><span class="lineno">  109</span>    <a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAddMember(&amp;team, member);</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>    EXPECT_EQ(member.PersonalRating, 1000u);</div>
+<div class="line"><span class="lineno">  112</span>    EXPECT_EQ(member.WeekGames, 6u);</div>
+<div class="line"><span class="lineno">  113</span>    EXPECT_EQ(member.WeekWins, 3u);</div>
+<div class="line"><span class="lineno">  114</span>    EXPECT_EQ(member.SeasonGames, 40u);</div>
+<div class="line"><span class="lineno">  115</span>    EXPECT_EQ(member.SeasonWins, 22u);</div>
+<div class="line"><span class="lineno">  116</span>}</div>
+<div class="ttc" id="aa07807_html"><div class="ttname"><a href="../../d8/ddb/a07807.html">ArenaTeamMember</a></div><div class="ttdef"><b>Definition:</b> ArenaTeam.h:108</div></div>
+<div class="ttc" id="aa07807_html_a03168b1bdc8e6dac30d3b63e692ce854"><div class="ttname"><a href="../../d8/ddb/a07807.html#a03168b1bdc8e6dac30d3b63e692ce854">ArenaTeamMember::PersonalRating</a></div><div class="ttdeci">uint16 PersonalRating</div><div class="ttdef"><b>Definition:</b> ArenaTeam.h:116</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00116">ArenaTeamMember::PersonalRating</a>, and <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
+
+</div>
+</div>
+<a id="a107778bcf48a658ed6e9f2a52234d6d0" name="a107778bcf48a658ed6e9f2a52234d6d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a107778bcf48a658ed6e9f2a52234d6d0">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OnBeforeArenaCheckWinConditionsDefaultsTrue&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  121</span>{</div>
+<div class="line"><span class="lineno">  122</span>    EXPECT_TRUE(<a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnBeforeArenaCheckWinConditions(<span class="keyword">nullptr</span>));</div>
+<div class="line"><span class="lineno">  123</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
+
+</div>
+</div>
+<a id="ab81f733e33491c5907ae23252337725c" name="ab81f733e33491c5907ae23252337725c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab81f733e33491c5907ae23252337725c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d7e/a30095.html">ArenaHookDefaultsTest</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OnBeforeArenaTeamMemberUpdateDefaultsTrue&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   81</span>{</div>
+<div class="line"><span class="lineno">   82</span>    <a class="code hl_class" href="../../d1/d33/a07815.html">ArenaTeam</a> team;</div>
+<div class="line"><span class="lineno">   83</span>    EXPECT_TRUE(<a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnBeforeArenaTeamMemberUpdate(&amp;team, <span class="keyword">nullptr</span>, <span class="keyword">true</span>, 1500, 0));</div>
+<div class="line"><span class="lineno">   84</span>    EXPECT_TRUE(<a class="code hl_define" href="../../d3/d0b/a01253.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnBeforeArenaTeamMemberUpdate(&amp;team, <span class="keyword">nullptr</span>, <span class="keyword">false</span>, 1500, 0));</div>
+<div class="line"><span class="lineno">   85</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00769">sScriptMgr</a>.</p>
 
 </div>
 </div>
@@ -342,8 +414,8 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_777a9b9a3e1a361a798e834f8fa9f1dc.html">shared</a></li><li class="navelem"><a class="el" href="../../dir_ccefc5ead7ac03e8c9da01366479cde4.html">Secrets</a></li><li class="navelem"><a class="el" href="../../d7/d3f/a00173.html">SecretMgr.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 27 2026 00:03:30 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_d68c8764f6b69d1180b66c35742ddf05.html">Battlegrounds</a></li><li class="navelem"><a class="el" href="../../d7/d3f/a00173.html">ArenaHookDefaultsTest.cpp</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:33:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

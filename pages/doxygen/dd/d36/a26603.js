@@ -1,8 +1,7 @@
 var a26603 =
 [
-    [ "HandleProc", "dd/d36/a26603.html#a89982759474f6f2d8f64ae406f722816", null ],
-    [ "OnRemove", "dd/d36/a26603.html#a29dfea997f49052f683cabdf01295126", null ],
-    [ "PrepareAuraScript", "dd/d36/a26603.html#a19094a96e052ec5b1b82aa9a124b30cc", null ],
-    [ "Register", "dd/d36/a26603.html#a696b244e898a7aca0ead5ae5596eb192", null ],
-    [ "Validate", "dd/d36/a26603.html#a5a9e58d16a055b3991e5f8b8ac5f1cad", null ]
+    [ "HandleScript", "dd/d36/a26603.html#a899d96d5fdf1fa7c46a35b681ec90daa", null ],
+    [ "PrepareSpellScript", "dd/d36/a26603.html#a8b49884cc187b32368ac5493bc65d339", null ],
+    [ "Register", "dd/d36/a26603.html#a591928501bc5b0d4c43b04ec6fa8972d", null ],
+    [ "Validate", "dd/d36/a26603.html#aba754e86c9c87f251a1fa2dff955018e", null ]
 ];

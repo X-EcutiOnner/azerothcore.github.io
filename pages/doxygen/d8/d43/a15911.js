@@ -1,13 +1,8 @@
 var a15911 =
 [
-    [ "instance_wailing_caverns_InstanceMapScript", "d8/d43/a15911.html#a47e596ca151268b9c3419ff2a2fffc1c", null ],
-    [ "GetData", "d8/d43/a15911.html#a17e62e8fe06617868baf85caedc3a0fc", null ],
-    [ "Initialize", "d8/d43/a15911.html#a870ab2322971767fa37986743b31d20c", null ],
-    [ "OnCreatureCreate", "d8/d43/a15911.html#aed3807432711105589d0b060a21836cc", null ],
-    [ "ReadSaveDataMore", "d8/d43/a15911.html#ad348102f71e070e7ef12da62238c7b0f", null ],
-    [ "SetData", "d8/d43/a15911.html#a0333b4728e9288937711174743f19f60", null ],
-    [ "WriteSaveDataMore", "d8/d43/a15911.html#a78bece51279e3f9e62800e4d80b00f64", null ],
-    [ "_encounters", "d8/d43/a15911.html#a0f049806007e59363418d4e39f9e389b", null ],
-    [ "DiscipleOfNaralexGUID", "d8/d43/a15911.html#affed3fb16f4e578fe86ae171e5b641d6", null ],
-    [ "SerpentisGUID", "d8/d43/a15911.html#a7ba205e4988a20404f5e597331dd5d56", null ]
+    [ "boss_veklor", "d8/d43/a15911.html#acbbe1a2e6ffcb00a28f7ae5413cd02c1", null ],
+    [ "AttackStart", "d8/d43/a15911.html#a7ecfff13457bf177c1ec250bbee75cbf", null ],
+    [ "IAmVeklor", "d8/d43/a15911.html#a4c43713c24b5537f292be1e0fcaee703", null ],
+    [ "JustEngagedWith", "d8/d43/a15911.html#a05913da666b1715eac68441195dd9df4", null ],
+    [ "SpellHit", "d8/d43/a15911.html#ab5d9ec12c18e360ce2c8749dd97f2ab0", null ]
 ];

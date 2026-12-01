@@ -1,7 +1,6 @@
 var a21811 =
 [
-    [ "HandleDummy", "db/dd4/a21811.html#a476c55695b54e6f6756d9f795dbeeb07", null ],
-    [ "PrepareSpellScript", "db/dd4/a21811.html#ae3af1398dec6d6f5faac8e026a6966df", null ],
-    [ "Register", "db/dd4/a21811.html#a693522c8a05e2d86837bf16ef2a777b4", null ],
-    [ "Validate", "db/dd4/a21811.html#ae1a2cdf4819859e11d6a70104c6d431a", null ]
+    [ "npc_imprisoned_beryl_sorcererAI", "d3/d9d/a21815.html", "d3/d9d/a21815" ],
+    [ "npc_imprisoned_beryl_sorcerer", "db/dd4/a21811.html#a6317eb89406cf6b99f63ecfa7f9999d1", null ],
+    [ "GetAI", "db/dd4/a21811.html#aedb301f6da8460f3ed1d81d4b5f2f63c", null ]
 ];

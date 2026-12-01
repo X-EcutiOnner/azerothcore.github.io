@@ -1,6 +1,8 @@
 var a14015 =
 [
-    [ "OnApply", "d4/d53/a14015.html#a53fceaa5187f6dbc93f4d0d589086ca9", null ],
-    [ "PrepareAuraScript", "d4/d53/a14015.html#a236892b4fd6cf081a907becab6187069", null ],
-    [ "Register", "d4/d53/a14015.html#aa37819b82692df8a21cbbda8833ad492", null ]
+    [ "FilterTargets", "d4/d53/a14015.html#a3282eb4c27b4256705bba47f4934c9b8", null ],
+    [ "HandleScriptEffect", "d4/d53/a14015.html#a8622351d9984d2de69ccd67d37fd52b9", null ],
+    [ "PrepareSpellScript", "d4/d53/a14015.html#a6083e35b4289b8a960dd6b223e1d02b5", null ],
+    [ "Register", "d4/d53/a14015.html#a57b42bf7b94ef5b23092ed097ce016e8", null ],
+    [ "Validate", "d4/d53/a14015.html#a5493864b068de82015bc157f3d0899b3", null ]
 ];

@@ -1,6 +1,9 @@
 var a21355 =
 [
-    [ "instance_utgarde_keep_InstanceMapScript", "df/dc4/a21359.html", "df/dc4/a21359" ],
-    [ "instance_utgarde_keep", "d2/de7/a21355.html#abe013e4f086f63722a6398b2b7928c80", null ],
-    [ "GetInstanceScript", "d2/de7/a21355.html#a9a42e0dde1c7598eb2ef665f11e25e92", null ]
+    [ "npc_ulduar_keeperAI", "d2/de7/a21355.html#ac69d21f3820f2c01a80ff664c317d111", null ],
+    [ "DoAction", "d2/de7/a21355.html#a03011d04761926d67e43c0bea5a0901f", null ],
+    [ "Reset", "d2/de7/a21355.html#a86971339e6fcbffb3c019e4dc29972b3", null ],
+    [ "SpellHit", "d2/de7/a21355.html#a18f22ca155646a6f40e0627f9d6dc337", null ],
+    [ "UpdateAI", "d2/de7/a21355.html#a9af455266dd2a843ac1a2c4e56d50e78", null ],
+    [ "_keeper", "d2/de7/a21355.html#ad8cd47f6c75042d589fc6fae4603c9f2", null ]
 ];

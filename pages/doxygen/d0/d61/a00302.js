@@ -1,11 +1,11 @@
 var a00302 =
 [
-    [ "PlayerCanFlyControlLossTest", "df/dc7/a30089.html", "df/dc7/a30089" ],
-    [ "TEST_F", "d0/d61/a00302.html#a1c07c698d7bdeaf22fba056df5d8f624", null ],
-    [ "TEST_F", "d0/d61/a00302.html#a52b3056dd11cfbc19a76d6298cb320b6", null ],
-    [ "TEST_F", "d0/d61/a00302.html#a6dbf27a350aeab49d9517a32cdb40d9e", null ],
-    [ "TEST_F", "d0/d61/a00302.html#aae231e3585c2e6dd64368cd95927779a", null ],
-    [ "TEST_F", "d0/d61/a00302.html#a4ec0747df72d6538bac7e54a40912e8f", null ],
-    [ "TEST_F", "d0/d61/a00302.html#a8f92001f958962bfd4bc64c28c775045", null ],
-    [ "TEST_F", "d0/d61/a00302.html#a121814080cc7688c46d4b409db6acaeb", null ]
+    [ "SpellCritDamageBonusOrderTest", "d0/d9b/a30259.html", null ],
+    [ "CorrectCritOrder", "d0/d61/a00302.html#ab55aeffce172b7e667fdcb86ba06d954", null ],
+    [ "OldWrongCritOrder", "d0/d61/a00302.html#ae0ad4b3cd3c2381976fd6106fc4f8088", null ],
+    [ "TEST_F", "d0/d61/a00302.html#aa932f572f1a8831ecf4bc5475b7598fb", null ],
+    [ "TEST_F", "d0/d61/a00302.html#a2f98b8f734392902e0cd2dc96a8ef637", null ],
+    [ "TEST_F", "d0/d61/a00302.html#ae30b40dccd8a24d78d006e8e9ac63f19", null ],
+    [ "TEST_F", "d0/d61/a00302.html#a4172aa23985d10af03e6a92c7fa9dd2e", null ],
+    [ "TEST_F", "d0/d61/a00302.html#ad8c6026ca0167ae177e227997c8e2388", null ]
 ];

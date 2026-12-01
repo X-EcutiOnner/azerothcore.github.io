@@ -1,22 +1,13 @@
 var a14491 =
 [
-    [ "instance_zulaman_InstanceMapScript", "d3/dad/a14491.html#a55a0c486845dc63865cf557271304c20", null ],
-    [ "CheckInstanceStatus", "d3/dad/a14491.html#a195e4175f943bfaf42ded378cde928e4", null ],
-    [ "DoAction", "d3/dad/a14491.html#ad5eed417fb2a38a1b02bc6275e9f229a", null ],
-    [ "GetData", "d3/dad/a14491.html#ad6c1123183e28dd91f78a993a79bf3e8", null ],
-    [ "Initialize", "d3/dad/a14491.html#a070925eb76b8af866819844411da1beb", null ],
-    [ "OnCreatureCreate", "d3/dad/a14491.html#a92d7ca86c2ecbad6a64a2bc7131b7260", null ],
-    [ "OnCreatureEvade", "d3/dad/a14491.html#a654947f2b1dce457f56327e7dff8ccf4", null ],
-    [ "OnGameObjectCreate", "d3/dad/a14491.html#a4545b6c8ff9e9908466ce105b484ef70", null ],
-    [ "OnPlayerEnter", "d3/dad/a14491.html#a1cf2834e928692c69fdfcf7ae8910745", null ],
-    [ "OnUnitDeath", "d3/dad/a14491.html#a5cb0702b7cad42f0760d360dfc3345f3", null ],
-    [ "ResetAkilzonGauntlet", "d3/dad/a14491.html#a1623080f2466aeca03f048decc34bdb5", null ],
-    [ "SetBossState", "d3/dad/a14491.html#a79b3f358115fecb63e1cfb45801fdffb", null ],
-    [ "SetData", "d3/dad/a14491.html#a7381d84943028f66b339168724b467b8", null ],
-    [ "StartAkilzonGauntlet", "d3/dad/a14491.html#a16b67dce6407db52ec7571c9bbc9f8c5", null ],
-    [ "SummonHostage", "d3/dad/a14491.html#a907b3f4a59cbd366f702daeffe05d607", null ],
-    [ "Update", "d3/dad/a14491.html#a826800c63083d2af31847118c8b05e57", null ],
-    [ "_akilzonGauntlet", "d3/dad/a14491.html#a57cf874e315f0f9686b684151c37e740", null ],
-    [ "AkilzonTrash", "d3/dad/a14491.html#a9f2fc91191dfaac5218f95fed71e2bcf", null ],
-    [ "RandVendor", "d3/dad/a14491.html#ae1e7cad436566533b7673438884e6210", null ]
+    [ "npc_daphne_stilwellAI", "d3/dad/a14491.html#ac2e9f940bc64a70ff8a386e4f483a65e", null ],
+    [ "AttackStart", "d3/dad/a14491.html#a30056a45adb91a12cf7bcc4e9f0b2d54", null ],
+    [ "JustSummoned", "d3/dad/a14491.html#ae56554d30e9de7644efab891555c57e0", null ],
+    [ "Reset", "d3/dad/a14491.html#ae6f0b271478aecf7fd1f3e1c733d77f0", null ],
+    [ "SummonedCreatureDies", "d3/dad/a14491.html#aa6fdcf9e09031522d342b603b4c70aed", null ],
+    [ "Update", "d3/dad/a14491.html#a4099d75c4a6bca1525781a5753ef9972", null ],
+    [ "WaypointReached", "d3/dad/a14491.html#a1035eb0a1696730d8304593b5fb079e4", null ],
+    [ "WaypointReached", "d3/dad/a14491.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "summons", "d3/dad/a14491.html#a0cbf5aaf1cb2f234e725074de0acc7e6", null ],
+    [ "textCounter", "d3/dad/a14491.html#a62ab24169c1b7c3028ab33303b217f63", null ]
 ];

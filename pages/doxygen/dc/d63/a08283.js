@@ -1,6 +1,5 @@
 var a08283 =
 [
-    [ "value_type", "dc/d63/a08283.html#a77339e0f85d207328398ee7121f044d8", null ],
-    [ "StoreTo", "dc/d63/a08283.html#a50290d7098ae9458bfb9c347934a4a0c", null ],
-    [ "tag", "dc/d63/a08283.html#a2833cad2eab45d89d029727ce22bb808", null ]
+    [ "IsColorValid", "dc/d63/a08283.html#a4e2a1ab20d086987429174f41887bc45", null ],
+    [ "IsTextValid", "dc/d63/a08283.html#a4704555f7e926f8facce237de6772a3d", null ]
 ];

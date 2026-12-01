@@ -1,8 +1,6 @@
 var a25779 =
 [
-    [ "HandleEffectApply", "d4/d32/a25779.html#a4af5930ce6445088070495765c78361c", null ],
-    [ "HandleEffectRemove", "d4/d32/a25779.html#a6073ef880b4fa786b8f97567278904d8", null ],
-    [ "Load", "d4/d32/a25779.html#a3e27cef303df9bc16e895ab65c7764b6", null ],
-    [ "PrepareAuraScript", "d4/d32/a25779.html#a7b40247e633e734f7152352cd22599d9", null ],
-    [ "Register", "d4/d32/a25779.html#a833b246d44bf09fda626eff0c11f6ee8", null ]
+    [ "HandleDamageCalc", "d4/d32/a25779.html#a1d0c86e476e4ef75f4e8f2ff27fdd395", null ],
+    [ "PrepareSpellScript", "d4/d32/a25779.html#a4271f026fd9cddeb109761e9b864c381", null ],
+    [ "Register", "d4/d32/a25779.html#a03bb4cf19328efa783600273663b609a", null ]
 ];

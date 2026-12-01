@@ -1,7 +1,6 @@
 var a23491 =
 [
-    [ "go_ahune_ice_spear", "df/d5d/a23491.html#a22922e47b819bc60e331cffbc7c353b3", null ],
-    [ "Reset", "df/d5d/a23491.html#abd11525a84d3ab06a39d1eb7e7c09fbc", null ],
-    [ "UpdateAI", "df/d5d/a23491.html#ae498fc1f71906af2f20e95dea4df4a2b", null ],
-    [ "_scheduler", "df/d5d/a23491.html#a7e1dab03b33b0114cc0a40fc02e2306e", null ]
+    [ "HandleScriptEffect", "df/d5d/a23491.html#a18fb2e73a00f1de7c62049eadfcbc658", null ],
+    [ "PrepareSpellScript", "df/d5d/a23491.html#ae80b4ca96692035c399d1621b632fe66", null ],
+    [ "Register", "df/d5d/a23491.html#ac655157c74104a51f045e114fc63a42d", null ]
 ];

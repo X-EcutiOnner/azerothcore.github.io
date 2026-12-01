@@ -1,9 +1,11 @@
 var a15207 =
 [
-    [ "boss_azuregosAI", "dc/dfa/a15207.html#a839ab1e096d30062d64c1c515a7462a4", null ],
-    [ "JustDied", "dc/dfa/a15207.html#aea4d204173b7882d2d9acf8204410947", null ],
-    [ "JustEngagedWith", "dc/dfa/a15207.html#ac17c09d4de27e3b3a299bb8288ef79f8", null ],
-    [ "KilledUnit", "dc/dfa/a15207.html#aeefc791e17d2a687f8beae809c44d123", null ],
-    [ "Reset", "dc/dfa/a15207.html#a3f9584a7cf4e27f57eec2c5babb7aff1", null ],
-    [ "UpdateAI", "dc/dfa/a15207.html#aafdfce2d21d5890ead413a2d9fe1b65d", null ]
+    [ "HandleFinish", "dc/dfa/a15207.html#ace3a2ad0cf8ac31f7ef5345f1dbbf6e7", null ],
+    [ "HandleScript", "dc/dfa/a15207.html#a2a2f005c29f0381c3c45d04a75ccc378", null ],
+    [ "Load", "dc/dfa/a15207.html#a177ea78202f4d5b4c381f1712b01fe43", null ],
+    [ "PrepareSpellScript", "dc/dfa/a15207.html#a9714f48de3982feb245f78efb8008f1b", null ],
+    [ "Register", "dc/dfa/a15207.html#ad24c159a0dcfb86eb35a4286f606a3ab", null ],
+    [ "ThrowNextTorch", "dc/dfa/a15207.html#a6ea11852ede397c1ede1ebaabb906c35", null ],
+    [ "Validate", "dc/dfa/a15207.html#a026fbf7123f6780459c19ff04b370b08", null ],
+    [ "handled", "dc/dfa/a15207.html#a869fde9e5d0756d3c68a8db3e10ad50d", null ]
 ];

@@ -1,6 +1,7 @@
 var a24031 =
 [
-    [ "HandlePeriodic", "d8/d5e/a24031.html#aec3f36e2c5fedddd84478b9e3a59e6f4", null ],
-    [ "PrepareAuraScript", "d8/d5e/a24031.html#a2b809a60626119f6bcf595bd3581c2be", null ],
-    [ "Register", "d8/d5e/a24031.html#a299f84e9c12406c79a56999a13de5c1c", null ]
+    [ "boss_zereketh_the_unbound", "d8/d5e/a24031.html#abb2fc5cbe7514142160818016fda1936", null ],
+    [ "JustDied", "d8/d5e/a24031.html#ac5d96da9a33a536f2002cce11453ded3", null ],
+    [ "JustEngagedWith", "d8/d5e/a24031.html#ae24af75959dfc1d5198d1c1ea42d62ce", null ],
+    [ "KilledUnit", "d8/d5e/a24031.html#a07d3a1264e6d78c2696990755fc7fe45", null ]
 ];

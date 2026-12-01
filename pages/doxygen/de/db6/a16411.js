@@ -1,7 +1,7 @@
 var a16411 =
 [
-    [ "HandleDummy", "de/db6/a16411.html#a5d619c13c620fedeea803a0802fd9ee6", null ],
-    [ "PrepareSpellScript", "de/db6/a16411.html#a04ed0daa21e66b842b8443b5e102ec1d", null ],
-    [ "Register", "de/db6/a16411.html#a4359ad73b513a368509a066a039ddf53", null ],
-    [ "_targetCount", "de/db6/a16411.html#a3ba108d63ef38af0a8730c1bf1aa69e9", null ]
+    [ "npc_ringoAI", "d2/df0/a16415.html", "d2/df0/a16415" ],
+    [ "npc_ringo", "de/db6/a16411.html#aabccd10a446986487bbb09fc2d33cfd9", null ],
+    [ "GetAI", "de/db6/a16411.html#aee6c9988f0c038c74b0deb3d44617ef1", null ],
+    [ "OnQuestAccept", "de/db6/a16411.html#a9bb46a7574306da2e75dd9867ef6037a", null ]
 ];

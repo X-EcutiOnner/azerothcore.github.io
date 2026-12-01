@@ -1,8 +1,6 @@
 var a17119 =
 [
-    [ "npc_fel_infernal", "d3/dd6/a17119.html#a4d8f956193efd148948b48892fb47240", null ],
-    [ "EnterEvadeMode", "d3/dd6/a17119.html#a3a8ed8a9636f1002de3ef896575e033d", null ],
-    [ "JustDied", "d3/dd6/a17119.html#ac4dbf210111940e8e88b4112252d1a61", null ],
-    [ "Reset", "d3/dd6/a17119.html#a5618a5a696352d802bc1ec200768bd4f", null ],
-    [ "UpdateAI", "d3/dd6/a17119.html#a06f75ff314cd55b307f5c00a6254b409", null ]
+    [ "npc_toc_enh_shamanAI", "dd/d93/a17123.html", "dd/d93/a17123" ],
+    [ "npc_toc_enh_shaman", "d3/dd6/a17119.html#ac328b63a988d2cd8640237b250c338a8", null ],
+    [ "GetAI", "d3/dd6/a17119.html#a4501c9289a06750d8f153f89565b12f3", null ]
 ];

@@ -1,8 +1,7 @@
 var a25103 =
 [
-    [ "CheckProc", "d9/d13/a25103.html#afb2da9368612d8baa7dddcd8232b61c3", null ],
-    [ "HandleProc", "d9/d13/a25103.html#a43272dc56e174c36c258086685f41fbc", null ],
-    [ "PrepareAuraScript", "d9/d13/a25103.html#a3bd510824be1f2ab6864036224dceed9", null ],
-    [ "Register", "d9/d13/a25103.html#a1dbe1956639a63950d9788d55e69fc2d", null ],
-    [ "Validate", "d9/d13/a25103.html#a5f35a7963129eb22708c9e102550de82", null ]
+    [ "CalculateAmount", "d9/d13/a25103.html#a2ed00d02a1685bc8b66e9cdfd430d1ad", null ],
+    [ "Load", "d9/d13/a25103.html#a7ba8da2fdc3bf18cd9925b280e60affa", null ],
+    [ "PrepareAuraScript", "d9/d13/a25103.html#a93df43072a344485c389160306b1fecd", null ],
+    [ "Register", "d9/d13/a25103.html#a6766b6ebbba04bc595373145e4eaaa7a", null ]
 ];

@@ -1,6 +1,6 @@
 var a26167 =
 [
-    [ "HandleScript", "d6/df2/a26167.html#ab923050ce4613538ee4837daba09dd33", null ],
-    [ "PrepareSpellScript", "d6/df2/a26167.html#a9fa37b95f9c3788764922f4414c383f5", null ],
-    [ "Register", "d6/df2/a26167.html#a4bacedda40b04934e7473f7a92f6a314", null ]
+    [ "HandleActivateObject", "d6/df2/a26167.html#a0d14ca0b21716855a04a0a9267f3e019", null ],
+    [ "PrepareSpellScript", "d6/df2/a26167.html#a684079434128bacd3d8b8b71c14dc56a", null ],
+    [ "Register", "d6/df2/a26167.html#a266301f59c809c03d0ccfc48a2ace302", null ]
 ];

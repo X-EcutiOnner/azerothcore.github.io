@@ -1,10 +1,7 @@
 var a24579 =
 [
-    [ "npc_pet_gen_plump_turkey", "db/d67/a24579.html#acd5a9cb122cbf5a773461ce1027f28a1", null ],
-    [ "MovementInform", "db/d67/a24579.html#af27c91388891add6d00e251bf3187743", null ],
-    [ "UpdateAI", "db/d67/a24579.html#a93d2719bcc6a657a9a32cce06f566b19", null ],
-    [ "checkTimer", "db/d67/a24579.html#af9e7339416ada0c3bb9829cbd8e1f5d3", null ],
-    [ "goGUID", "db/d67/a24579.html#a5fa88e045430adea9e72a3744bf72780", null ],
-    [ "jumping", "db/d67/a24579.html#a8486512b7594f2ce759fcb580f1baf34", null ],
-    [ "jumpTimer", "db/d67/a24579.html#ad53a9abad41ab6a792a55b854155135d", null ]
+    [ "HandleEffectRemove", "db/d67/a24579.html#a63c0fede080591df9ebf8b3de2cd2fc3", null ],
+    [ "PrepareAuraScript", "db/d67/a24579.html#a19ce53b5731b0789896612fa55f38849", null ],
+    [ "Register", "db/d67/a24579.html#a7d60c5b18bbf77a18ab683a101782ada", null ],
+    [ "Validate", "db/d67/a24579.html#ae3c3c1bce38882cd5de32295813b1a47", null ]
 ];

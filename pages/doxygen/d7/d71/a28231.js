@@ -1,5 +1,6 @@
 var a28231 =
 [
-    [ "AreaTrigger_at_stormwright_shelf", "d7/d71/a28231.html#a97cdf51a8992b3d9edc138351770fd75", null ],
-    [ "OnTrigger", "d7/d71/a28231.html#ab635f9328b35f3570211cf6ffc60a4c6", null ]
+    [ "HandleOnHit", "d7/d71/a28231.html#a32a6f464057fbfb3bbffe0e10d1d4141", null ],
+    [ "PrepareSpellScript", "d7/d71/a28231.html#adfa4da76e8c2486fbcc2b3bea0f50005", null ],
+    [ "Register", "d7/d71/a28231.html#a1742dc0c039f7f981cae8114ff9ae59a", null ]
 ];

@@ -1,9 +1,9 @@
 var a15743 =
 [
-    [ "npc_giant_eye_tentacle", "d2/d56/a15743.html#a1adebf586a8a4413bb048936b90ddd3c", null ],
-    [ "JustDied", "d2/d56/a15743.html#a72cac50a711868256a41c543d0cef3da", null ],
-    [ "JustEngagedWith", "d2/d56/a15743.html#ac26b16e709e62c429b7ca88815bbc4cd", null ],
-    [ "Reset", "d2/d56/a15743.html#a4e605a585099d136d8f6bd42b6450f1d", null ],
-    [ "UpdateAI", "d2/d56/a15743.html#aacae6ea2616af2ad9515167fc1bab61d", null ],
-    [ "_portalGUID", "d2/d56/a15743.html#af9784b6d00e50ec28ed27361aaf3442f", null ]
+    [ "go_ossirian_crystalAI", "d2/d56/a15743.html#ae4d3c0c2cff08bd9fe86cbfee2cbb980", null ],
+    [ "DoAction", "d2/d56/a15743.html#a581436335d190466520c07fde56ad441", null ],
+    [ "GossipHello", "d2/d56/a15743.html#ad1aff0e18d8f4ef7fe5d4cfa7ef17875", null ],
+    [ "SetGUID", "d2/d56/a15743.html#a9b4af48363a6d3194a22312fafa48587", null ],
+    [ "_instance", "d2/d56/a15743.html#aa2c83296cbe8d49de7bc7262b792e8b3", null ],
+    [ "_triggerGUID", "d2/d56/a15743.html#abd96d9b4f2c5f41e4a85606b22e1b0cf", null ]
 ];

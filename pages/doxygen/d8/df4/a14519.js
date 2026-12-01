@@ -1,6 +1,7 @@
 var a14519 =
 [
-    [ "npc_eagle_trash_aggro_trigger", "d8/df4/a14519.html#a9d41e8abe764fd0f8cedd888418aafb2", null ],
-    [ "MoveInLineOfSight", "d8/df4/a14519.html#aa8892e7f2bec9f26320cd9749e648ebd", null ],
-    [ "_instance", "d8/df4/a14519.html#a39a222e1eb0a3378c8fcaf1da5629547", null ]
+    [ "FilterTargets", "d8/df4/a14519.html#aebe9055301495dd3a21736b9a2a35f31", null ],
+    [ "HandleDamageCalc", "d8/df4/a14519.html#aa28bc0b1824d3d0825135fcd88057dfe", null ],
+    [ "PrepareSpellScript", "d8/df4/a14519.html#a03b8e21e58988d9fc774205263c0817f", null ],
+    [ "Register", "d8/df4/a14519.html#aeba1ceddd5b6fcd951e6ac789b50c5a5", null ]
 ];

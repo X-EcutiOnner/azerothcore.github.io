@@ -1,7 +1,7 @@
 var a16787 =
 [
-    [ "HandleDummy", "df/df3/a16787.html#a687cff5dcfcd7d9253182eb604d7a780", null ],
-    [ "PrepareSpellScript", "df/df3/a16787.html#ab8544e2c9e3bea229abd270c108bfa14", null ],
-    [ "Register", "df/df3/a16787.html#a144224b42aabc0402b729dcc808d779d", null ],
-    [ "Validate", "df/df3/a16787.html#a985e843e856a7322bccf8544c45df48c", null ]
+    [ "npc_orb_carrierAI", "df/df3/a16787.html#a2011c247d2157f5f2a06db6e149743e0", null ],
+    [ "DoAction", "df/df3/a16787.html#a501d0bdb9d77be1229dadf60d5f8af8c", null ],
+    [ "TriggerCutter", "df/df3/a16787.html#a6b6b127db878ca3b79ac8d7aeff4156e", null ],
+    [ "UpdateAI", "df/df3/a16787.html#a99a08390fcf2b0a058aee161932392d0", null ]
 ];

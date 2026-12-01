@@ -1,6 +1,5 @@
 var a19943 =
 [
-    [ "boss_eregosAI", "dd/d34/a19947.html", "dd/d34/a19947" ],
-    [ "boss_eregos", "da/d50/a19943.html#a105820f29aa1391d77a56e024c4b5637", null ],
-    [ "GetAI", "da/d50/a19943.html#aee43f0dfee70ab9618c560a27504cb02", null ]
+    [ "achievement_chaos_theory", "da/d50/a19943.html#a3068009fa1fb400439a2c72f00296484", null ],
+    [ "OnCheck", "da/d50/a19943.html#a68d9a577cb7e005d81f52077707e3555", null ]
 ];

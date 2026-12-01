@@ -1,10 +1,15 @@
 var a12575 =
 [
-    [ "item_commandscript", "da/d90/a12575.html#a22f9cb46f2c3701fc5c9136c87c09435", null ],
-    [ "GetCommands", "da/d90/a12575.html#aab60aa980ef0f86938cfcb51e7ee20a8", null ],
-    [ "HandleItemMoveCommand", "da/d90/a12575.html#a6adae7cb08c0e69ac0a20c107f818a57", null ],
-    [ "HandleItemRefundCommand", "da/d90/a12575.html#af914e33be05148062abd89c754d939c9", null ],
-    [ "HandleItemRestoreCommand", "da/d90/a12575.html#a84c67a46c513c1aac2b9d2563d693929", null ],
-    [ "HandleItemRestoreListCommand", "da/d90/a12575.html#a40181310f4187a71a6f5f5f600a8f468", null ],
-    [ "HasItemDeletionConfig", "da/d90/a12575.html#a28d0b4083bf3352f80b6210f9ac00692", null ]
+    [ "arena_commandscript", "da/d90/a12575.html#ad433113f5a3cf7f2cb43ff4fd3f0d49d", null ],
+    [ "GetCommands", "da/d90/a12575.html#a3a5e95fca957fd1898d6a7acea98931e", null ],
+    [ "HandleArenaCaptainCommand", "da/d90/a12575.html#a7b7123c837bbecb1a4d3d2e8aa934d4c", null ],
+    [ "HandleArenaCreateCommand", "da/d90/a12575.html#a10eab39042cb718d839fbdf7236b1a31", null ],
+    [ "HandleArenaDisbandCommand", "da/d90/a12575.html#a012626d4c101a63d9a70c530c9e98354", null ],
+    [ "HandleArenaInfoCommand", "da/d90/a12575.html#a90fc70aae7b3e0fec179a0a1a7482c11", null ],
+    [ "HandleArenaLookupCommand", "da/d90/a12575.html#a7356c0a45dcf32809a32fe6053b94de0", null ],
+    [ "HandleArenaRenameCommand", "da/d90/a12575.html#a4095683ee7b5a2236dac8aa36a607d7c", null ],
+    [ "HandleArenaSeasonDeleteTeamsCommand", "da/d90/a12575.html#a956b4450813331d5bc43c46409c4a095", null ],
+    [ "HandleArenaSeasonRewardCommand", "da/d90/a12575.html#a8b83f4ae0544e33d4bafe674b416f176", null ],
+    [ "HandleArenaSeasonSetStateCommand", "da/d90/a12575.html#a8d6c1eeaebab28859f0bdef70b50a3bb", null ],
+    [ "HandleArenaSeasonStartCommand", "da/d90/a12575.html#a58ea37f547986c084c04064bddc32cfb", null ]
 ];

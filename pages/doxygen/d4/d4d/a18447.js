@@ -1,7 +1,6 @@
 var a18447 =
 [
-    [ "CheckRequirement", "d4/d4d/a18447.html#a1568599758bdc757ae448ab5a77c1cc7", null ],
-    [ "CheckRequirementInternal", "d4/d4d/a18447.html#ac2559b4a925fc0960a902fa2b306dc54", null ],
-    [ "PrepareSpellScript", "d4/d4d/a18447.html#a0d6745dab09cdd228fc802e482c3d15c", null ],
-    [ "Register", "d4/d4d/a18447.html#a95a250aeb3a41922c529f476d39f18e4", null ]
+    [ "npc_putricide_mutated_abomination", "d4/d4d/a18447.html#ae8aa90f98296c10cbbb54570304892ca", null ],
+    [ "AttackStart", "d4/d4d/a18447.html#a4ab01c14094f37de91591ff3a81e5c23", null ],
+    [ "UpdateAI", "d4/d4d/a18447.html#a84e6eed6db698c6dfa0a2e73c30c1505", null ]
 ];

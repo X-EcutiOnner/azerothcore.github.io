@@ -1,5 +1,6 @@
 var a03371 =
 [
-    [ "wp_commandscript", "d8/db5/a12761.html", "d8/db5/a12761" ],
-    [ "AddSC_wp_commandscript", "d9/d58/a03371.html#afc6bb2ca7e993730a57350142f7e6fd5", null ]
+    [ "instance_vault_of_archavon", "db/d79/a21655.html", "db/d79/a21655" ],
+    [ "instance_vault_of_archavon::instance_vault_of_archavon_InstanceMapScript", "d3/d2e/a21659.html", "d3/d2e/a21659" ],
+    [ "AddSC_instance_vault_of_archavon", "d9/d58/a03371.html#af85fa677904908fe364917364696be77", null ]
 ];

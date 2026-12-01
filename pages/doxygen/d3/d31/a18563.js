@@ -1,6 +1,10 @@
 var a18563 =
 [
-    [ "boss_sindragosaAI", "d5/d0b/a18567.html", "d5/d0b/a18567" ],
-    [ "boss_sindragosa", "d3/d31/a18563.html#af5cdf4798b8b87467fa45dbda7fcbee1", null ],
-    [ "GetAI", "d3/d31/a18563.html#a005a6da9f4f9690416a108872b3c2b36", null ]
+    [ "FilterTargets", "d3/d31/a18563.html#aefba5226671b6217549bd34059519179", null ],
+    [ "Load", "d3/d31/a18563.html#af8a2b651782783dc29ac7266ed02c028", null ],
+    [ "NotifyTargets", "d3/d31/a18563.html#a618e98fbd5c6ae21047cc4f911099730", null ],
+    [ "PrepareSpellScript", "d3/d31/a18563.html#a0cd63fa27a1ee853c5d73c766d1c4de6", null ],
+    [ "Register", "d3/d31/a18563.html#ae72a470c87f7d90e4bd635e239d09f9b", null ],
+    [ "ReplaceTargets", "d3/d31/a18563.html#a5d3df9715d04ea4b663b061c7c02ae03", null ],
+    [ "_target", "d3/d31/a18563.html#a10c85fd3909e56f457d73add8021c0b7", null ]
 ];

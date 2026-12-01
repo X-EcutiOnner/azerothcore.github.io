@@ -1,12 +1,16 @@
 var a05427 =
 [
-    [ "~GameObjectModelOwnerBase", "d7/d41/a05427.html#a307c744710782fcb0d5c287b23c74d69", null ],
-    [ "DebugVisualizeCorner", "d7/d41/a05427.html#acf130fbdfb086a9c6d35d145116357c8", null ],
-    [ "GetDisplayId", "d7/d41/a05427.html#ae3eddc6c841c3644f50cb3300f80cee2", null ],
-    [ "GetOrientation", "d7/d41/a05427.html#a35c11d2346c5156b95558729d84b3fe8", null ],
-    [ "GetPhaseMask", "d7/d41/a05427.html#a6b55de1c8de5a50245d7e5a833766d0f", null ],
-    [ "GetPosition", "d7/d41/a05427.html#a82e89b7fac5f46a25519674930294ed8", null ],
-    [ "GetScale", "d7/d41/a05427.html#abf8e9a74f58ec34bc6f1f8d853100f69", null ],
-    [ "IsSpawned", "d7/d41/a05427.html#ad824da6970d512c344160714cd7ec434", null ],
-    [ "IsTransport", "d7/d41/a05427.html#a20a14793cdbb1ed63219cd6211feadc3", null ]
+    [ "GetLiquidFlagsFn", "d7/d41/a05427.html#a172996acb562d916b51132e7e0072140", null ],
+    [ "IsVMAPDisabledForFn", "d7/d41/a05427.html#a178edb6185bbdefbc08f2cf78205c1c6", null ],
+    [ "VMapMgr2", "d7/d41/a05427.html#ac16d324a4ab5f27b18fe5f992f5288cd", null ],
+    [ "~VMapMgr2", "d7/d41/a05427.html#afbbc51ff81e1aa107352354eb712b556", null ],
+    [ "convertPositionToInternalRep", "d7/d41/a05427.html#ade8ab3f66eb603aae40a80fab7c52e67", null ],
+    [ "existsMap", "d7/d41/a05427.html#af18b011f8c9939da7813fafbc3bfe014", null ],
+    [ "getDirFileName", "d7/d41/a05427.html#ad2ad6e5bd41a585cf94c2e7d56358178", null ],
+    [ "GetLiquidFlagsDummy", "d7/d41/a05427.html#a11761ce698c3e240366b03dd57142b25", null ],
+    [ "getMapFileName", "d7/d41/a05427.html#aecec356ccb3fd3ddb52c7d889bd2c80d", null ],
+    [ "IsVMAPDisabledForDummy", "d7/d41/a05427.html#a87d4d0a1553502c8c15fb12077ec34d2", null ],
+    [ "processCommand", "d7/d41/a05427.html#a8ed4fc4a7b268adbef8cb7846be4aa88", null ],
+    [ "GetLiquidFlagsPtr", "d7/d41/a05427.html#ae6be88472cb03382ebd998178371cb60", null ],
+    [ "IsVMAPDisabledForPtr", "d7/d41/a05427.html#a38ceb27a94583eafa30dddd92239d6ca", null ]
 ];

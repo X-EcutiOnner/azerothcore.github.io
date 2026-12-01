@@ -1,7 +1,6 @@
 var a21935 =
 [
-    [ "CheckCast", "d0/d36/a21935.html#af0eb00a8dbff89d780beb07f3a714fff", null ],
-    [ "HandleScript", "d0/d36/a21935.html#a8128bb2d7588409dae73bed78d5285a7", null ],
-    [ "PrepareSpellScript", "d0/d36/a21935.html#aee17a8a21ec5df027082c6990189dccc", null ],
-    [ "Register", "d0/d36/a21935.html#a2a97265e102e9ce31997d99275b42973", null ]
+    [ "npc_dalaran_mageAI", "d3/d6b/a21939.html", "d3/d6b/a21939" ],
+    [ "npc_dalaran_mage", "d0/d36/a21935.html#a764d637ab0c64e2a0cc0459269974d6d", null ],
+    [ "GetAI", "d0/d36/a21935.html#ae2deef0546e2bf0df562e0a67b8b0b93", null ]
 ];

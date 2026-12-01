@@ -1,8 +1,5 @@
 var a01154 =
 [
-    [ "MailScript", "d8/d94/a10929.html", "d8/d94/a10929" ],
-    [ "MailHook", "d5/d16/a01154.html#a7a2fb0cc0937712e8aff65574e1068d6", [
-      [ "MAILHOOK_ON_BEFORE_MAIL_DRAFT_SEND_MAIL_TO", "d5/d16/a01154.html#a7a2fb0cc0937712e8aff65574e1068d6a8f3555a10968fd2749e256067782760f", null ],
-      [ "MAILHOOK_END", "d5/d16/a01154.html#a7a2fb0cc0937712e8aff65574e1068d6a97af521f76b0d427812db0ac3303f285", null ]
-    ] ]
+    [ "holetab_h", "d5/d16/a01154.html#a10e90ca95e60d3244de3e68d7882433b", null ],
+    [ "holetab_v", "d5/d16/a01154.html#a54b408dce116992610ba9c141426d821", null ]
 ];

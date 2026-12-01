@@ -1,14 +1,10 @@
 var a12747 =
 [
-    [ "boss_galvangarAI", "d5/dfb/a12747.html#a34a0cacc52749bd1146fcb779d006b3b", null ],
-    [ "JustEngagedWith", "d5/dfb/a12747.html#ac1898cea6887fcfa182aa8a7a535c462", null ],
-    [ "JustRespawned", "d5/dfb/a12747.html#a92139ad3720ba662f87c0b55ac77dbeb", null ],
-    [ "Reset", "d5/dfb/a12747.html#a96e1a262f368ab0f6885e955133b7ae8", null ],
-    [ "UpdateAI", "d5/dfb/a12747.html#a2e5c7511cce7dd0ff27e13cda9807928", null ],
-    [ "CleaveTimer", "d5/dfb/a12747.html#ae2f943d7e08b5ca508518cd19c675be9", null ],
-    [ "FrighteningShoutTimer", "d5/dfb/a12747.html#a6f62f62ffa1c06baa2649901f02d13dc", null ],
-    [ "MortalStrikeTimer", "d5/dfb/a12747.html#acbfa384508002ba9505d280c448f1f0e", null ],
-    [ "ResetTimer", "d5/dfb/a12747.html#aaeff7d8bffb2ddcef5591c2c9be22ae2", null ],
-    [ "Whirlwind1Timer", "d5/dfb/a12747.html#a1e1b3d242ad06e6b8b2e48fbc135b3c5", null ],
-    [ "Whirlwind2Timer", "d5/dfb/a12747.html#adb5a2609f1f065fe7a737b8da2d4aef4", null ]
+    [ "pool_commandscript", "d5/dfb/a12747.html#a41308abbe25e1e50325923f62f2fa3af", null ],
+    [ "GetCommands", "d5/dfb/a12747.html#a973b565473bd8f9ef5cfd61740d114b4", null ],
+    [ "GetPoolSpawns", "d5/dfb/a12747.html#ac3fa702ac995b4a2767e5235747ae222", null ],
+    [ "HandlePoolInfoCommand", "d5/dfb/a12747.html#aac45a4a6c51a92aa03acde1789e1a039", null ],
+    [ "HandlePoolLookupCommand", "d5/dfb/a12747.html#a377a405a1dae394c6f17579c0f2751eb", null ],
+    [ "ListPoolMembers", "d5/dfb/a12747.html#a63f8bf7dc197ed163cf87f9423c8f4d9", null ],
+    [ "StatusTag", "d5/dfb/a12747.html#ad72421c1425d9a8cd4809b372d2c1e5b", null ]
 ];

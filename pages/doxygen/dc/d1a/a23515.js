@@ -1,8 +1,13 @@
 var a23515 =
 [
-    [ "FilterTargets", "dc/d1a/a23515.html#a8687ba9c22299e62e5911a3729fa4a0a", null ],
-    [ "HandleDummy", "dc/d1a/a23515.html#addb3580259be74126b7de36d1b0a8a97", null ],
-    [ "PrepareSpellScript", "dc/d1a/a23515.html#aba82de0886d03037de4564f9908b8c89", null ],
-    [ "Register", "dc/d1a/a23515.html#a1650962493d48f5553a9e2771e594f1f", null ],
-    [ "Validate", "dc/d1a/a23515.html#a0a29926e43bd5ff58ca7ad79df6f8cc1", null ]
+    [ "boss_the_lurker_below", "dc/d1a/a23515.html#ac76c71b6a47e1a936256d9c5901c27ab", null ],
+    [ "AttackStart", "dc/d1a/a23515.html#af0f6fbe31dbcd6df4e8f1b57730e093b", null ],
+    [ "DoAction", "dc/d1a/a23515.html#a30e07055aa632066a75ad48f3e8109e2", null ],
+    [ "EnterEvadeMode", "dc/d1a/a23515.html#a522164e819db5062225f7d5704cdaa36", null ],
+    [ "JustEngagedWith", "dc/d1a/a23515.html#aa31e26b77e0c2403a338f781bf14c94b", null ],
+    [ "Reset", "dc/d1a/a23515.html#ae592707182d64689e6578813b3617ee3", null ],
+    [ "SchedulerPhaseOne", "dc/d1a/a23515.html#a42dd2ed36209e7be61788d054e2754b5", null ],
+    [ "SchedulerPhaseTwo", "dc/d1a/a23515.html#aa910c20d3ee26d6d2e71818008eb3b5c", null ],
+    [ "SummonedCreatureDies", "dc/d1a/a23515.html#a5ec68a1bc5b22e03fe485448257ad7df", null ],
+    [ "UpdateAI", "dc/d1a/a23515.html#a92d854cb21b272bd09674c724b1aa862", null ]
 ];

@@ -1,11 +1,7 @@
 var a13787 =
 [
-    [ "boss_alythess", "d0/d51/a13787.html#a707fbd0f310005a60d5ed4c05c9fc176", null ],
-    [ "AttackStart", "d0/d51/a13787.html#ac860cef30a96d020a7c729f63ac5ca4e", null ],
-    [ "DoAction", "d0/d51/a13787.html#aa2dc7ab74fa5bdb753475b2de1515855", null ],
-    [ "JustDied", "d0/d51/a13787.html#a5509c9f0d979a2d9d70a8f4f9e7971a0", null ],
-    [ "JustEngagedWith", "d0/d51/a13787.html#ac5047ee0124864304284c1142e885158", null ],
-    [ "KilledUnit", "d0/d51/a13787.html#a611d8c0a8fb9061e596ef0ac8f1fda88", null ],
-    [ "Reset", "d0/d51/a13787.html#ab5f990d305f42a2d00e182f617175672", null ],
-    [ "_isSisterDead", "d0/d51/a13787.html#a9f9fa0823685066b4990a17880782b9a", null ]
+    [ "HandleScript", "d0/d51/a13787.html#ab705220b48be16090107135f9e2272cf", null ],
+    [ "PrepareSpellScript", "d0/d51/a13787.html#a8bf22d62d6e7f50315e4c14714b8457f", null ],
+    [ "Register", "d0/d51/a13787.html#ac969bf9f37d02f2b3d78d31d7f8c4625", null ],
+    [ "Validate", "d0/d51/a13787.html#ad1d90693a427a52fa728e5ae455932a3", null ]
 ];

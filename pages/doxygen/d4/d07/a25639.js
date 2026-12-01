@@ -1,7 +1,7 @@
 var a25639 =
 [
-    [ "HandleScript", "d4/d07/a25639.html#a12f4c4a85f19ceb55d274428cf2b25a4", null ],
-    [ "PrepareSpellScript", "d4/d07/a25639.html#acf1173670c35c84ae7aba29be00d31cf", null ],
-    [ "Register", "d4/d07/a25639.html#a5a2c59463a0546b6f5cd375b3671b86b", null ],
-    [ "Validate", "d4/d07/a25639.html#a437a018fd6917bee51bdbba7cf29e53d", null ]
+    [ "HandleProc", "d4/d07/a25639.html#ac88c41bcfcedd9194d9d3f958d605d37", null ],
+    [ "PrepareAuraScript", "d4/d07/a25639.html#a66c3458e88ab5802e10445df3aeb52f6", null ],
+    [ "Register", "d4/d07/a25639.html#af02b0af51a1fece0780414ab45c8d31e", null ],
+    [ "Validate", "d4/d07/a25639.html#a9f955b53e5905cfb3742a58c8bedab96", null ]
 ];

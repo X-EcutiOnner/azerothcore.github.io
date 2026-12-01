@@ -1,7 +1,14 @@
 var a28971 =
 [
-    [ "AllocationPct", "d4/d22/a28971.html#a45d752dfd00a75f69d919a88573ba4fc", null ],
-    [ "Enchantment", "d4/d22/a28971.html#a45e694082c1dbdeef5229561f617d584", null ],
-    [ "ID", "d4/d22/a28971.html#a66d78860d81c497765b5e68b5fd2ae18", null ],
-    [ "Name", "d4/d22/a28971.html#a3ee4d8152817e10b873de5ec36ba062b", null ]
+    [ "FlameshockerCheck", "d9/d2e/a28975.html", "d9/d2e/a28975" ],
+    [ "npc_pallid_horror", "d4/d22/a28971.html#ae43fa737cdc303d68f34ac2fbb356814", null ],
+    [ "CorpseRemoved", "d4/d22/a28971.html#a700af3062528a6c41f7f0985f1820b36", null ],
+    [ "InitializeAI", "d4/d22/a28971.html#a2711bdb05ad74a4d0425b4f61dcddab4", null ],
+    [ "JustDied", "d4/d22/a28971.html#a6145be6ed4a56ec8f8e923187ceea47c", null ],
+    [ "JustSummoned", "d4/d22/a28971.html#a801e04d47de8d86dcfbfa552de54cd0f", null ],
+    [ "ScheduleTasks", "d4/d22/a28971.html#aa9e851cb55238bb4cf6c1e7a9d309c20", null ],
+    [ "SummonFlameshockers", "d4/d22/a28971.html#afc2625ef0ddae00fd14d3dbf7952b0cf", null ],
+    [ "UpdateAI", "d4/d22/a28971.html#a701b52b2977017c692368a5d363dd6bd", null ],
+    [ "UpdateWeather", "d4/d22/a28971.html#ac9c5b8d4274e443f4c74b2b40aa5830f", null ],
+    [ "_summons", "d4/d22/a28971.html#a0948ef0c5971a8b6ffee2269d8bca3a6", null ]
 ];

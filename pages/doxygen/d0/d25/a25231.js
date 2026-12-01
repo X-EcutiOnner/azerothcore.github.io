@@ -1,7 +1,7 @@
 var a25231 =
 [
-    [ "HandleApply", "d0/d25/a25231.html#a75f7fc139cf72aeaa2cc09ba30a8f119", null ],
-    [ "HandlePeriodicTimer", "d0/d25/a25231.html#ae9f438dd0833b2ad214acef0e558a8be", null ],
-    [ "PrepareAuraScript", "d0/d25/a25231.html#ac2040d944e47a4f1cc7721ead44aca77", null ],
-    [ "Register", "d0/d25/a25231.html#abc9eb056267c7effcc7f68a3ad7891da", null ]
+    [ "HandlePeriodic", "d0/d25/a25231.html#abc823ccb417c7ee54b275fd765c2e9a5", null ],
+    [ "PrepareAuraScript", "d0/d25/a25231.html#a51d8701f84737d91cf4367967e2c9439", null ],
+    [ "Register", "d0/d25/a25231.html#a57d210027c9fa2a4a7a90c4b1fd7589b", null ],
+    [ "Validate", "d0/d25/a25231.html#a507e7e61eef30115812dc5ab5ad33fea", null ]
 ];

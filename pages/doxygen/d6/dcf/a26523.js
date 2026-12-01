@@ -1,7 +1,5 @@
 var a26523 =
 [
-    [ "HandleProc", "d6/dcf/a26523.html#a0564e0b3ae8c18c35d4c32feb7e365bd", null ],
-    [ "PrepareAuraScript", "d6/dcf/a26523.html#a07f8c8aa2ed37512b197084febed50ef", null ],
-    [ "Register", "d6/dcf/a26523.html#a10d283df17223afb32c238844bb5db67", null ],
-    [ "Validate", "d6/dcf/a26523.html#a1ee914e76abd22ba119740aa4aa6805e", null ]
+    [ "PrepareSpellScript", "d6/dcf/a26523.html#ad7b3235062959af1f28bb6c7b2f929c3", null ],
+    [ "Register", "d6/dcf/a26523.html#ae35dad0d33ee0dd571a8f5fcccd2ce58", null ]
 ];

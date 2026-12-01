@@ -1,6 +1,7 @@
 var a24447 =
 [
-    [ "npc_kservantAI", "d7/df8/a24451.html", "d7/df8/a24451" ],
-    [ "npc_kservant", "d0/da8/a24447.html#af04c8a87516e41f7d35071664034af9d", null ],
-    [ "GetAI", "d0/da8/a24447.html#a3ae7327ec2ead5a2d3ffb043f18ccc09", null ]
+    [ "HandleEffectApply", "d0/da8/a24447.html#a362b5b818ab0029956fd22bd10b4b9ac", null ],
+    [ "HandleEffectRemove", "d0/da8/a24447.html#a96769390468dc132df62b5a0ec3a2da4", null ],
+    [ "PrepareAuraScript", "d0/da8/a24447.html#a7bad0d577281829e60c0fb577d6a7d6e", null ],
+    [ "Register", "d0/da8/a24447.html#a95905ec163c42463314a5f5bb023b4d6", null ]
 ];

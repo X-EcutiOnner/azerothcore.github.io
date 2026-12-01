@@ -1,6 +1,7 @@
 var a22671 =
 [
-    [ "FilterTargets", "d3/d96/a22671.html#a4d81860c41daab44851da605d38b4753", null ],
-    [ "PrepareSpellScript", "d3/d96/a22671.html#a99a7b95b1cf5835aeebe85f398f6e9a4", null ],
-    [ "Register", "d3/d96/a22671.html#a80baaf9b470d7bd5e91dffb3f0442a57", null ]
+    [ "npc_wg_quest_giver", "d3/d96/a22671.html#a68589ab4ce9f43247154f3c66d8107b8", null ],
+    [ "GetDialogStatus", "d3/d96/a22671.html#acd5c1462fe51a350c80af4f3ab46bac8", null ],
+    [ "OnGossipHello", "d3/d96/a22671.html#ad08debc749cbaea6fad9b7bcfb5548e0", null ],
+    [ "OnGossipSelect", "d3/d96/a22671.html#a9d42e558d68eee9f0f96ac1f8cd1a409", null ]
 ];

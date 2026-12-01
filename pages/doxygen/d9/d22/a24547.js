@@ -1,6 +1,9 @@
 var a24547 =
 [
-    [ "achievement", "d9/d22/a24547.html#abb6071e172abbcbc65020a0ad9554a03", null ],
-    [ "spell", "d9/d22/a24547.html#a740f9162b10d31d1677a4ac4f5926db6", null ],
-    [ "text", "d9/d22/a24547.html#ab8c1bedac4bccf5c47eda591c9e5e9d1", null ]
+    [ "npc_korkron_or_wildhammer", "d9/d22/a24547.html#a3d2252865e0e540dd76aaf87ff62a83c", null ],
+    [ "IsSummonedBy", "d9/d22/a24547.html#aa63e935c2d64716f22f4e74e43e6b639", null ],
+    [ "JustDied", "d9/d22/a24547.html#a2b216f372b3681b4c96a711568c2a93b", null ],
+    [ "MovementInform", "d9/d22/a24547.html#a598dada110aff99a3c36f3037dcf8bf4", null ],
+    [ "Reset", "d9/d22/a24547.html#a67d5cf4a8418ab3f07a387f1021080df", null ],
+    [ "_playerGUID", "d9/d22/a24547.html#a5f1a79c10b5363ee24b3941c54ff10d7", null ]
 ];

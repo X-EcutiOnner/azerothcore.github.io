@@ -1,8 +1,7 @@
 var a26135 =
 [
-    [ "HandleDummy", "da/d78/a26135.html#a0604906219798bec87624f8179292317", null ],
-    [ "Load", "da/d78/a26135.html#a99d0d9dd5818a9252536879a3a1dab66", null ],
-    [ "PrepareSpellScript", "da/d78/a26135.html#a51602256218ee899b7391b2b7af0ee7b", null ],
-    [ "Register", "da/d78/a26135.html#a7b065390e95c9673a28d1c49158766ff", null ],
-    [ "Validate", "da/d78/a26135.html#a0bf9973fae74a700623805352908aa69", null ]
+    [ "HandleScriptEffect", "da/d78/a26135.html#a3ad488a1b6115bb1ec8cfe6717d3b4cf", null ],
+    [ "Load", "da/d78/a26135.html#af89783564da25769be15e22291717f6a", null ],
+    [ "PrepareSpellScript", "da/d78/a26135.html#a1e7e4137712fcaa378d1ac7ff1b0a6c7", null ],
+    [ "Register", "da/d78/a26135.html#addbe722d9f3727578f817789e3010bab", null ]
 ];

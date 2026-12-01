@@ -1,6 +1,6 @@
 var a17655 =
 [
-    [ "HandleEffectPeriodic", "d8/d1f/a17655.html#a8a165d3931353fefc2e6a7c7f309150e", null ],
-    [ "PrepareAuraScript", "d8/d1f/a17655.html#a2de3b6d4e32832ec7ce4548df23d3d5c", null ],
-    [ "Register", "d8/d1f/a17655.html#a3593ab75583bb5b9b31b29ba2c3cdd76", null ]
+    [ "npc_pos_collapsing_icicleAI", "d6/d83/a17659.html", "d6/d83/a17659" ],
+    [ "npc_pos_collapsing_icicle", "d8/d1f/a17655.html#a42b29fe5d4e106c1e5e5b866a0074664", null ],
+    [ "GetAI", "d8/d1f/a17655.html#a96969ebe749b49ceb38920c63ec6fce3", null ]
 ];

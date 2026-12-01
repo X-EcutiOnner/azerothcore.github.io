@@ -1,7 +1,7 @@
 var a23727 =
 [
-    [ "boss_the_maker", "d5/d97/a23727.html#a478c48f225e8fdf14cde5b1f144cb6c4", null ],
-    [ "JustDied", "d5/d97/a23727.html#a564abd0a8f52c8c58a305f9c47d8475c", null ],
-    [ "JustEngagedWith", "d5/d97/a23727.html#a6b0a4442dbabde69ca9352017ee23675", null ],
-    [ "KilledUnit", "d5/d97/a23727.html#a40643ca00fe7d7029a291335e47c722a", null ]
+    [ "HandleScript", "d5/d97/a23727.html#a7c1b4d0c8d2ad153cef62ce05fef814c", null ],
+    [ "PrepareSpellScript", "d5/d97/a23727.html#ab826f4f249679ffe87f9e6ccf6b9ecf0", null ],
+    [ "Register", "d5/d97/a23727.html#a82da72fd4eed6773c1f3a4288caa8963", null ],
+    [ "Validate", "d5/d97/a23727.html#a46aca18049e02d50f57579b3fdc705bd", null ]
 ];

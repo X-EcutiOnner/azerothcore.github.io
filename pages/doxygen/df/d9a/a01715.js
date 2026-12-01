@@ -1,7 +1,6 @@
 var a01715 =
 [
-    [ "LoadLoot", "df/d9a/a01715.html#a5cfec6830ed2be92b527fd22346743a7", null ],
-    [ "RecoveryEnchantmentSlots", "df/d9a/a01715.html#a724841dbfbac618ae98e900a7984a69e", null ],
-    [ "RestoredIds", "df/d9a/a01715.html#a82b8389d93602d2b860afb2dee56ea6e", null ],
-    [ "RestoredIdsLock", "df/d9a/a01715.html#a7a2a83445fcc2c34acc8dea47217cb5f", null ]
+    [ "Bag", "d1/d83/a08879.html", "d1/d83/a08879" ],
+    [ "MAX_BAG_SIZE", "df/d9a/a01715.html#a60a065b8fab298fb24dfd8f22f657d77", null ],
+    [ "NewItemOrBag", "df/d9a/a01715.html#a6b74a54b7de3ced0e27f4128f0d95c64", null ]
 ];

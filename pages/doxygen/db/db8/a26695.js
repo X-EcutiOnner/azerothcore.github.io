@@ -1,7 +1,6 @@
 var a26695 =
 [
-    [ "AfterRemove", "db/db8/a26695.html#a9dc5ef5c5545fc382e221ca9473ac3bd", null ],
-    [ "PrepareAuraScript", "db/db8/a26695.html#a0fd3e297a66df888f6e30f93b9f60947", null ],
-    [ "Register", "db/db8/a26695.html#a2b1872fa0342e0f530b61fc7a5bf876b", null ],
-    [ "Validate", "db/db8/a26695.html#ae08f33e0271166afa87208faa30684c4", null ]
+    [ "CheckProc", "db/db8/a26695.html#adb21bbda83cf0fdc30e64cabc0fb0d1c", null ],
+    [ "PrepareAuraScript", "db/db8/a26695.html#a5fd08c4ff5ba410458a67eb91e612267", null ],
+    [ "Register", "db/db8/a26695.html#a13c9e5a0a2a6945dfa5a4425be08703d", null ]
 ];

@@ -1,15 +1,10 @@
 var a10215 =
 [
-    [ "MailSender", "db/d6a/a10215.html#a16466924bf75ea8203ba27c0f3e6188b", null ],
-    [ "MailSender", "db/d6a/a10215.html#a735cfef6950357644d6965978dde0309", null ],
-    [ "MailSender", "db/d6a/a10215.html#a145000f5ef63627ee26a5699846e06cf", null ],
-    [ "MailSender", "db/d6a/a10215.html#a9ddda06cf5ecc55efdc4525353471c5b", null ],
-    [ "MailSender", "db/d6a/a10215.html#a7d5a5e40aa20de720f310b739f159225", null ],
-    [ "MailSender", "db/d6a/a10215.html#a12c87bb414a3e8889c95091f3b51716b", null ],
-    [ "GetMailMessageType", "db/d6a/a10215.html#a64c99a49ec01d2226b6bf740edb380fb", null ],
-    [ "GetSenderId", "db/d6a/a10215.html#a03145c3fdc5bbabc64019e63e121132b", null ],
-    [ "GetStationery", "db/d6a/a10215.html#a6a4446e52e20ad7ab4817bf024b38631", null ],
-    [ "m_messageType", "db/d6a/a10215.html#a45a312eda342d2197f15d73b47d7787b", null ],
-    [ "m_senderId", "db/d6a/a10215.html#a0954b3514cfcba4258b1b266dfd71ddb", null ],
-    [ "m_stationery", "db/d6a/a10215.html#a1bbced35b4600f9a45a421d28a33393b", null ]
+    [ "const_iterator", "db/d6a/a10215.html#ac52d3ebfa7eaeb9d6fd08f0089b13918", null ],
+    [ "StorageType", "db/d6a/a10215.html#a6825a379d1af4254b920c14ab0068e7b", null ],
+    [ "BossBoundaryData", "db/d6a/a10215.html#a3f80cd89e43eae1a74e2b0a6a674d0cb", null ],
+    [ "~BossBoundaryData", "db/d6a/a10215.html#a446a3ec16cdce76058761fce972f1e57", null ],
+    [ "begin", "db/d6a/a10215.html#a326930360d22d5fdf9a895991f2c4e49", null ],
+    [ "end", "db/d6a/a10215.html#ab3dc9905d861b62c4551f45ee8b08ba5", null ],
+    [ "_data", "db/d6a/a10215.html#af60e90664c434a8d36115ca5dec889b5", null ]
 ];

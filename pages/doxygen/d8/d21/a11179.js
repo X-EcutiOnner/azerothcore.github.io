@@ -1,6 +1,8 @@
 var a11179 =
 [
-    [ "GuildEventLogQueryResults", "d8/d21/a11179.html#af12c732cd5c81792c6f0cb5cacc096f9", null ],
-    [ "Write", "d8/d21/a11179.html#aa24738cdd040a883782b50189abdf240", null ],
-    [ "Entry", "d8/d21/a11179.html#a227ab5555fccf5c8c78ca10fa229d3d4", null ]
+    [ "SAttackStop", "d8/d21/a11179.html#ad3ca327e00c9df8d947cdda3eb2f5eb3", null ],
+    [ "Write", "d8/d21/a11179.html#ae2143b20488064400c306004ee678a89", null ],
+    [ "Attacker", "d8/d21/a11179.html#a18e66148dc50a7ea7f98a57a122285ee", null ],
+    [ "NowDead", "d8/d21/a11179.html#a25cd247bb50f752c3230ad4b5f777b2d", null ],
+    [ "Victim", "d8/d21/a11179.html#a9ca02aaaab5d223a64f8ba0cec320e8e", null ]
 ];

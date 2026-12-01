@@ -1,9 +1,6 @@
 var a06411 =
 [
-    [ "CasterAI", "d9/d49/a06411.html#ad91d5c64cbc4d56d9a84aaeb2f64b35e", null ],
-    [ "AttackStart", "d9/d49/a06411.html#a28386fd1a275c002445e5eaf90314a3d", null ],
-    [ "InitializeAI", "d9/d49/a06411.html#a2a24cdc24b665c52363dae587572fc4d", null ],
-    [ "JustEngagedWith", "d9/d49/a06411.html#ad436decd8b3da4323cf3fdb4a9e5a849", null ],
-    [ "UpdateAI", "d9/d49/a06411.html#a0fa50ac9bd99ff0c2c7e78f03a737090", null ],
-    [ "m_attackDist", "d9/d49/a06411.html#a561dbc6713a8ec58ef6b23ae4d04d81b", null ]
+    [ "Create", "d9/d49/a06411.html#a2d3e38cdbdb9bdece3814297c36e6be9", null ],
+    [ "Populate", "d9/d49/a06411.html#a21a3910e779a54d953de6b1c44e40442", null ],
+    [ "Update", "d9/d49/a06411.html#a45ecac66b2bae03db4b6688b0c08ab62", null ]
 ];

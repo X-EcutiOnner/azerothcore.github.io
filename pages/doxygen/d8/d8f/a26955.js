@@ -1,8 +1,7 @@
 var a26955 =
 [
-    [ "CheckProc", "d8/d8f/a26955.html#adf8318a646fab2d5794e6207e14a05d5", null ],
-    [ "HandleProc", "d8/d8f/a26955.html#a09d717ce8371e15c38093cb120f7b39a", null ],
-    [ "PrepareAuraScript", "d8/d8f/a26955.html#a6df6c44fbb742caf264e81d2bf73f662", null ],
-    [ "Register", "d8/d8f/a26955.html#ac7fc2bff25209f4ebbc9305734a7878b", null ],
-    [ "Validate", "d8/d8f/a26955.html#ab0b647863fec0fd7880cdcc506caa148", null ]
+    [ "PeriodicTick", "d8/d8f/a26955.html#a4fcdb073b4140311f31c5965ea7d1316", null ],
+    [ "PrepareAuraScript", "d8/d8f/a26955.html#ad332660b3b30ecb7b5c949c702574879", null ],
+    [ "Register", "d8/d8f/a26955.html#ad752eaecf8b0b3efcc7f61d88fb447d9", null ],
+    [ "Validate", "d8/d8f/a26955.html#a426b39c9733464c5d69d707d4e931f64", null ]
 ];

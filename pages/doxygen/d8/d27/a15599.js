@@ -1,8 +1,10 @@
 var a15599 =
 [
-    [ "HandleScript", "d8/d27/a15599.html#ac58aef1b295e32c8a44852278edc18f8", null ],
-    [ "Load", "d8/d27/a15599.html#a2f7b9372dd36444c5161f3bc50424d99", null ],
-    [ "PrepareSpellScript", "d8/d27/a15599.html#adc1301a318f86b4e147a191f4c63e3bf", null ],
-    [ "Register", "d8/d27/a15599.html#a95f4abd67d6baf75980ff28a7518503d", null ],
-    [ "Validate", "d8/d27/a15599.html#a98271e7adb17b11e39241154a83b0d0d", null ]
+    [ "instance_maraudon_InstanceMapScript", "d8/d27/a15599.html#a9c46508320d3973006561444feae0586", null ],
+    [ "Initialize", "d8/d27/a15599.html#a61cb2b2bf09bb997457bc01a41e092e9", null ],
+    [ "OnGameObjectCreate", "d8/d27/a15599.html#a3a287b97db58c3489815f20ee0d37977", null ],
+    [ "ReadSaveDataMore", "d8/d27/a15599.html#ac2cd336874b25ad20dac104037de1df5", null ],
+    [ "SetData", "d8/d27/a15599.html#a6e90bf60a076c164e432128f7ec62fba", null ],
+    [ "WriteSaveDataMore", "d8/d27/a15599.html#a6e4072342e66689d343912de85e66b34", null ],
+    [ "_encounters", "d8/d27/a15599.html#af2e752a791d75e50001060c4a9f18173", null ]
 ];

@@ -1,8 +1,6 @@
 var a27647 =
 [
-    [ "Apply", "d2/dfc/a27647.html#ac3145df90b6b179fece1c76da114e395", null ],
-    [ "HandleEffectPeriodic", "d2/dfc/a27647.html#a480dd240981f91666e25ea2f1f73e4d7", null ],
-    [ "PrepareAuraScript", "d2/dfc/a27647.html#aa911ba0b5a13a933bf50a072799a040f", null ],
-    [ "Register", "d2/dfc/a27647.html#ae0dff9b5002d3d3361d794a75645057f", null ],
-    [ "Validate", "d2/dfc/a27647.html#ad81184b508474a89fbafc63594ef0ab1", null ]
+    [ "CheckCast", "d2/dfc/a27647.html#a97f479cccecc6f37c75b47122b47e333", null ],
+    [ "PrepareSpellScript", "d2/dfc/a27647.html#a7033ad7dbdab5eec532ea6f860f97427", null ],
+    [ "Register", "d2/dfc/a27647.html#a4c8f84e1a2cc89064ec5963321fecce7", null ]
 ];

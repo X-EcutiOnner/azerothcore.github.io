@@ -1,6 +1,6 @@
 var a21987 =
 [
-    [ "npc_q24545_wretched_ghoulAI", "d6/d6c/a21991.html", "d6/d6c/a21991" ],
-    [ "npc_q24545_wretched_ghoul", "d3/d49/a21987.html#a3842b5bd89c911d29d561307113fb032", null ],
-    [ "GetAI", "d3/d49/a21987.html#ada973de0ff7295f0441cbd6b6aaca9ac", null ]
+    [ "npc_mindless_ghoulAI", "d3/d49/a21987.html#a4cc0dbd4aa2366115348bc1db273a5e2", null ],
+    [ "CanAIAttack", "d3/d49/a21987.html#a18fbc44ad760a69d952d003622ec75b2", null ],
+    [ "JustDied", "d3/d49/a21987.html#a272067bef6dbab24024f7de990c10b64", null ]
 ];

@@ -1,10 +1,7 @@
 var a18855 =
 [
-    [ "HandleScript", "d7/dce/a18855.html#a18c80010b9e8803b3c225acf2dd0b605", null ],
-    [ "Load", "d7/dce/a18855.html#af31fd5b1f9cdc67650eec5e305f095bf", null ],
-    [ "PrepareSpellScript", "d7/dce/a18855.html#afcc1efc69d73086a9ab686855911e516", null ],
-    [ "Register", "d7/dce/a18855.html#a061e110b9a032a9bbd0a48f686d16a84", null ],
-    [ "ReplaceTarget", "d7/dce/a18855.html#a01cb7d25bef14a2266d81594544f6283", null ],
-    [ "SelectTarget", "d7/dce/a18855.html#aa06b7505ff483bc5e534cc37d909b28c", null ],
-    [ "_target", "d7/dce/a18855.html#a3a84a9d7109845d201b395f05f66d109", null ]
+    [ "CheckTargetCount", "d7/dce/a18855.html#a67a1cbbf74fe91a32a51d9ad5056f048", null ],
+    [ "PrepareSpellScript", "d7/dce/a18855.html#abd32198867e7f01b21b7de6224a597d4", null ],
+    [ "Register", "d7/dce/a18855.html#a671bede7fbc68085cd6075f412822869", null ],
+    [ "Validate", "d7/dce/a18855.html#a2f64421bb71988f06a7e2cb71a097d75", null ]
 ];

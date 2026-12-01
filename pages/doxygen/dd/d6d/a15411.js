@@ -1,14 +1,10 @@
 var a15411 =
 [
-    [ "boss_captain_skarloc", "dd/d6d/a15411.html#a196477160ab6d07dc644ddadf756a1e0", null ],
-    [ "InitializeAI", "dd/d6d/a15411.html#a1c67fb99984f666b63f8f79c6783341d", null ],
-    [ "JustDied", "dd/d6d/a15411.html#aca0d536010a53efdf9270146f15f9058", null ],
-    [ "JustEngagedWith", "dd/d6d/a15411.html#aaa516f26cdc0ccd88f5c529a0a4252d4", null ],
-    [ "JustSummoned", "dd/d6d/a15411.html#a5f5f08ab00d18bece28dde7490e52af8", null ],
-    [ "KilledUnit", "dd/d6d/a15411.html#a1ead95b7cf3c4fb5b36be083e852aa21", null ],
-    [ "MovementInform", "dd/d6d/a15411.html#a8e16d85ca8e41bc1cb7ac749dfaea075", null ],
-    [ "Reset", "dd/d6d/a15411.html#a73b728cd24c8cb124f93c0e637bc8a11", null ],
-    [ "UpdateAI", "dd/d6d/a15411.html#aa1a9d9e781f1bc2394e2ebf879fdf196", null ],
-    [ "_spawnedAdds", "dd/d6d/a15411.html#ad69432da4a5beb5fcc8bbac155608a87", null ],
-    [ "summons", "dd/d6d/a15411.html#a83a9e5971411de1c136cbad91f73f487", null ]
+    [ "npc_hyjal_frost_wyrm", "dd/d6d/a15411.html#a7cdc8ef87d5ccb88777fa823e199b9ce", null ],
+    [ "AttackStart", "dd/d6d/a15411.html#abaaea3bcbb8806ed9d807742273eb06d", null ],
+    [ "DoAction", "dd/d6d/a15411.html#adab2b42c582cee234aea37d187b66138", null ],
+    [ "JustEngagedWith", "dd/d6d/a15411.html#a23dace13bb2811dea43b63f0b970a2ce", null ],
+    [ "PathEndReached", "dd/d6d/a15411.html#a2ec3137dad743e4766ca402282d913c7", null ],
+    [ "Reset", "dd/d6d/a15411.html#a550c20113f4ebe4015f9a8088888f99b", null ],
+    [ "UpdateAI", "dd/d6d/a15411.html#a182c3b440f74a4ebe6dee64651bf701f", null ]
 ];

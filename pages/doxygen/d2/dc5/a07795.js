@@ -1,12 +1,6 @@
 var a07795 =
 [
-    [ "BGQueueInviteEvent", "d2/dc5/a07795.html#acee27900339fdcebbfd21bb0e602654d", null ],
-    [ "~BGQueueInviteEvent", "d2/dc5/a07795.html#a09f9f27ecbc273b25e5941966a4fa925", null ],
-    [ "Abort", "d2/dc5/a07795.html#a07f5520ab61cdfd4eadc5d0815067135", null ],
-    [ "Execute", "d2/dc5/a07795.html#a444aceb1c29c951271bab5186a7f3064", null ],
-    [ "m_ArenaType", "d2/dc5/a07795.html#a1b7d1161d46578606396efd515ab1739", null ],
-    [ "m_BgInstanceGUID", "d2/dc5/a07795.html#ad9adc44cc1cde3b0b820740852bdb3ce", null ],
-    [ "m_BgTypeId", "d2/dc5/a07795.html#a608c24288f24bc4da77124257320c741", null ],
-    [ "m_PlayerGuid", "d2/dc5/a07795.html#a200b4bcd336846df60ec11de8d829d7d", null ],
-    [ "m_RemoveTime", "d2/dc5/a07795.html#a4c78e5a74eaf859db40772008557201f", null ]
+    [ "ArenaTeamFilterByTypes", "d2/dc5/a07795.html#ac28ee86767c48219dbe141620c87e129", null ],
+    [ "Filter", "d2/dc5/a07795.html#a7c04437788359b40db1c0d4492d51497", null ],
+    [ "_validTypes", "d2/dc5/a07795.html#aa3b5ce8932b00b092813af239d83b7d1", null ]
 ];

@@ -1,20 +1,10 @@
 var a13447 =
 [
-    [ "boss_julianne", "d4/daf/a13447.html#a6433d08be0d5562e876e00225ebf7398", null ],
-    [ "DamageTaken", "d4/daf/a13447.html#a8ff7675405322c2d55bd01cec340f6b8", null ],
-    [ "DoAction", "d4/daf/a13447.html#a985c9c1f77b2769461bf42ddaab302d3", null ],
-    [ "EnterEvadeMode", "d4/daf/a13447.html#af2499ba9d9c25555c82d8d7ae95c7249", null ],
-    [ "JustDied", "d4/daf/a13447.html#abdfaf6fa147c6b35bed28bb2e3ed3c14", null ],
-    [ "JustEngagedWith", "d4/daf/a13447.html#a6c5bd97ad402cc5f5dcda421c5d2bad1", null ],
-    [ "JustReachedHome", "d4/daf/a13447.html#a6bda02d5534b9087741ee7146ec314b5", null ],
-    [ "KilledUnit", "d4/daf/a13447.html#a7430fb4f315ee5dcf5f9c49b2daa66b0", null ],
-    [ "Reset", "d4/daf/a13447.html#a1047e28950098b35bd8a8fc5bec4ed26", null ],
-    [ "ScheduleCombat", "d4/daf/a13447.html#ab0939f8fe0fc34cafbe2dab4ef449895", null ],
-    [ "SpellHit", "d4/daf/a13447.html#a1e142c56a514640dab0d5d7711085f9d", null ],
-    [ "UpdateAI", "d4/daf/a13447.html#ad1e1d5bb27fed12a203c8b10f6ea92a6", null ],
-    [ "_scheduler", "d4/daf/a13447.html#aae4be9b1035626ecc9ad2f3e5b918cbe", null ],
-    [ "instance", "d4/daf/a13447.html#acdc787ba6908e716517683a8536ecf3e", null ],
-    [ "isFakingDeath", "d4/daf/a13447.html#a7a1b3b2ead47a49e80f9ba2b49144a91", null ],
-    [ "phase", "d4/daf/a13447.html#a5b0b680916cd38b2e20a6a1b1a530362", null ],
-    [ "summonedRomulo", "d4/daf/a13447.html#a6938adccd5c781df04dabe6d860f9357", null ]
+    [ "boss_servant_quarters", "d4/daf/a13447.html#aedf2869e3fbc1ebd13caedffa60bbf5f", null ],
+    [ "JustEngagedWith", "d4/daf/a13447.html#afe4a4a78824851f63ce560a60d55cee3", null ],
+    [ "JustReachedHome", "d4/daf/a13447.html#a072888e31099c940b3dceec79daa4b2e", null ],
+    [ "MovementInform", "d4/daf/a13447.html#a00d31d9421903b6a92c03a3bd0382328", null ],
+    [ "Reset", "d4/daf/a13447.html#a273a09b1242968a5dd45ab9866fbe481", null ],
+    [ "UpdateAI", "d4/daf/a13447.html#a6a41cfd67310077803733190645050e4", null ],
+    [ "_scheduler", "d4/daf/a13447.html#a520142de5e8d2911684b18c85a3f37e2", null ]
 ];

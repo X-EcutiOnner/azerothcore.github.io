@@ -1,8 +1,15 @@
 var a24559 =
 [
-    [ "npc_pet_gen_gnomish_flame_turret", "d3/de1/a24559.html#a6e79c0ad6219d0beb23cfb086e6d3eaf", null ],
-    [ "AttackStart", "d3/de1/a24559.html#a2aab464c099e8e5e760a9ae4f28ac33f", null ],
-    [ "Reset", "d3/de1/a24559.html#a46fe5703a5859d5583e7df3a57b3910a", null ],
-    [ "UpdateAI", "d3/de1/a24559.html#ae3db08323af4b82009ffd660b3e78474", null ],
-    [ "checkTimer", "d3/de1/a24559.html#ac6705f4980ca561a5fd33c2917488439", null ]
+    [ "dragonmaw_race_npc", "d3/de1/a24559.html#ad93bcd14a4fd05c9e8a1aee4dd53d4aa", null ],
+    [ "FailQuest", "d3/de1/a24559.html#a15a1223f9dc5d3979485a753687f169e", null ],
+    [ "FinishRace", "d3/de1/a24559.html#a2439f54aca4ff28c23d351245099a4fc", null ],
+    [ "MovementInform", "d3/de1/a24559.html#ad0b4ef357605a44a4188c29292303dcf", null ],
+    [ "PathEndReached", "d3/de1/a24559.html#a6b93a5fb6beb8e8b886f6bf8bb58d3d2", null ],
+    [ "Reset", "d3/de1/a24559.html#a0edde2bdb8d4d2204551ebc7a7c41fe9", null ],
+    [ "sQuestAccept", "d3/de1/a24559.html#a539fcaf1dc25a34531d032032c19182e", null ],
+    [ "StartRace", "d3/de1/a24559.html#ac7d20cb0f2a997d2306195da5c9004e8", null ],
+    [ "StartRaceAttacks", "d3/de1/a24559.html#a341528843b89a29711f60a1b932da616", null ],
+    [ "TakeOff", "d3/de1/a24559.html#a8b14aeb1e67059a159f42aad578ccbfb", null ],
+    [ "UpdateAI", "d3/de1/a24559.html#a5d84467b3fa0c3eefcf7054d0dde472c", null ],
+    [ "_playerGUID", "d3/de1/a24559.html#a8a172511afed700d5c0fa1d5de4cb379", null ]
 ];

@@ -1,6 +1,6 @@
 var a17787 =
 [
-    [ "boss_prince_taldaramAI", "de/de6/a17791.html", "de/de6/a17791" ],
-    [ "boss_prince_taldaram_icc", "da/df9/a17787.html#abe14f754e1daf597aa2b7d401f337c8d", null ],
-    [ "GetAI", "da/df9/a17787.html#a2a8c89206ab72afc68260f41a246da3b", null ]
+    [ "boss_moorabiAI", "de/de6/a17791.html", "de/de6/a17791" ],
+    [ "boss_moorabi", "da/df9/a17787.html#a94e14b2a9b06143985f785e781d1c302", null ],
+    [ "GetAI", "da/df9/a17787.html#ae90c7dd46fb1335a525c3c3e27040420", null ]
 ];

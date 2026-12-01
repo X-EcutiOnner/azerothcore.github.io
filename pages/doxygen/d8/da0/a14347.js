@@ -1,7 +1,8 @@
 var a14347 =
 [
-    [ "boss_blight_wormAI", "d8/da0/a14347.html#af267e395fbd539f871e498dc6745c610", null ],
-    [ "Reset", "d8/da0/a14347.html#a96e27eaba5c9e422981d78123ed9c83d", null ],
-    [ "UpdateAI", "d8/da0/a14347.html#ac8e4c5a7a251173a2afb369498c88a1d", null ],
-    [ "_events", "d8/da0/a14347.html#a65f7fd4f73c727eeb5988d7ec77b94ce", null ]
+    [ "npc_dkc1_gothik", "d8/da0/a14347.html#ac55410228faf60379873234d7322c488", null ],
+    [ "DoAction", "d8/da0/a14347.html#aba7e9c3326400012162402d3ead2837f", null ],
+    [ "MoveInLineOfSight", "d8/da0/a14347.html#aa409a5ecaa71388131a2be4c62d2cf85", null ],
+    [ "UpdateAI", "d8/da0/a14347.html#a7fbe2d52d179bcc8113407054befae00", null ],
+    [ "spoken", "d8/da0/a14347.html#a4ed4b960104211c61067b1e66752eb74", null ]
 ];

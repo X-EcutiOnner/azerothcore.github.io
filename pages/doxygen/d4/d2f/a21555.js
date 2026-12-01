@@ -1,7 +1,6 @@
 var a21555 =
 [
-    [ "PrepareAuraScript", "d4/d2f/a21555.html#a2b5894cd889205f19ac2c6ea5a535a82", null ],
-    [ "Register", "d4/d2f/a21555.html#a95b0bcb7f3027cb63711c74befbd74ea", null ],
-    [ "TriggerFists", "d4/d2f/a21555.html#a2df5a013ba1b3c5b57d628fd59a9073a", null ],
-    [ "Validate", "d4/d2f/a21555.html#a2b7c45343d17839d85bf64ed36afd45c", null ]
+    [ "CalculateAmount", "d4/d2f/a21555.html#a79019ef395c9b66f6a88759b0517005d", null ],
+    [ "PrepareAuraScript", "d4/d2f/a21555.html#a1336ab2b7f560deeeeaaf017578bd524", null ],
+    [ "Register", "d4/d2f/a21555.html#a9bce52699983fe798c903385faa42462", null ]
 ];

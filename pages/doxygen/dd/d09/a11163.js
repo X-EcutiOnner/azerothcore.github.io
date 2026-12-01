@@ -1,7 +1,6 @@
 var a11163 =
 [
-    [ "GuildInvite", "dd/d09/a11163.html#a7b5ef96e9a9d4c6665b280bb844b6d54", null ],
-    [ "Write", "dd/d09/a11163.html#a4ed1c240a53fa6268eb07b3c77d68757", null ],
-    [ "GuildName", "dd/d09/a11163.html#ac3ae572bb65d5ea156151e5fc7abf5b8", null ],
-    [ "InviterName", "dd/d09/a11163.html#a8a91b3f9a94776da4b23c38220c6fc3d", null ]
+    [ "EmoteClient", "dd/d09/a11163.html#af98c098cb1019057d8027f39c168e1a9", null ],
+    [ "Read", "dd/d09/a11163.html#abad5fca865b7b99e595ce95137e8105c", null ],
+    [ "EmoteID", "dd/d09/a11163.html#a24503de36535106220984ffbf6ba0338", null ]
 ];

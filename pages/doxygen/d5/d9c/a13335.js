@@ -1,7 +1,10 @@
 var a13335 =
 [
-    [ "npc_malchezaar_axe", "d5/d9c/a13335.html#a1a5615f2def10add30e7917b770ebc74", null ],
-    [ "Initialize", "d5/d9c/a13335.html#a078e7f0997c026b73a4e0ab8a1c209b8", null ],
-    [ "JustEngagedWith", "d5/d9c/a13335.html#a4a9f90e66359b304622d4f79653f9fd0", null ],
-    [ "UpdateAI", "d5/d9c/a13335.html#a202ba6922a426f87909eefbccd070175", null ]
+    [ "instance_deadmines_InstanceMapScript", "d5/d9c/a13335.html#afa12491c1b276d0d643822da562320c3", null ],
+    [ "GetSaveData", "d5/d9c/a13335.html#a775c7d564b931e157a32b0909efed859", null ],
+    [ "Initialize", "d5/d9c/a13335.html#a8b8bca7a1d7880bc53b8002934ceeb7a", null ],
+    [ "Load", "d5/d9c/a13335.html#ad1266c7f6a51b3f66fa67c873443c559", null ],
+    [ "OnGameObjectCreate", "d5/d9c/a13335.html#a095202af8915f8a1d8888c045e18d6c4", null ],
+    [ "SetData", "d5/d9c/a13335.html#a8cd5bf5302b1a7221c69dd9fdc9518dc", null ],
+    [ "_encounters", "d5/d9c/a13335.html#a01d69e135cbd2dd885dfc84c98ed8be1", null ]
 ];

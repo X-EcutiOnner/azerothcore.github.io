@@ -1,22 +1,8 @@
 var a13155 =
 [
-    [ "boss_majordomo", "da/dbf/a13155.html#afd1ba8fc24239f2846b3a6f7c1c452c9", null ],
-    [ "CanAIAttack", "da/dbf/a13155.html#a36acd2797a6284d8169c325ee91ef9e4", null ],
-    [ "DamageTaken", "da/dbf/a13155.html#aa5c60db0a8fca290e40c06c76e86071c", null ],
-    [ "DoAction", "da/dbf/a13155.html#a7813d29acb394127003c657a78ba49a3", null ],
-    [ "InitializeAI", "da/dbf/a13155.html#affefdf791e18427db9e51c4cc5ca32f6", null ],
-    [ "JustDied", "da/dbf/a13155.html#afbfabce9d4c1adccc3c1e3623109f06c", null ],
-    [ "JustEngagedWith", "da/dbf/a13155.html#a0994b92fd764dabfd46a041f40f91430", null ],
-    [ "JustReachedHome", "da/dbf/a13155.html#a1cc0689c21ddbf6eff6bd77d67f375fa", null ],
-    [ "JustSummoned", "da/dbf/a13155.html#a72ebc3e2bbdf01d5951453479a09ed86", null ],
-    [ "KilledUnit", "da/dbf/a13155.html#a67725d12e1e21d3a17ecdb3b4255112e", null ],
-    [ "MovementInform", "da/dbf/a13155.html#aaa14f1315a46d4d06bf0227a080d0c49", null ],
-    [ "Reset", "da/dbf/a13155.html#a5b326322edaae37adf38d4479ac1f3e2", null ],
-    [ "sGossipSelect", "da/dbf/a13155.html#ab1c57f9e8f82aa6712e7e265c6943bd2", null ],
-    [ "SpellHit", "da/dbf/a13155.html#ae1522ff98f287c5b7b4755b1f57d3337", null ],
-    [ "SummonedCreatureDies", "da/dbf/a13155.html#aa8b25ae89f739c38d1761b36f7dd3fa1", null ],
-    [ "UpdateAI", "da/dbf/a13155.html#a7c18f6ed427829f8bf043fab4de16eb8", null ],
-    [ "aliveMinionsGUIDS", "da/dbf/a13155.html#a66bfa0e86cee96ef7ed40892578eabd2", null ],
-    [ "majordomoSummonsData", "da/dbf/a13155.html#a006d83ce92496a7210265498ffede766", null ],
-    [ "static_minionsGUIDS", "da/dbf/a13155.html#af71fe99c6434c7be66a33793d0bbd8f8", null ]
+    [ "FilterTargets", "da/dbf/a13155.html#a03acb7fb2734d9c8e8e623600bc16859", null ],
+    [ "FilterTargetsEff", "da/dbf/a13155.html#a8aeffd2a01c805246c33d22a59274c6f", null ],
+    [ "PrepareSpellScript", "da/dbf/a13155.html#ae00bc9956c9971d62d9185c72d3bd8b5", null ],
+    [ "Register", "da/dbf/a13155.html#aba646a238c3b4b7343f3eec8c6445eb5", null ],
+    [ "targetList", "da/dbf/a13155.html#a874dc7877ecfae332c9f826f01afce0f", null ]
 ];

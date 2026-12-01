@@ -1,6 +1,7 @@
 var a22011 =
 [
-    [ "npc_q24545_vegardAI", "d9/dc6/a22015.html", "d9/dc6/a22015" ],
-    [ "npc_q24545_vegard", "da/d32/a22011.html#ac12e2f143fab6b93950eaea06f5f7d85", null ],
-    [ "GetAI", "da/d32/a22011.html#a9a7accfb3eea9f08efbb82fbd4bd7e76", null ]
+    [ "CheckRequirement", "da/d32/a22011.html#a41beb2c890137328734d6adb14e08302", null ],
+    [ "PrepareSpellScript", "da/d32/a22011.html#aa0b9873dbd8c75a14fa88094d91eeeaa", null ],
+    [ "Register", "da/d32/a22011.html#aa0fad5e5a68131ebab5717ad0ce69669", null ],
+    [ "SetDest", "da/d32/a22011.html#a431a556ab73f91ed63f5983e537834a5", null ]
 ];

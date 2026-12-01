@@ -1,5 +1,9 @@
 var a22699 =
 [
-    [ "OutdoorPvP_grizzly_hills", "df/dc7/a22699.html#aa020d8120c62874fb15b4623bbb714d9", null ],
-    [ "GetOutdoorPvP", "df/dc7/a22699.html#add8a0c81bcc55c7b382c25fa077b80ce", null ]
+    [ "HandleFinish", "df/dc7/a22699.html#a4511ae5227c3e4e931b04f2ba0d4a62e", null ],
+    [ "Load", "df/dc7/a22699.html#a6b6f6b4ab8f345199d8d2189f07df7f2", null ],
+    [ "PrepareSpellScript", "df/dc7/a22699.html#a8326b3f9f78aab65225e81d274cc37df", null ],
+    [ "Register", "df/dc7/a22699.html#a749858f56e15a0bb6074d15ba166625d", null ],
+    [ "Validate", "df/dc7/a22699.html#a64005c52e7112c466f6206b7f6c847c0", null ],
+    [ "handled", "df/dc7/a22699.html#a7afe3007a016cb553f437544f8fd6f89", null ]
 ];

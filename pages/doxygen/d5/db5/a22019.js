@@ -1,6 +1,6 @@
 var a22019 =
 [
-    [ "npc_spiritual_insightAI", "d2/d83/a22023.html", "d2/d83/a22023" ],
-    [ "npc_spiritual_insight", "d5/db5/a22019.html#afe7b9d5953462719407f03b33b8de564", null ],
-    [ "GetAI", "d5/db5/a22019.html#ab2884e1160ccad9adb8e3ae69db55bc4", null ]
+    [ "npc_heated_battleAI", "d5/db5/a22019.html#a2b73957d7890549f4b02488c5527fcef", null ],
+    [ "DamageTaken", "d5/db5/a22019.html#a8422c157214195d7166ede35c9c05d19", null ],
+    [ "Reset", "d5/db5/a22019.html#a11a4f3270ff260e30da89017dad38433", null ]
 ];

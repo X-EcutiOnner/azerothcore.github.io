@@ -1,5 +1,9 @@
 var a30207 =
 [
-    [ "CreateBasicProcEntry", "de/d19/a30207.html#a047473844c17b28cab20159721fc9ee8", null ],
-    [ "SetUp", "de/d19/a30207.html#ad9848a18a0b1fa950cabcfa1584e0103", null ]
+    [ "CountQuestOnCreature", "de/d19/a30207.html#a4bf05b65d940e61567667d0939e177e5", null ],
+    [ "SetUp", "de/d19/a30207.html#a4788953a58bbea222cf59662b4427e72", null ],
+    [ "SimulateReload", "de/d19/a30207.html#a8eab2618428296763f8fd3d2159ce7a3", null ],
+    [ "SimulateSpawn1Object", "de/d19/a30207.html#a82c53349ba3754a75b2c1570fe413d09", null ],
+    [ "TearDown", "de/d19/a30207.html#acf6a952f91cf2eaeea693aaf761cde91", null ],
+    [ "creatureQuestMap", "de/d19/a30207.html#a7bdf871c2e47b693c1ede58c1f596ae1", null ]
 ];

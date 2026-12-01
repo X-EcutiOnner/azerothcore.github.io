@@ -1,8 +1,7 @@
 var a27551 =
 [
-    [ "CheckProc", "d8/d06/a27551.html#a019b47e139e155c0803c0ce9a3a42f82", null ],
-    [ "HandleProc", "d8/d06/a27551.html#a92fff2ae3b59c3dd62e92a11312f87ae", null ],
-    [ "PrepareAuraScript", "d8/d06/a27551.html#a91ef63b96918e797e677423d51f94112", null ],
-    [ "Register", "d8/d06/a27551.html#a5625b3a60a607bd07d4328aa1886cfc5", null ],
-    [ "Validate", "d8/d06/a27551.html#ab6178007664afc34556336ec9620cd4f", null ]
+    [ "HandleScript", "d8/d06/a27551.html#ad22b87be8f47886650d7bf9e98eee495", null ],
+    [ "PrepareSpellScript", "d8/d06/a27551.html#a806f934cd684039425ce3fca037b0e8c", null ],
+    [ "Register", "d8/d06/a27551.html#a9bd3ea5aa5fb16aac87f6097db31e113", null ],
+    [ "Validate", "d8/d06/a27551.html#a96d189c452a969850121323faef1d9c1", null ]
 ];

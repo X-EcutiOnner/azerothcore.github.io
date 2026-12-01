@@ -1,8 +1,6 @@
 var a18019 =
 [
-    [ "HandleHit", "df/d40/a18019.html#ace9793d64d5378ef33bf30e8d0be8bd6", null ],
-    [ "HandleScript", "df/d40/a18019.html#a5fe0b684473bd5dd1ff9b12432ff3de8", null ],
-    [ "Load", "df/d40/a18019.html#ab1d81386ae3ccd332c01864d7f456017", null ],
-    [ "PrepareSpellScript", "df/d40/a18019.html#ae3ef753ff4c99aa8bed20ce3369a7e0f", null ],
-    [ "Register", "df/d40/a18019.html#a7edb44f70501c2e760d29c8f78a4e087", null ]
+    [ "npc_saurfang_eventAI", "d7/d92/a18023.html", "d7/d92/a18023" ],
+    [ "npc_saurfang_event", "df/d40/a18019.html#a3bfce5457466360458498833098d660c", null ],
+    [ "GetAI", "df/d40/a18019.html#a953842d2fa3380a8331faf3a42cb3177", null ]
 ];

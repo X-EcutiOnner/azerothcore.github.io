@@ -1,6 +1,6 @@
 var a17739 =
 [
-    [ "HandlePeriodic", "dd/d3f/a17739.html#a27ad5fef0695f006c2f8795ac0fbce53", null ],
-    [ "PrepareAuraScript", "dd/d3f/a17739.html#a29b00511d9a215fd0e00702e7a2dca0c", null ],
-    [ "Register", "dd/d3f/a17739.html#a9753daf5cdc812e9027c1153b450686d", null ]
+    [ "boss_drakkari_elementalAI", "de/ded/a17743.html", "de/ded/a17743" ],
+    [ "boss_drakkari_elemental", "dd/d3f/a17739.html#a143dd5d52ea7bb3c3c1d96da45af81ee", null ],
+    [ "GetAI", "dd/d3f/a17739.html#aab2f9c71ddb77164bd644d18b9e88313", null ]
 ];

@@ -1,12 +1,15 @@
 var a09647 =
 [
-    [ "GridTerrainLoader", "d9/d7c/a09647.html#a9f5094ad19163dc8ac3f3c4bada48ee9", null ],
-    [ "ExistMap", "d9/d7c/a09647.html#a980cb9f6537642db8ae0825d14b6bb68", null ],
-    [ "ExistVMap", "d9/d7c/a09647.html#a17bdde445c48738ade280bd1cdda0619", null ],
-    [ "LoadMap", "d9/d7c/a09647.html#ac220ce61dd0c3e514dcff2465c61af0f", null ],
-    [ "LoadMMap", "d9/d7c/a09647.html#a8b3be4eb509393af8a2a927bc15947c9", null ],
-    [ "LoadTerrain", "d9/d7c/a09647.html#a097556a8a778efa22ab9d50cbda2649a", null ],
-    [ "LoadVMap", "d9/d7c/a09647.html#ac4e66140ef37fb3dc0f990cc196d106f", null ],
-    [ "_grid", "d9/d7c/a09647.html#a1ec8202457f9df4fdc3b356e30f1a15d", null ],
-    [ "_map", "d9/d7c/a09647.html#a2547ac0b9ee6ae7b760227d5051dea85", null ]
+    [ "CoordPair", "d9/d7c/a09647.html#a53b5f24cfdf13b246549a0c1543924c9", null ],
+    [ "CoordPair", "d9/d7c/a09647.html#aa3b39d5ce384201907e01f95b6866b6e", null ],
+    [ "dec_x", "d9/d7c/a09647.html#a69be5b72b710722120104f0c502fbb70", null ],
+    [ "dec_y", "d9/d7c/a09647.html#aefa33f8766212bb71e5fd19a318142cc", null ],
+    [ "GetId", "d9/d7c/a09647.html#ae4f7f304faf2c2363cffe2170b4c5c97", null ],
+    [ "inc_x", "d9/d7c/a09647.html#aa6a4942253e87ae57e2d69a2563ddef1", null ],
+    [ "inc_y", "d9/d7c/a09647.html#a120946c5a8c8b49bbdf9a1ee54ded9ec", null ],
+    [ "IsCoordValid", "d9/d7c/a09647.html#a082960c54e2077df370f891c0534b44f", null ],
+    [ "normalize", "d9/d7c/a09647.html#afac8086374bfc499e3a8d74d6afc58db", null ],
+    [ "operator=", "d9/d7c/a09647.html#a68bbf6afd1600e9dd0c31a9c7ff38077", null ],
+    [ "x_coord", "d9/d7c/a09647.html#a101dd71af6a2cba18140aea2e502ef8b", null ],
+    [ "y_coord", "d9/d7c/a09647.html#aacae12844cc0c0d70e26b137ad28f700", null ]
 ];

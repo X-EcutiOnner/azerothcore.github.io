@@ -1,8 +1,10 @@
 var a06551 =
 [
-    [ "PassiveAI", "df/d2f/a06551.html#ad1ae1c9e8a101dabd89aeed5c71eb453", null ],
-    [ "AttackStart", "df/d2f/a06551.html#ac2aeba8cb148659de1ef97733fbb0651", null ],
-    [ "MoveInLineOfSight", "df/d2f/a06551.html#a3a54c7d7268b8c2f4e081a99b4b0cd11", null ],
-    [ "Permissible", "df/d2f/a06551.html#a2960223799a5b3baedbdd7e664604865", null ],
-    [ "UpdateAI", "df/d2f/a06551.html#ae8aa0cf612d23e5b9438e3f2b443f3d9", null ]
+    [ "Storage", "df/d2f/a06551.html#a49a70316b169e50ad64ff51d6a568bbc", null ],
+    [ "AchievementCriteriaDataSet", "df/d2f/a06551.html#a5055f8710c48379035e132e8f20577dc", null ],
+    [ "Add", "df/d2f/a06551.html#a297f02665679b19961998fb529d064e4", null ],
+    [ "Meets", "df/d2f/a06551.html#a8edbe32d695308633fa7abfc91d2a1a1", null ],
+    [ "SetCriteriaId", "df/d2f/a06551.html#addedfd39d9948923a2704b51eaacecbc", null ],
+    [ "_criteria_id", "df/d2f/a06551.html#a0abc37729d2f3c400bb7cfde212f51c0", null ],
+    [ "_storage", "df/d2f/a06551.html#a6abf189d95226b370cfcfe7b628ed7c0", null ]
 ];

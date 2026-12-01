@@ -1,7 +1,6 @@
 var a11391 =
 [
-    [ "BuybackItem", "d4/d87/a11391.html#a05dec559746537669fcf32f52a171b44", null ],
-    [ "Read", "d4/d87/a11391.html#aefe27701674c75f8937f72ee418a6692", null ],
-    [ "Slot", "d4/d87/a11391.html#ac4faf4646da9a9fe7c1567527ca28a27", null ],
-    [ "VendorGuid", "d4/d87/a11391.html#a6be9d8d3f564621780e458c4a785b709", null ]
+    [ "GuildSetGuildMaster", "d4/d87/a11391.html#ae6ca07252de719cc506042c8d3e8285e", null ],
+    [ "Read", "d4/d87/a11391.html#a94f16e55a840c7cba991a119af5d8263", null ],
+    [ "NewMasterName", "d4/d87/a11391.html#a02f37610492c75373266bb93000adcbf", null ]
 ];

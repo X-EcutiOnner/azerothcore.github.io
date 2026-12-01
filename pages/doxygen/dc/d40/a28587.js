@@ -1,10 +1,5 @@
 var a28587 =
 [
-    [ "npc_prof_tailor", "dc/d40/a28587.html#a481157e49fb1c09f62a3cb9de85c9da1", null ],
-    [ "HasTailorSpell", "dc/d40/a28587.html#a188c0ac66b1972bccd031aca26f7fecd", null ],
-    [ "OnGossipHello", "dc/d40/a28587.html#a686098ac43916ea2f82b7c321527863d", null ],
-    [ "OnGossipSelect", "dc/d40/a28587.html#a03545eaacf3bae0d407e0e20c32740dc", null ],
-    [ "SendActionMenu", "dc/d40/a28587.html#a03ced7d6541535097a5e4e3bd9f415f2", null ],
-    [ "SendConfirmLearn", "dc/d40/a28587.html#a93a8692cb2c0b30ee752ae3ecd5561e5", null ],
-    [ "SendConfirmUnlearn", "dc/d40/a28587.html#ada0be1dc79f72b7b033191c8e17a8baf", null ]
+    [ "go_arcane_prison", "dc/d40/a28587.html#ad73ac33d843027de0e516de8f90c45a0", null ],
+    [ "OnGossipHello", "dc/d40/a28587.html#a0f9d414ce1f3f3e734cb79a554f7523e", null ]
 ];

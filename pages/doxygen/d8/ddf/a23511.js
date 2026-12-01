@@ -1,7 +1,6 @@
 var a23511 =
 [
-    [ "PeriodicTick", "d8/ddf/a23511.html#a94bee50f214d0a61fa81c4cca1b38fb2", null ],
-    [ "PrepareAuraScript", "d8/ddf/a23511.html#a2c34fbc5c12be43b1c054cf4b23542cb", null ],
-    [ "Register", "d8/ddf/a23511.html#ae1479b53d8c0575947a7ce7cae4747c4", null ],
-    [ "Validate", "d8/ddf/a23511.html#ade8d57db324f02734e1752f49976dc9d", null ]
+    [ "HandleScriptEffect", "d8/ddf/a23511.html#a9e42f1af6fabb7df066cc2488a831418", null ],
+    [ "PrepareSpellScript", "d8/ddf/a23511.html#a866496b087288a3cb8f00d4dbdb5d2ec", null ],
+    [ "Register", "d8/ddf/a23511.html#a0fdb5d866d714d1d3bc71c4439a7f593", null ]
 ];

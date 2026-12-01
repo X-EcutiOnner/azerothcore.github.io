@@ -1,5 +1,6 @@
 var a28875 =
 [
-    [ "ServerMailReward", "d4/d15/a28875.html#aba48b4c171e8e8a40fca2d3bed6b7f63", null ],
-    [ "OnPlayerLogin", "d4/d15/a28875.html#ada945e805278d54746b6fabaf48b4546", null ]
+    [ "npc_experience", "d4/d15/a28875.html#a48ea13099fd32bcae1543a152de0bdf4", null ],
+    [ "OnGossipHello", "d4/d15/a28875.html#a78fccaa36d1c42e33774a9b23f867a72", null ],
+    [ "OnGossipSelect", "d4/d15/a28875.html#a140ece91c8b6d91bd91d64d6e9b625e8", null ]
 ];

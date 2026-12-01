@@ -1,9 +1,6 @@
 var a29939 =
 [
-    [ "SetUp", "dc/da2/a29939.html#a4347f48d02c94f49010af69139906e55", null ],
-    [ "TearDown", "dc/da2/a29939.html#a9bd0ab9c01db6f9fc6538c5aad454ac1", null ],
-    [ "PERM_DANGLING", "dc/da2/a29939.html#afa69b7fc315147806018e36f01971509", null ],
-    [ "PERM_VALID", "dc/da2/a29939.html#a77dfab95ef63118a33e2c2aae57c8578", null ],
-    [ "rbacData", "dc/da2/a29939.html#a30f37bd4d7e16a92551224c524cb5ca4", null ],
-    [ "ROLE_WITH_DANGLING", "dc/da2/a29939.html#aec146baa1151e73bac2686a4b6aacc06", null ]
+    [ "canProcDuringTrigger", "dc/da2/a29939.html#a10e8ad619c9766fdf49cd29662c3d9e0", null ],
+    [ "procDeepDuringTrigger", "dc/da2/a29939.html#a5df33ebca29ea3ce1088307c138a28e4", null ],
+    [ "spellId", "dc/da2/a29939.html#ac63803a380695f311a39cd62a4f298b4", null ]
 ];

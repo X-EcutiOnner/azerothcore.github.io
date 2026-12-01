@@ -1,7 +1,6 @@
 var a23139 =
 [
-    [ "HandleEffectRemove", "d0/d7c/a23139.html#a6adc572bb13dde9b83a44a1c27833019", null ],
-    [ "PrepareAuraScript", "d0/d7c/a23139.html#a877c26735531508d1806273117f3e8bc", null ],
-    [ "Register", "d0/d7c/a23139.html#a1b3e9eb2f6979ac2f17ac47eb38c8bb5", null ],
-    [ "Validate", "d0/d7c/a23139.html#a8c45ba806d865f7b9d56950013bdd81c", null ]
+    [ "CalculateAmount", "d0/d7c/a23139.html#aeeabfef0accc4e0d1f78f7422dc30a99", null ],
+    [ "PrepareAuraScript", "d0/d7c/a23139.html#a5cf70fe73d01e08e78a2d00e5bc95e8e", null ],
+    [ "Register", "d0/d7c/a23139.html#a0d2e97463f268892965e307628aaa931", null ]
 ];

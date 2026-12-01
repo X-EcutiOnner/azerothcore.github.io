@@ -1,8 +1,8 @@
 var a21015 =
 [
-    [ "npc_life_spark", "d6/da4/a21015.html#a76bbbdc610dbc433007930c7a45d03be", null ],
-    [ "JustEngagedWith", "d6/da4/a21015.html#af4111bf747f0d5c510f72f32d42f90e3", null ],
-    [ "Reset", "d6/da4/a21015.html#a3c5b0ee2fac3bc444cc3c58e70284b72", null ],
-    [ "UpdateAI", "d6/da4/a21015.html#a3dffda7a220e41302b928f55995d4dce", null ],
-    [ "_scheduler", "d6/da4/a21015.html#a7e77d71508031a75655db8aaa34d0f9d", null ]
+    [ "boss_thorim_pillar", "d6/da4/a21015.html#aec2fc6e420499c9ce991753b912bef1e", null ],
+    [ "Reset", "d6/da4/a21015.html#aea862be4cb7e7456d7ddfbe4fef81181", null ],
+    [ "SpellHit", "d6/da4/a21015.html#ae8b1877ac425c340410c7ca6a05d2d8a", null ],
+    [ "UpdateAI", "d6/da4/a21015.html#a3d4b4c2ae9ab4d541510e2026d1500c0", null ],
+    [ "_resetTimer", "d6/da4/a21015.html#ac9c8ef8622496593b5f91611d22120b3", null ]
 ];

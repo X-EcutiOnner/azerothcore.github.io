@@ -1,11 +1,8 @@
 var a09563 =
 [
-    [ "~GridCell", "d1/d88/a09563.html#a042be8f85e83068d4bb39a0de0618146", null ],
-    [ "AddFarVisibleObject", "d1/d88/a09563.html#a9a81bdbf151463b4687227df0fa39ece", null ],
-    [ "AddGridObject", "d1/d88/a09563.html#ab64f99dd9997ff6df1f1db25a8d95d19", null ],
-    [ "RemoveFarVisibleObject", "d1/d88/a09563.html#a8f76d2ad6abd96506d084a7e47bb8f6b", null ],
-    [ "Visit", "d1/d88/a09563.html#aa0c4e5dac57c41d8fce303fb943585a0", null ],
-    [ "Visit", "d1/d88/a09563.html#a8bc3a1bda26adb9a2e752afc0a7d56bd", null ],
-    [ "_farVisibleObjects", "d1/d88/a09563.html#a2a331c36ea678eb0c9ca6d20b820428f", null ],
-    [ "_gridObjects", "d1/d88/a09563.html#ac5a741aebc11124aa228e5107e664335", null ]
+    [ "MailLevelReward", "d1/d88/a09563.html#accd52642cbbab457b69dba54a6ffa23b", null ],
+    [ "MailLevelReward", "d1/d88/a09563.html#a3e98aa5c30b0b5648784f9aaf5349a76", null ],
+    [ "mailTemplateId", "d1/d88/a09563.html#afdf6684bcd2751822bd00ba1509ef933", null ],
+    [ "raceMask", "d1/d88/a09563.html#a341088acd89b79161d932367f4f1798d", null ],
+    [ "senderEntry", "d1/d88/a09563.html#a2b678ac953209691b38d583cffab55b5", null ]
 ];

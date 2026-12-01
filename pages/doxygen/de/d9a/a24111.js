@@ -1,6 +1,11 @@
 var a24111 =
 [
-    [ "HandleDummy", "de/d9a/a24111.html#a4c1177fc89310598b6ba7cddf7f47cd1", null ],
-    [ "PrepareSpellScript", "de/d9a/a24111.html#af511bcad63ff423bf04a430f56959f40", null ],
-    [ "Register", "de/d9a/a24111.html#adaa4fc5294e2b0cb5bcb42f1a93a6f29", null ]
+    [ "boss_high_astromancer_solarian", "de/d9a/a24111.html#a2db48cc179539f81b55188de08a7e180", null ],
+    [ "AttackStart", "de/d9a/a24111.html#acaf94134aef553447e766a5e431c8b83", null ],
+    [ "JustDied", "de/d9a/a24111.html#a510eb2e4f0770670d6767bc2545375b7", null ],
+    [ "JustEngagedWith", "de/d9a/a24111.html#a86cd2162187f1a81932000ca1cfb7f85", null ],
+    [ "JustSummoned", "de/d9a/a24111.html#ac5b209a45a5a3ea2a8421706d181a827", null ],
+    [ "KilledUnit", "de/d9a/a24111.html#a561a78193615575b7e43e0f21387f1b8", null ],
+    [ "Reset", "de/d9a/a24111.html#a58cbb2c8a6c30855a0f9f2275338c1b5", null ],
+    [ "UpdateAI", "de/d9a/a24111.html#a07a76c34a978c31212390cf10ed3e382", null ]
 ];

@@ -1,6 +1,6 @@
 var a18771 =
 [
-    [ "npc_shambling_horror_iccAI", "d1/d21/a18775.html", "d1/d21/a18775" ],
-    [ "npc_shambling_horror_icc", "dd/dd1/a18771.html#a68219e0c6e79f5e7bed1f353d7bb5bcb", null ],
-    [ "GetAI", "dd/dd1/a18771.html#a96fd525fcb34e793b1fc3fc5179e92ec", null ]
+    [ "VileSpiritActivateEvent", "dd/dd1/a18771.html#ac7d37d3b7b3173015a2af9ce93b8f2f9", null ],
+    [ "Execute", "dd/dd1/a18771.html#a858892424e1f22fda9a7c519b6a7e0b6", null ],
+    [ "_owner", "dd/dd1/a18771.html#a385fc75b5d77d8776d5a8e948fa69724", null ]
 ];

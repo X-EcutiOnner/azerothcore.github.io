@@ -1,8 +1,13 @@
 var a09783 =
 [
-    [ "RespawnDo", "d6/d17/a09783.html#a79f6424f2849c4c05998fe29a8510aeb", null ],
-    [ "operator()", "d6/d17/a09783.html#ac15ff63f29e313556b8f66e0cd80514f", null ],
-    [ "operator()", "d6/d17/a09783.html#a23408bf4da497d1007e4e88e0d9c0e19", null ],
-    [ "operator()", "d6/d17/a09783.html#a66335f45bb1f3c770887b263e9d84236", null ],
-    [ "operator()", "d6/d17/a09783.html#a4551ca2e0fdb6540a724c9c2b43484c6", null ]
+    [ "WorldObjectWorker", "d6/d17/a09783.html#a15dd68579f1a92f015cfac8577db7422", null ],
+    [ "Visit", "d6/d17/a09783.html#ae264461e49602fd0b8a17e30ed554c64", null ],
+    [ "Visit", "d6/d17/a09783.html#a3021825347d132f1368a77d29a8318df", null ],
+    [ "Visit", "d6/d17/a09783.html#a7b7869c7d151e8abc924f517ecfdef82", null ],
+    [ "Visit", "d6/d17/a09783.html#a7de6ea339a8113d242dd099ca4d36927", null ],
+    [ "Visit", "d6/d17/a09783.html#a29196fa36ce32a0cec68d0d67372a400", null ],
+    [ "Visit", "d6/d17/a09783.html#a17097541c49264c15ebfe474f54aeca2", null ],
+    [ "i_do", "d6/d17/a09783.html#aa16ce8cce21d4590ef6612e14fb48919", null ],
+    [ "i_mapTypeMask", "d6/d17/a09783.html#a6f8e447b9693154f56ce010869acadb9", null ],
+    [ "i_phaseMask", "d6/d17/a09783.html#affa6245985c5d271900be12104ab6bb6", null ]
 ];

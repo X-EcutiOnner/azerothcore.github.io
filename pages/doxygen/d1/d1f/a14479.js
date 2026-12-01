@@ -1,7 +1,6 @@
 var a14479 =
 [
-    [ "HandleScript", "d1/d1f/a14479.html#ac45614416a710794b3e3a5cee239e28a", null ],
-    [ "PrepareSpellScript", "d1/d1f/a14479.html#a832aee6557e27bfa418957297a05bea3", null ],
-    [ "Register", "d1/d1f/a14479.html#a2f5d255de09818203e498c0090bdd3fb", null ],
-    [ "Validate", "d1/d1f/a14479.html#a38192ff7468a47ead1522b50f2dfcdfd", null ]
+    [ "npc_andorhal_towerAI", "d4/d15/a14483.html", "d4/d15/a14483" ],
+    [ "npc_andorhal_tower", "d1/d1f/a14479.html#abf63419b6c10af47f5e5df1a4e7320e7", null ],
+    [ "GetAI", "d1/d1f/a14479.html#a51139c28da736d26bf27a061862d24ee", null ]
 ];

@@ -1,20 +1,21 @@
 var a02231 =
 [
-    [ "Acore::Impl::ChatCommands::ContainerTag", "d2/d9f/a08173.html", "d2/d9f/a08173" ],
-    [ "Acore::Impl::ChatCommands::tag_base< T, std::enable_if_t< std::is_base_of_v< ContainerTag, T > > >", "de/d9a/a08177.html", "de/d9a/a08177" ],
-    [ "Acore::ChatCommands::ExactSequence< chars >", "d1/d5d/a08181.html", "d1/d5d/a08181" ],
-    [ "Acore::ChatCommands::Tail", "db/d85/a08185.html", "db/d85/a08185" ],
-    [ "Acore::ChatCommands::WTail", "df/d37/a08189.html", "df/d37/a08189" ],
-    [ "Acore::ChatCommands::QuotedString", "d9/d8d/a08193.html", "d9/d8d/a08193" ],
-    [ "Acore::ChatCommands::AccountIdentifier", "d9/d8d/a08197.html", "d9/d8d/a08197" ],
-    [ "Acore::ChatCommands::PlayerIdentifier", "d8/dcd/a08201.html", "d8/dcd/a08201" ],
-    [ "Acore::ChatCommands::Hyperlink< linktag >", "dc/dcf/a08205.html", "dc/dcf/a08205" ],
-    [ "Acore::Impl::CastToVisitor< T >", "d7/dcd/a08209.html", "d7/dcd/a08209" ],
-    [ "Acore::ChatCommands::Variant< T1, Ts >", "d2/d9a/a08213.html", "d2/d9a/a08213" ],
-    [ "CHATCOMMANDS_IMPL_SPLIT_LITERAL", "d7/da1/a02231.html#af98497f511ab4c536bd80e08ff605c04", null ],
-    [ "CHATCOMMANDS_IMPL_SPLIT_LITERAL_CONSTRAINED", "d7/da1/a02231.html#ae9ad890da39c16320a177ed5fbdffdf1", null ],
-    [ "CHATCOMMANDS_IMPL_SPLIT_LITERAL_EXTRACT_CHAR", "d7/da1/a02231.html#a55b2f2ab9e15f11a5b44f6d616f28e8a", null ],
-    [ "EXACT_SEQUENCE", "d7/da1/a02231.html#ac61bb0d0d29d3ccc94188eb93516adf5", null ],
-    [ "format_as", "d7/da1/a02231.html#a474622d2cd7db21b03271a0f2c3237b9", null ],
-    [ "GetChar", "d7/da1/a02231.html#ab72843264c39ce4d9aa3d4d8fbd83fc4", null ]
+    [ "SummonList", "d3/d46/a06723.html", "d3/d46/a06723" ],
+    [ "EntryCheckPredicate", "dc/d4f/a06727.html", "dc/d4f/a06727" ],
+    [ "PlayerOrPetCheck", "db/dd2/a06731.html", "db/dd2/a06731" ],
+    [ "ScriptedAI", "d0/de1/a06735.html", "d0/de1/a06735" ],
+    [ "HealthCheckEventData", "dc/d9b/a06739.html", "dc/d9b/a06739" ],
+    [ "BossAI", "d6/d3d/a06743.html", "d6/d3d/a06743" ],
+    [ "WorldBossAI", "dc/de9/a06747.html", "dc/de9/a06747" ],
+    [ "ObjectList", "d7/da1/a02231.html#acc68161fe019b33e9356ea1473fba71d", null ],
+    [ "HealthCheckStatus", "d7/da1/a02231.html#a1384618281f5e166102c6c947f81ddee", [
+      [ "HEALTH_CHECK_PROCESSED", "d7/da1/a02231.html#a1384618281f5e166102c6c947f81ddeeac0619e7e216f157ecace46cdd98b4b6d", null ],
+      [ "HEALTH_CHECK_SCHEDULED", "d7/da1/a02231.html#a1384618281f5e166102c6c947f81ddeeadd90ee3dba1f8df8726a251aeb1cbc9c", null ],
+      [ "HEALTH_CHECK_PENDING", "d7/da1/a02231.html#a1384618281f5e166102c6c947f81ddeeaa1fd3ee62e2876302ec5bd08ff822ec7", null ]
+    ] ],
+    [ "GetClosestCreatureWithEntry", "d7/da1/a02231.html#a9ffd6f6c01576a8d3369c3a4f6dbaa0b", null ],
+    [ "GetClosestGameObjectWithEntry", "d7/da1/a02231.html#acaba34b4ac104e5289c265c1f8524b15", null ],
+    [ "GetCreatureListWithEntryInGrid", "d7/da1/a02231.html#ab6a8246d473139627106be4651f6329d", null ],
+    [ "GetDeadCreatureListInGrid", "d7/da1/a02231.html#a4a92c9585e18b56cdbe0d0c0976de7d1", null ],
+    [ "GetGameObjectListWithEntryInGrid", "d7/da1/a02231.html#ae9abb80c4e811509bca88e65cf817276", null ]
 ];

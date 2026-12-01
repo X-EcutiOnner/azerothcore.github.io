@@ -1,6 +1,6 @@
 var a25403 =
 [
-    [ "HandleScriptEffect", "d1/dde/a25403.html#ab3f415ae783f2a778178cc3319b32773", null ],
-    [ "PrepareSpellScript", "d1/dde/a25403.html#a4ba7f7935c4acda891190dc375086dee", null ],
-    [ "Register", "d1/dde/a25403.html#ad9b1571b4faf7d0fc6df7f6a8eb05c8a", null ]
+    [ "HandleScriptEffect", "d1/dde/a25403.html#af8f2f4c4459204aa766a41dc4003581c", null ],
+    [ "PrepareSpellScript", "d1/dde/a25403.html#a687f10fa34894cb497a2ce3369fd83ef", null ],
+    [ "Register", "d1/dde/a25403.html#a034e52b435b6f4586084cb831e162c40", null ]
 ];

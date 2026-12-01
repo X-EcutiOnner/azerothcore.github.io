@@ -1,6 +1,7 @@
 var a25947 =
 [
-    [ "HandleItemRemove", "de/d37/a25947.html#a28f8f8e6823bad14900d08ba10cab7e6", null ],
-    [ "PrepareSpellScript", "de/d37/a25947.html#a8b43e146724a2c8b3c495e886a79d021", null ],
-    [ "Register", "de/d37/a25947.html#af8b02c31b81dce516ea47d6a1235d683", null ]
+    [ "HandleDummy", "de/d37/a25947.html#a84430c269e419acd94a2d0520b9ca639", null ],
+    [ "PrepareSpellScript", "de/d37/a25947.html#a8ec4e9cea213739825126111d038d1a5", null ],
+    [ "Register", "de/d37/a25947.html#a1abee3e5f324875aab8dd666ac417308", null ],
+    [ "Validate", "de/d37/a25947.html#a393043b94f50d9379a987f9b49b8abde", null ]
 ];

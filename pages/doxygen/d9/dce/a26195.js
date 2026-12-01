@@ -1,7 +1,6 @@
 var a26195 =
 [
-    [ "HandleScript", "d9/dce/a26195.html#a5b35bbac405dc2b03f195cb29786d5a6", null ],
-    [ "Load", "d9/dce/a26195.html#a61f1a4514e9900e4e14fded3c0b05593", null ],
-    [ "PrepareSpellScript", "d9/dce/a26195.html#abfac1629b7724a3b17b94480c31867af", null ],
-    [ "Register", "d9/dce/a26195.html#a62b9c194106e261245496441176c8d53", null ]
+    [ "HandleSummon", "d9/dce/a26195.html#aadfea4a2238754473a8abbc487fd7f7b", null ],
+    [ "PrepareSpellScript", "d9/dce/a26195.html#a4974a3687df394d51db322210ebb5ddb", null ],
+    [ "Register", "d9/dce/a26195.html#a89146ab41d1408c18ce2bff403ae8e4e", null ]
 ];

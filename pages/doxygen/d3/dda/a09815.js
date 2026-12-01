@@ -1,7 +1,9 @@
 var a09815 =
 [
-    [ "FriendlyCCedInRange", "d3/dda/a09815.html#ae8dcff3f285f208b0db8aa3efed202a1", null ],
-    [ "operator()", "d3/dda/a09815.html#a0e241f930cee855664aeac3604d5c023", null ],
-    [ "i_obj", "d3/dda/a09815.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08", null ],
-    [ "i_range", "d3/dda/a09815.html#a49e79f3aea0c7e8c321c9f297b71a9b2", null ]
+    [ "CreatureSearcher", "d3/dda/a09815.html#ac6fc899c41c2a93f530fa53c693f0df8", null ],
+    [ "Visit", "d3/dda/a09815.html#a50630891bfb459c6c526b3e4e7e29136", null ],
+    [ "Visit", "d3/dda/a09815.html#a503aab809be6f5d60c020e89c64dce7b", null ],
+    [ "i_check", "d3/dda/a09815.html#abc72e56d9453d798fcb457aff023d3ac", null ],
+    [ "i_object", "d3/dda/a09815.html#af31c7a1cf3f03a42d7fe66836e306b85", null ],
+    [ "i_phaseMask", "d3/dda/a09815.html#a5fa5777da405c57700a7e1ea7d5f94cf", null ]
 ];

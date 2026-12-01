@@ -1,5 +1,11 @@
 var a28823 =
 [
-    [ "npc_necropolis", "db/dec/a28823.html#a6535d6dbdc5a6b3c715ca9ec470fb258", null ],
-    [ "SpellHit", "db/dec/a28823.html#ae068da7f6b1de5d06568b672d9f46f18", null ]
+    [ "npc_injured_patientAI", "db/dec/a28823.html#a0973487623f1771c598648bc06a6d9a3", null ],
+    [ "JustEngagedWith", "db/dec/a28823.html#a621a8cc3f6b9655760431d52766ca589", null ],
+    [ "Reset", "db/dec/a28823.html#a007c9c7a4047374574cad17e9309d7c1", null ],
+    [ "SpellHit", "db/dec/a28823.html#ac9381e7c958348ae7a5e98fea7dcbe37", null ],
+    [ "UpdateAI", "db/dec/a28823.html#a54d0a5574175747779878dce0ebfd44f", null ],
+    [ "_scheduler", "db/dec/a28823.html#a60428fa97c8f6520338d53ed368c4c35", null ],
+    [ "Coord", "db/dec/a28823.html#af5a6f87c0379edd07a8756018b0c8661", null ],
+    [ "DoctorGUID", "db/dec/a28823.html#ad1de0d556a784aa16d87b8367fdb38e3", null ]
 ];

@@ -1,6 +1,6 @@
 var a17803 =
 [
-    [ "npc_blood_queen_lana_thelAI", "da/d5e/a17807.html", "da/d5e/a17807" ],
-    [ "npc_blood_queen_lana_thel", "d7/dfc/a17803.html#a39adef3ae54efd4433805bd8ad4719be", null ],
-    [ "GetAI", "d7/dfc/a17803.html#a02d928ac4ef1704cee2498ebe6533561", null ]
+    [ "boss_slad_ranAI", "da/d5e/a17807.html", "da/d5e/a17807" ],
+    [ "boss_slad_ran", "d7/dfc/a17803.html#a9b960242e2f186d334d7ce04b999e274", null ],
+    [ "GetAI", "d7/dfc/a17803.html#a26651b7ca111bd64549283c37e34db11", null ]
 ];

@@ -1,6 +1,10 @@
 var a25795 =
 [
-    [ "CalculateAmount", "de/d57/a25795.html#ac0018b57967a3d3ae71aa81745032f15", null ],
-    [ "PrepareAuraScript", "de/d57/a25795.html#ab249a493050c5527eeec8913e94cfc64", null ],
-    [ "Register", "de/d57/a25795.html#a8f078f8370eacba197ceb2068b6a538d", null ]
+    [ "CalcPeriodic", "de/d57/a25795.html#a4c5793639ad7715b0dc52a803546e7cf", null ],
+    [ "CalculateSpiritAmount", "de/d57/a25795.html#a5749d91e27de05f67110178f57c214e4", null ],
+    [ "HandleEffectApply", "de/d57/a25795.html#a0de0ba95c09c87054d63974943750805", null ],
+    [ "HandlePeriodic", "de/d57/a25795.html#a2ff4241cf4535a6cb8361b9f54d7a23c", null ],
+    [ "PrepareAuraScript", "de/d57/a25795.html#aaa2c2fea4310cdba1739f02afa48a318", null ],
+    [ "Register", "de/d57/a25795.html#ae9df15062a8bd776e9a5a4a5a53fac8f", null ],
+    [ "amount", "de/d57/a25795.html#af07c7c4a2f6a4d59bee8d44b46be5552", null ]
 ];

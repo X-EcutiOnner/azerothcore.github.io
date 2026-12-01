@@ -1,8 +1,10 @@
 var a28807 =
 [
-    [ "npc_traveler_mammoth_vendor", "d2/d8e/a28807.html#af3b5fc14371eb03e8259799b296967c1", null ],
-    [ "Reset", "d2/d8e/a28807.html#a2b8cf527d2a42b4884f0a4e03a15e8ef", null ],
-    [ "UpdateAI", "d2/d8e/a28807.html#a98129bb78476ddc0b1a09593b8894fff", null ],
-    [ "_hasEjected", "d2/d8e/a28807.html#af801e9849a795358c812fddf69ec8434", null ],
-    [ "_playerGuid", "d2/d8e/a28807.html#a9e657a91bedc5643b2de6a135e97d89c", null ]
+    [ "npc_dancing_flamesAI", "d2/d8e/a28807.html#a3d597b2ee826c86b5a8feb3aa144a459", null ],
+    [ "JustEngagedWith", "d2/d8e/a28807.html#ae0d71d4f9074c05ea76951ede6c7702a", null ],
+    [ "ReceiveEmote", "d2/d8e/a28807.html#a13aae489e8b03121c8fbae12e83bdfaa", null ],
+    [ "Reset", "d2/d8e/a28807.html#a53b49dadc70e3e134ca49cd239b569d6", null ],
+    [ "UpdateAI", "d2/d8e/a28807.html#a555f2ed0d762c5c183ec87580bae46b1", null ],
+    [ "Active", "d2/d8e/a28807.html#aa79036bed206327847bf5ad2e768e8f6", null ],
+    [ "CanIteract", "d2/d8e/a28807.html#a866bfc106fc33433b4eb13fabd9c39c6", null ]
 ];

@@ -1,6 +1,10 @@
 var a10799 =
 [
-    [ "BattlegroundMapScript", "d3/dee/a10799.html#aa976810defac9b6838553f8d28ea9366", null ],
-    [ "checkValidity", "d3/dee/a10799.html#a90584770132eb71cffc6e25a674750ad", null ],
-    [ "isAfterLoadScript", "d3/dee/a10799.html#a0148a79556f82c990fe0fc494d03c7ab", null ]
+    [ "QuestStatusData", "d3/dee/a10799.html#ae71725a7f75e10aacb6f4a9ca4b72f27", null ],
+    [ "CreatureOrGOCount", "d3/dee/a10799.html#aa5892dc0744a41ac565568307f12ad35", null ],
+    [ "Explored", "d3/dee/a10799.html#a734f6a61aa35c77689d33031e88f0c0b", null ],
+    [ "ItemCount", "d3/dee/a10799.html#a466999cea52f65bf58916bc34750bf95", null ],
+    [ "PlayerCount", "d3/dee/a10799.html#a170a1e54fe45b7fd0c7934f1309f7969", null ],
+    [ "Status", "d3/dee/a10799.html#a4ce7af3a64737d7961b6dfa19189c932", null ],
+    [ "Timer", "d3/dee/a10799.html#a16343f7a162e5b7b6a1a18345420c77a", null ]
 ];

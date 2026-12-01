@@ -1,8 +1,6 @@
 var a03113 =
 [
-    [ "instance_temple_of_ahnqiraj", "df/da9/a15889.html", "df/da9/a15889" ],
-    [ "instance_temple_of_ahnqiraj::instance_temple_of_ahnqiraj_InstanceMapScript", "dc/d97/a15893.html", "dc/d97/a15893" ],
-    [ "AddSC_instance_temple_of_ahnqiraj", "d0/dcd/a03113.html#a60077e2c1e4137c99545119e5eeb1bb3", null ],
-    [ "creatureData", "d0/dcd/a03113.html#a412286b689bd324fedd65ddd8dde8afb", null ],
-    [ "doorData", "d0/dcd/a03113.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ]
+    [ "fireworkShowGameobjectOrgrimmar", "d0/dcd/a03113.html#aa00988212bcd8875445e2b120c00025c", null ],
+    [ "fireworkShowOrgrimmar", "d0/dcd/a03113.html#a20e15c8e61c734af478a4849bd54c9d3", null ],
+    [ "fireworkShowScheduleOrgrimmar", "d0/dcd/a03113.html#a2e2ca4fa893601a2122f94a72c18401f", null ]
 ];

@@ -1,11 +1,10 @@
 var a05399 =
 [
-    [ "material", "dc/daf/a05399.html#a29addcb613bc63a100633e612d1dc2d2", null ],
-    [ "pos_x", "dc/daf/a05399.html#a02e9d8789336d77e34bffa19adbab394", null ],
-    [ "pos_y", "dc/daf/a05399.html#ac3162ce321a1f21e4e6fe35041e49a6a", null ],
-    [ "pos_z", "dc/daf/a05399.html#a6e2a2d5d9151d5c6d70fd0d47e6c18e3", null ],
-    [ "xtiles", "dc/daf/a05399.html#a94789843c68d705184e6332ac46bd69d", null ],
-    [ "xverts", "dc/daf/a05399.html#a0548c3fdb216c115a7d3843e4fbc6de3", null ],
-    [ "ytiles", "dc/daf/a05399.html#ac50224cdce231460c78c3e0f077b555d", null ],
-    [ "yverts", "dc/daf/a05399.html#aa9ecb62b53af527b3bd855b8e93ba604", null ]
+    [ "AreaInfo", "dc/daf/a05399.html#a7cd6d0845a1fea33d4f51deb5890f9f1", null ],
+    [ "AreaInfo", "dc/daf/a05399.html#acdd6c482f37134fdc962a55771003b5c", null ],
+    [ "adtId", "dc/daf/a05399.html#aee38e987da24645d36792a1024235035", null ],
+    [ "groupId", "dc/daf/a05399.html#a6472ad95a025769da84943fc490860e1", null ],
+    [ "mogpFlags", "dc/daf/a05399.html#ae97f4c32ecee4844f2cb0fec92cb21ec", null ],
+    [ "rootId", "dc/daf/a05399.html#a5af47da55bdcb6a92356a33112a41da5", null ],
+    [ "uniqueId", "dc/daf/a05399.html#a4496a2c21c4bca0e8acbd563de282338", null ]
 ];

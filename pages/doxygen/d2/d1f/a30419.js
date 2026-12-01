@@ -1,8 +1,5 @@
 var a30419 =
 [
-    [ "TileInfo", "d2/d1f/a30419.html#af1a25ded4212f141ab4f32db95709210", null ],
-    [ "m_mapId", "d2/d1f/a30419.html#a41f4be7d3fce716754b9ac0310b9ecf9", null ],
-    [ "m_navMeshParams", "d2/d1f/a30419.html#a9d7c909370359edafa8a9b6a91cef354", null ],
-    [ "m_tileX", "d2/d1f/a30419.html#a54cc23d82dfe690e0d62b6156d440fc1", null ],
-    [ "m_tileY", "d2/d1f/a30419.html#ab7fba310dd471fddcf2e7d6fba3205ed", null ]
+    [ "height", "d2/d1f/a30419.html#a9ee8f132a89d37d9b202c7f49d2c3a49", null ],
+    [ "light", "d2/d1f/a30419.html#a53c2edf09fb56334d1c3621d3630de5d", null ]
 ];

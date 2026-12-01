@@ -1,9 +1,6 @@
 var a30679 =
 [
-    [ "std::hash< std::pair< uint32_t, uint32_t > >", "db/dae/a29750.html", "db/dae/a29750" ],
-    [ "MMAP::ResolvedMeshConfig", "dd/daf/a29754.html", "dd/daf/a29754" ],
-    [ "MMAP::Config", "de/dd6/a29758.html", "de/dd6/a29758" ],
-    [ "MMAP::Config::TileOverride", "d9/dc7/a29762.html", "d9/dc7/a29762" ],
-    [ "MMAP::Config::MapOverride", "d9/dc0/a29766.html", "d9/dc0/a29766" ],
-    [ "MMAP::Config::GlobalConfig", "d8/d5a/a29770.html", "d8/d5a/a29770" ]
+    [ "height", "d9/d36/a30679.html#a7638f586a055c48a46e36471543ff72f", null ],
+    [ "unk1", "d9/d36/a30679.html#a6c08b6fa33e12a9900218d0d0b8b78d5", null ],
+    [ "unk2", "d9/d36/a30679.html#a394a04f6e985824aa259a42b11b97136", null ]
 ];

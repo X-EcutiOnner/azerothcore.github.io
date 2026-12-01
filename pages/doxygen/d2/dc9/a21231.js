@@ -1,6 +1,7 @@
 var a21231 =
 [
-    [ "HandleScript", "d2/dc9/a21231.html#ac7fc87a7585c866aa3fa1001c803bb00", null ],
-    [ "PrepareSpellScript", "d2/dc9/a21231.html#ab2a4155f6029850c61e84d7c180addae", null ],
-    [ "Register", "d2/dc9/a21231.html#a7e03062d9e28ed1917b7aa63d65f22ba", null ]
+    [ "HandleProc", "d2/dc9/a21231.html#a3b4e933d4a55d69b6073a6b5fb26e223", null ],
+    [ "IsJudgementDamageSpell", "d2/dc9/a21231.html#a8e502075ceebf20b6dc51fb1d653cb09", null ],
+    [ "PrepareAuraScript", "d2/dc9/a21231.html#a110cd9e8c18665e1e7b1ec4bc690ce75", null ],
+    [ "Register", "d2/dc9/a21231.html#a867fa7224ccd0fe3b449d36b4607ba1e", null ]
 ];

@@ -1,6 +1,6 @@
 var a18723 =
 [
-    [ "LichKingDeathEvent", "d5/db7/a18723.html#a9aa328b60358034355b1eed5caacb9f8", null ],
-    [ "Execute", "d5/db7/a18723.html#a06b9a77d3c5efb228368a1e423a620ae", null ],
-    [ "_owner", "d5/db7/a18723.html#a75ccb1b2bd5a8149aff85404b5e0ce21", null ]
+    [ "npc_sindragosa_trashAI", "df/d87/a18727.html", "df/d87/a18727" ],
+    [ "npc_sindragosa_trash", "d5/db7/a18723.html#a9634ea10e767b4d6e293fc3fdd491702", null ],
+    [ "GetAI", "d5/db7/a18723.html#ab1de715d98236a853a793d830bc601d7", null ]
 ];

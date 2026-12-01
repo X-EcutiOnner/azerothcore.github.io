@@ -1,8 +1,6 @@
 var a01010 =
 [
-    [ "StoredLootItem", "d1/d4a/a10209.html", "d1/d4a/a10209" ],
-    [ "LootItemStorage", "d2/d2c/a10213.html", "d2/d2c/a10213" ],
-    [ "sLootItemStorage", "d0/d2b/a01010.html#a06515a8a4bd76cd02aa0ab99d3d7c64e", null ],
-    [ "LootItemContainer", "d0/d2b/a01010.html#a06cc23df363d1d767959d7ab5ec29ad5", null ],
-    [ "StoredLootItemList", "d0/d2b/a01010.html#aa16defe92374d7db2d28958ee8fce21d", null ]
+    [ "ToCloud9Sidecar", "d0/d34/a12335.html", "d0/d34/a12335" ],
+    [ "MAX_MAP_ID", "d0/d2b/a01010.html#a913ea4496407eed4f786059d99f61b95", null ],
+    [ "sToCloud9Sidecar", "d0/d2b/a01010.html#a269ff175e81e59511267ed3605cb45cb", null ]
 ];

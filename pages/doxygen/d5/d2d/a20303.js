@@ -1,6 +1,6 @@
 var a20303 =
 [
-    [ "FilterTargets", "d5/d2d/a20303.html#a38c693dd3d8fb7e04fc1e26359f12399", null ],
-    [ "PrepareSpellScript", "d5/d2d/a20303.html#a86c4bb91547d8ea7eebb8e4d7bfd592e", null ],
-    [ "Register", "d5/d2d/a20303.html#a4e803984a3eded2736825f631786c204", null ]
+    [ "PrepareSpellScript", "d5/d2d/a20303.html#af280f3880e2e567188ba8ca3e45c00c0", null ],
+    [ "RecalculateDamage", "d5/d2d/a20303.html#a54c26d24f62c36108f9fceb7a0c53e37", null ],
+    [ "Register", "d5/d2d/a20303.html#aac131aa2d2e5342cf0303b918a077b45", null ]
 ];

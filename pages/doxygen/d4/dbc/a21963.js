@@ -1,4 +1,5 @@
 var a21963 =
 [
-    [ "operator()", "d4/dbc/a21963.html#a8176fb574f0eac852ed3528dcadac288", null ]
+    [ "go_the_pearl_of_the_depths", "d4/dbc/a21963.html#a0e09ddcde0eef050400d90e9a268823a", null ],
+    [ "OnGossipHello", "d4/dbc/a21963.html#a745ea14136a78759a3afd7714c6d784a", null ]
 ];

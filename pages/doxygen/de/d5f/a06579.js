@@ -1,12 +1,6 @@
 var a06579 =
 [
-    [ "TotemAI", "de/d5f/a06579.html#ad57f973e52d22f45b5171faeb28f2e91", null ],
-    [ "AttackStart", "de/d5f/a06579.html#aa5bb81b51ec79a4328016cca34363880", null ],
-    [ "DoAction", "de/d5f/a06579.html#a9457dae982b3c1d411aa42ff2f30feac", null ],
-    [ "EnterEvadeMode", "de/d5f/a06579.html#acd8ed4528ac7c16182a0470e49b422f6", null ],
-    [ "MoveInLineOfSight", "de/d5f/a06579.html#a796d05b45b4ba4dc23f04897fc2ce253", null ],
-    [ "Permissible", "de/d5f/a06579.html#a75a0cdb27da98b47cf3ccbd2e594cd18", null ],
-    [ "SpellHit", "de/d5f/a06579.html#a7a5fc1dc37708fab628bc78bb28575be", null ],
-    [ "UpdateAI", "de/d5f/a06579.html#a2b5b3c8bb51d83bfa8f3474a868fcb19", null ],
-    [ "i_victimGuid", "de/d5f/a06579.html#ae651f8f7a02261c1a0e37a6c7ddde4be", null ]
+    [ "SavedAddon", "de/d5f/a06579.html#a6252c2ac491d0ebd9e84556f26cfa8cd", null ],
+    [ "CRC", "de/d5f/a06579.html#a7d04d21a29aa589429aab0d95172ca95", null ],
+    [ "Name", "de/d5f/a06579.html#a075de88ce6e643cffb7c5bb55f7b1095", null ]
 ];

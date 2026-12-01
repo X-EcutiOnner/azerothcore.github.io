@@ -1,11 +1,15 @@
 var a02327 =
 [
-    [ "BanMgr", "de/dd4/a10461.html", "de/dd4/a10461" ],
-    [ "sBan", "d1/da3/a02327.html#a7d5e9b6aab3c8157bcf25fa0f070bb17", null ],
-    [ "BanReturn", "d1/da3/a02327.html#a4dd4670ead55e2780d09a66ab39943a7", [
-      [ "BAN_SUCCESS", "d1/da3/a02327.html#a4dd4670ead55e2780d09a66ab39943a7ab48bdf9afe21b115b7550bf103d1dc28", null ],
-      [ "BAN_SYNTAX_ERROR", "d1/da3/a02327.html#a4dd4670ead55e2780d09a66ab39943a7a7ec21f8f8ea6d0904423dded4b8f0dc8", null ],
-      [ "BAN_NOTFOUND", "d1/da3/a02327.html#a4dd4670ead55e2780d09a66ab39943a7aaefc3ea320005c27d70704fb92aed7ad", null ],
-      [ "BAN_LONGER_EXISTS", "d1/da3/a02327.html#a4dd4670ead55e2780d09a66ab39943a7ac441589615fb2fe9c7decb985f6f0d3c", null ]
-    ] ]
+    [ "PoolTemplateData", "d7/dfd/a10759.html", "d7/dfd/a10759" ],
+    [ "PoolObject", "d9/ded/a10763.html", "d9/ded/a10763" ],
+    [ "Pool", "dd/d77/a10767.html", null ],
+    [ "SpawnedPoolData", "d9/d35/a10771.html", "d9/d35/a10771" ],
+    [ "PoolGroup< T >", "da/da8/a10775.html", "da/da8/a10775" ],
+    [ "PoolMgr", "db/d4a/a10779.html", "db/d4a/a10779" ],
+    [ "sPoolMgr", "d1/da3/a02327.html#a9189dd9c6265b9e6d57104dd61a5fe85", null ],
+    [ "PooledQuestRelation", "d1/da3/a02327.html#ace9e74e256f166b08f2834044ecfba43", null ],
+    [ "PooledQuestRelationBounds", "d1/da3/a02327.html#adabd05f382474650e093706cf4ea4e35", null ],
+    [ "PooledQuestRelationBoundsNC", "d1/da3/a02327.html#a54dd98ebecf13a92dd29f7d3789d5b56", null ],
+    [ "SpawnedPoolObjects", "d1/da3/a02327.html#a0b66933f1176095f2b61e54ba580a7af", null ],
+    [ "SpawnedPoolPools", "d1/da3/a02327.html#a1f65e6bff563b294e5348c2e77919275", null ]
 ];

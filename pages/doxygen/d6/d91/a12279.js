@@ -1,9 +1,6 @@
 var a12279 =
 [
-    [ "CreatureTextLocalizer", "d6/d91/a12279.html#a799f1007b9977224d71da1451c3454e1", null ],
-    [ "~CreatureTextLocalizer", "d6/d91/a12279.html#a1a03d45dfd3c6c5f6f4995d5efe238a5", null ],
-    [ "operator()", "d6/d91/a12279.html#ab2c364aa9d45ca2267db2641b26821f7", null ],
-    [ "_builder", "d6/d91/a12279.html#a1d8d97d3e423810d044a8155b182899d", null ],
-    [ "_msgType", "d6/d91/a12279.html#adf9260955b0141e85ff47c66350244e2", null ],
-    [ "_packetCache", "d6/d91/a12279.html#a660b352a1c1855f4b10a8aebef88133f", null ]
+    [ "EffectCalcSpellModHandler", "d6/d91/a12279.html#abe81396a3f1c1b3b07c10cf0e191546c", null ],
+    [ "Call", "d6/d91/a12279.html#a5ca2a9c329a7dbbb7e835849ca4479aa", null ],
+    [ "pEffectHandlerScript", "d6/d91/a12279.html#a15c0b24641cb04f31bb3d651dae59448", null ]
 ];

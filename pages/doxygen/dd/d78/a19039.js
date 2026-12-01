@@ -1,6 +1,6 @@
 var a19039 =
 [
-    [ "npc_suppresserAI", "de/d9a/a19043.html", "de/d9a/a19043" ],
-    [ "npc_suppresser", "dd/d78/a19039.html#a5db40aecba3c45281fe963c6b2bd8d1e", null ],
-    [ "GetAI", "dd/d78/a19039.html#a48869515abbac1491337a93b987231da", null ]
+    [ "boss_valithria_dreamwalkerAI", "de/d9a/a19043.html", "de/d9a/a19043" ],
+    [ "boss_valithria_dreamwalker", "dd/d78/a19039.html#afcc6dc92d94330d3aed67f71452f9cd2", null ],
+    [ "GetAI", "dd/d78/a19039.html#a0f0bacefa7e3d682a5db81a14f2ff947", null ]
 ];

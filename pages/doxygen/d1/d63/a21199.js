@@ -1,8 +1,6 @@
 var a21199 =
 [
-    [ "FilterTargets", "d1/d63/a21199.html#a45d300e8cb6fbc499345b3bb2fb0d34f", null ],
-    [ "HandleDummyEffect", "d1/d63/a21199.html#ab1f662fa107d176386067ffc6467d90f", null ],
-    [ "PrepareSpellScript", "d1/d63/a21199.html#a069cc54bf009830ad781c790b4fcedad", null ],
-    [ "Register", "d1/d63/a21199.html#ac91532151b689bde35d7120b1e9aec5b", null ],
-    [ "Validate", "d1/d63/a21199.html#ad225dcdb1325a855f1909a8c66ca577b", null ]
+    [ "boss_yoggsaron_descend_portal", "d1/d63/a21199.html#aa64788351819e9c7f5505c929818770d", null ],
+    [ "OnSpellClick", "d1/d63/a21199.html#af72e8c3611b5e134e39ab9695405e08e", null ],
+    [ "_instance", "d1/d63/a21199.html#a6b430a5f4045cdf3c3524208f02d53d2", null ]
 ];

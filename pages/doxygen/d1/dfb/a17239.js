@@ -1,6 +1,7 @@
 var a17239 =
 [
-    [ "instance_trial_of_the_crusader_InstanceMapScript", "dc/d36/a17243.html", "dc/d36/a17243" ],
-    [ "instance_trial_of_the_crusader", "d1/dfb/a17239.html#a764d871d02e4ff53b7cc3a8637dcddf9", null ],
-    [ "GetInstanceScript", "d1/dfb/a17239.html#a792034e9e5687bf5fa543175692bed66", null ]
+    [ "HandleRemove", "d1/dfb/a17239.html#abaaf6d96458eb98f69552c2694c20698", null ],
+    [ "PrepareAuraScript", "d1/dfb/a17239.html#a9d219779962cb05103c90eb66a0eac60", null ],
+    [ "Register", "d1/dfb/a17239.html#abbfc73e3f4a822c47242000bf093a46f", null ],
+    [ "Validate", "d1/dfb/a17239.html#a5c4566711923c08a879a1be3f2b2f1ee", null ]
 ];

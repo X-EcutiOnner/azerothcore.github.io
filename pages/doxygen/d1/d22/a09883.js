@@ -1,7 +1,9 @@
 var a09883 =
 [
-    [ "NearestVisibleDetectableContestedGuardUnitCheck", "d1/d22/a09883.html#a470ab1e22a90a00752717d76b45a7aab", null ],
-    [ "NearestVisibleDetectableContestedGuardUnitCheck", "d1/d22/a09883.html#a042697dbc7622f5ff96bd1ade1afe5eb", null ],
-    [ "operator()", "d1/d22/a09883.html#a031abed7dd2e5523991bf72d47e8e050", null ],
-    [ "me", "d1/d22/a09883.html#a6cb490747146e1861006654deea366eb", null ]
+    [ "NearestGameObjectTypeInObjectRangeCheck", "d1/d22/a09883.html#a46cde63433cf803205006ad775fe73b5", null ],
+    [ "NearestGameObjectTypeInObjectRangeCheck", "d1/d22/a09883.html#a4bf0dee77fb4979a02eebdc610995640", null ],
+    [ "operator()", "d1/d22/a09883.html#ac41947606f4344e19edb13aa58f0a5a7", null ],
+    [ "i_obj", "d1/d22/a09883.html#aca71a09421fdf412489f7f54cf4bc379", null ],
+    [ "i_range", "d1/d22/a09883.html#a37f212d5cb1ef2b8d55e19b749861a17", null ],
+    [ "i_type", "d1/d22/a09883.html#a68965425169b93053eadad91403855e0", null ]
 ];

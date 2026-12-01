@@ -1,8 +1,7 @@
 var a19911 =
 [
-    [ "npc_crystal_spike", "db/d7c/a19911.html#aa6a6e12aba63c589e71b5ca28b924fd4", null ],
-    [ "Reset", "db/d7c/a19911.html#a8cdca606ce482147d87ad5248665099e", null ],
-    [ "UpdateAI", "db/d7c/a19911.html#abc04c8fba427c12630b4faf1d39bdb32", null ],
-    [ "_damageTimer", "db/d7c/a19911.html#a36c70729a0c0281d467f870bfcde80ae", null ],
-    [ "_gameObjectGUID", "db/d7c/a19911.html#a0c0e9a1883cee51201b039947b5bacf3", null ]
+    [ "FilterTargets", "db/d7c/a19911.html#af6700817fd92dbe495e20d5c43b5d6b5", null ],
+    [ "Load", "db/d7c/a19911.html#a639105c26214d9887b84a482ca93eb26", null ],
+    [ "PrepareSpellScript", "db/d7c/a19911.html#a354ae20be436528b16095d4cd8d37859", null ],
+    [ "Register", "db/d7c/a19911.html#a5fcc9cc654d6495f535600a6eef4c968", null ]
 ];

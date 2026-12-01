@@ -1,6 +1,6 @@
 var a19935 =
 [
-    [ "npc_oculus_unstable_sphereAI", "d7/db9/a19939.html", "d7/db9/a19939" ],
-    [ "npc_oculus_unstable_sphere", "d3/d29/a19935.html#a5167370a6d3fd32a5673bbeb95ed3f3c", null ],
-    [ "GetAI", "d3/d29/a19935.html#adda2a9e7eab03444742e85729673ab2f", null ]
+    [ "ChargeRifts", "d3/d29/a19935.html#aec98a12dec1f2ad98e00d399b0e2a1d5", null ],
+    [ "Execute", "d3/d29/a19935.html#a8d01bf861d37c25413dc14eee16a2939", null ],
+    [ "_caster", "d3/d29/a19935.html#a3cbf5f7e26de337dadd9d96a43d728b0", null ]
 ];

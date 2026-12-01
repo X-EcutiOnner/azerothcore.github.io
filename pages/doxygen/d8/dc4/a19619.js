@@ -1,6 +1,7 @@
 var a19619 =
 [
-    [ "boss_grobbulus_poison_cloudAI", "d7/d78/a19623.html", "d7/d78/a19623" ],
-    [ "boss_grobbulus_poison_cloud", "d8/dc4/a19619.html#a2bb8ebec0ae79f20602e551f654e0761", null ],
-    [ "GetAI", "d8/dc4/a19619.html#a34c68dd3e58b83c52f270eb1b194f2ed", null ]
+    [ "OnApply", "d8/dc4/a19619.html#a72a01dea703436b2a220a9976da60fa6", null ],
+    [ "PrepareAuraScript", "d8/dc4/a19619.html#adb17425258d4fb2c0c464236e15f32d7", null ],
+    [ "Register", "d8/dc4/a19619.html#af026c126029c68ed8b7c6c1886720e4c", null ],
+    [ "Validate", "d8/dc4/a19619.html#a5674396828adf4e80102ed2277f1e08a", null ]
 ];

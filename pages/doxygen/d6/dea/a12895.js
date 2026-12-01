@@ -1,12 +1,14 @@
 var a12895 =
 [
-    [ "boss_pyroguard_emberseer", "d6/dea/a12895.html#a4c1bd9e71776fa088a84009565dc527d", null ],
-    [ "JustDied", "d6/dea/a12895.html#a6f0e58c7107563f40e864eede5a907d5", null ],
-    [ "JustEngagedWith", "d6/dea/a12895.html#a1c9662393ea5862ee26f5242e184fd74", null ],
-    [ "OpenDoors", "d6/dea/a12895.html#a80761b3fad5864ce80dae81d31df748c", null ],
-    [ "Reset", "d6/dea/a12895.html#a7eda06b39dc920040e205595a0f8efa2", null ],
-    [ "SetData", "d6/dea/a12895.html#a533c643c9b65813f48fd92ee73670fae", null ],
-    [ "SpellHit", "d6/dea/a12895.html#aa9842818e2ab218ac175cebfc82f6adf", null ],
-    [ "UpdateAI", "d6/dea/a12895.html#a7e12a0ef98e8c751a33e4492ae368074", null ],
-    [ "UpdateRunes", "d6/dea/a12895.html#af80bdd2eb6200d3abbcb08b57798f1e5", null ]
+    [ "boss_ambassador_flamelash", "d6/dea/a12895.html#a4eec2a22080fb99671d4596a131957b1", null ],
+    [ "DoAction", "d6/dea/a12895.html#ae34494448f93104750da92ff20730dc1", null ],
+    [ "getValidRandomPosition", "d6/dea/a12895.html#a4585ec9b91b506fd78f344c1e8e83697", null ],
+    [ "JustDied", "d6/dea/a12895.html#afdf68272e1acd47a8c6e4a0c18f0b6bf", null ],
+    [ "JustEngagedWith", "d6/dea/a12895.html#a1629ac221933d038d71c256de914121b", null ],
+    [ "Reset", "d6/dea/a12895.html#aa6e66bf78c714fad816e654ed37801e5", null ],
+    [ "SummonSpirits", "d6/dea/a12895.html#a2674933aca19741e3c27eee7636e6774", null ],
+    [ "TurnRunes", "d6/dea/a12895.html#a1332d0405911dcba90420a49936502aa", null ],
+    [ "UpdateAI", "d6/dea/a12895.html#a891ab6cb21b16f9a6bd08934bbe7257d", null ],
+    [ "_foundValidPosition", "d6/dea/a12895.html#ac6c1674f7e6b5c9f2f4be052cdf509a1", null ],
+    [ "_validPosition", "d6/dea/a12895.html#a2a11c3d01e99c6737c8b7459336bb021", null ]
 ];

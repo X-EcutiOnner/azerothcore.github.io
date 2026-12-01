@@ -1,10 +1,11 @@
 var a15627 =
 [
-    [ "boss_moam", "db/db0/a15627.html#a9a7a9f410efc5a05e46fd05f331e96c9", null ],
-    [ "InitializeAI", "db/db0/a15627.html#a2c8bde24fb3811e29c91a57258a243e5", null ],
-    [ "JustDied", "db/db0/a15627.html#a06b843bddd8f2759fa733c5169e0a5e6", null ],
-    [ "JustEngagedWith", "db/db0/a15627.html#ad33ba2f2cf9c83f37856aa6f2212637b", null ],
-    [ "Reset", "db/db0/a15627.html#a4112940fbe1f8be8e7adee7dbc48a9ae", null ],
-    [ "SummonedCreatureDies", "db/db0/a15627.html#a8401c5e2bd216deee197617b78d85222", null ],
-    [ "UpdateAI", "db/db0/a15627.html#aadd8320c6194923b113967d3d6c49a5e", null ]
+    [ "instance_onyxias_lair_InstanceMapScript", "db/db0/a15627.html#a2ff8812cc356c73c2c428e098db2aed6", null ],
+    [ "CheckAchievementCriteriaMeet", "db/db0/a15627.html#ac1cba4b642cd202c258b26bf9fcc24de", null ],
+    [ "Initialize", "db/db0/a15627.html#a5d109b5acfa2e21e3c50e35dcdf119dd", null ],
+    [ "OnGameObjectCreate", "db/db0/a15627.html#a1e99600992673d165382d99236e0c59f", null ],
+    [ "SetBossState", "db/db0/a15627.html#a2a28e42ec49fce2ef47288c1ad4b6e61", null ],
+    [ "SetData", "db/db0/a15627.html#a7027346ce76abd611ea8290ba7faf105", null ],
+    [ "_deepBreath", "db/db0/a15627.html#a9d4fc540b6425150869d5760bac0864b", null ],
+    [ "_manyWhelpsCounter", "db/db0/a15627.html#a12ae296ca9228ff62e1f564540cb2d59", null ]
 ];

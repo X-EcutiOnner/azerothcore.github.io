@@ -1,7 +1,6 @@
 var a28087 =
 [
-    [ "HandleGlyph", "d7/d87/a28087.html#a9ec1133587bb6f0d7faa1beafc8415d9", null ],
-    [ "PrepareSpellScript", "d7/d87/a28087.html#adffd8b39adef397a886a66465e09f68b", null ],
-    [ "Register", "d7/d87/a28087.html#a77ff80bffd5c3f75dd60f2d901dfd84e", null ],
-    [ "Validate", "d7/d87/a28087.html#aa8bf4fc8457d122e46d12bc6b1cc7586", null ]
+    [ "CheckProc", "d7/d87/a28087.html#ad99bf14a9b71a9ff7b2ccb73eaae41ce", null ],
+    [ "PrepareAuraScript", "d7/d87/a28087.html#a787d22fa4d989bf28aa69f64d55d9687", null ],
+    [ "Register", "d7/d87/a28087.html#a4ef23658a8f36556513fcd7b9673a14f", null ]
 ];

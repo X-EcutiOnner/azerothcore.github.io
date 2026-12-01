@@ -1,8 +1,8 @@
 var a13215 =
 [
-    [ "npc_lava_spawn", "da/dad/a13215.html#aff97441b2cfbcd68e0788be022ee6236", null ],
-    [ "JustEngagedWith", "da/dad/a13215.html#a3b93df8de3c0f8a50768b860cfa11b72", null ],
-    [ "Reset", "da/dad/a13215.html#ab774d354991c90b1421e6783c0513e59", null ],
-    [ "UpdateAI", "da/dad/a13215.html#a6a17c8c40b0110b688ff5faef5585185", null ],
-    [ "_scheduler", "da/dad/a13215.html#ab7a6b2beec095f3f903ad4443813cfce", null ]
+    [ "boss_garr", "da/dad/a13215.html#a12ac023b48fc20055cec9e7e8dbfa8a7", null ],
+    [ "JustEngagedWith", "da/dad/a13215.html#afd42538c53edd91bb045a4ce7be93a90", null ],
+    [ "Reset", "da/dad/a13215.html#a64bcae059cfa97def7e52a42d404a016", null ],
+    [ "UpdateAI", "da/dad/a13215.html#a2a412224072b47de6780ea7b8d543743", null ],
+    [ "massEruptionTimer", "da/dad/a13215.html#a6c428a4c92e4dcbe2fc2b97b5f377560", null ]
 ];

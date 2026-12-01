@@ -1,6 +1,6 @@
 var a17247 =
 [
-    [ "npc_announcer_toc10", "d4/de3/a17247.html#ae495b19328c6a743dfd8f1cbf37a0bd6", null ],
-    [ "OnGossipHello", "d4/de3/a17247.html#afcc5262e7c49b7456af146de14805a06", null ],
-    [ "OnGossipSelect", "d4/de3/a17247.html#a9a2bf1d3a215332744ca473041cc0520", null ]
+    [ "boss_eydisAI", "df/d98/a17251.html", "df/d98/a17251" ],
+    [ "boss_eydis", "d4/de3/a17247.html#aa555f80882499bc4627e622fbb48b2a4", null ],
+    [ "GetAI", "d4/de3/a17247.html#ad49a673431c479fa2f5d9b6da42bbf55", null ]
 ];

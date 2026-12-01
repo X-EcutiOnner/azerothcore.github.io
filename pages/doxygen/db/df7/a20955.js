@@ -1,9 +1,7 @@
 var a20955 =
 [
-    [ "boss_thorim_gauntlet_npcs", "db/df7/a20955.html#a72ed22f7536d488f886fb42ab3fc84bb", null ],
-    [ "JustEngagedWith", "db/df7/a20955.html#af10a444bada5743c837a9979726c79c9", null ],
-    [ "Reset", "db/df7/a20955.html#a22fcffcc05f155524cadade389ec3607", null ],
-    [ "UpdateAI", "db/df7/a20955.html#a86cec45bbbb8e904200ee0bcc6e44822", null ],
-    [ "_isCaster", "db/df7/a20955.html#a1562e3ba5a7559f6eba9c3a0240a1e20", null ],
-    [ "events", "db/df7/a20955.html#aec35e2b91841c386f083681673e15598", null ]
+    [ "go_razorscale_harpoonAI", "d6/d4a/a20959.html", "d6/d4a/a20959" ],
+    [ "go_razorscale_harpoon", "db/df7/a20955.html#a68e5414333ca5ed4ec2de2da5f1756d4", null ],
+    [ "GetAI", "db/df7/a20955.html#a89a25716733ed0f589ce50eab8466453", null ],
+    [ "OnGossipHello", "db/df7/a20955.html#ac6ea67384010725c56daab8c4f58c7ff", null ]
 ];

@@ -1,11 +1,8 @@
 var a17431 =
 [
-    [ "npc_ghostly_priest", "d4/d43/a17431.html#a154f4a7f9cd3c4088eada04c44f66f2b", null ],
-    [ "AttackStart", "d4/d43/a17431.html#acbc2eb708773500136deebb8542d36aa", null ],
-    [ "DoAction", "d4/d43/a17431.html#a0687e1c766c89b8b90cb620a4a2bef6d", null ],
-    [ "EnterEvadeMode", "d4/d43/a17431.html#ac944330e3834bd4c65e30c595752746c", null ],
-    [ "JustDied", "d4/d43/a17431.html#ae7ef06904aa2039d3552a2a62b846042", null ],
-    [ "JustEngagedWith", "d4/d43/a17431.html#ada930b20b8f3b07f2da7bfa44025ed32", null ],
-    [ "Reset", "d4/d43/a17431.html#a3bb7596f2a15c76eeb8f2b79fab8ddf1", null ],
-    [ "UpdateAI", "d4/d43/a17431.html#a3722469ea1445f7dbaf834853a9ed654", null ]
+    [ "npc_fos_leaderAI", "df/da9/a17435.html", "df/da9/a17435" ],
+    [ "npc_fos_leader", "d4/d43/a17431.html#a4223072bc180e990ff9e01bf772def5b", null ],
+    [ "GetAI", "d4/d43/a17431.html#a6eca5c95aa3a8498790d8bf52f0741f8", null ],
+    [ "OnGossipHello", "d4/d43/a17431.html#a3858054505d439902624378b9355f40d", null ],
+    [ "OnGossipSelect", "d4/d43/a17431.html#ae2f6b84b700dc930356e9bca6755fb8f", null ]
 ];

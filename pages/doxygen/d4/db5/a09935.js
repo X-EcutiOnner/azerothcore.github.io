@@ -1,8 +1,9 @@
 var a09935 =
 [
-    [ "AllDeadCreaturesInRange", "d4/db5/a09935.html#a31b4976c3ea6203b9a1e7f7970a97977", null ],
-    [ "operator()", "d4/db5/a09935.html#a3638a8d3c5791b590ec717e4f1ba9cef", null ],
-    [ "_obj", "d4/db5/a09935.html#a4ca7fcf9945e698a790d01d3fadae98e", null ],
-    [ "_range", "d4/db5/a09935.html#a431ada86a2b864d53773a85b05d8da4f", null ],
-    [ "_reqAlive", "d4/db5/a09935.html#aefd0d77b69b5df9b99c148e0254fda09", null ]
+    [ "NearestAttackableUnitInObjectRangeCheck", "d4/db5/a09935.html#ae2f43e2036047622ec88de3db08ea668", null ],
+    [ "NearestAttackableUnitInObjectRangeCheck", "d4/db5/a09935.html#a8deef14a2c11f9ccd9613614124a7d8e", null ],
+    [ "operator()", "d4/db5/a09935.html#a2f966e38682e6a02a120ad90ba19f7a4", null ],
+    [ "i_funit", "d4/db5/a09935.html#a88be7342d10008fc394f21b9a5e14162", null ],
+    [ "i_obj", "d4/db5/a09935.html#a6c1c4e5b85f6f7958578afb6c6f2af98", null ],
+    [ "i_range", "d4/db5/a09935.html#a26242657d6f2eb61d6f8fcac30357381", null ]
 ];

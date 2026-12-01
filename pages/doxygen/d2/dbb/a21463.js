@@ -1,8 +1,6 @@
 var a21463 =
 [
-    [ "CountTargets", "d2/dbb/a21463.html#aaf8528038c6b3172d4810ed773f71644", null ],
-    [ "HandleDummy", "d2/dbb/a21463.html#ac5fa1dd078656f7ae182ec18eddacfe3", null ],
-    [ "PrepareSpellScript", "d2/dbb/a21463.html#a1f31273cb1826cd07196eacfbdc46673", null ],
-    [ "Register", "d2/dbb/a21463.html#adce6a5d920ac616dc0579fcd96c49288", null ],
-    [ "_targetCount", "d2/dbb/a21463.html#acfd8832cb9a197dddb034a003b318911", null ]
+    [ "npc_ferocious_rhinoAI", "d5/d01/a21467.html", "d5/d01/a21467" ],
+    [ "npc_ferocious_rhino", "d2/dbb/a21463.html#a480c1d0c24cdbe7cd3c47332ee925466", null ],
+    [ "GetAI", "d2/dbb/a21463.html#aa5c3cba6b1ed6cffaac578c5449b9b4e", null ]
 ];

@@ -1,15 +1,7 @@
 var a14447 =
 [
-    [ "npc_janalai_hatcher", "d1/db5/a14447.html#a337e21f5a014d0f9d7a1f614b7245f36", null ],
-    [ "AttackStart", "d1/db5/a14447.html#a5a7826964349ed9adbbdeb7c733dd915", null ],
-    [ "JustEngagedWith", "d1/db5/a14447.html#a54c251278dcfa22052b6c6e49a4abd89", null ],
-    [ "MoveInLineOfSight", "d1/db5/a14447.html#a4ae2157e37bb93b7465e029e526a6ce4", null ],
-    [ "MovementInform", "d1/db5/a14447.html#a3a0170bc53f9f8f96090e34097b90c2c", null ],
-    [ "MoveToNewWaypoint", "d1/db5/a14447.html#ab775a888ae1002eed3ed548ab89ca2e4", null ],
-    [ "Reset", "d1/db5/a14447.html#ab1c3945160c55b2b2d63763eacced473", null ],
-    [ "UpdateAI", "d1/db5/a14447.html#ab5cc0c5f73593128b6d6e023aa4ce609", null ],
-    [ "_isHatching", "d1/db5/a14447.html#aae712db69c870d00d07a37b8611ecaf4", null ],
-    [ "_repeatCount", "d1/db5/a14447.html#acaf411fe3f6ea66d1ed2cd2da2ccaf12", null ],
-    [ "_side", "d1/db5/a14447.html#a177ddd5ff96902363ab708f0c737fc20", null ],
-    [ "_waypoint", "d1/db5/a14447.html#ab39ab27d8057b52b77637faefd48e8e6", null ]
+    [ "boss_blight_wormAI", "d1/db5/a14447.html#af267e395fbd539f871e498dc6745c610", null ],
+    [ "Reset", "d1/db5/a14447.html#a96e27eaba5c9e422981d78123ed9c83d", null ],
+    [ "UpdateAI", "d1/db5/a14447.html#ac8e4c5a7a251173a2afb369498c88a1d", null ],
+    [ "_events", "d1/db5/a14447.html#a65f7fd4f73c727eeb5988d7ec77b94ce", null ]
 ];

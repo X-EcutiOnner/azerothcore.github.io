@@ -1,6 +1,6 @@
 var a25119 =
 [
-    [ "CalculateAmount", "da/dda/a25119.html#af8b61cade7f9daae4b982c2a4c8b4a73", null ],
-    [ "PrepareAuraScript", "da/dda/a25119.html#a3e1d132745f4739b8a3423cb55b0fc9d", null ],
-    [ "Register", "da/dda/a25119.html#a642ce3a74d7163b264ed4674e14fafbc", null ]
+    [ "FilterTargets", "da/dda/a25119.html#ac01bb4bac4f041318937cfc09ed603cd", null ],
+    [ "PrepareSpellScript", "da/dda/a25119.html#a3eb1d8c26653477bed5b7ae0c69b34e9", null ],
+    [ "Register", "da/dda/a25119.html#a658a476f5c2229715a8949aa6ba4f99c", null ]
 ];

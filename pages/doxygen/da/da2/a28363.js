@@ -1,6 +1,5 @@
 var a28363 =
 [
-    [ "go_flamesAI", "d9/da1/a28367.html", "d9/da1/a28367" ],
-    [ "go_flames", "da/da2/a28363.html#a75d49202eaf2078b8276e59944d1ec89", null ],
-    [ "GetAI", "da/da2/a28363.html#aea11412e7d17b744b4e70ec754a1e6cc", null ]
+    [ "AreaTrigger_at_last_rites", "da/da2/a28363.html#a30d1930c76920ab12cf4f9b04fd5f0e4", null ],
+    [ "OnTrigger", "da/da2/a28363.html#a48f6e2041cda24812a165fa0fb62f1b6", null ]
 ];

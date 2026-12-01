@@ -1,7 +1,6 @@
 var a18555 =
 [
-    [ "IceTombSummonEvent", "dc/d2b/a18555.html#a2ead0e5f6eb0c32f5c11f38e667b65d3", null ],
-    [ "Execute", "dc/d2b/a18555.html#aa708b67e60ba0b4fe2334c43aaaca5c7", null ],
-    [ "_owner", "dc/d2b/a18555.html#a1b95617b511dfa7868c59dbdf7e6c4c7", null ],
-    [ "_sindragosaGUID", "dc/d2b/a18555.html#abe61867b29cd4fe3d02268f18b3618ee", null ]
+    [ "npc_big_oozeAI", "dc/d09/a18559.html", "dc/d09/a18559" ],
+    [ "npc_big_ooze", "dc/d2b/a18555.html#a8ae667b2782c53cd808f2e02e29713ee", null ],
+    [ "GetAI", "dc/d2b/a18555.html#ad06308602d69b51ff3f269bda6c465b5", null ]
 ];

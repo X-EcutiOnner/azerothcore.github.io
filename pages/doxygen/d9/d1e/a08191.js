@@ -1,5 +1,6 @@
 var a08191 =
 [
-    [ "IsColorValid", "d9/d1e/a08191.html#a537a2beaa8321095d2d67b8fb655acea", null ],
-    [ "IsTextValid", "d9/d1e/a08191.html#aeaa47302a91b5882afae3950ffc460cc", null ]
+    [ "operator bool", "d9/d1e/a08191.html#a02878c282dfcfd2b9f4eddf99a805fa3", null ],
+    [ "tail", "d9/d1e/a08191.html#a0bd839d0c7a8b7ce84612c80f3ca84e7", null ],
+    [ "token", "d9/d1e/a08191.html#a55e214db8a01ac3c427874d03f1bda54", null ]
 ];

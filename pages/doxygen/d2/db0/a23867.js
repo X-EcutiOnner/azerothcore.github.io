@@ -1,8 +1,6 @@
 var a23867 =
 [
-    [ "FilterTargets", "d2/db0/a23867.html#ae366594b668331a19f384ceb48654c0c", null ],
-    [ "HandleOnHit", "d2/db0/a23867.html#abe5665fde7f01fafdfb55c58d8edbcf1", null ],
-    [ "PrepareSpellScript", "d2/db0/a23867.html#a71aa4018d293391a73d3317c1e80951d", null ],
-    [ "Register", "d2/db0/a23867.html#a3da162fd2cafc2e1236db0c6d4f65440", null ],
-    [ "Validate", "d2/db0/a23867.html#a3747ad271dc659436ae7a8203b964554", null ]
+    [ "HandleScriptEffect", "d2/db0/a23867.html#afae95a49843aa956d627e9bd92f8820f", null ],
+    [ "PrepareSpellScript", "d2/db0/a23867.html#a434945da0a6b64db79cab0e09cbbb286", null ],
+    [ "Register", "d2/db0/a23867.html#a396acb663b8c9151196b8fedea3660c7", null ]
 ];

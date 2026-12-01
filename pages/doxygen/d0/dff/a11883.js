@@ -1,8 +1,6 @@
 var a11883 =
 [
-    [ "SkillDiscoveryEntry", "d0/dff/a11883.html#a54c0f12153c6e63a37e5da44d233b271", null ],
-    [ "SkillDiscoveryEntry", "d0/dff/a11883.html#a301cae078fe1943cae045e94dc3d38ad", null ],
-    [ "chance", "d0/dff/a11883.html#a71cf2c48937e5a2a3c6dd8c499a860a7", null ],
-    [ "reqSkillValue", "d0/dff/a11883.html#a61e0edc8fee1fa4045d846668d08449c", null ],
-    [ "spellId", "d0/dff/a11883.html#a75ca40729917317173b2953c8f47f833", null ]
+    [ "AccountData", "d0/dff/a11883.html#a593303fb86ec3ac592ee933b8d057fe8", null ],
+    [ "Data", "d0/dff/a11883.html#aa45f3f93f643b4dd9ea4d269e3b5462d", null ],
+    [ "Time", "d0/dff/a11883.html#a38b2049e50845641cc380b6786e68ac5", null ]
 ];

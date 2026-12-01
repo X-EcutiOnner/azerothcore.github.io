@@ -1,7 +1,7 @@
 var a17131 =
 [
-    [ "FilterTargets", "d3/ddb/a17131.html#a304da18e36ff67c34b80ab39583f8c96", null ],
-    [ "HandleScript", "d3/ddb/a17131.html#adf99670bcf862288f513d2a26cbc256a", null ],
-    [ "PrepareSpellScript", "d3/ddb/a17131.html#a976cb3c956d37fc9870494b0a6b8d9ee", null ],
-    [ "Register", "d3/ddb/a17131.html#a4513de251b2f3d52fe44b7f7e715007c", null ]
+    [ "npc_toc_retro_paladinAI", "d3/ddb/a17131.html#afe933281cea61c9a4f3ded76290a3b72", null ],
+    [ "myCanCast", "d3/ddb/a17131.html#a271b1d0855dbd2e38ecb6ea62140012f", null ],
+    [ "UpdateAI", "d3/ddb/a17131.html#a105d6b9c133c1147b310826d7be416f5", null ],
+    [ "events", "d3/ddb/a17131.html#a7078c28d5392bc77d577fa7a6f96b9d7", null ]
 ];

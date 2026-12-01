@@ -1,14 +1,9 @@
 var a00089 =
 [
-    [ "ExtraAttackChainProcTest", "df/dfa/a30161.html", "df/dfa/a30161" ],
-    [ "TEST_F", "db/dab/a00089.html#abc49b8d509a71311b8f4ab364e4da973", null ],
-    [ "TEST_F", "db/dab/a00089.html#a42dbae4a1b1bebe552097cb6d7192996", null ],
-    [ "TEST_F", "db/dab/a00089.html#a496682ab03245df2e7c1e539fe7a1b3c", null ],
-    [ "TEST_F", "db/dab/a00089.html#ae45135f1555115aa04a957f7786ef8eb", null ],
-    [ "TEST_F", "db/dab/a00089.html#a510139ca0dbe6b263f79cdf71e8f3104", null ],
-    [ "TEST_F", "db/dab/a00089.html#aca644b360370337d76d0d1f955f4bf91", null ],
-    [ "TEST_F", "db/dab/a00089.html#a9dbad8c1ef4a5f8cd46f58762938ef28", null ],
-    [ "TEST_F", "db/dab/a00089.html#ae32b028257e04cd926bd3c20a6a63a02", null ],
-    [ "SPELL_HAND_OF_JUSTICE", "db/dab/a00089.html#a82bc87ae06a613c804e98c7f1584cebd", null ],
-    [ "SPELL_RECKONING", "db/dab/a00089.html#a3d5a3ceb207bb46f5ccfce1e6c3e3a48", null ]
+    [ "MMAP::MapTiles", "db/d17/a30587.html", "db/d17/a30587" ],
+    [ "MMAP::Tile", "df/df1/a30591.html", "df/df1/a30591" ],
+    [ "MMAP::TileInfo", "dc/d61/a30595.html", "dc/d61/a30595" ],
+    [ "MMAP::TileBuilder", "d6/dc0/a30599.html", "d6/dc0/a30599" ],
+    [ "MMAP::MapBuilder", "d5/d2b/a30603.html", "d5/d2b/a30603" ],
+    [ "TileList", "db/dab/a00089.html#aa2aae6f254337f29866a5d240d5ec2b1", null ]
 ];

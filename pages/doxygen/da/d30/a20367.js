@@ -1,7 +1,12 @@
 var a20367 =
 [
-    [ "boss_flame_leviathan_safety_container", "da/d30/a20367.html#a4519a6bf9c96ff13df4ae019b02f3593", null ],
-    [ "MovementInform", "da/d30/a20367.html#a42842de299fd9346cc0d61b649b652a4", null ],
-    [ "UpdateAI", "da/d30/a20367.html#a55119d077f905a8207ad2afbe31f17a4", null ],
-    [ "_allowTimer", "da/d30/a20367.html#a70134398c054c837407d6a22591a2d96", null ]
+    [ "npc_auriaya_feral_defender", "da/d30/a20367.html#a84425204b0ad06789edb331ed8495774", null ],
+    [ "DamageTaken", "da/d30/a20367.html#aaebbf27345a546bf66e4ab7ed8eae556", null ],
+    [ "DoAction", "da/d30/a20367.html#aea39a90b4e66796c37dde02687a9b2ad", null ],
+    [ "JustDied", "da/d30/a20367.html#aa86cb08096ba0e43280f23d9acd0bfa1", null ],
+    [ "JustEngagedWith", "da/d30/a20367.html#a3d91f99b57ba4d72b526a13f671961ce", null ],
+    [ "JustSummoned", "da/d30/a20367.html#acea3175bcd4df4cf88dc9561c01bee64", null ],
+    [ "Reset", "da/d30/a20367.html#a02b09b7dfdd4036827bb474a57296491", null ],
+    [ "UpdateAI", "da/d30/a20367.html#a7b40afef6b58e7a41b2d00bccbdfe311", null ],
+    [ "_summons", "da/d30/a20367.html#a0b7960f590ba76068c377cf08291ce35", null ]
 ];

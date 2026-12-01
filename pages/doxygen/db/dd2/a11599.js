@@ -1,6 +1,6 @@
 var a11599 =
 [
-    [ "DismissCritter", "db/dd2/a11599.html#a87e35583063b340f014d21cd02c54cab", null ],
-    [ "Read", "db/dd2/a11599.html#a411b65505e8a332ecf9291a670dc38c4", null ],
-    [ "CritterGUID", "db/dd2/a11599.html#a89c071e81c9d39c099c32c4976f15304", null ]
+    [ "Hello", "db/dd2/a11599.html#ad5db4a2f7844da17680932ef154f6ecc", null ],
+    [ "Read", "db/dd2/a11599.html#a23da60884c312ba0c4da2aeba3385b53", null ],
+    [ "Unit", "db/dd2/a11599.html#a611072003e33b830146fa158646e8ac5", null ]
 ];

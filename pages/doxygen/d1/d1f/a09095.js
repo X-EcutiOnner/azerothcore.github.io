@@ -1,9 +1,6 @@
 var a09095 =
 [
-    [ "PendingSpellCastRequest", "d1/d1f/a09095.html#aa09e9b9fcaec6d10dff4916bec15ab04", null ],
-    [ "cancelInProgress", "d1/d1f/a09095.html#a726b6e423b23f8c12c65e07809462ad1", null ],
-    [ "category", "d1/d1f/a09095.html#a51a702f257b784dac4556397dd1c0be4", null ],
-    [ "isItem", "d1/d1f/a09095.html#a9e50a954b3da1f3b39894f1d3d7a932f", null ],
-    [ "requestPacket", "d1/d1f/a09095.html#a6ee868c6161e49dc8774ab357f313116", null ],
-    [ "spellId", "d1/d1f/a09095.html#a28f12287e339fd0c6cc9ea8c89c26113", null ]
+    [ "PlayerCreateInfoItem", "d1/d1f/a09095.html#aba5495af3d4c463f7f65fa1851879d3b", null ],
+    [ "item_amount", "d1/d1f/a09095.html#a2cc481d54ec0c8a58477803364f40b2a", null ],
+    [ "item_id", "d1/d1f/a09095.html#a54e5593fe1a1e06b16963c96f1840a2a", null ]
 ];

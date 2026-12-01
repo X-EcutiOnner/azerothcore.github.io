@@ -1,6 +1,6 @@
 var a14283 =
 [
-    [ "OnRemove", "d3/d55/a14283.html#aedad236b202300eee0925e3600b87bfa", null ],
-    [ "PrepareAuraScript", "d3/d55/a14283.html#acfdeb98e274989e378d4d4c800306a24", null ],
-    [ "Register", "d3/d55/a14283.html#a0d820ca108e3aabe87ab5867d997264c", null ]
+    [ "npc_ravenclaw_apparitionAI", "d8/d56/a14287.html", "d8/d56/a14287" ],
+    [ "npc_ravenclaw_apparition", "d3/d55/a14283.html#a961044571250519e62d7d33633974038", null ],
+    [ "GetAI", "d3/d55/a14283.html#a9de4a85f8318ff8b1ad30aa4c8f15765", null ]
 ];

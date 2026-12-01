@@ -1,6 +1,8 @@
 var a12151 =
 [
-    [ "AuraDispelHandler", "d5/de3/a12151.html#ab6e675b4db931c601b3d6aef65ae0ff6", null ],
-    [ "Call", "d5/de3/a12151.html#a147d8a6d95f011f27600d052ef7b4000", null ],
-    [ "pHandlerScript", "d5/de3/a12151.html#ab7dd73a36aa517354a023deb7db0cf19", null ]
+    [ "target_mapId", "d5/de3/a12151.html#a6dbbb558810388e0d051d84a0279a444", null ],
+    [ "target_Orientation", "d5/de3/a12151.html#a7e30264eff9ece771dfaa421ef987b2a", null ],
+    [ "target_X", "d5/de3/a12151.html#aa78b3d4cfb4277bcb1bf6a31ffc87546", null ],
+    [ "target_Y", "d5/de3/a12151.html#a6f432d8770adebf513346713b7890b5c", null ],
+    [ "target_Z", "d5/de3/a12151.html#a3af706b81f8fbef12277c518964f717a", null ]
 ];

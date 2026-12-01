@@ -1,5 +1,9 @@
 var a13379 =
 [
-    [ "PrepareSpellScript", "d9/d05/a13379.html#a50d6ebe961a0841e10537a434a741072", null ],
-    [ "Register", "d9/d05/a13379.html#abc2f73133448278e0bf1bc589917dfd1", null ]
+    [ "boss_curator", "d9/d05/a13379.html#a41b65078d0822ba87f3e40fc7bb10a40", null ],
+    [ "JustDied", "d9/d05/a13379.html#a5617f51f51304682d48af11fdb0c6b8b", null ],
+    [ "JustEngagedWith", "d9/d05/a13379.html#a848f477a101956662389cab5ffcc0727", null ],
+    [ "JustSummoned", "d9/d05/a13379.html#ac779d275e03e6ba190617d215b217ce5", null ],
+    [ "KilledUnit", "d9/d05/a13379.html#a9bfb89a8747251e4a84eb2f94a547f0d", null ],
+    [ "Reset", "d9/d05/a13379.html#af6fbf3c3d77f9f052f11974f7b54feab", null ]
 ];

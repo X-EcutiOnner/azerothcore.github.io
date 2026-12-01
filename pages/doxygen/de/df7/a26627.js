@@ -1,7 +1,7 @@
 var a26627 =
 [
-    [ "CheckProc", "de/df7/a26627.html#a325336c96dad74ec221c07817222fee1", null ],
-    [ "HandleProc", "de/df7/a26627.html#a75c8e4664e75afd2129b6e5f047d74e3", null ],
-    [ "PrepareAuraScript", "de/df7/a26627.html#a30f6dd531d4316b4bbb3297af2c17e2e", null ],
-    [ "Register", "de/df7/a26627.html#a6c86a4cf273d90086c4ebdbcaa6b6632", null ]
+    [ "HandlePeriodicDummy", "de/df7/a26627.html#ac8ca6a69b47cb2316b93e1953e233f8f", null ],
+    [ "PrepareAuraScript", "de/df7/a26627.html#a1c85329bcafd6c327d1862feabc1eed0", null ],
+    [ "Register", "de/df7/a26627.html#a0c43d96bf2e59fd67790f327cf14d71e", null ],
+    [ "Validate", "de/df7/a26627.html#a7c3f4223a709e3cbb7d4a5b4b6a9e1c5", null ]
 ];

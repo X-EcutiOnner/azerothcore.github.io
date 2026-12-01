@@ -1,7 +1,6 @@
 var a22035 =
 [
-    [ "HandleDummy", "d5/dfa/a22035.html#ae180aea347e73fcce44e9ac3ff33d0ce", null ],
-    [ "PrepareSpellScript", "d5/dfa/a22035.html#a9d863ad1d44a9d5dc2b212ef0c414626", null ],
-    [ "Register", "d5/dfa/a22035.html#a45f80e0436f93a597deb4653852df6a1", null ],
-    [ "Validate", "d5/dfa/a22035.html#ad13fdade1fb7455485bfd68687de53c5", null ]
+    [ "npc_q24545_lich_kingAI", "d2/daf/a22039.html", "d2/daf/a22039" ],
+    [ "npc_q24545_lich_king", "d5/dfa/a22035.html#a1864564dee4f66f1b29850b8b0f6fa29", null ],
+    [ "GetAI", "d5/dfa/a22035.html#aade5ad8ba215d0571185596aa40cf9b2", null ]
 ];

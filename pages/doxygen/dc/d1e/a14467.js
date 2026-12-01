@@ -1,16 +1,10 @@
 var a14467 =
 [
-    [ "boss_zuljin", "dc/d1e/a14467.html#a8acdf347d7f982c07614c89a101daae0", null ],
-    [ "EnterEvadeMode", "dc/d1e/a14467.html#a1b3da85aa5f4abac16256aa691d035a3", null ],
-    [ "EnterPhase", "dc/d1e/a14467.html#ae9970dba905b947a22c4ddf36bdcb656", null ],
-    [ "GetGUID", "dc/d1e/a14467.html#a29548891ef8efaa5d6baa384e7b9000a", null ],
-    [ "JustDied", "dc/d1e/a14467.html#a2e00e8311c0463a37de87668882ffeec", null ],
-    [ "JustEngagedWith", "dc/d1e/a14467.html#ab6854461a5116e94c9f0ca971a3f89ef", null ],
-    [ "KilledUnit", "dc/d1e/a14467.html#adf220cb760b77cfd09ed746705529064", null ],
-    [ "MovementInform", "dc/d1e/a14467.html#a61501941861f8838392fc8cdbe59feff", null ],
-    [ "Reset", "dc/d1e/a14467.html#a2fe7c0338eb4698cc0aae252f4b14f02", null ],
-    [ "SpawnAdds", "dc/d1e/a14467.html#a83eb0799a25f19eedddd96e609134778", null ],
-    [ "SpellHitTarget", "dc/d1e/a14467.html#aab3558edc5b90be23040077d88e21725", null ],
-    [ "_chargeTargetGUID", "dc/d1e/a14467.html#a3b26fe2e82019ea5ce110d2d0a78f47e", null ],
-    [ "_nextPhase", "dc/d1e/a14467.html#a4fc9983cb34313affa56c243a4164a4a", null ]
+    [ "npc_lady_sylvanas_windrunner_bfuAI", "dc/d1e/a14467.html#af7d495f489979690615d091bbd9d539b", null ],
+    [ "CanAIAttack", "dc/d1e/a14467.html#af332a66852c9499912d8ef4959f394f5", null ],
+    [ "InitializeAI", "dc/d1e/a14467.html#a66fcb4b5130ff03f1926eec3b4d9ff6a", null ],
+    [ "JustRespawned", "dc/d1e/a14467.html#a70b83dd31e8a8214b5d09f9a4ca7347a", null ],
+    [ "Reset", "dc/d1e/a14467.html#a2c5e519bd2a1699b74811c92bb217d20", null ],
+    [ "UpdateAI", "dc/d1e/a14467.html#ae1e9308f730ac948f96d4fceba914cdb", null ],
+    [ "_events", "dc/d1e/a14467.html#a7078f4c552f741afdc8ecbd1746e31c4", null ]
 ];

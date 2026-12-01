@@ -1,6 +1,5 @@
 var a26787 =
 [
-    [ "CheckProc", "db/ded/a26787.html#a6d19e939f4145f4226f88777e37c7514", null ],
-    [ "PrepareAuraScript", "db/ded/a26787.html#a821456f72ba2f38ecc31040560ea155f", null ],
-    [ "Register", "db/ded/a26787.html#a63a0773da832d8490d952de35fe5a29d", null ]
+    [ "Trigger", "db/ded/a26787.html#aa16aba75a066e83cb56660a0e29e7453", null ],
+    [ "Validate", "db/ded/a26787.html#a6c38df91dbe0cf277d1d50a40edd4589", null ]
 ];

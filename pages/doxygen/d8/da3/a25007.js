@@ -1,7 +1,6 @@
 var a25007 =
 [
-    [ "FilterTargets", "d8/da3/a25007.html#af6daf7022fc4cd18909056089c249c8a", null ],
-    [ "HandleDummy", "d8/da3/a25007.html#ab8f8fec8c95f471a04d642fa0dcbe3e6", null ],
-    [ "PrepareSpellScript", "d8/da3/a25007.html#a3ec1d43d3eb6ecca128ddda3c0f81efc", null ],
-    [ "Register", "d8/da3/a25007.html#ae662a050ce4cac47b6bd0d0b0c5b1e16", null ]
+    [ "HandleScriptEffect", "d8/da3/a25007.html#ad9863535a38094779e765fe65450ce55", null ],
+    [ "PrepareSpellScript", "d8/da3/a25007.html#a653061d36c204fbd0d2dc1f983864bf1", null ],
+    [ "Register", "d8/da3/a25007.html#a5019887a078af86682eea3974bacf6dc", null ]
 ];

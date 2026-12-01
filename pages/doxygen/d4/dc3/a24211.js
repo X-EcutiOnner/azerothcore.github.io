@@ -1,11 +1,7 @@
 var a24211 =
 [
-    [ "npc_aeranasAI", "d4/dc3/a24211.html#a2142cebc84e64919fa5c2ef630453282", null ],
-    [ "JustReachedHome", "d4/dc3/a24211.html#a0c48e1cebec95e6de0b7d02a22658c40", null ],
-    [ "Reset", "d4/dc3/a24211.html#a2c1bbe079c065745782adfa13b030515", null ],
-    [ "UpdateAI", "d4/dc3/a24211.html#ae192a3b38c0ec65cddfce3b95d15555a", null ],
-    [ "_defeated", "d4/dc3/a24211.html#a2c604dfa9deaaff7b71116b5b54c8771", null ],
-    [ "envelopingWinds_Timer", "d4/dc3/a24211.html#a566b5d648abe630efc191f9d6d4938a2", null ],
-    [ "faction_Timer", "d4/dc3/a24211.html#aac071887c100f91cc7ffc545ea6439d9", null ],
-    [ "shock_Timer", "d4/dc3/a24211.html#aba8ad016f0e470b07163fef07b603380", null ]
+    [ "boss_gatewatcher_iron_hand", "d4/dc3/a24211.html#aef70e713007af38b510f0a3b8c082b24", null ],
+    [ "JustDied", "d4/dc3/a24211.html#a36b10cd02b35b6e106687b08bc80bfa6", null ],
+    [ "JustEngagedWith", "d4/dc3/a24211.html#a14a0a7b0df6f2abca0b0b1616fc1c9be", null ],
+    [ "KilledUnit", "d4/dc3/a24211.html#a1973142412b4094dbd9fa51600741148", null ]
 ];

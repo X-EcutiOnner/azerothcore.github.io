@@ -1,6 +1,6 @@
 var a20787 =
 [
-    [ "ModDest", "da/d71/a20787.html#aae907d93c4c5d951b39c6c71aa647dee", null ],
-    [ "PrepareSpellScript", "da/d71/a20787.html#a028184d1e5a2898d7b6ba7a545683f48", null ],
-    [ "Register", "da/d71/a20787.html#ae9b8d62283a23d7cfcd2ec5d92df7bbe", null ]
+    [ "HandleInstaKill", "da/d71/a20787.html#a593786eb89bf77e05dad4b502ffc1925", null ],
+    [ "PrepareSpellScript", "da/d71/a20787.html#aa89401a4c6b1c85e4242bda45933b0ad", null ],
+    [ "Register", "da/d71/a20787.html#a46f2c2658e6b55f091bf8894f06a787c", null ]
 ];

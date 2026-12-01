@@ -1,10 +1,6 @@
 var a06707 =
 [
-    [ "bvar", "d3/d06/a06707.html#aa6e8fda81f0f4b6d8f6e984616b5952d", null ],
-    [ "gob", "d3/d06/a06707.html#ad654cef8dd1ab99af027ff31c160a36d", null ],
-    [ "holder", "d3/d06/a06707.html#a46e408867f98388ecf66692438d48000", null ],
-    [ "spell", "d3/d06/a06707.html#a6678b172ab306d90b04341dcb17a132e", null ],
-    [ "unit", "d3/d06/a06707.html#a210df2cde720f8eb4c956444fb536150", null ],
-    [ "var0", "d3/d06/a06707.html#a4d90bbe920dca0d5a5be8e2a93a0af99", null ],
-    [ "var1", "d3/d06/a06707.html#a6aafd8266267ea053a538a813acccb78", null ]
+    [ "PermissibleOrderPred", "d3/d06/a06707.html#a0f99979c533fb388a2086f419c110f2b", null ],
+    [ "operator()", "d3/d06/a06707.html#a42027be1e7cb7a3589caeafea25d2f75", null ],
+    [ "_obj", "d3/d06/a06707.html#a5872cf90e79107749c4900cb471b2f16", null ]
 ];

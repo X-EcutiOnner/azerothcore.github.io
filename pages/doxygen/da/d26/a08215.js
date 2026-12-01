@@ -1,5 +1,4 @@
 var a08215 =
 [
-    [ "IsColorValid", "da/d26/a08215.html#a075621e69c80c128ec44cfb4f3ba0cf6", null ],
-    [ "IsTextValid", "da/d26/a08215.html#a33f6c3e46c24571a8eec083087618fed", null ]
+    [ "ChatCommandResult", "da/d26/a08215.html#a6150ebd46977676b2ddeebfb818e86a9", null ]
 ];

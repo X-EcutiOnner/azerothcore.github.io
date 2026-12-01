@@ -1,6 +1,5 @@
 var a21783 =
 [
-    [ "HandleEffect", "d2/dcc/a21783.html#a6732d51d5de34b3e737cc785fb2ab43e", null ],
-    [ "PrepareSpellScript", "d2/dcc/a21783.html#aec199e9f9651267fac88bd86be326bb4", null ],
-    [ "Register", "d2/dcc/a21783.html#a14bd854db86750704c8377d457dea360", null ]
+    [ "npc_khunok_the_behemothAI", "d2/dcc/a21783.html#a435ac0418fe4bba1d2877ce6bea6451c", null ],
+    [ "MoveInLineOfSight", "d2/dcc/a21783.html#a5d54954a159da764aa7b83579e03688c", null ]
 ];

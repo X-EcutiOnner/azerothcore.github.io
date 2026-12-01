@@ -1,17 +1,19 @@
 var a22747 =
 [
-    [ "OutdoorPvPSI", "da/d46/a22747.html#a89bf2d913b7d68ee921ef4b9aeea61e1", null ],
-    [ "FillInitialWorldStates", "da/d46/a22747.html#a7392eed60ec3307bdea4ed35cd859077", null ],
-    [ "HandleAreaTrigger", "da/d46/a22747.html#a7c6d70d7a611752456c55d13420ff840", null ],
-    [ "HandleCustomSpell", "da/d46/a22747.html#a10853a2f5766b6fc75044a20b281a198", null ],
-    [ "HandleDropFlag", "da/d46/a22747.html#a9238a5007253d84d66192bd340d8311a", null ],
-    [ "HandlePlayerEnterZone", "da/d46/a22747.html#ad2cabd461406a61e40411850b3d31c0c", null ],
-    [ "HandlePlayerLeaveZone", "da/d46/a22747.html#aa06088b1d80072577e6fc7653a214512", null ],
-    [ "SendRemoveWorldStates", "da/d46/a22747.html#aae7deda0662b28f6fc0e16115a65304b", null ],
-    [ "SetupOutdoorPvP", "da/d46/a22747.html#a401da5bef2350c4eb21b249b4f8b3e40", null ],
-    [ "Update", "da/d46/a22747.html#a56bda08a795a4b0cd1c52ec448920fac", null ],
-    [ "UpdateWorldState", "da/d46/a22747.html#a81f4362ece83f37f14471926e9a85fb3", null ],
-    [ "m_Gathered_A", "da/d46/a22747.html#ab532337ab7e66e1489221e3189e48bac", null ],
-    [ "m_Gathered_H", "da/d46/a22747.html#abcd36fe918edbbea387573bd5fab89e7", null ],
-    [ "m_LastController", "da/d46/a22747.html#a05c33cec2d0c1a9fe31cb3d9ba3f3c1c", null ]
+    [ "npc_overlord_drakuru_betrayal", "da/d46/a22747.html#ab15331d6fd3a2783a4c95d49e4dbe7b2", null ],
+    [ "DamageTaken", "da/d46/a22747.html#a7425750b8bd904de4bdf90a70f17ba52", null ],
+    [ "DoAction", "da/d46/a22747.html#aece047445959751d8bff83ed3555a382", null ],
+    [ "EnterEvadeMode", "da/d46/a22747.html#ae7927006050c6eab309671b2d39ac74e", null ],
+    [ "IsPlayerOnQuest", "da/d46/a22747.html#a95f42c51b10eeeb8f238572f4190b777", null ],
+    [ "JustEngagedWith", "da/d46/a22747.html#a3781dde3a7fb066620ada4bda214d9d7", null ],
+    [ "JustSummoned", "da/d46/a22747.html#a7a28c8050615a13148092b1d6f0f8bea", null ],
+    [ "MoveInLineOfSight", "da/d46/a22747.html#a27173bdb8e63f52563cbf15f10bfeb8a", null ],
+    [ "Reset", "da/d46/a22747.html#aafcf7f832f3c5412bc1c71fc59dec003", null ],
+    [ "SpellHit", "da/d46/a22747.html#a92cd659095e45c414a2c05672a70aaeb", null ],
+    [ "SpellHitTarget", "da/d46/a22747.html#abd7728d7ac2a59b436385069ffc62c9d", null ],
+    [ "UpdateAI", "da/d46/a22747.html#a25d0591a131f2e49b9d5c97ed2f2586e", null ],
+    [ "_lichGUID", "da/d46/a22747.html#ae921b29ac3e5d5f7b39cd660848242f0", null ],
+    [ "_playerGUID", "da/d46/a22747.html#a3f4a61d141c51a29eaefc8118b5311e0", null ],
+    [ "_state", "da/d46/a22747.html#ac99fa024d5c71c37e94d0ff17808e2d4", null ],
+    [ "_summons", "da/d46/a22747.html#a2fbda53115c9b69d2d01a77b3b60710d", null ]
 ];

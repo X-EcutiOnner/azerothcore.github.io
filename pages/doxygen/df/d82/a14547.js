@@ -1,15 +1,15 @@
 var a14547 =
 [
-    [ "boss_arlokkAI", "df/d82/a14547.html#adb598bf47620cd077fb689fb8f9a4ad8", null ],
-    [ "EnterEvadeMode", "df/d82/a14547.html#a8553c4d173e7c39315f022f69587c6c0", null ],
-    [ "JustDied", "df/d82/a14547.html#ac03a6599a5b41e01bd4ed9ebd55cc0ba", null ],
-    [ "JustEngagedWith", "df/d82/a14547.html#ac4ee55299a9389c4fee1ad96140b00d0", null ],
-    [ "JustReachedHome", "df/d82/a14547.html#ab0499a80ea8406457e6bfaac96eae975", null ],
-    [ "Reset", "df/d82/a14547.html#a3ea2c720ac5c4b1fa6ea4d2eb8bf163f", null ],
-    [ "SetData", "df/d82/a14547.html#a7eedf1d1b55740698c314d4afbb2b0b2", null ],
-    [ "UpdateAI", "df/d82/a14547.html#a3a2d07d42be88244c0c72b998792dd28", null ],
-    [ "_summonCountA", "df/d82/a14547.html#a77f83909fca59d1c5d72dc583d7ec22e", null ],
-    [ "_summonCountB", "df/d82/a14547.html#a7e7d091ea00fb42e7f97cb79168e0dc3", null ],
-    [ "_triggersSideAGUID", "df/d82/a14547.html#aedc8dda728ed849f33dc83396da51bce", null ],
-    [ "_triggersSideBGUID", "df/d82/a14547.html#a0fc797fd56c4f12272b647087492670a", null ]
+    [ "npc_janalai_hatcher", "df/d82/a14547.html#a337e21f5a014d0f9d7a1f614b7245f36", null ],
+    [ "AttackStart", "df/d82/a14547.html#a5a7826964349ed9adbbdeb7c733dd915", null ],
+    [ "JustEngagedWith", "df/d82/a14547.html#a54c251278dcfa22052b6c6e49a4abd89", null ],
+    [ "MoveInLineOfSight", "df/d82/a14547.html#a4ae2157e37bb93b7465e029e526a6ce4", null ],
+    [ "MovementInform", "df/d82/a14547.html#a3a0170bc53f9f8f96090e34097b90c2c", null ],
+    [ "MoveToNewWaypoint", "df/d82/a14547.html#ab775a888ae1002eed3ed548ab89ca2e4", null ],
+    [ "Reset", "df/d82/a14547.html#ab1c3945160c55b2b2d63763eacced473", null ],
+    [ "UpdateAI", "df/d82/a14547.html#ab5cc0c5f73593128b6d6e023aa4ce609", null ],
+    [ "_isHatching", "df/d82/a14547.html#aae712db69c870d00d07a37b8611ecaf4", null ],
+    [ "_repeatCount", "df/d82/a14547.html#acaf411fe3f6ea66d1ed2cd2da2ccaf12", null ],
+    [ "_side", "df/d82/a14547.html#a177ddd5ff96902363ab708f0c737fc20", null ],
+    [ "_waypoint", "df/d82/a14547.html#ab39ab27d8057b52b77637faefd48e8e6", null ]
 ];

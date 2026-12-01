@@ -1,10 +1,5 @@
 var a07663 =
 [
-    [ "CreatureBottom", "dd/d34/a07663.html#aaa8fe59aa58bf02934bf87f636582637", null ],
-    [ "CreatureTop", "dd/d34/a07663.html#a98a71fcf0d3a1f98ba4dab56d1a3c64b", null ],
-    [ "GameObject", "dd/d34/a07663.html#abc26a328692fc048d9040c44f360f4c4", null ],
-    [ "nbCreatureBottom", "dd/d34/a07663.html#ade8af6bff39a72f7052b7b0db14b207d", null ],
-    [ "nbCreatureTop", "dd/d34/a07663.html#a38ab7536e0682efd7080b823569d504b", null ],
-    [ "nbObject", "dd/d34/a07663.html#ad1e431e7205aee7fa7f8f0dd9a155c97", null ],
-    [ "towerEntry", "dd/d34/a07663.html#a1c0edf97a599773b688954f2e966e794", null ]
+    [ "AuctionSearchAdd", "dd/d34/a07663.html#a40116c721d736fe362a3dab56e6b3113", null ],
+    [ "searchableAuctionEntry", "dd/d34/a07663.html#a48e000b0e7d9411676fd2ccacf283163", null ]
 ];

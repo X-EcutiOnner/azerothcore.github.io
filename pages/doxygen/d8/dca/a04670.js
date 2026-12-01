@@ -1,13 +1,5 @@
 var a04670 =
 [
-    [ "instance_halls_of_lightning", "d1/d16/a20089.html", "d1/d16/a20089" ],
-    [ "instance_halls_of_lightning::instance_halls_of_lightning_InstanceMapScript", "da/db7/a20093.html", "da/db7/a20093" ],
-    [ "at_hol_hall_of_watchers", "df/d54/a20097.html", "df/d54/a20097" ],
-    [ "TitaniumHallwaySpells", "d8/dca/a04670.html#acb18ad00890035d01ae1c735f67fd0c8", [
-      [ "SPELL_FREEZE_ANIM", "d8/dca/a04670.html#acb18ad00890035d01ae1c735f67fd0c8a09463e66b152e3f856401806af0a4823", null ],
-      [ "SPELL_AWAKEN", "d8/dca/a04670.html#acb18ad00890035d01ae1c735f67fd0c8a76e1fd225869c359917096a4030f4799", null ]
-    ] ],
-    [ "AddSC_instance_halls_of_lightning", "d8/dca/a04670.html#acb5e7d848388449d05e307ed07fbcfc6", null ],
-    [ "doorData", "d8/dca/a04670.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ],
-    [ "gameObjectData", "d8/dca/a04670.html#a1461582839e3b7fdbb7397e5d2086e31", null ]
+    [ "cheat_commandscript", "df/dd9/a12619.html", "df/dd9/a12619" ],
+    [ "AddSC_cheat_commandscript", "d8/dca/a04670.html#aafc88882ff0af0beb4632ec2c929fc8c", null ]
 ];

@@ -1,6 +1,6 @@
 var a22295 =
 [
-    [ "npc_infra_green_bomber_genericAI", "d7/d79/a22299.html", "d7/d79/a22299" ],
-    [ "npc_infra_green_bomber_generic", "d8/d84/a22295.html#a39134a09376c35f15e99377cd28ac6ff", null ],
-    [ "GetAI", "d8/d84/a22295.html#ad21ce86a9c88f2ee77acb1d130fd4696", null ]
+    [ "npc_black_knight_graveyardAI", "d7/d79/a22299.html", "d7/d79/a22299" ],
+    [ "npc_black_knight_graveyard", "d8/d84/a22295.html#a2ce61ba254916f1f8b7a7658f96b67d5", null ],
+    [ "GetAI", "d8/d84/a22295.html#aab382cd1b7561c0db9c9f4c81247e540", null ]
 ];

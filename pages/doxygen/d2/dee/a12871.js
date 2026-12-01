@@ -1,8 +1,5 @@
 var a12871 =
 [
-    [ "CheckProc", "d2/dee/a12871.html#a08e84f2b2ff25ed7e260e61251f9cdb9", null ],
-    [ "HandleProc", "d2/dee/a12871.html#afd3d4786f739566056b69390553d9c71", null ],
-    [ "PrepareAuraScript", "d2/dee/a12871.html#a3ba84d4fd311a91efa685980ffec8d77", null ],
-    [ "Register", "d2/dee/a12871.html#aa36a2e10a6fd67fa74d08e20dc806744", null ],
-    [ "Validate", "d2/dee/a12871.html#aeff8b89300bb5d3589a46a4f66cfd77d", null ]
+    [ "amount", "d2/dee/a12871.html#a35b1ecbfecae77f1cb7a0a52eafc5f7b", null ],
+    [ "entry", "d2/dee/a12871.html#ac3d4d211ebb927b1b9a376ee956e1b26", null ]
 ];

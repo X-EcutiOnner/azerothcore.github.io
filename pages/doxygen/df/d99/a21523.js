@@ -1,7 +1,6 @@
 var a21523 =
 [
-    [ "HandleScript", "df/d99/a21523.html#a47b991c20c523d151893fefd9d487714", null ],
-    [ "PrepareSpellScript", "df/d99/a21523.html#ab2db47d0a2694c0734db600e810e190d", null ],
-    [ "Register", "df/d99/a21523.html#a3c2e7eb24506b43730f2e971fab81c75", null ],
-    [ "Validate", "df/d99/a21523.html#a89d601f6036fe38238767281f3427e54", null ]
+    [ "CanBeAppliedOn", "df/d99/a21523.html#ad92126f58e8ac8c83449725bc29fda8b", null ],
+    [ "PrepareAuraScript", "df/d99/a21523.html#aaa7631a3d8a5476da6e051de90f34ee4", null ],
+    [ "Register", "df/d99/a21523.html#a9a3e0c1a86cfc1b9747810cfca76f784", null ]
 ];

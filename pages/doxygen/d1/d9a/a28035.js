@@ -1,7 +1,6 @@
 var a28035 =
 [
-    [ "HandleDummy", "d1/d9a/a28035.html#a3af91500357eb127f813334bdf538dbd", null ],
-    [ "PrepareSpellScript", "d1/d9a/a28035.html#ae34ff5e6027efecc34fa770690df5887", null ],
-    [ "Register", "d1/d9a/a28035.html#add4e4d484008d1e1cf63e36c6b6e9757", null ],
-    [ "Validate", "d1/d9a/a28035.html#a0b107442c0b76a018cc019f776c0b785", null ]
+    [ "HandleAfterHit", "d1/d9a/a28035.html#a177bcf10d6b8fa586ff0cac3834367f9", null ],
+    [ "PrepareSpellScript", "d1/d9a/a28035.html#ac16ef2ff92440deab6c69f4824bdd619", null ],
+    [ "Register", "d1/d9a/a28035.html#a46fe3d7ebd663d1cb27aa473a56e81eb", null ]
 ];

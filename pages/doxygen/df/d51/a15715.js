@@ -1,6 +1,7 @@
 var a15715 =
 [
-    [ "FilterTargets", "df/d51/a15715.html#a8fa6932a6cf291d8ab40140b171e1c17", null ],
-    [ "PrepareSpellScript", "df/d51/a15715.html#a5e93e2cb92db31be03703ab2e5d082cd", null ],
-    [ "Register", "df/d51/a15715.html#a0e3a6fd6f3de3d81f535d67451568c45", null ]
+    [ "boss_kurinnaxx", "df/d51/a15715.html#aa8b471e6239080b2a5f70e50e07a9621", null ],
+    [ "InitializeAI", "df/d51/a15715.html#a0e249007d5bf29eb0cff307045ef9eb3", null ],
+    [ "JustDied", "df/d51/a15715.html#adb749c8737888a099ad7a3d58292a612", null ],
+    [ "JustEngagedWith", "df/d51/a15715.html#a451cd7ee80b0428a199c33012562bdb3", null ]
 ];

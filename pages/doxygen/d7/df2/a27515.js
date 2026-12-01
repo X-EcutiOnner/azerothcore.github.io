@@ -1,6 +1,7 @@
 var a27515 =
 [
-    [ "DoAfterHit", "d7/df2/a27515.html#a38ede5147a11c41770c4483a70d81e5d", null ],
-    [ "PrepareSpellScript", "d7/df2/a27515.html#abcc738fc154e6be5de168fb23be806f4", null ],
-    [ "Register", "d7/df2/a27515.html#ac81d60d54a87a23bd9481934f5753de0", null ]
+    [ "HandleDummy", "d7/df2/a27515.html#a2ea424e6c740305340001b1c09bfec91", null ],
+    [ "PrepareSpellScript", "d7/df2/a27515.html#afe722c970155b47eac94bb9861a4eb46", null ],
+    [ "Register", "d7/df2/a27515.html#a2c2b96f1c00da9884ec9d01fe897c8c1", null ],
+    [ "Validate", "d7/df2/a27515.html#ac5f782da8b5e387c31e048759baf3e16", null ]
 ];

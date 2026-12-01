@@ -1,6 +1,7 @@
 var a18571 =
 [
-    [ "npc_ice_tombAI", "da/db3/a18575.html", "da/db3/a18575" ],
-    [ "npc_ice_tomb", "df/d1e/a18571.html#a939c6083a77a6f4cb2a940ec9c1df55e", null ],
-    [ "GetAI", "df/d1e/a18571.html#ac99b7c9887e54a1764310bd3e079811a", null ]
+    [ "HandleScript", "df/d1e/a18571.html#a37b261d0df2829788d8290a9194913f5", null ],
+    [ "PrepareSpellScript", "df/d1e/a18571.html#a69386dbef57322393a38eec90662135f", null ],
+    [ "Register", "df/d1e/a18571.html#a5b85b01100d7f7c672c437e4bdfd7a7c", null ],
+    [ "Validate", "df/d1e/a18571.html#a63c446574c700a895d7fbc5bb2b81508", null ]
 ];

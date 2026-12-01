@@ -1,7 +1,8 @@
 var a19835 =
 [
-    [ "HandleScript", "d0/d93/a19835.html#a8e54c3526406fcb6963667c05b5f2cce", null ],
-    [ "Load", "d0/d93/a19835.html#a94661c7652572b1671a611b35c8f68a7", null ],
-    [ "PrepareSpellScript", "d0/d93/a19835.html#a269f558a231a4c9af55a54c6c7090d1b", null ],
-    [ "Register", "d0/d93/a19835.html#a09352bd458fe3dbeacea38c5104656ff", null ]
+    [ "HandleAfterCast", "d0/d93/a19835.html#ac816f81a668ac3018be8f5dc4698039b", null ],
+    [ "HandleDummy", "d0/d93/a19835.html#a3009faa525c22779a0b2534b96821cfd", null ],
+    [ "PrepareSpellScript", "d0/d93/a19835.html#aca38f23f080314ab73ec2494bf877716", null ],
+    [ "Register", "d0/d93/a19835.html#aa87e57dabec6e83029f4dd84913f22ca", null ],
+    [ "Validate", "d0/d93/a19835.html#af945e399992deb3aef5c81ad393ee50f", null ]
 ];

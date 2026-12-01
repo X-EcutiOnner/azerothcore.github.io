@@ -1,7 +1,6 @@
 var a19539 =
 [
-    [ "HandleScript", "d6/d27/a19539.html#a2e5311b631a4cbf6002e27e4a806280c", null ],
-    [ "Launch", "d6/d27/a19539.html#a575a7bf98b629dd91e7ca96e388eb8fd", null ],
-    [ "PrepareSpellScript", "d6/d27/a19539.html#ad65642fd7e8b7793f69d041d458fa33f", null ],
-    [ "Register", "d6/d27/a19539.html#aa8800d8fc050f2914d63c24e555aad4b", null ]
+    [ "instance_icecrown_citadel_InstanceMapScript", "dc/d3c/a19543.html", "dc/d3c/a19543" ],
+    [ "instance_icecrown_citadel", "d6/d27/a19539.html#a0901e23025cff08d1a7516bbef099ffa", null ],
+    [ "GetInstanceScript", "d6/d27/a19539.html#a787c32626681f15f5515385a9ba6b848", null ]
 ];

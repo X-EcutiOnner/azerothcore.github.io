@@ -1,12 +1,7 @@
 var a23739 =
 [
-    [ "boss_omor_the_unscarred", "db/d32/a23739.html#aeef6af0274425d9af5b5ada0d6aa7a2b", null ],
-    [ "JustDied", "db/d32/a23739.html#a9ddae483a0f8cefd8a19975b60002660", null ],
-    [ "JustEngagedWith", "db/d32/a23739.html#aa874d266d9a5ced45ea2ceb750370b1a", null ],
-    [ "JustSummoned", "db/d32/a23739.html#a3503f9d13a5191c71013d77b79a8a4a3", null ],
-    [ "KilledUnit", "db/d32/a23739.html#afc5c12a69d51638b67fcdf8098ff7da6", null ],
-    [ "Reset", "db/d32/a23739.html#a0ec22c50cd096677a20299ab45a3c344", null ],
-    [ "UpdateAI", "db/d32/a23739.html#aeb478325ea00f996b4c3c1584fe3965d", null ],
-    [ "_hasSpoken", "db/d32/a23739.html#a3fe7684742f783cb1e68fcc7cfc0de7a", null ],
-    [ "_targetGUID", "db/d32/a23739.html#a5ea9161b949e99f0a61498ed05d66d27", null ]
+    [ "HandleScript", "db/d32/a23739.html#a42052a416290a54d5479a402de578a73", null ],
+    [ "PrepareSpellScript", "db/d32/a23739.html#a5f6aa972879b65c0207e47435d436a33", null ],
+    [ "Register", "db/d32/a23739.html#a98efb2a9a68d7878af9d6f9d46db88c9", null ],
+    [ "Validate", "db/d32/a23739.html#a0d10ed00f11ede2b63665e4cfe53a70c", null ]
 ];

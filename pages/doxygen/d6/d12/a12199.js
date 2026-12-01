@@ -1,6 +1,7 @@
 var a12199 =
 [
-    [ "CheckEffectProcHandler", "d6/d12/a12199.html#ac91e234c2ec9d458a70f501e9b672af0", null ],
-    [ "Call", "d6/d12/a12199.html#aca4c845623e63c38310986b86e312247", null ],
-    [ "_HandlerScript", "d6/d12/a12199.html#a0bb540e91e691b31191983614fa737dc", null ]
+    [ "EffectNameCheck", "d6/d12/a12199.html#aa82307388bdda7864bb085a349b63f29", null ],
+    [ "Check", "d6/d12/a12199.html#a729d7f07669dedec50f009a87b8f32a4", null ],
+    [ "ToString", "d6/d12/a12199.html#a31e545b0ae22cad4be815ea9e3b44377", null ],
+    [ "effName", "d6/d12/a12199.html#a905224fb028ea0eab350773b7230f871", null ]
 ];

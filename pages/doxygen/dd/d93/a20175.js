@@ -1,6 +1,6 @@
 var a20175 =
 [
-    [ "CosmicSmashDamageEvent", "dd/d93/a20175.html#a5c9606791b560d8be1825a9c73f2393e", null ],
-    [ "Execute", "dd/d93/a20175.html#a2d4b301e1b7e0852ec47280ad97871f2", null ],
-    [ "_caster", "dd/d93/a20175.html#ab7af2459d3962831812ee2362ee9de2b", null ]
+    [ "CalculateDamage", "dd/d93/a20175.html#a3b9afc712f9091273e9abc5079a90eb8", null ],
+    [ "PrepareSpellScript", "dd/d93/a20175.html#a59e56fb107cca4952c5e94ed371f73dd", null ],
+    [ "Register", "dd/d93/a20175.html#a02851f0b94687512a8e016bfb9b826e3", null ]
 ];

@@ -1,8 +1,5 @@
 var a09619 =
 [
-    [ "V8Type", "dd/dd6/a09619.html#ad1b1f07eef9dda43d6ba20d37087e1df", null ],
-    [ "V9Type", "dd/dd6/a09619.html#ac514014328ca676e610cef54710d2430", null ],
-    [ "gridIntHeightMultiplier", "dd/dd6/a09619.html#a6255362ae498172495394e1f0fad44ca", null ],
-    [ "v8", "dd/dd6/a09619.html#a3201a1f3e7307af860396ca26a78dbf9", null ],
-    [ "v9", "dd/dd6/a09619.html#ad31af604d44f964e9c502f36b6717c77", null ]
+    [ "MaxAllowedCount", "dd/dd6/a09619.html#afb0dcc50d8e9aa85fe2904050d646042", null ],
+    [ "Policy", "dd/dd6/a09619.html#a8b2bbd3d9f52166c1235b0d306042609", null ]
 ];

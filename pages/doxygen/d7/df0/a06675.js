@@ -1,17 +1,10 @@
 var a06675 =
 [
-    [ "WorldBossAI", "d7/df0/a06675.html#aad7ffc5fb8215f6bf36fe72aef40c9e1", null ],
-    [ "~WorldBossAI", "d7/df0/a06675.html#a2877e6056f3ff51c625d46d5b7d7d008", null ],
-    [ "_JustDied", "d7/df0/a06675.html#a72e92da9585e41f742ee0ff964340230", null ],
-    [ "_JustEngagedWith", "d7/df0/a06675.html#a451c933079bd3b887079b15b74c22b5e", null ],
-    [ "_Reset", "d7/df0/a06675.html#ac11f7b51038891d8e10427ca10aa516c", null ],
-    [ "ExecuteEvent", "d7/df0/a06675.html#a477e7bc0bcf1ba99d64cffddbfa0c6d2", null ],
-    [ "JustDied", "d7/df0/a06675.html#a012c70e390c46b8f326b91014091b3d7", null ],
-    [ "JustEngagedWith", "d7/df0/a06675.html#ab84cb945e773c41d22b682996c744768", null ],
-    [ "JustSummoned", "d7/df0/a06675.html#aa783665ce6e43e76a18515f511f82efb", null ],
-    [ "Reset", "d7/df0/a06675.html#ad19a91bf2344f531e01db07efd04c395", null ],
-    [ "SummonedCreatureDespawn", "d7/df0/a06675.html#af7a1e062b13d997def99c077a79cd12f", null ],
-    [ "UpdateAI", "d7/df0/a06675.html#a31686947c399d780ea5220dae5e4820b", null ],
-    [ "events", "d7/df0/a06675.html#abba6c74269442b0bbfe94ab583904485", null ],
-    [ "summons", "d7/df0/a06675.html#adb0612a97ccab6c817d9fa69b63cfff7", null ]
+    [ "RangeSelector", "d7/df0/a06675.html#a4a87b90485180ede638e2c9bd2a7e9ed", null ],
+    [ "operator()", "d7/df0/a06675.html#a917f21b135f402210d21e6bb3f19b9fa", null ],
+    [ "_inLos", "d7/df0/a06675.html#a9dcf455d9db8d32aaebfc46eee36e1b5", null ],
+    [ "_maxDist", "d7/df0/a06675.html#a973ec93b54a839f853101ad5998c10b2", null ],
+    [ "_me", "d7/df0/a06675.html#a72ad35c7de0b5d540be27d9a9d46a1d4", null ],
+    [ "_minDist", "d7/df0/a06675.html#ac1ce7a7a7ad6d033972b449867a1c5bf", null ],
+    [ "_playerOnly", "d7/df0/a06675.html#ac68f7dfefe2e71942a3dfff7026a7ae7", null ]
 ];

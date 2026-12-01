@@ -1,7 +1,7 @@
 var a28043 =
 [
-    [ "OnProc", "d2/d07/a28043.html#a7ab183d734c543be2866c57f1e5cc508", null ],
-    [ "PrepareAuraScript", "d2/d07/a28043.html#a31118cda9f29318f4620caf38c09522a", null ],
-    [ "Register", "d2/d07/a28043.html#ac27f99aafa92ae85a247c6f25ece8c7b", null ],
-    [ "Validate", "d2/d07/a28043.html#aa193bddd2ba9efe70343c5501d737fa4", null ]
+    [ "HandleDispel", "d2/d07/a28043.html#aaf6920cb0fec741f3cff1d3f6e6d2c0f", null ],
+    [ "PrepareAuraScript", "d2/d07/a28043.html#ace0ce4b85311893e1e6df403a6387cd9", null ],
+    [ "Register", "d2/d07/a28043.html#a2c67e4327fdd034978d4822311632980", null ],
+    [ "Validate", "d2/d07/a28043.html#ad8b5c381904c359ed608c808d5bbd9bd", null ]
 ];

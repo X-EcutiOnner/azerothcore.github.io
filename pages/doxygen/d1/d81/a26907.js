@@ -1,8 +1,7 @@
 var a26907 =
 [
-    [ "CheckProc", "d1/d81/a26907.html#a7796d6b90bb3452d75d28e5a6a3e6287", null ],
-    [ "HandleProc", "d1/d81/a26907.html#ab456eb468477ae465f058b05ea45aaeb", null ],
-    [ "PrepareAuraScript", "d1/d81/a26907.html#a9d255b2878f11e0ce9f9ffa81f7e4b0e", null ],
-    [ "Register", "d1/d81/a26907.html#a9c285da0ae22011d01eeed7415d37d42", null ],
-    [ "Validate", "d1/d81/a26907.html#a714d9b7afc9ae0dd190030309f1e83ca", null ]
+    [ "PrepareSpellScript", "d1/d81/a26907.html#ade3a3f956ae8be922bd1d2204919d360", null ],
+    [ "Register", "d1/d81/a26907.html#a71d397da4a4804cf6023806c15e8bedf", null ],
+    [ "TriggerHypothermia", "d1/d81/a26907.html#af40f92afae93778e477c50ddf18c8adc", null ],
+    [ "Validate", "d1/d81/a26907.html#a1f0cef532c2bd13d94e647722f85457a", null ]
 ];

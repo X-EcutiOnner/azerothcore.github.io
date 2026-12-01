@@ -1,10 +1,8 @@
 var a00005 =
 [
-    [ "ModuleLocaleTest", "d9/dec/a29765.html", "d9/dec/a29765" ],
-    [ "TEST", "dd/dad/a00005.html#ab84daea2e2489feffd773e04830ed721", null ],
-    [ "TEST", "dd/dad/a00005.html#ac0d2b2716d71746bd317543b7c1b1b8f", null ],
-    [ "TEST", "dd/dad/a00005.html#afb235ece547fb39486f4e6c6cef644ad", null ],
-    [ "TEST", "dd/dad/a00005.html#a176790cddaea8affc14159af420c0825", null ],
-    [ "TEST_F", "dd/dad/a00005.html#a228f7e1a015577d44845825f7033d0b5", null ],
-    [ "LOCALE_MODULE_SLOT", "dd/dad/a00005.html#aa4d57310cf34163f1eebaabba18ade43", null ]
+    [ "fixname2", "dd/dad/a00005.html#ac0029be4572a61d00eb1435db5526a74", null ],
+    [ "fixnamen", "dd/dad/a00005.html#abdc56edc46e0804c456749761cff8daf", null ],
+    [ "GetExtension", "dd/dad/a00005.html#ac3f75fc482c41471364c2c3e8bd1dd96", null ],
+    [ "GetPlainName", "dd/dad/a00005.html#a5e577b4c8e75312883ba4e8c571908ca", null ],
+    [ "GetPlainName", "dd/dad/a00005.html#a939d4568b4058bf826a517f55cb963af", null ]
 ];

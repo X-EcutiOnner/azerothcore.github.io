@@ -1,8 +1,7 @@
 var a16427 =
 [
-    [ "HandleScriptEffect", "d0/ddf/a16427.html#af3e18fa5befc7124f2a3dbcd36259e6b", null ],
-    [ "Load", "d0/ddf/a16427.html#ab293f8b536957558fa8886e1f4a23e74", null ],
-    [ "PrepareSpellScript", "d0/ddf/a16427.html#ae4a1abf2e39c6806d804dea9ce5808ef", null ],
-    [ "Register", "d0/ddf/a16427.html#a9fb54f0662982dec90c2e6f8568421ed", null ],
-    [ "Validate", "d0/ddf/a16427.html#a2bee81d684c4739bb6247bfbdb74a21b", null ]
+    [ "npc_ranshallaAI", "d5/d3a/a16431.html", "d5/d3a/a16431" ],
+    [ "npc_ranshalla", "d0/ddf/a16427.html#a0b9848c68cf955d24024071ae9beb8e5", null ],
+    [ "GetAI", "d0/ddf/a16427.html#a1a81651366cc05d3ad6e9929160fe059", null ],
+    [ "OnQuestAccept", "d0/ddf/a16427.html#a4ed77a4c0a48dc4922fa5ebb71949e28", null ]
 ];

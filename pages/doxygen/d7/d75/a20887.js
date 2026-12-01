@@ -1,7 +1,9 @@
 var a20887 =
 [
-    [ "go_razorscale_harpoonAI", "d6/dc7/a20891.html", "d6/dc7/a20891" ],
-    [ "go_razorscale_harpoon", "d7/d75/a20887.html#a68e5414333ca5ed4ec2de2da5f1756d4", null ],
-    [ "GetAI", "d7/d75/a20887.html#a89a25716733ed0f589ce50eab8466453", null ],
-    [ "OnGossipHello", "d7/d75/a20887.html#ac6ea67384010725c56daab8c4f58c7ff", null ]
+    [ "npc_ulduar_rocket_strike_trigger", "d7/d75/a20887.html#a14fc5830fe192856bd7c99f78de91070", null ],
+    [ "InitializeAI", "d7/d75/a20887.html#a50b4312f060d62e1c4e3ff144add48d8", null ],
+    [ "SetData", "d7/d75/a20887.html#a9d896f09483369fcca2a45223514f855", null ],
+    [ "SpellHitTarget", "d7/d75/a20887.html#ad4a438c5143a6de2b469baa28f0893c5", null ],
+    [ "UpdateAI", "d7/d75/a20887.html#af5e5dec908f6e0f79a7f4a508d4c4403", null ],
+    [ "_events", "d7/d75/a20887.html#acdd7bdda1ecc5d6e5c18f1306153200a", null ]
 ];

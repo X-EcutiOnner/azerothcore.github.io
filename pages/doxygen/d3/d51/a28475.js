@@ -1,5 +1,5 @@
 var a28475 =
 [
-    [ "go_jotunheim_cage", "d3/d51/a28475.html#a28c9312de97a822e34f05c7358b42df4", null ],
-    [ "OnGossipHello", "d3/d51/a28475.html#a5598fcb4df9c7d0a610ea064af8095d3", null ]
+    [ "go_resonite_cask", "d3/d51/a28475.html#a5a89aa97a4cd31d7ae183649ee750b74", null ],
+    [ "OnGossipHello", "d3/d51/a28475.html#aae8591d53a6983886b52d404acdba293", null ]
 ];

@@ -1,7 +1,8 @@
 var a15175 =
 [
-    [ "HandleScript", "db/d13/a15175.html#adc8ab610e3b816dcce57fe44b6585bdb", null ],
-    [ "PrepareSpellScript", "db/d13/a15175.html#a05059d25127cd8d3aa51e4374963f9d9", null ],
-    [ "Register", "db/d13/a15175.html#aabe7d4213bbafdb6d072ba50bcfd1793", null ],
-    [ "Validate", "db/d13/a15175.html#aa1e74de390a8b71e43e43664981a36ff", null ]
+    [ "OnApply", "db/d13/a15175.html#a6bc23ff885f4fbc25d00fe35173bad3e", null ],
+    [ "OnRemove", "db/d13/a15175.html#aed62006fe08bfaad0a8bb51d5e739c67", null ],
+    [ "PrepareAuraScript", "db/d13/a15175.html#ac7388aa4c0746ce963cbbb97dbfb4765", null ],
+    [ "Register", "db/d13/a15175.html#a95c3af6d3f1d510ad8a2d9be7e28b2dc", null ],
+    [ "Validate", "db/d13/a15175.html#a0ed19bc16fa8e2da2332766bbc1110e5", null ]
 ];

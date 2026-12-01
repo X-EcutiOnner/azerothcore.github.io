@@ -1,7 +1,6 @@
 var a26487 =
 [
-    [ "AfterRemove", "d0/d88/a26487.html#a554e2ab9dfd9d157eee13b7a5c33cf2e", null ],
-    [ "PrepareAuraScript", "d0/d88/a26487.html#a13f11ec412f18d805282b3810aff5e90", null ],
-    [ "Register", "d0/d88/a26487.html#ac9a6a96da8387d3c51fece7f0a968779", null ],
-    [ "Validate", "d0/d88/a26487.html#a2863c81b02f0b08430d9e713e7b644f7", null ]
+    [ "HandleOpenObject", "d0/d88/a26487.html#ab658c13615fac1861470bb4b853e76a4", null ],
+    [ "PrepareSpellScript", "d0/d88/a26487.html#a0fd0a3dc06fc2140add9e3d86e544bef", null ],
+    [ "Register", "d0/d88/a26487.html#a40ff1e10d366ca7183e4e8d027c92d1b", null ]
 ];

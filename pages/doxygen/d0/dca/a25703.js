@@ -1,5 +1,6 @@
 var a25703 =
 [
-    [ "PrepareSpellScript", "d0/dca/a25703.html#a53fe40a7d280c5fcc733d2647ef09b41", null ],
-    [ "Register", "d0/dca/a25703.html#ae2d3eb8ff055aa66a00567af75c65138", null ]
+    [ "OnApply", "d0/dca/a25703.html#a476bf6fc1a91784dbc8534c0e57005d6", null ],
+    [ "PrepareAuraScript", "d0/dca/a25703.html#a159ee8a9b0af729ed01f7632adb58863", null ],
+    [ "Register", "d0/dca/a25703.html#a0f33043317402119aa14e50a1eb6c227", null ]
 ];

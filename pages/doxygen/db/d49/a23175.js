@@ -1,6 +1,6 @@
 var a23175 =
 [
-    [ "npc_supremus_punch_invisible_stalker", "db/d49/a23175.html#add7d0e711ef02a16ef58d90cfc8ee733", null ],
-    [ "IsSummonedBy", "db/d49/a23175.html#a2220bc31f2ef91a154a9a4eae38aa14b", null ],
-    [ "UpdateAI", "db/d49/a23175.html#a90ecfe4257ef77a6d6a200a2f017c51a", null ]
+    [ "PrepareAuraScript", "db/d49/a23175.html#ac52a5dccc708f9ee63f3c6c92fbf15c1", null ],
+    [ "Register", "db/d49/a23175.html#acc4afbe7f2b23b67e8f7e3fe1eeb03b5", null ],
+    [ "Update", "db/d49/a23175.html#aa9f5924b3f12c666c53ddc2b9b80aeea", null ]
 ];

@@ -1,6 +1,5 @@
 var a25675 =
 [
-    [ "HandleScript", "dc/d81/a25675.html#a3f63c080d2a74def0920cceaea18e1e2", null ],
-    [ "PrepareSpellScript", "dc/d81/a25675.html#a438c4c1763688210384b24305aeebe52", null ],
-    [ "Register", "dc/d81/a25675.html#a27b25fbbdd912505738728414b79380c", null ]
+    [ "PrepareSpellScript", "dc/d81/a25675.html#ae49ad5a4ad43099c4510e1666ff6415b", null ],
+    [ "Register", "dc/d81/a25675.html#ad31fa6c2099d984389c3fb12e53a5bd8", null ]
 ];

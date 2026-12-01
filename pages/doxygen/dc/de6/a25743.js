@@ -1,7 +1,8 @@
 var a25743 =
 [
-    [ "HandleProc", "dc/de6/a25743.html#a87508c28fead56ca60c947d78ff8bae2", null ],
-    [ "PrepareAuraScript", "dc/de6/a25743.html#a514ba9c8222312bb213fcebb418d2499", null ],
-    [ "Register", "dc/de6/a25743.html#aebe4db9304449686a544c8e4c4f26b81", null ],
-    [ "Validate", "dc/de6/a25743.html#a9888b4bf71e8bb9e4b1c3caf74c48b31", null ]
+    [ "HandleApply", "dc/de6/a25743.html#af20f30fe2bfc7a370b166a6200b44ca9", null ],
+    [ "OnPeriodic", "dc/de6/a25743.html#a6b3223ef23854f22b9a3baba0d42cb11", null ],
+    [ "PrepareAuraScript", "dc/de6/a25743.html#a344d1a92623865876174c0e88ce8ab4b", null ],
+    [ "Register", "dc/de6/a25743.html#a352ff0e85eee6e51e9f2eea5cdd9108c", null ],
+    [ "Validate", "dc/de6/a25743.html#ac4fd8fdde53f947082b23852ce149ea9", null ]
 ];

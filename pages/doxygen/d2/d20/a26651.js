@@ -1,6 +1,7 @@
 var a26651 =
 [
-    [ "CheckProc", "d2/d20/a26651.html#af38c2b1c556a1fcdb1157468cd02811e", null ],
-    [ "PrepareAuraScript", "d2/d20/a26651.html#a42b97406721d3493a378394132a55981", null ],
-    [ "Register", "d2/d20/a26651.html#af4d514906f66af1b2f2392bcfc5e8b9c", null ]
+    [ "HandleProc", "d2/d20/a26651.html#ac00d9d4e8eee65a66b3429809debbda1", null ],
+    [ "PrepareAuraScript", "d2/d20/a26651.html#a5def77211bfb06120a05999d7defbea3", null ],
+    [ "Register", "d2/d20/a26651.html#a38afbc38532160763df6db8b37c33163", null ],
+    [ "Validate", "d2/d20/a26651.html#ad59dce623cc1569bb4d9867f528a4fa8", null ]
 ];

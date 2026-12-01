@@ -1,6 +1,28 @@
 var a29959 =
 [
-    [ "SetUp", "d3/d73/a29959.html#a60fc4f7f53b77970978550bc56069471", null ],
-    [ "TearDown", "d3/d73/a29959.html#a8a288d56ca736bae3783789840c37d0e", null ],
-    [ "rbacData", "d3/d73/a29959.html#acb1cc06942d4460d964fd507d5d33464", null ]
+    [ "TestCreature", "d3/d73/a29959.html#a1bed4f4dbd27e6a39bd492e90aac3c87", null ],
+    [ "~TestCreature", "d3/d73/a29959.html#a8e8c59b2055f731428ff5b8a5a2f72f8", null ],
+    [ "AddToWorld", "d3/d73/a29959.html#ad50d535e3d817e349ca2261355ef42e9", null ],
+    [ "CleanupCombatState", "d3/d73/a29959.html#a2843b8b064a7590fdc300eca55130510", null ],
+    [ "ForceInitValues", "d3/d73/a29959.html#a14b977c061ad7205565165ab95e26b7b", null ],
+    [ "GetNativeObjectScale", "d3/d73/a29959.html#aa79c21bcd9ae9a08601c85e3a86e95cc", null ],
+    [ "InitializeThreatManager", "d3/d73/a29959.html#a1b7dc8fdaa7410f56fcb7c0c09c330cc", null ],
+    [ "RemoveFromWorld", "d3/d73/a29959.html#aff159ed812267686dc40d8f040d246d5", null ],
+    [ "SetAlive", "d3/d73/a29959.html#a50bbd14ac9f04f95fe2c4b993853b18c", null ],
+    [ "SetControlledByPlayer", "d3/d73/a29959.html#ad12f0c188f1a5acf70dc537c6f25bf01", null ],
+    [ "SetFaction", "d3/d73/a29959.html#a58eeb63a554e2dbfbe34cc33559f8c3e", null ],
+    [ "SetFriendlyFaction", "d3/d73/a29959.html#aa683a0c1dc1fdda74250f2e790350d93", null ],
+    [ "SetHostileFaction", "d3/d73/a29959.html#aff2208e72cee6107d2d9f4dd293284e2", null ],
+    [ "SetInWorld", "d3/d73/a29959.html#a105e047afc1322cabc0abaa6ed966429", null ],
+    [ "SetPhase", "d3/d73/a29959.html#ae507367aae1e5df5ae4b2b361fa01292", null ],
+    [ "SetTestMap", "d3/d73/a29959.html#a82ca211dc98584e18321bf2617e5d516", null ],
+    [ "SetTestNativeObjectScale", "d3/d73/a29959.html#aa504942042cc85ad8dc5c9eedf61ba90", null ],
+    [ "SetupForCombatTest", "d3/d73/a29959.html#a59bbe55e405b1130893bdd981ee67ac3", null ],
+    [ "TestGetCombatMgr", "d3/d73/a29959.html#a077215ab2596e971da9e1164c8767b0d", null ],
+    [ "TestGetThreatMgr", "d3/d73/a29959.html#ab83a95caba2ba1382dbbf2358207ec4d", null ],
+    [ "UpdateObjectVisibility", "d3/d73/a29959.html#af383075d66f66abd9fa2ae6bca9e1efe", null ],
+    [ "_fakeCreatureTemplate", "d3/d73/a29959.html#a62c771f19a46a99b1d3dbe92e099025f", null ],
+    [ "_fakeTemplateInitialized", "d3/d73/a29959.html#a70308cfba61ee3fe3b8456d9e17663f8", null ],
+    [ "_testMap", "d3/d73/a29959.html#aa7ed608845789326b9465a820360f4a4", null ],
+    [ "_testNativeObjectScale", "d3/d73/a29959.html#a6abb5d92481f2b6db389bb55400f1de9", null ]
 ];

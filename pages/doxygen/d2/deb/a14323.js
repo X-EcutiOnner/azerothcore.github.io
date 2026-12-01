@@ -1,7 +1,7 @@
 var a14323 =
 [
-    [ "o", "d2/deb/a14323.html#a455ab33d372dd2aeac9d591f3cce1013", null ],
-    [ "x", "d2/deb/a14323.html#a49ad07d6ecb902ae4818923a6414f3c1", null ],
-    [ "y", "d2/deb/a14323.html#a45ec9c234e9d909eb8fcc0db6e0d641e", null ],
-    [ "z", "d2/deb/a14323.html#abf42d988d416ebe409100c4b860d26db", null ]
+    [ "HandleScriptEffect", "d2/deb/a14323.html#a1b196f3817c16fac48392981b58c1a05", null ],
+    [ "PrepareSpellScript", "d2/deb/a14323.html#ad44566ff9a44057679e7ce8e1959776d", null ],
+    [ "Register", "d2/deb/a14323.html#aef3bfdaff9f0b5080d83805a1a962a79", null ],
+    [ "Validate", "d2/deb/a14323.html#a70a1f0d2666921ccbad62c1fd06fe4b6", null ]
 ];

@@ -1,9 +1,8 @@
 var a28795 =
 [
-    [ "npc_arcanite_dragonling", "d5/d0b/a28795.html#a9b7e4cefa312a16c90018d655ad94758", null ],
-    [ "CanAIAttack", "d5/d0b/a28795.html#a374e127ef749dc72ec70137bcd13a0b9", null ],
-    [ "IsSummonedBy", "d5/d0b/a28795.html#a921b35a91c4f21258efdb41fd87413db", null ],
-    [ "JustEngagedWith", "d5/d0b/a28795.html#a65f6d779681861117f750b70154b3e0d", null ],
-    [ "Reset", "d5/d0b/a28795.html#a4468d91430add821bf7a7ab11d8063da", null ],
-    [ "UpdateAI", "d5/d0b/a28795.html#aebe430b9a3079a5ccbfd979a74e532f3", null ]
+    [ "npc_chicken_cluckAI", "d8/de7/a28799.html", "d8/de7/a28799" ],
+    [ "npc_chicken_cluck", "d5/d0b/a28795.html#a7bc08c81fca730886c47e0f3a3d8062c", null ],
+    [ "GetAI", "d5/d0b/a28795.html#abf986f555672823477c3c17e0f59bdbe", null ],
+    [ "OnQuestAccept", "d5/d0b/a28795.html#acca62c027b5b0cdff107e04cf2c276ea", null ],
+    [ "OnQuestComplete", "d5/d0b/a28795.html#a8f22520166a557e066502eb16bdae774", null ]
 ];

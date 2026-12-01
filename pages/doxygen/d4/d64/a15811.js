@@ -1,6 +1,6 @@
 var a15811 =
 [
-    [ "boss_veknilash", "d4/d64/a15811.html#a73a4095c3dd0ffbd9d7ef5a8a837f13f", null ],
-    [ "IAmVeklor", "d4/d64/a15811.html#a454027d829b962ee0feebb6fd5687714", null ],
-    [ "JustEngagedWith", "d4/d64/a15811.html#ace8de3d9a397d0571da1f5bdd2ba84d5", null ]
+    [ "FilterTargets", "d4/d64/a15811.html#a8fa6932a6cf291d8ab40140b171e1c17", null ],
+    [ "PrepareSpellScript", "d4/d64/a15811.html#a5e93e2cb92db31be03703ab2e5d082cd", null ],
+    [ "Register", "d4/d64/a15811.html#a0e3a6fd6f3de3d81f535d67451568c45", null ]
 ];

@@ -1,7 +1,7 @@
 var a27039 =
 [
-    [ "HandleScriptEffect", "d3/d4a/a27039.html#ad3497a9c986f65978d4b2553b0c9958f", null ],
-    [ "Load", "d3/d4a/a27039.html#a33d46e5ebd418ea0242d958345cb44d2", null ],
-    [ "PrepareSpellScript", "d3/d4a/a27039.html#ade09cd376d00df8b5e709026e353f409", null ],
-    [ "Register", "d3/d4a/a27039.html#ad04bf0d88a3e1fde3c11b91d5ef1c7ae", null ]
+    [ "HandleProc", "d3/d4a/a27039.html#a6d66a94a0ede604ea0f6dbf0db10cf4a", null ],
+    [ "PrepareAuraScript", "d3/d4a/a27039.html#acfecd9231847898b931aad7b270579ea", null ],
+    [ "Register", "d3/d4a/a27039.html#ace907f15156ac0ac8e88c74fdc77b96c", null ],
+    [ "Validate", "d3/d4a/a27039.html#a072b480f483c44b81f50680224ab75ef", null ]
 ];

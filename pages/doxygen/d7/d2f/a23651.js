@@ -1,7 +1,6 @@
 var a23651 =
 [
-    [ "CalcPeriodic", "d7/d2f/a23651.html#aeae100fb3ab86b9064c3923472fbd45d", null ],
-    [ "PrepareAuraScript", "d7/d2f/a23651.html#a290913502dfe3dfb42b44a964468b97c", null ],
-    [ "Register", "d7/d2f/a23651.html#aea7a6e4bcbc97d19393d790a28a4483a", null ],
-    [ "Update", "d7/d2f/a23651.html#ab3bdb3a14c6d130d295553e635acb47c", null ]
+    [ "boss_rokmar_the_crackler", "d7/d2f/a23651.html#a0aca6a30d045bbea6f434979f4f1d2e9", null ],
+    [ "JustEngagedWith", "d7/d2f/a23651.html#a8d983ad675758f5efb924286fccccc73", null ],
+    [ "Reset", "d7/d2f/a23651.html#aed9cf4a866d5e70647125a08885fb809", null ]
 ];

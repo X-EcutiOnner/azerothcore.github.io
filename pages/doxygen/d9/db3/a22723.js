@@ -1,5 +1,5 @@
 var a22723 =
 [
-    [ "OutdoorPvP_nagrand", "d9/db3/a22723.html#ac6e0f41eafb915604bd1b1d84e915f87", null ],
-    [ "GetOutdoorPvP", "d9/db3/a22723.html#ae8ce0bf210e2be8229b9ac4d8615b058", null ]
+    [ "achievement_wg_didnt_stand_a_chance", "d9/db3/a22723.html#afb397c74f00d1f5c59a24ef74b0cd1cd", null ],
+    [ "OnCheck", "d9/db3/a22723.html#ae575bae454689e05c161e8480a13fa18", null ]
 ];

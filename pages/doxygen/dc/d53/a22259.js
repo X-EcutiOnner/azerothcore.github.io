@@ -1,6 +1,7 @@
 var a22259 =
 [
-    [ "npc_boneguard_footmanAI", "d9/d7f/a22263.html", "d9/d7f/a22263" ],
-    [ "npc_boneguard_footman", "dc/d53/a22259.html#aba17f89b9546deff5401ad33224b2b3e", null ],
-    [ "GetAI", "dc/d53/a22259.html#ab0b28f61e26f701db17a0d19bbde4492", null ]
+    [ "HandleScript", "dc/d53/a22259.html#ac55fd613d1ea17ae89361fbf8759fec3", null ],
+    [ "PrepareSpellScript", "dc/d53/a22259.html#a26e704fd016cdf9b1d47fb9edcff7a72", null ],
+    [ "Register", "dc/d53/a22259.html#a9b8efef83b515f2250bda500ff741aa3", null ],
+    [ "Validate", "dc/d53/a22259.html#ad5e9b0ae8a8103b7d901dd333e62fc35", null ]
 ];

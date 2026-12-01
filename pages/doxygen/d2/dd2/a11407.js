@@ -1,8 +1,7 @@
 var a11407 =
 [
-    [ "AutoStoreBagItem", "d2/dd2/a11407.html#a09e4b117d8789d513a0e766986340140", null ],
-    [ "Read", "d2/dd2/a11407.html#a172832ec72012278b000f38d761823b4", null ],
-    [ "DestinationBag", "d2/dd2/a11407.html#a7472dfd7ccd78051bc8808832f8e74cb", null ],
-    [ "SourceBag", "d2/dd2/a11407.html#a27e27653e6f00869070de7354adff52d", null ],
-    [ "SourceSlot", "d2/dd2/a11407.html#a517202ccb270d78289630404beb61afc", null ]
+    [ "InstanceResetFailed", "d2/dd2/a11407.html#a246b4ab5e9567b99ba83b2a3c9b6c039", null ],
+    [ "Write", "d2/dd2/a11407.html#a29506768ce5a5312e659ec787dbc2f8e", null ],
+    [ "MapId", "d2/dd2/a11407.html#a3a14b2f4eb5e6d1ce768fe45881e2206", null ],
+    [ "Reason", "d2/dd2/a11407.html#a3c629d5db1fb3a4f82ec9dc047a1b9f0", null ]
 ];

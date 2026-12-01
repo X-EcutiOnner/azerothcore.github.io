@@ -1,10 +1,9 @@
 var a07899 =
 [
-    [ "BattlegroundRL", "de/d53/a07899.html#ae2e0ccf2badc174b7f5c909f805fe669", null ],
-    [ "FillInitialWorldStates", "de/d53/a07899.html#a410a5dbfa6fccbe802058d60eb7393d9", null ],
-    [ "HandleAreaTrigger", "de/d53/a07899.html#ad1184e3e2f09a6665d40a75006e6f863", null ],
-    [ "HandlePlayerUnderMap", "de/d53/a07899.html#a2d03a49dee964bcaa3421a93d0735e63", null ],
-    [ "SetupBattleground", "de/d53/a07899.html#a3393353028ffd35eaad1d5e121654366", null ],
-    [ "StartingEventCloseDoors", "de/d53/a07899.html#aae633887d9689898c8b73efa8257eb34", null ],
-    [ "StartingEventOpenDoors", "de/d53/a07899.html#adb2ec6770c2b25b94f8f7dff7486d5cf", null ]
+    [ "CapturePointInfo", "de/d53/a07899.html#a47ba3bbadd15909726e87dc5adc67686", null ],
+    [ "_captured", "de/d53/a07899.html#aac26833d9951853183095b3985254e03", null ],
+    [ "_iconCapture", "de/d53/a07899.html#a58adc22a7246dd7362efcf9d9a1891ad", null ],
+    [ "_iconNone", "de/d53/a07899.html#a43228afe59b8fa004d2c740dd6262f8e", null ],
+    [ "_ownerTeamId", "de/d53/a07899.html#aad378d1b07f1ef8c45b0bb1bcce7a028", null ],
+    [ "_state", "de/d53/a07899.html#a98cb154218423e295b8007c62222831c", null ]
 ];

@@ -1,6 +1,6 @@
 var a13987 =
 [
-    [ "ChangeSummonPos", "d0/dae/a13987.html#ae24a7c8279a92f1018748a0e930736ac", null ],
-    [ "PrepareSpellScript", "d0/dae/a13987.html#a7b6cd9464f27676f0c74224ef1b1a9cc", null ],
-    [ "Register", "d0/dae/a13987.html#a03a1a1e5501452eacaceadd9725f2287", null ]
+    [ "CastArmageddon", "d0/dae/a13987.html#a2e90929b63e6151252aa01a55dbd801f", null ],
+    [ "Execute", "d0/dae/a13987.html#a4f0651a38eaf03a07bcd73d0f88dda16", null ],
+    [ "_caster", "d0/dae/a13987.html#a1e70887099a7a47b7c26517d4363ad93", null ]
 ];

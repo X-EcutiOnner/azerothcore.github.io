@@ -1,8 +1,6 @@
 var a27207 =
 [
-    [ "HandleEffectRemove", "d2/d3c/a27207.html#a770b7ad0bb00114400a73f50c4aa6c81", null ],
-    [ "if", "d2/d3c/a27207.html#a7123c451bce0f95ad75e5acfbe58a135", null ],
-    [ "PrepareAuraScript", "d2/d3c/a27207.html#a531f51626ae4527282ad1e628911a9ea", null ],
-    [ "Register", "d2/d3c/a27207.html#ae68bd9a92239a4796f9d8040787a68b3", null ],
-    [ "AuraEffectHandleModes", "d2/d3c/a27207.html#a8af86c58f438e78d8bf878f79d4a27e2", null ]
+    [ "HandleDamage", "d2/d3c/a27207.html#ae34b85a4830066e21069e5ab8373e5c4", null ],
+    [ "PrepareSpellScript", "d2/d3c/a27207.html#a86fd53d1f9a2ecf22c4969e2f8506acf", null ],
+    [ "Register", "d2/d3c/a27207.html#a1a679fb0be26228f5fcdb45da2b994ff", null ]
 ];

@@ -1,6 +1,9 @@
 var a13455 =
 [
-    [ "instance_karazhan_InstanceMapScript", "db/d08/a13459.html", "db/d08/a13459" ],
-    [ "instance_karazhan", "d0/df8/a13455.html#a219fa0f5d691c2ae06a45d167c89d419", null ],
-    [ "GetInstanceScript", "d0/df8/a13455.html#a4ce148ba13d0541ad2aaecdd1ed2f3a5", null ]
+    [ "FilterTargets", "d0/df8/a13455.html#a88b91e40b330d39bd04a7873128fb858", null ],
+    [ "HandleFinish", "d0/df8/a13455.html#a762ea4cc1cd0a50a65daf22cbbf4ce9c", null ],
+    [ "PrepareSpellScript", "d0/df8/a13455.html#ab4ef82283e4d651d2e5304e49970efa8", null ],
+    [ "Register", "d0/df8/a13455.html#ab2008e585589cbf313170064d37c4aa9", null ],
+    [ "Validate", "d0/df8/a13455.html#af4963be6c544a1706a6dc30dcbf18309", null ],
+    [ "_targets", "d0/df8/a13455.html#a2f75199a90e52cff770f46bce76d5149", null ]
 ];

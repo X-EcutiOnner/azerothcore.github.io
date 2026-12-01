@@ -1,6 +1,6 @@
 var a16775 =
 [
-    [ "npc_living_infernoAI", "d6/d9e/a16775.html#ab33eeac6aab8e18778fc7d4ffe5038f1", null ],
-    [ "IsSummonedBy", "d6/d9e/a16775.html#a4b6986a392aee0741ba47651e809c76c", null ],
-    [ "JustDied", "d6/d9e/a16775.html#a60b2e31d24e182e97d604d91223e2dc8", null ]
+    [ "npc_halion_controllerAI", "db/d42/a16779.html", "db/d42/a16779" ],
+    [ "npc_halion_controller", "d6/d9e/a16775.html#ac88ff15ce4d89d737eb6dd6b649e1218", null ],
+    [ "GetAI", "d6/d9e/a16775.html#a3c5ea3f0597c070005744ea788a05383", null ]
 ];

@@ -1,5 +1,6 @@
 var a04862 =
 [
-    [ "ChatLogScript", "d8/df6/a28381.html", "d8/df6/a28381" ],
-    [ "AddSC_chat_log", "d5/daa/a04862.html#ae796ad81a78a552e5c31fcf6c5c135fa", null ]
+    [ "instance_ragefire_chasm", "d6/d01/a15631.html", "d6/d01/a15631" ],
+    [ "instance_ragefire_chasm::instance_ragefire_chasm_InstanceMapScript", "de/dd4/a15635.html", "de/dd4/a15635" ],
+    [ "AddSC_instance_ragefire_chasm", "d5/daa/a04862.html#ace0e54ffe3a81b932d5ce1977698f5ac", null ]
 ];

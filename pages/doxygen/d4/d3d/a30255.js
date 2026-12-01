@@ -1,10 +1,7 @@
 var a30255 =
 [
-    [ "adt_CELLS", "d1/d49/a30263.html", "d1/d49/a30263" ],
-    [ "getMCNK", "d4/d3d/a30255.html#a8330b7cb405146399d3d20e6952a8b40", null ],
-    [ "prepareLoadedData", "d4/d3d/a30255.html#adc7346499aa51f4422c810b7e757f835", null ],
-    [ "cells", "d4/d3d/a30255.html#a434ed0ca354ec27d5334cc63e5650038", null ],
-    [ "fcc", "d4/d3d/a30255.html#ae7d4acf20e102b6b8f19ded3fe219a7d", null ],
-    [ "fcc_txt", "d4/d3d/a30255.html#a514bae36851623daf76b26a9d63f1ae0", null ],
-    [ "size", "d4/d3d/a30255.html#a1a40f52ea9eef3add8207da89cb71210", null ]
+    [ "SetUp", "d4/d3d/a30255.html#a63d060f7643fc3d35eb4f0fd082f1af4", null ],
+    [ "TearDown", "d4/d3d/a30255.html#a685e2dbb620ab792ed3e952cf2b5dab8", null ],
+    [ "_originalWorld", "d4/d3d/a30255.html#aec7f3f7af8f936fb2419cee4be837eb7", null ],
+    [ "_worldMock", "d4/d3d/a30255.html#a2d10e74ba4f778b395a48eb68a586711", null ]
 ];

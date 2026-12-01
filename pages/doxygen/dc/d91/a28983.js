@@ -1,8 +1,7 @@
 var a28983 =
 [
-    [ "Id", "dc/d91/a28983.html#a6943bf760d15b3f8af4109d131652d72", null ],
-    [ "MapId", "dc/d91/a28983.html#ab0cccd760636a3b42af693d6c483bed9", null ],
-    [ "X", "dc/d91/a28983.html#a91183890254546efeb3162173cc60dad", null ],
-    [ "Y", "dc/d91/a28983.html#a19ab4d026b45d74f006479641afbc4d3", null ],
-    [ "Z", "dc/d91/a28983.html#aaa23c59f20fc96aec148b82516f30036", null ]
+    [ "HandleDummy", "dc/d91/a28983.html#ade9ff4db63fecf726776f6e4b36bb437", null ],
+    [ "PrepareSpellScript", "dc/d91/a28983.html#a0375b541f2a90e337fee61ced6d8f3ec", null ],
+    [ "Register", "dc/d91/a28983.html#a66c530b497e4952b457bbfa50a036c07", null ],
+    [ "Validate", "dc/d91/a28983.html#a968333dcfe0553ad73879f3042db5511", null ]
 ];

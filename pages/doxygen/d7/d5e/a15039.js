@@ -1,8 +1,6 @@
 var a15039 =
 [
-    [ "npc_love_in_air_snivel_real", "d7/d5e/a15039.html#a9f5b36d35ced9eb27375ca13fcfbc55d", null ],
-    [ "Talk", "d7/d5e/a15039.html#a0b5cc8dd6bdf7c4fbd7b7aa2ba02b028", null ],
-    [ "UpdateAI", "d7/d5e/a15039.html#a22ed25da8fe3441ef0e4183390983f40", null ],
-    [ "actionCounter", "d7/d5e/a15039.html#ab1685b1ee34c81c689af3c3466b185f0", null ],
-    [ "actionTimer", "d7/d5e/a15039.html#a3bbee1ff355581772b337268775b8fbc", null ]
+    [ "gameobjectId", "d7/d5e/a15039.html#a5cebf652fccc66cb5f98968036405d14", null ],
+    [ "spawnIndex", "d7/d5e/a15039.html#a5e8b95d6ecf69db8736941b67e2478d8", null ],
+    [ "timestamp", "d7/d5e/a15039.html#a0c49f62b35e906637890fee896c74951", null ]
 ];

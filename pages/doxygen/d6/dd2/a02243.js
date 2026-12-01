@@ -1,25 +1,21 @@
 var a02243 =
 [
-    [ "Acore::Impl::ChatCommands::MultiConsumer< Tuple, NextType, offset >", "db/d93/a08029.html", "db/d93/a08029" ],
-    [ "Acore::Impl::ChatCommands::MultiConsumer< Tuple, Optional< NestedNextType >, offset >", "da/df5/a08033.html", "da/df5/a08033" ],
-    [ "Acore::Impl::ChatCommands::HandlerToTuple< T >", "d8/d04/a08037.html", null ],
-    [ "Acore::Impl::ChatCommands::HandlerToTuple< bool(ChatHandler *, Ts...)>", "db/d5e/a08041.html", "db/d5e/a08041" ],
-    [ "Acore::Impl::ChatCommands::CommandInvoker", "d8/d83/a08045.html", "d8/d83/a08045" ],
-    [ "Acore::Impl::ChatCommands::CommandPermissions", "d4/d18/a08049.html", "d4/d18/a08049" ],
-    [ "Acore::Impl::ChatCommands::ChatCommandNode", "d8/d92/a08053.html", "d8/d92/a08053" ],
-    [ "Acore::ChatCommands::ChatCommandBuilder", "d6/d6f/a08057.html", "d6/d6f/a08057" ],
-    [ "Acore::ChatCommands::ChatCommandBuilder::InvokerEntry", "d9/d19/a08061.html", "d9/d19/a08061" ],
-    [ "ChatCommand", "d6/dd2/a02243.html#a399dbe5721f7277a9066752a84065ee4", null ],
-    [ "ChatCommandTable", "d6/dd2/a02243.html#a7aa1549a95f760a19b9b7ffd8e669626", null ],
-    [ "TupleType", "d6/dd2/a02243.html#a7dd784bc8e3d7db1d11c46886088ad76", null ],
-    [ "Console", "d6/dd2/a02243.html#a6f2659123367a36f37046e5604215d6b", [
-      [ "No", "d6/dd2/a02243.html#a6f2659123367a36f37046e5604215d6babafd7322c6e97d25b6299b5d6fe8920b", null ],
-      [ "Yes", "d6/dd2/a02243.html#a6f2659123367a36f37046e5604215d6ba93cba07454f06a4a960172bbd6e2a435", null ]
+    [ "TSpellSummary", "d3/d67/a06719.html", "d3/d67/a06719" ],
+    [ "eNPCs", "d6/dd2/a02243.html#abaecf87f40b40c4c71ec596a0b73e911", [
+      [ "NPC_BROODLORD", "d6/dd2/a02243.html#abaecf87f40b40c4c71ec596a0b73e911a0429b55864dc1628ebf2cc160a93c1dc", null ],
+      [ "NPC_JAN_ALAI", "d6/dd2/a02243.html#abaecf87f40b40c4c71ec596a0b73e911a0c9f05f129ebeb37c7b6a6bd0444caca", null ],
+      [ "NPC_SARTHARION", "d6/dd2/a02243.html#abaecf87f40b40c4c71ec596a0b73e911ac5fc96320a852557e13f1d4a95c8ff10", null ],
+      [ "NPC_FREYA", "d6/dd2/a02243.html#abaecf87f40b40c4c71ec596a0b73e911a5406e0387cdb4e28fe7718f28ec3d752", null ],
+      [ "NPC_INGVAR_UNDEAD", "d1/d42/a03419.html#abaecf87f40b40c4c71ec596a0b73e911ac5f7785a73b2ea4946e698f73996e906", null ],
+      [ "NPC_ANNHYLDE", "d1/d42/a03419.html#abaecf87f40b40c4c71ec596a0b73e911a244024200627132843a0b95f2fdefcb4", null ],
+      [ "NPC_THROW", "d1/d42/a03419.html#abaecf87f40b40c4c71ec596a0b73e911a5c7c851e12a8c23ef9569157753a2546", null ],
+      [ "NPC_FROST_TOMB", "df/df7/a03416.html#abaecf87f40b40c4c71ec596a0b73e911a8d3888198310322d79e29632f594ac76", null ],
+      [ "NPC_SKELETON", "df/df7/a03416.html#abaecf87f40b40c4c71ec596a0b73e911ae6d4da6ba356104e95b11d5cd561d0f3", null ]
     ] ],
-    [ "ConsumeFromOffset", "d6/dd2/a02243.html#a3cb927687da0e8c0bae77a78fe45d942", null ],
-    [ "GetAutoCompletionsFor", "d6/dd2/a02243.html#a9a1f396a96afbd90b5c426315c8ba37d", null ],
-    [ "InvalidateCommandMap", "d6/dd2/a02243.html#ade19080af583292883b932d83992c6fe", null ],
-    [ "LoadCommandMap", "d6/dd2/a02243.html#a2c6cb6c985ac8fd7bb2f8b2bab1be30d", null ],
-    [ "SendCommandHelpFor", "d6/dd2/a02243.html#a81e8830ce306f6cfbcd04c92d3e0cc7f", null ],
-    [ "TryExecuteCommand", "d6/dd2/a02243.html#aca39508e7753f6ca5d9aa21a854c0a77", null ]
+    [ "GetClosestCreatureWithEntry", "d6/dd2/a02243.html#a136c0c059281a05f9cb91237ce55be7b", null ],
+    [ "GetClosestGameObjectWithEntry", "d6/dd2/a02243.html#a80b13d7c0fa3b835b0834955ed0f93d8", null ],
+    [ "GetCreatureListWithEntryInGrid", "d6/dd2/a02243.html#ab6a8246d473139627106be4651f6329d", null ],
+    [ "GetDeadCreatureListInGrid", "d6/dd2/a02243.html#a2e3edf6fd8a6865d815af4f8acb184af", null ],
+    [ "GetGameObjectListWithEntryInGrid", "d6/dd2/a02243.html#ae9abb80c4e811509bca88e65cf817276", null ],
+    [ "SpellSummary", "d6/dd2/a02243.html#ae56af266ccaa1794f1f014938b07e9cc", null ]
 ];

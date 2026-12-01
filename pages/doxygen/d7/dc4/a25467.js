@@ -1,6 +1,7 @@
 var a25467 =
 [
-    [ "HandleScriptEffect", "d7/dc4/a25467.html#a884d0f5f8bf0f3515b4fedd54dd20ebf", null ],
-    [ "PrepareSpellScript", "d7/dc4/a25467.html#a45151bb2eacdd642e8f11564d4ef0d65", null ],
-    [ "Register", "d7/dc4/a25467.html#ae01695fd336fca36a7d2569ca741fba5", null ]
+    [ "HandleScript", "d7/dc4/a25467.html#ad1ca4c264e1f89adf479254e6436dd55", null ],
+    [ "Load", "d7/dc4/a25467.html#a66db2b82a0f014e49bbfeeaade4d1731", null ],
+    [ "PrepareSpellScript", "d7/dc4/a25467.html#a7616d761e7a7a708c88918302b488bb9", null ],
+    [ "Register", "d7/dc4/a25467.html#a8ca351c9e0e254369328865eefa3ff91", null ]
 ];

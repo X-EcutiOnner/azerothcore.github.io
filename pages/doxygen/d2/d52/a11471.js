@@ -1,8 +1,7 @@
 var a11471 =
 [
-    [ "MinimapPing", "d2/d52/a11471.html#a846074f55e6224bf322b96c7bfe9e008", null ],
-    [ "Write", "d2/d52/a11471.html#a94eb49e309ce83b04ccaf8f7e3e8bde7", null ],
-    [ "MapX", "d2/d52/a11471.html#ab747a36a7dfefb0692e8c6abb1d161e2", null ],
-    [ "MapY", "d2/d52/a11471.html#a2f8504ddba41dd09f69763d66331373b", null ],
-    [ "SourceGuid", "d2/d52/a11471.html#abf5d5980b360cbf9332460b01d5816f5", null ]
+    [ "BuybackItem", "d2/d52/a11471.html#a05dec559746537669fcf32f52a171b44", null ],
+    [ "Read", "d2/d52/a11471.html#aefe27701674c75f8937f72ee418a6692", null ],
+    [ "Slot", "d2/d52/a11471.html#ac4faf4646da9a9fe7c1567527ca28a27", null ],
+    [ "VendorGuid", "d2/d52/a11471.html#a6be9d8d3f564621780e458c4a785b709", null ]
 ];

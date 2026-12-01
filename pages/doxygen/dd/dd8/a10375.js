@@ -1,7 +1,7 @@
 var a10375 =
 [
-    [ "LFGUpdateRequest", "dd/dd8/a10375.html#a85900fc44d5dfb5595fbe7dc3422dfaa", null ],
-    [ "call", "dd/dd8/a10375.html#a15258001db5870a0f52bb0c72cba3587", null ],
-    [ "m_diff", "dd/dd8/a10375.html#a27e818e5d985ac91be6eca14a1ebd73f", null ],
-    [ "m_updater", "dd/dd8/a10375.html#a1bb4423241495aebab83ebc1acf66510", null ]
+    [ "resetNotify", "dd/dd8/a10375.html#a1472e21d9af04662f3574bc2c7d3890c", null ],
+    [ "Visit", "dd/dd8/a10375.html#adfcdcf148b002c641638ddc70d577b14", null ],
+    [ "Visit", "dd/dd8/a10375.html#adf95512d4304962a5740b38c32ea28a7", null ],
+    [ "Visit", "dd/dd8/a10375.html#a725fc2c2504eecaa15841c27b367cd55", null ]
 ];

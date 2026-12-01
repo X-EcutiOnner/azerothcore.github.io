@@ -1,10 +1,11 @@
 var a09355 =
 [
-    [ "PetLevelInfo", "d8/d27/a09355.html#ad8e757abeae500063e963ffef5469809", null ],
-    [ "armor", "d8/d27/a09355.html#ab7097f75cf86bd6f135f21dace61a89e", null ],
-    [ "health", "d8/d27/a09355.html#a322dcab3af8f98726aa6addf38e8891b", null ],
-    [ "mana", "d8/d27/a09355.html#a27352e73d6ed3945e398e0634dee1e96", null ],
-    [ "max_dmg", "d8/d27/a09355.html#a092f2600f64f2af885142b2e96d1fe64", null ],
-    [ "min_dmg", "d8/d27/a09355.html#a299d1c7f4c28893e09de79cd816afa95", null ],
-    [ "stats", "d8/d27/a09355.html#a897aabacdbe9cbc4afcc40ab059c12be", null ]
+    [ "VehicleSeatAddon", "d8/d27/a09355.html#a307b278917998116156e41f9189a582c", null ],
+    [ "VehicleSeatAddon", "d8/d27/a09355.html#adaec12df869a9ffc81174f5ef1f65606", null ],
+    [ "ExitParameter", "d8/d27/a09355.html#afbb8de193522f1182efff50064e5f83d", null ],
+    [ "ExitParameterO", "d8/d27/a09355.html#a06e385ea5cf0441721432925251a5a63", null ],
+    [ "ExitParameterX", "d8/d27/a09355.html#a521d7a5eda620d0ced0b1309f3c96e17", null ],
+    [ "ExitParameterY", "d8/d27/a09355.html#ad343c7149b12cffe3a3de48ad73685a2", null ],
+    [ "ExitParameterZ", "d8/d27/a09355.html#add1ea5a9e605a49d0ddbcea0f804bd3b", null ],
+    [ "SeatOrientationOffset", "d8/d27/a09355.html#a374c73b40f6e6dad103b172d1829a31d", null ]
 ];

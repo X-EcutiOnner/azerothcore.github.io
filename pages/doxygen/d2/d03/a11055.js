@@ -1,5 +1,5 @@
 var a11055 =
 [
-    [ "LogoutComplete", "d2/d03/a11055.html#a94f3ea0cd30d1eb44733c1c5aef05ec7", null ],
-    [ "Write", "d2/d03/a11055.html#a0d958bc07b674ed3339833351fec7d3a", null ]
+    [ "UpdatableScript", "d2/d03/a11055.html#a2d6cf85d1eb98438b5022804296eff11", null ],
+    [ "OnUpdate", "d2/d03/a11055.html#abf328325e08aa0d6adf36e6f70b02328", null ]
 ];

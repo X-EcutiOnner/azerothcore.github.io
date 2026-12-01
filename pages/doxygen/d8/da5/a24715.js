@@ -1,8 +1,10 @@
 var a24715 =
 [
-    [ "CheckProc", "d8/da5/a24715.html#aaba070a16ff0ba45b4062abe30c79cf5", null ],
-    [ "HandleProc", "d8/da5/a24715.html#a7682ed37759329da8e4e475e98a23161", null ],
-    [ "PrepareAuraScript", "d8/da5/a24715.html#ac4cc997ddd92e741f9f105bda4ec00b9", null ],
-    [ "Register", "d8/da5/a24715.html#a5ab16c8eb40822679739e15a2ceac715", null ],
-    [ "Validate", "d8/da5/a24715.html#a34919ab1f3b2d4e98536c3ded56cf5fc", null ]
+    [ "npc_pet_hunter_snake_trap", "d8/da5/a24715.html#aaf5df574c4ac53661c0bb1968f84c6ea", null ],
+    [ "InitializeAI", "d8/da5/a24715.html#a91931c2ac0fd4981f9bf8a2f8f7db672", null ],
+    [ "JustEngagedWith", "d8/da5/a24715.html#a695af9c49daa05c787dac03c4af91645", null ],
+    [ "MoveInLineOfSight", "d8/da5/a24715.html#a099a34f12399fe24349644da3dafe7a4", null ],
+    [ "UpdateAI", "d8/da5/a24715.html#a41a37efe6d39c6d97b3dcc5fabbcc812", null ],
+    [ "_isViper", "d8/da5/a24715.html#ab49c69ca25014ef63e775b236255e4c1", null ],
+    [ "_spellTimer", "d8/da5/a24715.html#ab9397451e2e8320ca77560a19baeee3f", null ]
 ];

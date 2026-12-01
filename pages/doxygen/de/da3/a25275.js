@@ -1,6 +1,6 @@
 var a25275 =
 [
-    [ "HandleDummy", "de/da3/a25275.html#a9f9c27bdfed0a457f7e851c8598f3625", null ],
-    [ "PrepareSpellScript", "de/da3/a25275.html#ab666b72cd7cb0ef92ba6c417be5ac7cc", null ],
-    [ "Register", "de/da3/a25275.html#a7b78161fda34b3dc3c844c392ce7e30e", null ]
+    [ "CalculateAmount", "de/da3/a25275.html#af913c896771e238ef62898f67af61cc4", null ],
+    [ "PrepareAuraScript", "de/da3/a25275.html#a4be139ae22c20468be1930195097d98a", null ],
+    [ "Register", "de/da3/a25275.html#a90d6446ed05f9dfedb43d689e8de0614", null ]
 ];

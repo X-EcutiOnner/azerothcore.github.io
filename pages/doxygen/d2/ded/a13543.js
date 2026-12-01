@@ -1,5 +1,6 @@
 var a13543 =
 [
-    [ "boss_warlord_salaris", "d2/ded/a13543.html#afe9ace28dcd302e9b9a9ebe806e2ada5", null ],
-    [ "JustEngagedWith", "d2/ded/a13543.html#a77b3b531466810ee17f9fd6eadf5872a", null ]
+    [ "npc_grandmother", "d2/ded/a13543.html#a6cffe8c574859779f6561dde0aef9666", null ],
+    [ "OnGossipHello", "d2/ded/a13543.html#ae39335d22b5fd1fc4c0f9d34e8977124", null ],
+    [ "OnGossipSelect", "d2/ded/a13543.html#a0e2b684377ed593abfbb49b730cfe9b2", null ]
 ];

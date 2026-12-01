@@ -1,11 +1,8 @@
 var a21123 =
 [
-    [ "boss_yoggsaron_constrictor_tentacle", "d5/db6/a21123.html#a543b785ba3033ab378fcb77d39db2ab1", null ],
-    [ "DoAction", "d5/db6/a21123.html#acf3ab23043ac116dd3f410b361a5b9f4", null ],
-    [ "GrabPlayer", "d5/db6/a21123.html#a0ae04ac300d4f08b12f7edaa75dbe208", null ],
-    [ "IsSummonedBy", "d5/db6/a21123.html#a404e4ab66a757b6ff4fa492219198b91", null ],
-    [ "JustDied", "d5/db6/a21123.html#aac8f5a80248c4616074e7ef88fb10395", null ],
-    [ "PassengerBoarded", "d5/db6/a21123.html#afdef8417bffb0a2079199060b0c26980", null ],
-    [ "SelectConstrictTarget", "d5/db6/a21123.html#a12103bc4e58febfdcb9fbbc31aab9ad7", null ],
-    [ "_playerGUID", "d5/db6/a21123.html#a381b56eb1c81f893fd061cf4aead0bc4", null ]
+    [ "CheckProc", "d5/db6/a21123.html#a2bbcd3aca15eb271759c2a64276bb9d3", null ],
+    [ "HandleProc", "d5/db6/a21123.html#a6761dd910808090d78c9b9ad88ba7bda", null ],
+    [ "PrepareAuraScript", "d5/db6/a21123.html#ab9f98c6a93f31b2c76ca75c8fe7c2c60", null ],
+    [ "Register", "d5/db6/a21123.html#a430a5c4d0e3f77d4d966a4bf8f629e1e", null ],
+    [ "Validate", "d5/db6/a21123.html#a683a37c787ae5797d8c68aca1af0742a", null ]
 ];

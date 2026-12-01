@@ -1,6 +1,7 @@
 var a23667 =
 [
-    [ "HandleScriptEffect", "d5/d49/a23667.html#abba5817280db6579e3e6e0b964655c6e", null ],
-    [ "PrepareSpellScript", "d5/d49/a23667.html#a846fa43c9907ddb6243c006327757a1c", null ],
-    [ "Register", "d5/d49/a23667.html#a7daa26f4035912bff4811b0bfee35fee", null ]
+    [ "boss_hydromancer_thespia", "d5/d49/a23667.html#a5747c2da9914dcf4118ee0fb37a3a3fd", null ],
+    [ "JustDied", "d5/d49/a23667.html#ad0662daabd636bbf544a6791187d71fa", null ],
+    [ "JustEngagedWith", "d5/d49/a23667.html#ae1f1ff6e695a943daf468063f91dfa15", null ],
+    [ "KilledUnit", "d5/d49/a23667.html#ae1bb4819867ef5718cb5d9130d62fa20", null ]
 ];

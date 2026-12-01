@@ -1,5 +1,9 @@
 var a11063 =
 [
-    [ "LogoutCancelAck", "d7/d42/a11063.html#a2c261c1cdd4c29658c5160e8fe44ac58", null ],
-    [ "Write", "d7/d42/a11063.html#a12f9e56c2ee59f5a084e8aef3fdfad97", null ]
+    [ "fX", "d7/d42/a11063.html#a53aeb6e82eea1dc4a4e5d8e99dfd3fc5", null ],
+    [ "fY", "d7/d42/a11063.html#a9b158e247014eec0d35e465ab9469ac7", null ],
+    [ "fZ", "d7/d42/a11063.html#a2e02f9738393aeb8cd62ac26dda8fc10", null ],
+    [ "uiCreatureEntry", "d7/d42/a11063.html#ac31436c40bd0bf375635e2ea604fbf61", null ],
+    [ "uiPointId", "d7/d42/a11063.html#acb4d9697a24d5c29deacdefe8eb0e267", null ],
+    [ "uiWaitTime", "d7/d42/a11063.html#a305620aad71152c1139a88dea05a1887", null ]
 ];

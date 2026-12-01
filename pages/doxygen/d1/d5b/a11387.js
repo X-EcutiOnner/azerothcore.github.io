@@ -1,8 +1,7 @@
 var a11387 =
 [
-    [ "SellItem", "d1/d5b/a11387.html#a5c7bdfba6d948b9fdaea3416bce03e5e", null ],
-    [ "Read", "d1/d5b/a11387.html#a7387e53c30f41dc8f5fd3ffbe4e4a347", null ],
-    [ "Count", "d1/d5b/a11387.html#a0116f5d02f18bf1a315fbf81b6467239", null ],
-    [ "ItemGuid", "d1/d5b/a11387.html#a92ae3a3dc04a699c4f201026c08974ca", null ],
-    [ "VendorGuid", "d1/d5b/a11387.html#a13200b200096a11e93a6d23fd6122378", null ]
+    [ "GuildBankSetTabText", "d1/d5b/a11387.html#aba353d3f94a88b71f49b9c0dc096be2c", null ],
+    [ "Read", "d1/d5b/a11387.html#a24f580f6addcd08945c05016b3f0e544", null ],
+    [ "Tab", "d1/d5b/a11387.html#ada6707c2105410d78d4335dbf4747141", null ],
+    [ "TabText", "d1/d5b/a11387.html#a9bb8c3f539fdcf389caf57ed818c6164", null ]
 ];

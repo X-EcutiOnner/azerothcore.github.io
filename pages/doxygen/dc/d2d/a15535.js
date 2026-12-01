@@ -1,6 +1,7 @@
 var a15535 =
 [
-    [ "instance_ragefire_chasm_InstanceMapScript", "dc/d06/a15539.html", "dc/d06/a15539" ],
-    [ "instance_ragefire_chasm", "dc/d2d/a15535.html#ab7f27d3e73b24d16dcf9b114f7dd4b36", null ],
-    [ "GetInstanceScript", "dc/d2d/a15535.html#a0568996a61ef91688b9f223cb3782e5a", null ]
+    [ "npc_tarethaAI", "dc/d06/a15539.html", "dc/d06/a15539" ],
+    [ "npc_taretha", "dc/d2d/a15535.html#a54379e06518ff972e91e25e295731f5a", null ],
+    [ "GetAI", "dc/d2d/a15535.html#a5045bb7119b12800ee0053818fcae5fe", null ],
+    [ "OnGossipHello", "dc/d2d/a15535.html#ac689e97b3fd54e9c9e40ed5b9aeca099", null ]
 ];

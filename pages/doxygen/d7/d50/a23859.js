@@ -1,16 +1,14 @@
 var a23859 =
 [
-    [ "boss_warchief_kargath_bladefist", "d7/d50/a23859.html#a0957dbfd6c085575fa862f38c87b6b3d", null ],
-    [ "InitializeAI", "d7/d50/a23859.html#a86d9b5b1500960235e76ae71337a6c90", null ],
-    [ "IsInRoom", "d7/d50/a23859.html#af9d4bd9d94115a1040e1e4a4dbf8df83", null ],
-    [ "JustDied", "d7/d50/a23859.html#a436b90336c90f6662f3ce704a62f0d90", null ],
-    [ "JustEngagedWith", "d7/d50/a23859.html#ab3d7b0ebca4f8134e5c2f31422ff006b", null ],
-    [ "JustSummoned", "d7/d50/a23859.html#aaa69f064d7eb3a0d107c835c806fa1de", null ],
-    [ "KilledUnit", "d7/d50/a23859.html#a730bbd2f95a2919fba1a7300b4307b84", null ],
-    [ "MovementInform", "d7/d50/a23859.html#a716eab9bda2b697252dde90aa513d7df", null ],
-    [ "Reset", "d7/d50/a23859.html#a50fa7a5aed8d3f4916f0449c4fb075ac", null ],
-    [ "RespawnAssassins", "d7/d50/a23859.html#a1397317259589ea69f77f52f60852043", null ],
-    [ "SummonedCreatureDies", "d7/d50/a23859.html#a325da34f78d202708a58c1a543ecb8ca", null ],
-    [ "UpdateAI", "d7/d50/a23859.html#acd463cac8e2fa8289ecb5567709db678", null ],
-    [ "_danceCount", "d7/d50/a23859.html#af4a60caaef6388caff973295e3397a7d", null ]
+    [ "boss_vazruden", "d7/d50/a23859.html#a9908d6082a09d55dd0d8bb801784a151", null ],
+    [ "DamageTaken", "d7/d50/a23859.html#a44b1e4d43bbf0d7faec7f4ee277db811", null ],
+    [ "EnterEvadeMode", "d7/d50/a23859.html#aba006e8e9aefe522ea5c36c638bb5c3b", null ],
+    [ "JustDied", "d7/d50/a23859.html#a525025b41b53a577bdff1eb818191ed7", null ],
+    [ "JustEngagedWith", "d7/d50/a23859.html#a5dbbe80fcfe191ac5ae03f943496ad02", null ],
+    [ "KilledUnit", "d7/d50/a23859.html#a8f430a0d7edb0285156c6bf68ba0aa07", null ],
+    [ "Reset", "d7/d50/a23859.html#a11b5091dafe2f0de9afd81de7b6fde90", null ],
+    [ "UpdateAI", "d7/d50/a23859.html#aebaf147a1a2e723cb0cb8e46f3d01e68", null ],
+    [ "_hasSpoken", "d7/d50/a23859.html#af5b9aa9c7a343486b4dc05819e8d3ccf", null ],
+    [ "_nazanCalled", "d7/d50/a23859.html#a44d53934c743e9beb539681719997852", null ],
+    [ "_scheduler", "d7/d50/a23859.html#a60382206e378c2f2c493d1ee25c4ff8c", null ]
 ];

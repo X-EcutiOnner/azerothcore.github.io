@@ -1,6 +1,7 @@
 var a23267 =
 [
-    [ "HandleScriptEffect", "da/ddf/a23267.html#a2b46490b70bf93effb7379686e648618", null ],
-    [ "PrepareSpellScript", "da/ddf/a23267.html#a5030d071372ef12663f6a75be637476e", null ],
-    [ "Register", "da/ddf/a23267.html#aa15afaa9990f29a9e71c1d6395d5de12", null ]
+    [ "npc_ashtongue_channeler", "da/ddf/a23267.html#af7217d00f87e56e5cdb411fcad161b51", null ],
+    [ "Reset", "da/ddf/a23267.html#ab935559c19b18f9c94dd36c85be5b3b2", null ],
+    [ "UpdateAI", "da/ddf/a23267.html#af855dfa521404c4e6127a9bf12a75604", null ],
+    [ "scheduler", "da/ddf/a23267.html#a4f58bbd2c44f7a3f9835fd55408ffaf4", null ]
 ];

@@ -1,6 +1,9 @@
 var a11607 =
 [
-    [ "PetStopAttack", "df/d40/a11607.html#a4a68127f3290d4f2e288600757dd3282", null ],
-    [ "Read", "df/d40/a11607.html#a22dd8d9fcbadbec5ba046812f5cdac51", null ],
-    [ "PetGUID", "df/d40/a11607.html#af7b95e5b976af2fa7bb4c61319f7eb97", null ]
+    [ "TrainerList", "df/d40/a11607.html#aebb173d4f46d00f383c4ed62e8b130a7", null ],
+    [ "Write", "df/d40/a11607.html#a4d44b3310c3733ae56ffce9a84eff8d1", null ],
+    [ "Greeting", "df/d40/a11607.html#ad88c53405b38f276815e0f013ce5261f", null ],
+    [ "Spells", "df/d40/a11607.html#a6b3a33adeeab2c09ac83e7e430312158", null ],
+    [ "TrainerGUID", "df/d40/a11607.html#ab5e93d6c38efd311c701401ec03f7958", null ],
+    [ "TrainerType", "df/d40/a11607.html#a56a96a12b526f0e0cf89a6472c6a206b", null ]
 ];

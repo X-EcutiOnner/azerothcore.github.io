@@ -1,5 +1,5 @@
 var a12407 =
 [
-    [ "data", "db/dbc/a05116.html#ga4e97bd1d129d33b86a11c79c8cfa437b", null ],
-    [ "ScriptId", "db/dbc/a05116.html#gaa452a9be01e00154512cb55980737ae6", null ]
+    [ "Name", "d5/ddf/a12407.html#ac16bf9d80201e270ffb1571fb2e9fb02", null ],
+    [ "Type", "d5/ddf/a12407.html#aeacac864bd23dcb7b24efc484810f592", null ]
 ];

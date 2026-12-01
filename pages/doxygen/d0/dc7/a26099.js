@@ -1,7 +1,6 @@
 var a26099 =
 [
-    [ "OnRemove", "d0/dc7/a26099.html#a1f4f852ef6d5b2313df20af540eee7da", null ],
-    [ "PrepareAuraScript", "d0/dc7/a26099.html#a8abf8084dd8bb1ac74b3884380cda809", null ],
-    [ "Register", "d0/dc7/a26099.html#a35a8adc4944fc2333488e72498f6d252", null ],
-    [ "Validate", "d0/dc7/a26099.html#aa312f28f03cc0929eb9ea8ba526ebb54", null ]
+    [ "HandleScriptEffect", "d0/dc7/a26099.html#a61ce8d26205af3a35a69646fa0b5454b", null ],
+    [ "PrepareSpellScript", "d0/dc7/a26099.html#ab9ff7007cdaad8d6432ef0cae134f653", null ],
+    [ "Register", "d0/dc7/a26099.html#a80fe694c669aa86494bd73bfa7b8ffc8", null ]
 ];

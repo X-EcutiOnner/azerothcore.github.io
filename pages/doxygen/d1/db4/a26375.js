@@ -1,6 +1,8 @@
 var a26375 =
 [
-    [ "HandleEffect", "d1/db4/a26375.html#a41b46d8918b59a1617f383b3eedfe343", null ],
-    [ "PrepareSpellScript", "d1/db4/a26375.html#acfc69e6323292e6c64fbe8d2e10efcdc", null ],
-    [ "Register", "d1/db4/a26375.html#a78f1476ed28eb1e80356dbf3d32918f5", null ]
+    [ "HandleDummy", "d1/db4/a26375.html#a5a628501371e7af224ce44594459b24d", null ],
+    [ "Load", "d1/db4/a26375.html#aeeab8e1eadb83827b035e07887a59ad1", null ],
+    [ "PrepareSpellScript", "d1/db4/a26375.html#a163c9510d29cc2fb454a9d8b437f0496", null ],
+    [ "Register", "d1/db4/a26375.html#aa46a2b76153ffdbea565374899ab31a3", null ],
+    [ "Validate", "d1/db4/a26375.html#a7a15b3f6aa7ca1458895b445c90509ee", null ]
 ];

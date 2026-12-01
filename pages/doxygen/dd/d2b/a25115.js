@@ -1,7 +1,8 @@
 var a25115 =
 [
-    [ "HandlePeriodic", "dd/d2b/a25115.html#abc823ccb417c7ee54b275fd765c2e9a5", null ],
-    [ "PrepareAuraScript", "dd/d2b/a25115.html#a51d8701f84737d91cf4367967e2c9439", null ],
-    [ "Register", "dd/d2b/a25115.html#a57d210027c9fa2a4a7a90c4b1fd7589b", null ],
-    [ "Validate", "dd/d2b/a25115.html#a507e7e61eef30115812dc5ab5ad33fea", null ]
+    [ "AfterApply", "dd/d2b/a25115.html#a4d2941ebb326d603ac08f428f811c29b", null ],
+    [ "AfterRemove", "dd/d2b/a25115.html#ac1e50413041edbecd5cc4189a1121cb5", null ],
+    [ "PrepareAuraScript", "dd/d2b/a25115.html#afa99d3e45e4a54c41b59ec317ffdd9b9", null ],
+    [ "Register", "dd/d2b/a25115.html#a78e30a950b9fc08dff5072028816b8b4", null ],
+    [ "Validate", "dd/d2b/a25115.html#ac3502abb9d6ef213ffd2413eba7916b2", null ]
 ];

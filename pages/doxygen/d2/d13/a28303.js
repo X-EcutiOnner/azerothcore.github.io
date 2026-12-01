@@ -1,6 +1,5 @@
 var a28303 =
 [
-    [ "boss_taerarAI", "d4/d08/a28307.html", "d4/d08/a28307" ],
-    [ "boss_taerar", "d2/d13/a28303.html#a100c1b80a50faf93088db870faa21b58", null ],
-    [ "GetAI", "d2/d13/a28303.html#ae6615da6ee14c4f7cb3087b4ee5d6246", null ]
+    [ "achievement_everything_counts", "d2/d13/a28303.html#af18e6b3128a9d722c98f33f7ec6430b3", null ],
+    [ "OnCheck", "d2/d13/a28303.html#a81741a8df4d10b37314ec8ef09eb888b", null ]
 ];

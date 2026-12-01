@@ -1,7 +1,12 @@
 var a12835 =
 [
-    [ "boss_moira_bronzebeard", "d6/d9c/a12835.html#aaab4b597fd97619c2a41e2a6425810de", null ],
-    [ "CastOnEmperorIfPossible", "d6/d9c/a12835.html#a413aab0c096319ea17d6c6a078b056ea", null ],
-    [ "JustEngagedWith", "d6/d9c/a12835.html#a6bf08072a59fe72ce4a3e27a9e289d3c", null ],
-    [ "UpdateAI", "d6/d9c/a12835.html#a8319c70b3391721164ac1a01d8f6be9c", null ]
+    [ "boss_balinda", "d6/d9c/a12835.html#a2f3ce696dbc66843cddc13196800866b", null ],
+    [ "DamageTaken", "d6/d9c/a12835.html#a826ad90ac15b3421e16fc3faa96784e7", null ],
+    [ "JustDied", "d6/d9c/a12835.html#aeb10053198b9b4c43e963d23957ba9ba", null ],
+    [ "JustEngagedWith", "d6/d9c/a12835.html#aa0b78302a92bf39ffee51ce3a71fb534", null ],
+    [ "JustSummoned", "d6/d9c/a12835.html#a3c2306326d2f85fbb6766352117a1f91", null ],
+    [ "Reset", "d6/d9c/a12835.html#a1ecfa5d743682997076a47cce44b19f5", null ],
+    [ "UpdateAI", "d6/d9c/a12835.html#af3506dd75baef12fd0328aed21636978", null ],
+    [ "_hasCastIceBlock", "d6/d9c/a12835.html#a05c24746060d7c9a3712d9f269b4af8e", null ],
+    [ "summons", "d6/d9c/a12835.html#a83df5856391f0ba62dcb0538b7f44e2d", null ]
 ];

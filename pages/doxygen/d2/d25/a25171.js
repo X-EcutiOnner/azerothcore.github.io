@@ -1,9 +1,8 @@
 var a25171 =
 [
-    [ "PrepareAuraScript", "d2/d25/a25171.html#accf6cc89fed8dbf7c3cee201f1e9e806", null ],
-    [ "Register", "d2/d25/a25171.html#a04efbc64bfa0312bc1f372e403803c32", null ],
-    [ "Update", "d2/d25/a25171.html#aa463442b994b6275b2e12fe06ae7805c", null ],
-    [ "amplitude", "d2/d25/a25171.html#aff726eef4dbd10dd71f1614ab6755ea1", null ],
-    [ "amplitude", "d2/d25/a25171.html#ad96a6059cb2f4bdf8e2b341d0a6e294f", null ],
-    [ "isPeriodic", "d2/d25/a25171.html#a0732bf60822bbb547be014566d0e092c", null ]
+    [ "CheckProc", "d2/d25/a25171.html#a44d845f5cbfaf0fd33409ffd16fd4396", null ],
+    [ "HandleProc", "d2/d25/a25171.html#a946cb56cf0a525c0a44b638b28e5b3ad", null ],
+    [ "PrepareAuraScript", "d2/d25/a25171.html#a01c53cd13316af74cfe27603e70ab468", null ],
+    [ "Register", "d2/d25/a25171.html#a5bb2ca31f2e4477640578a305593bcb3", null ],
+    [ "Validate", "d2/d25/a25171.html#a307274a8f4e55ad15efc08711a7b8e8f", null ]
 ];

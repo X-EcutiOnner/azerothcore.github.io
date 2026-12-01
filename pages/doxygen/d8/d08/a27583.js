@@ -1,8 +1,7 @@
 var a27583 =
 [
-    [ "CheckProc", "d8/d08/a27583.html#a2e564758a050827108955f73a08e72e7", null ],
-    [ "PrepareAuraScript", "d8/d08/a27583.html#a5993871d8837b43580818fa94e1bccc2", null ],
-    [ "Register", "d8/d08/a27583.html#a24faa9992523bc87df7f5ebccfb42233", null ],
-    [ "WasUsedByMutilate", "d8/d08/a27583.html#af31c8d77307f3cf3acee06e0b159925e", null ],
-    [ "_usedByMutilate", "d8/d08/a27583.html#a3f5cde7b3af5c3a6b75d76b742cae54b", null ]
+    [ "HandleDummy", "d8/d08/a27583.html#a1822dd19814e2962100e08370cdef315", null ],
+    [ "PrepareSpellScript", "d8/d08/a27583.html#a20d36d5b99f260f1b8ab7a2b30d5acc3", null ],
+    [ "Register", "d8/d08/a27583.html#aebdfc2b11904d7b23ddd11280be134ef", null ],
+    [ "Validate", "d8/d08/a27583.html#a2e81f962a33569e35343688a760f04e2", null ]
 ];

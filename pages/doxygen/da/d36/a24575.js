@@ -1,8 +1,6 @@
 var a24575 =
 [
-    [ "npc_pet_gen_wind_rider_cub", "da/d36/a24575.html#a17e1f3155b9a9864459e48d1cd11c6a6", null ],
-    [ "UpdateAI", "da/d36/a24575.html#a534d122522d553e106e6c7729d6c55db", null ],
-    [ "checkTimer", "da/d36/a24575.html#a39fcfc5f5d9a630180713512db778b32", null ],
-    [ "checkTimer2", "da/d36/a24575.html#aabeaf7a9b5b77df540e1111950860e98", null ],
-    [ "isFlying", "da/d36/a24575.html#a57124f8172bd15a5e6c708edff41dc2f", null ]
+    [ "PrepareSpellScript", "da/d36/a24575.html#a6b5c1227e2d12ee5f2040dc6dacd60ac", null ],
+    [ "Register", "da/d36/a24575.html#ac57aee08a131bcf7db11bc105f32242c", null ],
+    [ "SetDest", "da/d36/a24575.html#a26362c4873890bb60c2526bf07058746", null ]
 ];

@@ -1,6 +1,6 @@
 var a26139 =
 [
-    [ "PartyTimeEmoteEvent", "de/d53/a26139.html#a525efd58fc8465658208058e6dc5d31c", null ],
-    [ "Execute", "de/d53/a26139.html#a65a796ff4efece46c519f7bdf1524bb8", null ],
-    [ "_player", "de/d53/a26139.html#a61ecb44828c6e4c868def8899791feb3", null ]
+    [ "HandleDummy", "de/d53/a26139.html#a8b9510efa5af25ef698fc6eb49b19b69", null ],
+    [ "PrepareSpellScript", "de/d53/a26139.html#a80b89fbd2506191b897dcf367ff11500", null ],
+    [ "Register", "de/d53/a26139.html#a522730e5ba844728c0b3d6f423cd123a", null ]
 ];

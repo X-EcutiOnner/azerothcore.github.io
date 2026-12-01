@@ -1,7 +1,11 @@
 var a25919 =
 [
-    [ "HandleProc", "db/d5c/a25919.html#a8e35d9e56b5d896b23844e8075c746d7", null ],
-    [ "PrepareAuraScript", "db/d5c/a25919.html#a56c8ada8651cfd024cc7514417b986d6", null ],
-    [ "Register", "db/d5c/a25919.html#a818ed2117c52a53939df5bf4d035854f", null ],
-    [ "Validate", "db/d5c/a25919.html#ad9239fbe538bdc0019c60ef461c6c8ca", null ]
+    [ "CalcPeriodic", "db/d5c/a25919.html#ab5feede17fa79c9d02fa459586eaca41", null ],
+    [ "CalculateAPAmount", "db/d5c/a25919.html#af2b1da799f1b3c0373dc6782dabbf89c", null ],
+    [ "CalculateResistanceAmount", "db/d5c/a25919.html#a51828f07b0e099c5931161f7aeebaab7", null ],
+    [ "CalculateSPAmount", "db/d5c/a25919.html#a255ed8f5158e715313e44b13f30b099f", null ],
+    [ "CalculateStatAmount", "db/d5c/a25919.html#ade1b7256d19b526a7f4b1520f6b2f663", null ],
+    [ "HandlePeriodic", "db/d5c/a25919.html#a136c8cedca7630543b8937e77571ead1", null ],
+    [ "PrepareAuraScript", "db/d5c/a25919.html#a638a2544d9216bec90c433100c0663a0", null ],
+    [ "Register", "db/d5c/a25919.html#a55605257006d8218250932357f325bb8", null ]
 ];

@@ -1,4 +1,5 @@
 var a12039 =
 [
-    [ "operator()", "dc/de8/a12039.html#ac27052eb73a3723e8678c92aeeb2f499", null ]
+    [ "effectMask", "dc/de8/a12039.html#a3161ec2ffdf794c000cc94b91519d009", null ],
+    [ "item", "dc/de8/a12039.html#afce5eba99c3dc33698dd12af8432f357", null ]
 ];

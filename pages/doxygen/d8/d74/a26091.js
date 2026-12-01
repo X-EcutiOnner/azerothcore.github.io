@@ -1,7 +1,9 @@
 var a26091 =
 [
-    [ "HandleProc", "d8/d74/a26091.html#a5dbf2d5e9b31828b79150f40f6033896", null ],
-    [ "PrepareAuraScript", "d8/d74/a26091.html#a84f326e1353437f29fb051533d3391eb", null ],
-    [ "Register", "d8/d74/a26091.html#a7afae9d94162490cb40d29159d88f4a8", null ],
-    [ "Validate", "d8/d74/a26091.html#a3d39936e9b44abce8746d1ef23c8e27e", null ]
+    [ "getMountSpellId", "d8/d74/a26091.html#afe306ed6057050baf342ee717723764d", null ],
+    [ "OnApply", "d8/d74/a26091.html#aa8bee986d413be60d00ac1d2111ef719", null ],
+    [ "OnRemove", "d8/d74/a26091.html#a162d466a1dcd2cb710abf12c06f7c2de", null ],
+    [ "PrepareAuraScript", "d8/d74/a26091.html#a7070cc7aeec4a88fbde960cebf1aef56", null ],
+    [ "Register", "d8/d74/a26091.html#a481e5295da3d789d9b3c1ed30fdaf0bd", null ],
+    [ "Validate", "d8/d74/a26091.html#a6868f6e88c9179efd921b266c83f6daf", null ]
 ];

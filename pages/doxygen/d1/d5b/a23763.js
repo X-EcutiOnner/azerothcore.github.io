@@ -1,12 +1,10 @@
 var a23763 =
 [
-    [ "boss_watchkeeper_gargolmar", "d1/d5b/a23763.html#acb4212c6f852f50f3edfa3880806a9d2", null ],
-    [ "JustDied", "d1/d5b/a23763.html#a39be5796b39bea913105fc48dda0d186", null ],
-    [ "JustEngagedWith", "d1/d5b/a23763.html#a9e3194d02d0d3b66ef38118aa32ae684", null ],
-    [ "KilledUnit", "d1/d5b/a23763.html#a22736c2680f41cfd3443a76cd4de9352", null ],
-    [ "MoveInLineOfSight", "d1/d5b/a23763.html#adec9837fdb2595ce57acffb279a7d011", null ],
-    [ "Reset", "d1/d5b/a23763.html#a356b7fe9071b073b74b21913e35e7408", null ],
-    [ "UpdateAI", "d1/d5b/a23763.html#a1453d26ccbd3e78f46cb33f054d57759", null ],
-    [ "_hasSpoken", "d1/d5b/a23763.html#a3cd89b2567668b52d96b02af7eb85db8", null ],
-    [ "_taunted", "d1/d5b/a23763.html#ab5623501bf92e119806ba4e2ccd0cd7a", null ]
+    [ "boss_gruul", "d1/d5b/a23763.html#a9a14e75144c79d7ad4f65192edd385f9", null ],
+    [ "JustDied", "d1/d5b/a23763.html#a92d9e524dfaa0e4a22daf9b7bc6ac10d", null ],
+    [ "JustEngagedWith", "d1/d5b/a23763.html#a8ee0d6d6a073fd471dca080b4be68db7", null ],
+    [ "KilledUnit", "d1/d5b/a23763.html#afec4bb1b631cab0b167afb7cc2578b7d", null ],
+    [ "Reset", "d1/d5b/a23763.html#ace9cf892fc1cc345d6f82d6e9816e301", null ],
+    [ "UpdateAI", "d1/d5b/a23763.html#a3503b84f4fb896d439ccd49a997e4087", null ],
+    [ "_caveInTimer", "d1/d5b/a23763.html#a66766f93a5ff543bbb0c9b805aaf253c", null ]
 ];

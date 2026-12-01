@@ -1,7 +1,7 @@
 var a26607 =
 [
-    [ "HandleProc", "d3/d44/a26607.html#a58e243bf7eca18d2ff1a9c72f9453f10", null ],
-    [ "PrepareAuraScript", "d3/d44/a26607.html#af6ca1636d67b2d9f81a8743706ffb800", null ],
-    [ "Register", "d3/d44/a26607.html#ad3e4a18ce21270eede17e29faa7dd897", null ],
-    [ "Validate", "d3/d44/a26607.html#aa9b2fa0685a0936ebf7b7e6df0fd9b22", null ]
+    [ "AfterRemove", "d3/d44/a26607.html#a554e2ab9dfd9d157eee13b7a5c33cf2e", null ],
+    [ "PrepareAuraScript", "d3/d44/a26607.html#a13f11ec412f18d805282b3810aff5e90", null ],
+    [ "Register", "d3/d44/a26607.html#ac9a6a96da8387d3c51fece7f0a968779", null ],
+    [ "Validate", "d3/d44/a26607.html#a2863c81b02f0b08430d9e713e7b644f7", null ]
 ];

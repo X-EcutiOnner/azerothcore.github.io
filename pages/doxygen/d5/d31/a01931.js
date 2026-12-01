@@ -1,4 +1,5 @@
 var a01931 =
 [
-    [ "ScriptRegistry< GroupScript >", "d5/d31/a01931.html#a6ad2435b6116a997a5bacd47b955d688", null ]
+    [ "Acore::BattlegroundChatBuilder", "d8/d49/a07823.html", "d8/d49/a07823" ],
+    [ "Acore::Battleground2ChatBuilder", "d5/de1/a07827.html", "d5/de1/a07827" ]
 ];

@@ -1,7 +1,7 @@
 var a23135 =
 [
-    [ "CalculateAmount", "d8/d93/a23135.html#adad1c8a513ce8a1badbd40c291363de1", null ],
-    [ "PrepareAuraScript", "d8/d93/a23135.html#ac1a896ac1a751c8bdaee186dffd8c251", null ],
-    [ "Register", "d8/d93/a23135.html#ae839fd19933a6fa9e55ce37e0633073e", null ],
-    [ "Update", "d8/d93/a23135.html#aeb5a347ccac3c5ce6faef7641b5fca1c", null ]
+    [ "boss_veras_darkshadow", "d8/d93/a23135.html#a7b33a5c8257954951ed19a2f8ce17b95", null ],
+    [ "JustEngagedWith", "d8/d93/a23135.html#a5eec3e70a7950073eced60d680ff6298", null ],
+    [ "JustSummoned", "d8/d93/a23135.html#afd6cb716cfdebccde99d71e1eb797d33", null ],
+    [ "UpdateAI", "d8/d93/a23135.html#a21f23998e3c3ecb79cbfa3c0d778f2d5", null ]
 ];

@@ -1,12 +1,7 @@
 var a08163 =
 [
-    [ "value_type", "dd/d21/a08163.html#ad430aafb433483e30d12567e7e8c2915", null ],
-    [ "GetID", "dd/d21/a08163.html#a73dd0adf980c5c3d2e272f9709ece880", null ],
-    [ "GetName", "dd/d21/a08163.html#aae4efee3e6e7d403b0c6f5d484814b81", null ],
-    [ "operator std::string const &", "dd/d21/a08163.html#a3530d83607efda9b3f50a61959da3267", null ],
-    [ "operator std::string_view", "dd/d21/a08163.html#a6b77a74762705e00d73b751a5f947e05", null ],
-    [ "operator uint32", "dd/d21/a08163.html#abffff20cfe5d5b3936ac345c5082258f", null ],
-    [ "TryConsume", "dd/d21/a08163.html#abc0041bef0d0171b54acbdcf6b18f611", null ],
-    [ "_id", "dd/d21/a08163.html#a844e7f79db885f3076958b0e6d423b4e", null ],
-    [ "_name", "dd/d21/a08163.html#a63bb52a0619ceef7b1af1b97d52a7373", null ]
+    [ "V", "dd/d21/a08163.html#aab662b1ba92ab8eb76558f97191142cc", null ],
+    [ "TryAtIndex", "dd/d21/a08163.html#aeff1865d7499b0b112cc39c44fd07112", null ],
+    [ "TryConsume", "dd/d21/a08163.html#ae2a889829917ed0dd76194194efc9b13", null ],
+    [ "N", "dd/d21/a08163.html#aa2c2048ce2e64b2398eeea3f0d789245", null ]
 ];

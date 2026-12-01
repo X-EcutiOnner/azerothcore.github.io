@@ -1,6 +1,6 @@
 var a23287 =
 [
-    [ "boss_doomlordkazzakAI", "d0/ddd/a23291.html", "d0/ddd/a23291" ],
-    [ "boss_doomlord_kazzak", "d2/dcb/a23287.html#ae4e4844d584ba71ebd3d8a341ba91462", null ],
-    [ "GetAI", "d2/dcb/a23287.html#a460a32ce37aae852b48f1990406da9a4", null ]
+    [ "ShadowOfDeathSelector", "d2/dcb/a23287.html#a1190094fbde74ccffd954fea742ab0ae", null ],
+    [ "operator()", "d2/dcb/a23287.html#a3c91b315ce6d6c523d4bdb8a8206a3c8", null ],
+    [ "_tank", "d2/dcb/a23287.html#adc238645eec306e00918dbab05549fc8", null ]
 ];

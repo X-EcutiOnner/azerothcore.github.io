@@ -1,6 +1,7 @@
 var a21875 =
 [
-    [ "npc_dalaran_warriorAI", "d6/d4a/a21879.html", "d6/d4a/a21879" ],
-    [ "npc_dalaran_warrior", "de/d73/a21875.html#a13d44b85173232ddedcc35184d50549c", null ],
-    [ "GetAI", "de/d73/a21875.html#a1e84676d2a76bac728a1f23f5f9fc25e", null ]
+    [ "HandleScriptEffect", "de/d73/a21875.html#adc89459d7b6c073b8a60e08a9e3281cf", null ],
+    [ "PrepareSpellScript", "de/d73/a21875.html#a8f15bf27d9e54c1ee6c84f99f1f83d48", null ],
+    [ "Register", "de/d73/a21875.html#a86ef787e1db46e578a10ca25ac84ba87", null ],
+    [ "Validate", "de/d73/a21875.html#abeb8baf7dabf2d3acea4df79535770d2", null ]
 ];

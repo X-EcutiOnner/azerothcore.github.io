@@ -1,6 +1,7 @@
 var a21819 =
 [
-    [ "HandleScriptEffect", "db/d4a/a21819.html#a6ba170146e6b66e00b98bb63baf3d710", null ],
-    [ "PrepareSpellScript", "db/d4a/a21819.html#a29f6a1a5057f1e071db855292500b99c", null ],
-    [ "Register", "db/d4a/a21819.html#a88b70634327bf5c66555149822a2e504", null ]
+    [ "npc_mootoo_the_youngerAI", "d8/d27/a21823.html", "d8/d27/a21823" ],
+    [ "npc_mootoo_the_younger", "db/d4a/a21819.html#a91e10489ed6a98cfa764fd4de8448317", null ],
+    [ "GetAI", "db/d4a/a21819.html#ac49b3454afa4a3fbedd0887e3ff831b3", null ],
+    [ "OnQuestAccept", "db/d4a/a21819.html#a5fce360ef989f5b2fe42cd04361e33bc", null ]
 ];

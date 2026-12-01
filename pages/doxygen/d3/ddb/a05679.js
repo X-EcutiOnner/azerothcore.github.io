@@ -1,5 +1,5 @@
 var a05679 =
 [
-    [ "_elements", "d3/ddb/a05679.html#a40b7d4b51ba0849a77a41abc76407e39", null ],
-    [ "_TailElements", "d3/ddb/a05679.html#a8762b1028a8b81762e9b08fd45d13269", null ]
+    [ "~Permissible", "d3/ddb/a05679.html#a9ed19d14dda478fe1ff6cb092d684be2", null ],
+    [ "Permit", "d3/ddb/a05679.html#a0fccdbc46c9bafea63757ceee62b0385", null ]
 ];

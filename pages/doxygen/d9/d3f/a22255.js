@@ -1,9 +1,8 @@
 var a22255 =
 [
-    [ "npc_lord_areteAI", "d9/d3f/a22255.html#aebdbf8f4c2fe6948c78315e6b404119b", null ],
-    [ "InitializeAI", "d9/d3f/a22255.html#a22d0c3e2445bff2d742b28bd99f37394", null ],
-    [ "UpdateAI", "d9/d3f/a22255.html#a5cba8d4429ae191dd5b90ca5a4fe2866", null ],
-    [ "_landgrenGUID", "d9/d3f/a22255.html#ac0e3753096dfe779024acc8400791171", null ],
-    [ "_landgrenSoulGUID", "d9/d3f/a22255.html#aaa28c67691610136f0b418b30892f3cd", null ],
-    [ "events", "d9/d3f/a22255.html#ae4ec90b30320cf0aeaec4415c4125605", null ]
+    [ "AfterApply", "d9/d3f/a22255.html#af78d13a65fe21879fdb9147cdb0f2352", null ],
+    [ "AfterRemove", "d9/d3f/a22255.html#a74f5bdcd48a1cbe7b111a0a8294d7f19", null ],
+    [ "PrepareAuraScript", "d9/d3f/a22255.html#ac5b2bc61e52a895d35e3a4e8232f1659", null ],
+    [ "Register", "d9/d3f/a22255.html#a9b770bea32f0c3af7f5eb71eeea286fb", null ],
+    [ "Validate", "d9/d3f/a22255.html#a02fd5ec715170198bfb3b4f6be0485b7", null ]
 ];

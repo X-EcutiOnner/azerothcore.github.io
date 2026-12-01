@@ -1,8 +1,7 @@
 var a14375 =
 [
-    [ "npc_the_scourge_cauldronAI", "da/d02/a14375.html#aa8b221cfe49b09efbfe5943489c844b8", null ],
-    [ "DoDie", "da/d02/a14375.html#a9f720a27db2943a66b11ad6355690bf5", null ],
-    [ "JustEngagedWith", "da/d02/a14375.html#a89954dec2f7d57d933c18822333243ac", null ],
-    [ "MoveInLineOfSight", "da/d02/a14375.html#a256195dbe75859d72afcd0defb9ff76e", null ],
-    [ "Reset", "da/d02/a14375.html#ab18bb2eb344f45827685786c665b1750", null ]
+    [ "HandleHit", "da/d02/a14375.html#aa06c722fbd75f11fa3ba43c77e68f15f", null ],
+    [ "Load", "da/d02/a14375.html#affe2cd261752db89b1b418eb18a3370c", null ],
+    [ "PrepareSpellScript", "da/d02/a14375.html#a90a11fb3309325c93e7c052e172a0d0b", null ],
+    [ "Register", "da/d02/a14375.html#aaadaf49a3757e78d69ffc32768945d16", null ]
 ];

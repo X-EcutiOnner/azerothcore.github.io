@@ -1,7 +1,5 @@
 var a02684 =
 [
-    [ "StaticVMapCollisionData", "da/dc0/a10377.html", "da/dc0/a10377" ],
-    [ "DynamicVMapCollisionData", "d6/d1e/a10381.html", "d6/d1e/a10381" ],
-    [ "MMapData", "df/d90/a10385.html", "df/d90/a10385" ],
-    [ "MapCollisionData", "da/de8/a10389.html", "da/de8/a10389" ]
+    [ "WaypointMgr", "d9/d85/a10719.html", "d9/d85/a10719" ],
+    [ "sWaypointMgr", "de/db4/a02684.html#a8e3218ae672aeeb8c1d9dc23a3a1a627", null ]
 ];

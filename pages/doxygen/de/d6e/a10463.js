@@ -1,7 +1,7 @@
 var a10463 =
 [
-    [ "Finalize", "de/d6e/a10463.html#a90c8b42ef67968bf58acae5678dc7496", null ],
-    [ "Initialize", "de/d6e/a10463.html#ad6b97c3e2884dfbe3f17e2579b31ac66", null ],
-    [ "Reset", "de/d6e/a10463.html#a6db99ea9863dc60d032bacda37afa078", null ],
-    [ "Update", "de/d6e/a10463.html#af044c8725ef11e8a152987225521ef8b", null ]
+    [ "flags", "de/d6e/a10463.html#a7db863994aa6692d1e2359d2c6814cd2", null ],
+    [ "groupId", "de/d6e/a10463.html#ac7efc48c61e715027a8d651fda543ada", null ],
+    [ "mapId", "de/d6e/a10463.html#ad53e068ead632ca66fbebe81e783fc52", null ],
+    [ "name", "de/d6e/a10463.html#a55368217a847f946def13b2123b22ed3", null ]
 ];

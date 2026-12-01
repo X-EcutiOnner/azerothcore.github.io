@@ -1,5 +1,5 @@
 var a11255 =
 [
-    [ "GuildBankRemainingWithdrawMoneyQuery", "d2/dbf/a11255.html#afb45f29d4a280c4cc02ee2ab3c055824", null ],
-    [ "Read", "d2/dbf/a11255.html#a3e03f6f23a989d6f105c397f8ecfeb87", null ]
+    [ "GuildEventLogQuery", "d2/dbf/a11255.html#af66d667a4b722745fa4f855870ef332c", null ],
+    [ "Read", "d2/dbf/a11255.html#a48881f116070d5a7c03e7cace86656f6", null ]
 ];

@@ -1,8 +1,7 @@
 var a12419 =
 [
-    [ "Crashed", "d2/d95/a12419.html#a17d96b6094cce7610f434cee47bda806", null ],
-    [ "Reason", "d2/d95/a12419.html#ad7ffcc2a6d684945aebc97e33c98df0b", null ],
-    [ "StartTime", "d2/d95/a12419.html#aebe79dace75744ed690219c258bf1adc", null ],
-    [ "Type", "d2/d95/a12419.html#a09862410aba49a16939b83cd5a8ba344", null ],
-    [ "Uptime", "d2/d95/a12419.html#afd367ad58c143d5b0aca8959e9e733ff", null ]
+    [ "FieldIndices", "d2/d95/a12419.html#a06a366c804088e6fbb170881004a5cff", null ],
+    [ "TableFields", "d2/d95/a12419.html#ad5d909c6b4b062f3c4aac3f559c5eaec", null ],
+    [ "TableName", "d2/d95/a12419.html#ab00ee028c72660db98e8108583701471", null ],
+    [ "WhereFieldName", "d2/d95/a12419.html#af1be82a21f6172504e310ae27b899e5b", null ]
 ];

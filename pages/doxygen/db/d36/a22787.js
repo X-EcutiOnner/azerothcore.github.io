@@ -1,12 +1,13 @@
 var a22787 =
 [
-    [ "boss_exarch_maladaar", "db/d36/a22787.html#a5dac68e3dc6fc37736bf85b84eadd417", null ],
-    [ "JustDied", "db/d36/a22787.html#ab1179a19af8948d430559db4074c41ed", null ],
-    [ "JustEngagedWith", "db/d36/a22787.html#a69427e7a0ca70253ad8035b5e6b1e01e", null ],
-    [ "JustSummoned", "db/d36/a22787.html#a8f59e1b093af8c85da8c2fd38e01ca1b", null ],
-    [ "KilledUnit", "db/d36/a22787.html#adf35cb8b039676500d4040baa08b0d48", null ],
-    [ "MoveInLineOfSight", "db/d36/a22787.html#a14baacd30b9186c7492c981313421d5b", null ],
-    [ "Reset", "db/d36/a22787.html#accb21d3c4a6856d2de9641cf84c42ce9", null ],
-    [ "UpdateAI", "db/d36/a22787.html#a7646c4477135d3d3b8580432902babd4", null ],
-    [ "_talked", "db/d36/a22787.html#a15c4f122529b9f52823ea407c43433c5", null ]
+    [ "OPvPCapturePointEP_NPT", "db/d36/a22787.html#a2cb0929c3acb81530a0bd7ea57bcc298", null ],
+    [ "ChangeState", "db/d36/a22787.html#a9e046ace6129ce67568ed7c15130b617", null ],
+    [ "FillInitialWorldStates", "db/d36/a22787.html#add8f3c1b1a1e5600a05a639520b0a1dc", null ],
+    [ "HandlePlayerEnter", "db/d36/a22787.html#ace643b7f7bc793934972c61c618045eb", null ],
+    [ "HandlePlayerLeave", "db/d36/a22787.html#a950cd355c808f40ca95c0e5a46bac0a2", null ],
+    [ "SendChangePhase", "db/d36/a22787.html#aef84a9917d5f40cfff48acb45ffdf0aa", null ],
+    [ "SummonGO", "db/d36/a22787.html#a08a54abf3668074b5878c165bd2f8ddd", null ],
+    [ "UpdateTowerState", "db/d36/a22787.html#ad8cfefcc567346273914e8039b039835", null ],
+    [ "m_SummonedGOSideId", "db/d36/a22787.html#aa034240d169c9ab7276786bb188abc70", null ],
+    [ "m_TowerState", "db/d36/a22787.html#a703b68024362d13ceaf9012202b72e7d", null ]
 ];

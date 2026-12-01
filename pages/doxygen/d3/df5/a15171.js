@@ -1,5 +1,7 @@
 var a15171 =
 [
-    [ "achievement_pb_terokkar_turkey_time", "d3/df5/a15171.html#a68e536379b04e060f44819c9831766c2", null ],
-    [ "OnCheck", "d3/df5/a15171.html#a8e6b82b95974ec27fd578481a1a23ae0", null ]
+    [ "CheckProc", "d3/df5/a15171.html#a4be98e79967d43908c0f642caab59348", null ],
+    [ "OnApply", "d3/df5/a15171.html#a30d33268b58507c228a4628031bffca0", null ],
+    [ "PrepareAuraScript", "d3/df5/a15171.html#a16dc3f52152d63b5512690c761f9915a", null ],
+    [ "Register", "d3/df5/a15171.html#a6494e4d7277e910ffa3b30c333117f00", null ]
 ];

@@ -1,6 +1,6 @@
 var a24663 =
 [
-    [ "HandleAfterCast", "db/ddc/a24663.html#aaa65e67362ded5318e89272acf073bf3", null ],
-    [ "PrepareSpellScript", "db/ddc/a24663.html#a7d0dd936965845c14e7b54846facdb89", null ],
-    [ "Register", "db/ddc/a24663.html#ab7b767743d62d9763bea710b7552a8cf", null ]
+    [ "achievement", "db/ddc/a24663.html#abb6071e172abbcbc65020a0ad9554a03", null ],
+    [ "spell", "db/ddc/a24663.html#a740f9162b10d31d1677a4ac4f5926db6", null ],
+    [ "text", "db/ddc/a24663.html#ab8c1bedac4bccf5c47eda591c9e5e9d1", null ]
 ];

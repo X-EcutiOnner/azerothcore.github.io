@@ -1,9 +1,6 @@
 var a18907 =
 [
-    [ "FilterTargets", "dd/d62/a18907.html#a2b669cd93ed96417e4a0a6d83e4095cd", null ],
-    [ "Load", "dd/d62/a18907.html#aaec66c1d360ffa4e25d86f331f3521dd", null ],
-    [ "PrepareSpellScript", "dd/d62/a18907.html#a34d702b1299e2ee27eb1c27bc49be9dc", null ],
-    [ "Register", "dd/d62/a18907.html#afad887fba0d97512a7a13a31977cf42d", null ],
-    [ "Validate", "dd/d62/a18907.html#a2ff2dcfa096bf237c9c4c442ec13fa4d", null ],
-    [ "_instance", "dd/d62/a18907.html#a96dde7a1b30682c6bb04c1ae5449bd7c", null ]
+    [ "ModDest", "dd/d62/a18907.html#a71638bdecb0f580dceff7858441056d8", null ],
+    [ "PrepareSpellScript", "dd/d62/a18907.html#a741227928e07585b156ec716ae8b13da", null ],
+    [ "Register", "dd/d62/a18907.html#a19221c8453f23a7d384f6a2cb24c2fc2", null ]
 ];

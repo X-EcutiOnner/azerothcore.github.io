@@ -1,9 +1,18 @@
 var a09283 =
 [
-    [ "VehicleAccessory", "dc/d3a/a09283.html#a70576b3cfa29bb6a31fdc61588b6d3c4", null ],
-    [ "AccessoryEntry", "dc/d3a/a09283.html#a6e3cd6b20680974235c146d34b16295a", null ],
-    [ "IsMinion", "dc/d3a/a09283.html#ace3fd27311370e4db4103f2c3ac70410", null ],
-    [ "SeatId", "dc/d3a/a09283.html#a73b54fbbfe8e18f7129acc65dadec447", null ],
-    [ "SummonedType", "dc/d3a/a09283.html#afc843c62c580c860471b0e49f5901363", null ],
-    [ "SummonTime", "dc/d3a/a09283.html#a13a024b3ceacf38ce4907b079d732420", null ]
+    [ "absorb", "dc/d3a/a09283.html#a7298afcc76b856c5427f5e123030a797", null ],
+    [ "attacker", "dc/d3a/a09283.html#aebe14d91f54da0b25a07ff3d59df6ec2", null ],
+    [ "attackType", "dc/d3a/a09283.html#afd18e43bd78a9144c02ba0493921c506", null ],
+    [ "blocked_amount", "dc/d3a/a09283.html#a0ce1e1ff406264c7283979fe4fc70148", null ],
+    [ "cleanDamage", "dc/d3a/a09283.html#a452ac9be1f6e9c10616a62a128573358", null ],
+    [ "damage", "dc/d3a/a09283.html#ab95e1e4746b966f1301d997fdac99c94", null ],
+    [ "damages", "dc/d3a/a09283.html#a29dfffcda094ecafa1f393e7b8043f15", null ],
+    [ "damageSchoolMask", "dc/d3a/a09283.html#a01f1cc6661ef5f4e7d657ba59d06108f", null ],
+    [ "HitInfo", "dc/d3a/a09283.html#ae42a8a3750633d94e661ac9d5a9aa8df", null ],
+    [ "hitOutCome", "dc/d3a/a09283.html#a114dcabcb8bff10c2452cb27e75da115", null ],
+    [ "procAttacker", "dc/d3a/a09283.html#a21bed657c7e3d2338f30fb5237884d5f", null ],
+    [ "procVictim", "dc/d3a/a09283.html#a236b06649e715fab9dbddb074ef2f075", null ],
+    [ "resist", "dc/d3a/a09283.html#ab57d348b500203649bf532405cd9ceec", null ],
+    [ "target", "dc/d3a/a09283.html#af2976fa1245b3e3177dcbac464345829", null ],
+    [ "TargetState", "dc/d3a/a09283.html#a73ef30ca87444da617b8c2e05b70e9fc", null ]
 ];

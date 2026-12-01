@@ -1,5 +1,5 @@
 var dir_6fa52a64a4821b1f51cf912b051b98f7 =
 [
-    [ "WardenModuleMac.h", "df/d79/a02402.html", "df/d79/a02402" ],
-    [ "WardenModuleWin.h", "da/d11/a02399.html", "da/d11/a02399" ]
+    [ "WardenModuleMac.h", "da/d14/a02066.html", "da/d14/a02066" ],
+    [ "WardenModuleWin.h", "d3/d48/a02069.html", "d3/d48/a02069" ]
 ];

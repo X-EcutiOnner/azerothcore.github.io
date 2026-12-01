@@ -1,8 +1,11 @@
 var a21031 =
 [
-    [ "OnPeriodic", "d8/dc0/a21031.html#aa49d1186ca6f5cdd628728a8a30c06a0", null ],
-    [ "OnRemove", "d8/dc0/a21031.html#ad3a81506d71ed3d6ddffce7d8f902eb4", null ],
-    [ "PrepareAuraScript", "d8/dc0/a21031.html#a63b654cf540e331e4d2b4f4ece5c1fcc", null ],
-    [ "Register", "d8/dc0/a21031.html#a004ba2e0e83a14bef3cae208a45f222b", null ],
-    [ "Validate", "d8/dc0/a21031.html#aa56622a1e57c157260940023a6c70a35", null ]
+    [ "boss_thorim_ancient_rune_giant", "d8/dc0/a21031.html#a0af1f7772d93899651d93fdc4a690b7d", null ],
+    [ "DoAction", "d8/dc0/a21031.html#a615eb1cf45c8e09af0f9a248f1c6bbe8", null ],
+    [ "JustDied", "d8/dc0/a21031.html#a64b0ab5d6e3a51a926eaef236754b7bf", null ],
+    [ "JustEngagedWith", "d8/dc0/a21031.html#a98fa309963245a0c57676ff019085fac", null ],
+    [ "Reset", "d8/dc0/a21031.html#a66c30135e900b4b9e6d43d08e5e14f24", null ],
+    [ "UpdateAI", "d8/dc0/a21031.html#a903d7448d9441866475d77fce8ca6d37", null ],
+    [ "_isInCombat", "d8/dc0/a21031.html#a148ff1fa8010466de069032f660cd08e", null ],
+    [ "events", "d8/dc0/a21031.html#adb60fcfd3cde775f06e883d2e62b5ba1", null ]
 ];

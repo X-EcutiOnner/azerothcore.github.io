@@ -1,9 +1,10 @@
 var a09803 =
 [
-    [ "NearestGameObjectTypeInObjectRangeCheck", "d6/dbe/a09803.html#a46cde63433cf803205006ad775fe73b5", null ],
-    [ "NearestGameObjectTypeInObjectRangeCheck", "d6/dbe/a09803.html#a4bf0dee77fb4979a02eebdc610995640", null ],
-    [ "operator()", "d6/dbe/a09803.html#ac41947606f4344e19edb13aa58f0a5a7", null ],
-    [ "i_obj", "d6/dbe/a09803.html#aca71a09421fdf412489f7f54cf4bc379", null ],
-    [ "i_range", "d6/dbe/a09803.html#a37f212d5cb1ef2b8d55e19b749861a17", null ],
-    [ "i_type", "d6/dbe/a09803.html#a68965425169b93053eadad91403855e0", null ]
+    [ "UnitSearcher", "d6/dbe/a09803.html#a4c50b4594650d9f3f83a40ac02f1a954", null ],
+    [ "Visit", "d6/dbe/a09803.html#a5e419d2cb0de5ae58373e521d3a84ac6", null ],
+    [ "Visit", "d6/dbe/a09803.html#a4bf8a315ab9464bbc5b0c8cae5c27fed", null ],
+    [ "Visit", "d6/dbe/a09803.html#ac65516ed337b509ff5c316fb29727854", null ],
+    [ "i_check", "d6/dbe/a09803.html#a3618df5a6ae33e76b802eae9cac1e1bd", null ],
+    [ "i_object", "d6/dbe/a09803.html#a3029760131a6f50883246afe2533c062", null ],
+    [ "i_phaseMask", "d6/dbe/a09803.html#ab94911f3f275de6a9ce9f15f1169c81c", null ]
 ];

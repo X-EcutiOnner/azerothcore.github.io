@@ -1,8 +1,7 @@
 var a26875 =
 [
-    [ "Load", "d4/db0/a26875.html#a7662d85a5469c20edf6d2eefca820db3", null ],
-    [ "PrepareAuraScript", "d4/db0/a26875.html#a252bd975a7639eab4e151249db974b7c", null ],
-    [ "Register", "d4/db0/a26875.html#a51723a22f1062f44e8eb6848e1398595", null ],
-    [ "Split", "d4/db0/a26875.html#a08e982eae6030fdc679663bfd38bca47", null ],
-    [ "remainingAmount", "d4/db0/a26875.html#afaab88988769ddc720deb44f06de3d7d", null ]
+    [ "HandleProc", "d4/db0/a26875.html#ad97c3b5df293ed8afae3e662467088c2", null ],
+    [ "PrepareAuraScript", "d4/db0/a26875.html#a691f14220a619e1915636417927aaa13", null ],
+    [ "Register", "d4/db0/a26875.html#a4f3c644a91dab0641ef489fd2da171a2", null ],
+    [ "Validate", "d4/db0/a26875.html#a6fee4af68a8d312bcb543e0c67932cc9", null ]
 ];

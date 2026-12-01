@@ -1,6 +1,7 @@
 var a28255 =
 [
-    [ "AreaTrigger_at_area_52_entrance", "d8/d71/a28255.html#a5b7e21903bca1c04bad1394c6965d032", null ],
-    [ "OnTrigger", "d8/d71/a28255.html#a1e537d133ee5e6ad1dbb0c732e23a128", null ],
-    [ "_triggerTimes", "d8/d71/a28255.html#a6c3225f46ea71d06b81b25d5fb6e8f25", null ]
+    [ "HandleProc", "d8/d71/a28255.html#ae41ac4278c643bcd14ff4ab0ecc6dc46", null ],
+    [ "PrepareAuraScript", "d8/d71/a28255.html#abdb4073728e7e637a8538a238eda2f6d", null ],
+    [ "Register", "d8/d71/a28255.html#a052f2a48c2b30b5e83c95eb4aada0899", null ],
+    [ "Validate", "d8/d71/a28255.html#a04085f70b61ea7ff2073a1cd777eca1b", null ]
 ];

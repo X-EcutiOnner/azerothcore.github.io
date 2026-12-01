@@ -1,10 +1,11 @@
 var a19975 =
 [
-    [ "npc_oculus_drakegiverAI", "d0/d07/a19979.html", "d0/d07/a19979" ],
-    [ "npc_oculus_drakegiver", "d2/d00/a19975.html#add34aba22fb2ca16f6f055dd77a2994b", null ],
-    [ "GetAI", "d2/d00/a19975.html#aa26a2b82c5e4076ce704d5884895d903", null ],
-    [ "OnGossipHello", "d2/d00/a19975.html#ac00d09d2d81121d562e3303704229c18", null ],
-    [ "OnGossipSelect", "d2/d00/a19975.html#ad0fc46e306080ccfe9988d416ef71e77", null ],
-    [ "RemoveEssence", "d2/d00/a19975.html#a70513d873111c590ca4e33cb446a4438", null ],
-    [ "StoreEssence", "d2/d00/a19975.html#ac8bbe890722aa924a7f0dee161d342c4", null ]
+    [ "boss_ormorok", "d2/d00/a19975.html#aa4862339ed41d5c593a93ef605d85a39", null ],
+    [ "JustDied", "d2/d00/a19975.html#af84a958b2f16b082fe3b2e1dc70dd8fa", null ],
+    [ "JustEngagedWith", "d2/d00/a19975.html#a22ac203db7c3b445e653798743e48764", null ],
+    [ "JustSummoned", "d2/d00/a19975.html#acc149b49e6658454610a7871e3c82b5e", null ],
+    [ "KilledUnit", "d2/d00/a19975.html#a65a1512bad7c773a0aede6ba2cb9700e", null ],
+    [ "Reset", "d2/d00/a19975.html#a88a1c308790e45a6fa09f0d740116f4e", null ],
+    [ "UpdateAI", "d2/d00/a19975.html#a15f2e30fa1780aadba6673f6537fc16f", null ],
+    [ "_spikesCount", "d2/d00/a19975.html#a29cc8c3db5ba3d528ea873d66be619cd", null ]
 ];

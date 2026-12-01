@@ -1,6 +1,6 @@
 var a12855 =
 [
-    [ "RestoreAttack", "d8/dd4/a12855.html#a8c5b3b0cbe7f5bfebb1c09987c4066e3", null ],
-    [ "Execute", "d8/dd4/a12855.html#a633e5abe4a3a9353df63d3778b8d71bc", null ],
-    [ "_boss", "d8/dd4/a12855.html#a493ef909da834b0befd90f57f54fb10c", null ]
+    [ "boss_vanndarAI", "d1/d7e/a12859.html", "d1/d7e/a12859" ],
+    [ "boss_vanndar", "d8/dd4/a12855.html#a66d190d1b48fd2259a95d88235ffb7d2", null ],
+    [ "GetAI", "d8/dd4/a12855.html#ad1879cc6123a323ada04c49a2c691349", null ]
 ];

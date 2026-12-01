@@ -1,7 +1,12 @@
 var a18879 =
 [
-    [ "CheckTargetCount", "dc/dd4/a18879.html#a44f558248f944464c773105728cffbca", null ],
-    [ "PrepareSpellScript", "dc/dd4/a18879.html#a2ae927358c2480aecd18c1f3c2e6c1c7", null ],
-    [ "Register", "dc/dd4/a18879.html#aeda833ca8483d337311086b9d0a14081", null ],
-    [ "Validate", "dc/dd4/a18879.html#aee84751e352dbfc12472fc15924c48fa", null ]
+    [ "npc_raging_spiritAI", "dc/dd4/a18879.html#a1c85351ae62d5f45381214373e64aec4", null ],
+    [ "AttackStart", "dc/dd4/a18879.html#a16ab37be9e31dcfc159b5c78b196b847", null ],
+    [ "CanAIAttack", "dc/dd4/a18879.html#a64fa46f05861d8736d881aa3687f4320", null ],
+    [ "IsSummonedBy", "dc/dd4/a18879.html#aceba6a8eca00b41c42e2481a652c4d14", null ],
+    [ "JustDied", "dc/dd4/a18879.html#a821377a2c29b4180db00f2c4f4268fe7", null ],
+    [ "Reset", "dc/dd4/a18879.html#a9dae9cb2c6f18d89d06cfa72b98d36f2", null ],
+    [ "UpdateAI", "dc/dd4/a18879.html#a64beac4aafa9e9bb2089a7c1e35fe8a5", null ],
+    [ "_events", "dc/dd4/a18879.html#af5783316983b622f20d8c677f2858111", null ],
+    [ "_instance", "dc/dd4/a18879.html#aaa9b5728fcdb379849434385b3501251", null ]
 ];

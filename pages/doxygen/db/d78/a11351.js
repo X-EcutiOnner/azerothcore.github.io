@@ -1,5 +1,12 @@
 var a11351 =
 [
-    [ "ResetInstances", "db/d78/a11351.html#a64d9627a48ae2bfcda68b7d04273fe18", null ],
-    [ "Read", "db/d78/a11351.html#a7f190f2bb133fa18e46830f68695b050", null ]
+    [ "Charges", "db/d78/a11351.html#ada45d7e00efb3bf27afcf9db1ad4d813", null ],
+    [ "Count", "db/d78/a11351.html#a6f31a3d750d5c5f1b316f05e7ad9dbe9", null ],
+    [ "EnchantmentID", "db/d78/a11351.html#a249a204f5d72d42f562c989b1cb92fc9", null ],
+    [ "Flags", "db/d78/a11351.html#a3ca816132a756d3dc939877c57f6045d", null ],
+    [ "ItemID", "db/d78/a11351.html#a5dc7e8b40834dba07c63322d80ed73ae", null ],
+    [ "RandomPropertiesID", "db/d78/a11351.html#ad98a20548478fe99f9d6d345c5a3b732", null ],
+    [ "RandomPropertiesSeed", "db/d78/a11351.html#ae5d493dd4798e11f02d8f02a57ba4274", null ],
+    [ "Slot", "db/d78/a11351.html#afcc0a78c2f9a3061830679fece476a64", null ],
+    [ "SocketEnchant", "db/d78/a11351.html#a55545d4d1b752e4f08bd05350b22892c", null ]
 ];

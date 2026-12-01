@@ -1,6 +1,6 @@
 var a16747 =
 [
-    [ "HandlePeriodic", "df/d00/a16747.html#a7753587518171689f86f3f76269c1b8a", null ],
-    [ "PrepareAuraScript", "df/d00/a16747.html#aa73351e7200bee94b0068fb8dabfada5", null ],
-    [ "Register", "df/d00/a16747.html#ab126fe8d4387609e8834898c3b3a67ea", null ]
+    [ "npc_onyx_flamecallerAI", "d6/d9b/a16751.html", "d6/d9b/a16751" ],
+    [ "npc_onyx_flamecaller", "df/d00/a16747.html#af27af3cb3bbaba0801481ba77a94f9c6", null ],
+    [ "GetAI", "df/d00/a16747.html#a712284f1997635aaf7ecd7ca0a263c05", null ]
 ];

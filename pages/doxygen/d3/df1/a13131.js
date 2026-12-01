@@ -1,10 +1,13 @@
 var a13131 =
 [
-    [ "boss_golemagg", "d3/df1/a13131.html#ac7a23be0a51bd73b5c5b8215ba31412e", null ],
-    [ "DamageTaken", "d3/df1/a13131.html#acf0917a65764074ebb11d51cb537c2f5", null ],
-    [ "Reset", "d3/df1/a13131.html#ac663539bac3bcd858dfbfba6095172dd", null ],
-    [ "UpdateAI", "d3/df1/a13131.html#aa68a9ff1858591b65ad650c18954bdea", null ],
-    [ "earthquakeTimer", "d3/df1/a13131.html#ad581b8e54e08342041886b180c139db0", null ],
-    [ "enraged", "d3/df1/a13131.html#a27a5041fcf93a3da6fe2130af24de386", null ],
-    [ "pyroblastTimer", "d3/df1/a13131.html#aae54e1e74dd44329af4f66bf26b2e277", null ]
+    [ "boss_nefarian", "d3/df1/a13131.html#ac8ea4f24ed97cace4630d4720b1acf47", null ],
+    [ "JustDied", "d3/df1/a13131.html#a4a0a4cf4ee63ce744ffb580747f992b9", null ],
+    [ "JustEngagedWith", "d3/df1/a13131.html#a6a547ba5aea4d5af2a621e5d97ceae43", null ],
+    [ "KilledUnit", "d3/df1/a13131.html#a6fdf265e453deb8f9a4214beacf3dbab", null ],
+    [ "MovementInform", "d3/df1/a13131.html#a0eea749c0392a7713e372cc1f236cdcd", null ],
+    [ "PathEndReached", "d3/df1/a13131.html#a45ec4ab3cdf9b4de91a9ae682f3335e8", null ],
+    [ "Reset", "d3/df1/a13131.html#a5d687fce34b17e22c605c263395e823b", null ],
+    [ "UpdateAI", "d3/df1/a13131.html#a205c9b1d4116fbd0a1ca972f39094abc", null ],
+    [ "_introDone", "d3/df1/a13131.html#a5710c721f3a24762b8cc3e79e6a14951", null ],
+    [ "classesPresent", "d3/df1/a13131.html#acffc9b31a0a50ee5701c272e32c912c6", null ]
 ];

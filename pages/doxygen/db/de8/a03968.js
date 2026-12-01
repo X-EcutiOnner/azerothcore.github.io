@@ -1,11 +1,6 @@
 var a03968 =
 [
-    [ "npc_the_scourge_cauldron", "d7/d73/a14413.html", "d7/d73/a14413" ],
-    [ "npc_the_scourge_cauldron::npc_the_scourge_cauldronAI", "d6/de3/a14417.html", "d6/de3/a14417" ],
-    [ "npc_andorhal_tower", "de/dd5/a14421.html", "de/dd5/a14421" ],
-    [ "npc_andorhal_tower::npc_andorhal_towerAI", "d9/d10/a14425.html", "d9/d10/a14425" ],
-    [ "AndorhalTower", "db/de8/a03968.html#a07061f0cf471fb1cb236b428c31965c8", [
-      [ "GO_BEACON_TORCH", "db/de8/a03968.html#a07061f0cf471fb1cb236b428c31965c8ace3e47469a19c76e79a7ae1ca2b4f798", null ]
-    ] ],
-    [ "AddSC_western_plaguelands", "db/de8/a03968.html#a978fbc9b0f23371fedcca17926c637cb", null ]
+    [ "DataHeader", "db/de8/a03968.html#a042491ef36459046f3866e90f15aae0d", null ],
+    [ "ScarletMonasteryScriptName", "db/de8/a03968.html#ac64beb71a88e1265849782b79406b585", null ],
+    [ "GetScarletMonasteryAI", "db/de8/a03968.html#aecdcabc87b1cc31996b702fd11416f35", null ]
 ];

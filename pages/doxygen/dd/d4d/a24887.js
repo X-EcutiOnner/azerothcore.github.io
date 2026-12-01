@@ -1,7 +1,8 @@
 var a24887 =
 [
-    [ "HandleProc", "dd/d4d/a24887.html#afc5208979ec0ce81e2bb88b3bd429012", null ],
-    [ "PrepareAuraScript", "dd/d4d/a24887.html#a9eebffe3b716f7de63bfd6617e6ecf3b", null ],
-    [ "Register", "dd/d4d/a24887.html#a1f364414b053ffc92c2a219b713e8c38", null ],
-    [ "Validate", "dd/d4d/a24887.html#a12912ba28210850b8bc0b568357794af", null ]
+    [ "HandleDamage", "dd/d4d/a24887.html#a2c5149eb0b6698240c25b63e71af0854", null ],
+    [ "PrepareSpellScript", "dd/d4d/a24887.html#a8a19b594de9ba23a59e22db7d05eb60d", null ],
+    [ "Register", "dd/d4d/a24887.html#ad29179d9159700b52b0c21a779cd060b", null ],
+    [ "Suicide", "dd/d4d/a24887.html#a981f8547eae9b317111bf9a7016510ab", null ],
+    [ "Validate", "dd/d4d/a24887.html#aa2c3399146b15f754e073e4fa08f3d5a", null ]
 ];

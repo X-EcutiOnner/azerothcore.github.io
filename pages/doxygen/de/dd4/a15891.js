@@ -1,8 +1,7 @@
 var a15891 =
 [
-    [ "npc_ahnqiraji_critter", "de/dd4/a15891.html#a60e2dc1c52579a410d3435126bf39684", null ],
-    [ "JustDied", "de/dd4/a15891.html#a71d3d5262bde847a18932fea89cb6648", null ],
-    [ "JustEngagedWith", "de/dd4/a15891.html#aca1df706306f9181db26cd77e5b66452", null ],
-    [ "Reset", "de/dd4/a15891.html#a645e16e9da29f6579320394201d0ada7", null ],
-    [ "UpdateAI", "de/dd4/a15891.html#a68c5ded8563c2de9429a13cdb7d38f89", null ]
+    [ "npc_sartura_royal_guard", "de/dd4/a15891.html#a3ce2aeec4e5f26916ef50bdeea624c9d", null ],
+    [ "JustEngagedWith", "de/dd4/a15891.html#a0b162e1fcc925f65fedbfe235b59eb0e", null ],
+    [ "Reset", "de/dd4/a15891.html#a2b604aada12ca7f3e712cdbd1a3f397a", null ],
+    [ "UpdateAI", "de/dd4/a15891.html#a2ed50f65847133c897facecbaa4711d8", null ]
 ];

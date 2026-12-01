@@ -1,14 +1,16 @@
 var a29891 =
 [
-    [ "SetUp", "d9/d85/a29891.html#a77eba369912e1969b3f049cb3a5c0ca4", null ],
-    [ "TearDown", "d9/d85/a29891.html#adc8da5178618fb9742ea60920560d6ff", null ],
-    [ "PERM_ADMIN_1", "d9/d85/a29891.html#afaa2c4b6a7112d04a95cd85143b0f4f0", null ],
-    [ "PERM_GM_1", "d9/d85/a29891.html#a378e309848a3ee8b3f0e610572ba6124", null ],
-    [ "PERM_MOD_1", "d9/d85/a29891.html#a05f115edd8aa321527de060f17c2e956", null ],
-    [ "PERM_PLAYER_1", "d9/d85/a29891.html#a2c61447c90608ed3b714ba4e28efca76", null ],
-    [ "PERM_PLAYER_2", "d9/d85/a29891.html#a31cc52a84454c48879c558f9698cd29b", null ],
-    [ "SEC_ADMINISTRATOR", "d9/d85/a29891.html#aaddb5fa0a6d385cda760eaf92a7f59b3", null ],
-    [ "SEC_GAMEMASTER", "d9/d85/a29891.html#ac922fc5904bb31a878f28a210b1a5740", null ],
-    [ "SEC_MODERATOR", "d9/d85/a29891.html#a82e9196ebe8fe4f4672abe9cfbc6f163", null ],
-    [ "SEC_PLAYER", "d9/d85/a29891.html#ad8c087c8b8503262387306039b44f09c", null ]
+    [ "CreateTestCreature", "d9/d85/a29891.html#a617fd4d9d90187bc2f73d4b3ae7fe2e9", null ],
+    [ "CreateTestPlayer", "d9/d85/a29891.html#a6419bf25da27ee490712daa877adbd72", null ],
+    [ "EnsureFactionTemplates", "d9/d85/a29891.html#a83a02366f7bf6726e14b9f3237e2b545", null ],
+    [ "GetTestMap", "d9/d85/a29891.html#ae4ec7240a978801c7b0e680bd8072289", null ],
+    [ "GetWorldMock", "d9/d85/a29891.html#af142aa528b5add94d80218bfb87673d2", null ],
+    [ "SetUp", "d9/d85/a29891.html#a8ae97cc2fe6cec6678fc68828bb78311", null ],
+    [ "TearDown", "d9/d85/a29891.html#abd9650e94915e9c9b2c00d0f5883012a", null ],
+    [ "_originalWorld", "d9/d85/a29891.html#a68d71c2f6f685757f78855a65dfea247", null ],
+    [ "_ownedCreatureTemplates", "d9/d85/a29891.html#a14a887c379c1bab8270e4e447d6d3710", null ],
+    [ "_testMap", "d9/d85/a29891.html#a71376b2bd9b26c15bdc5a377c918df4f", null ],
+    [ "_trackedCreatures", "d9/d85/a29891.html#ab782034dea584c12fcc6167f08cb1c2e", null ],
+    [ "_trackedPlayers", "d9/d85/a29891.html#abebf5ed00a2531d755c905b0fca011d6", null ],
+    [ "_worldMock", "d9/d85/a29891.html#a7cef42e42607cf7c562b20827a0df766", null ]
 ];

@@ -1,6 +1,5 @@
 var a08271 =
 [
-    [ "value_type", "d2/ded/a08271.html#a8ce1d08e5d320ef2c6301475fba4a7c2", null ],
-    [ "StoreTo", "d2/ded/a08271.html#ac01b3840e65515853e26c16dd3caaf58", null ],
-    [ "tag", "d2/ded/a08271.html#abd9c16378ed02e10a25cd45111e6fc69", null ]
+    [ "IsColorValid", "d2/ded/a08271.html#a6fca3f0ea620fbef8ed532ddb26875a0", null ],
+    [ "IsTextValid", "d2/ded/a08271.html#aef8ebbb11dc11311ba7152732a1ace58", null ]
 ];

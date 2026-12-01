@@ -1,7 +1,5 @@
 var a29419 =
 [
-    [ "AllocationPct", "d3/dc1/a29419.html#a45d752dfd00a75f69d919a88573ba4fc", null ],
-    [ "Enchantment", "d3/dc1/a29419.html#a45e694082c1dbdeef5229561f617d584", null ],
-    [ "ID", "d3/dc1/a29419.html#a66d78860d81c497765b5e68b5fd2ae18", null ],
-    [ "Name", "d3/dc1/a29419.html#a3ee4d8152817e10b873de5ec36ba062b", null ]
+    [ "Id", "d3/dc1/a29419.html#a79e4b857b811a044aed0ce33422df801", null ],
+    [ "quality_mod", "d3/dc1/a29419.html#a756e7b316cc365f15f24e5e4637303a6", null ]
 ];

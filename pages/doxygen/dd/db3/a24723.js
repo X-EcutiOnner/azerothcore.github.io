@@ -1,9 +1,8 @@
 var a24723 =
 [
-    [ "Absorb", "dd/db3/a24723.html#ade7f8805491a627cf3e8accdee178f3e", null ],
-    [ "CalculateAmount", "dd/db3/a24723.html#a1194d2bd96632cbc3eab58300a5f9a46", null ],
-    [ "Load", "dd/db3/a24723.html#a49277dbcc2d7cc79f29226e9b242120b", null ],
-    [ "PrepareAuraScript", "dd/db3/a24723.html#a9eb3dc519bd595b7c0193ae3519c136e", null ],
-    [ "Register", "dd/db3/a24723.html#a730528baddf2087fb1c0898ac7ad76c5", null ],
-    [ "absorbPct", "dd/db3/a24723.html#a58c03a57bdfcba203159ae38683fdf14", null ]
+    [ "CheckProc", "dd/db3/a24723.html#a746a3e24e07ef9a6ddecef80621768f0", null ],
+    [ "HandleProc", "dd/db3/a24723.html#aa0c2bbb60940982e14ae98799fb220a6", null ],
+    [ "PrepareAuraScript", "dd/db3/a24723.html#a0d9decd8a0901b7ab35de6af120baf34", null ],
+    [ "Register", "dd/db3/a24723.html#aae146676b2ca0f29b1712b774b7f9148", null ],
+    [ "Validate", "dd/db3/a24723.html#a7725ff69907bb8328c5f7dffaf941478", null ]
 ];

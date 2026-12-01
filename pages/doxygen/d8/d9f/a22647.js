@@ -1,6 +1,6 @@
 var a22647 =
 [
-    [ "npc_released_offspring_harkoaAI", "d2/d4d/a22651.html", "d2/d4d/a22651" ],
-    [ "npc_released_offspring_harkoa", "d8/d9f/a22647.html#a10f583320e3b617cf2b327cfb6fed6f5", null ],
-    [ "GetAI", "d8/d9f/a22647.html#ae3d2a02c496be1b2606fce596625d12e", null ]
+    [ "npc_warbear_matriarch", "d8/d9f/a22647.html#a4c9ff3d9d400e84c7dd24e7a942882af", null ],
+    [ "AttackStart", "d8/d9f/a22647.html#aa9e2d044a1a17007d30dd81e0040bfac", null ],
+    [ "UpdateAI", "d8/d9f/a22647.html#a22c3e329157d670017dc8c717feea5b9", null ]
 ];

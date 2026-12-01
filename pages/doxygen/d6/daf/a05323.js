@@ -1,8 +1,11 @@
 var a05323 =
 [
-    [ "AreaInfo", "d0/d31/a05327.html", "d0/d31/a05327" ],
-    [ "LiquidInfo", "dc/d4e/a05331.html", "dc/d4e/a05331" ],
-    [ "areaInfo", "d6/daf/a05323.html#a0d30ac3fa0cefd6eafc1690c75f46f0f", null ],
-    [ "floorZ", "d6/daf/a05323.html#af7c8710b5d296c1d792b4fc34302278f", null ],
-    [ "liquidInfo", "d6/daf/a05323.html#ae59e1e7fdf4913c48a0d82e1d19366a7", null ]
+    [ "IoContext", "d6/daf/a05323.html#a6ba4b629a3704fcb5d110a71f09900be", null ],
+    [ "IoContext", "d6/daf/a05323.html#a8dc945d02df9d28f3dda6c17f1c91502", null ],
+    [ "get_executor", "d6/daf/a05323.html#aa642c9d6e49d2396c267c6fc404b2a6b", null ],
+    [ "operator IoContextBaseNamespace::IoContextBase &", "d6/daf/a05323.html#a51e3067d9ba9b0b4a557a7e586b1ef91", null ],
+    [ "operator IoContextBaseNamespace::IoContextBase const &", "d6/daf/a05323.html#af4aa281948ab71b76bc8f66b735425b3", null ],
+    [ "run", "d6/daf/a05323.html#a086cd2ed56d61cf1ec0dbfdec16c50fe", null ],
+    [ "stop", "d6/daf/a05323.html#a1165b11f60d138d56eba43657fc299cd", null ],
+    [ "_impl", "d6/daf/a05323.html#a22cdb3c45a6dbacb13f90f654bc0c65d", null ]
 ];

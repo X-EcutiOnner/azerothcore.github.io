@@ -1,8 +1,9 @@
 var a26747 =
 [
-    [ "HandleProc", "d4/d78/a26747.html#ab98571b7f614d66c44c25d0d2c6aa738", null ],
-    [ "PrepareAuraScript", "d4/d78/a26747.html#a194c83ebc29c4522b5fc313a3ab4d1dd", null ],
-    [ "Register", "d4/d78/a26747.html#a6dfd4dc774e58a8881b20a31d4c1be56", null ],
-    [ "Validate", "d4/d78/a26747.html#a886d2b1a2bf2f25bde5248edcef9733d", null ],
-    [ "_critStreak", "d4/d78/a26747.html#a4a8e3c9d8754844d74e72cb328c44221", null ]
+    [ "HandleAfterCast", "d4/d78/a26747.html#afd2fbc51ac1e99789994021af36688f3", null ],
+    [ "HandleTriggerSpell", "d4/d78/a26747.html#ae140ab00101f081454b55e12a7c54440", null ],
+    [ "Load", "d4/d78/a26747.html#a3dbb3541f0ec3f614d1f18fd92f9bc03", null ],
+    [ "PrepareSpellScript", "d4/d78/a26747.html#a7fd1a83dd49cee4f52913a40caf3ef88", null ],
+    [ "Register", "d4/d78/a26747.html#a3e9d0ff0bd71ea6d87fb9a7edcfa9a1c", null ],
+    [ "_triggerSpellId", "d4/d78/a26747.html#a9a3efd5cf45d15cf8112a82d33dca731", null ]
 ];

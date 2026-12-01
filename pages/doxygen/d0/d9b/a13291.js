@@ -1,8 +1,8 @@
 var a13291 =
 [
-    [ "HandleEffectRemove", "d0/d9b/a13291.html#a5e5a218cb491b830ec8d50609a3d54ae", null ],
-    [ "if", "d0/d9b/a13291.html#a9e9aec7bc2773270c1063b1a3c44c07a", null ],
-    [ "PrepareAuraScript", "d0/d9b/a13291.html#a4055f781a914de631187b00ba7aefeef", null ],
-    [ "Register", "d0/d9b/a13291.html#aefb4bbae43558abde871548088784613", null ],
-    [ "AuraEffectHandleModes", "d0/d9b/a13291.html#a7d419ba41e68b70740a867a2265824bd", null ]
+    [ "FilterTargets", "d0/d9b/a13291.html#ac47cfe2bf2782202ac69ea7a91290c2f", null ],
+    [ "HandleScript", "d0/d9b/a13291.html#a47dcb727b8e467044602b2a3d54ec1de", null ],
+    [ "PrepareSpellScript", "d0/d9b/a13291.html#a2319460465cefa69b1b81ce50b1d7b85", null ],
+    [ "Register", "d0/d9b/a13291.html#a72b3bbddf931fee1a12700c867b47f3d", null ],
+    [ "Validate", "d0/d9b/a13291.html#a66d0a1ab1a3dae5242a7396a750e73ad", null ]
 ];

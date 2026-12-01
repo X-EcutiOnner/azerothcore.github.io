@@ -1,6 +1,8 @@
 var a27567 =
 [
-    [ "HandleEffectApply", "d0/d84/a27567.html#ab77ea5638ea12f2e305487b1080d0b0b", null ],
-    [ "PrepareAuraScript", "d0/d84/a27567.html#aed642c73ab31fb63aa497ada45863ae6", null ],
-    [ "Register", "d0/d84/a27567.html#ab9c68d7368ed71d2c5585df31b09cdd7", null ]
+    [ "CheckCast", "d0/d84/a27567.html#a16983545e25f3e02064e2b3d573b2bb8", null ],
+    [ "CheckQuest", "d0/d84/a27567.html#abc927d932c1d5e05eab1918364d68ed5", null ],
+    [ "HandleActiveObject", "d0/d84/a27567.html#a95f7bd6dd52b19bb1c09975a7286882a", null ],
+    [ "PrepareSpellScript", "d0/d84/a27567.html#a96e69476965cc2466213a5371a57093a", null ],
+    [ "Register", "d0/d84/a27567.html#a83c48e1c42a6a6dd892f0f4d6a20687b", null ]
 ];

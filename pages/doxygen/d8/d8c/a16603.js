@@ -1,9 +1,6 @@
 var a16603 =
 [
-    [ "instance_obsidian_sanctum_InstanceMapScript", "d8/d8c/a16603.html#a17e64475b7433b3dc0d87028c11c9c7f", null ],
-    [ "CheckAchievementCriteriaMeet", "d8/d8c/a16603.html#a62a5603b9063b4cbb773eb177aa2d0bc", null ],
-    [ "DoAction", "d8/d8c/a16603.html#abc08b37f23721ff2ce7a6662605a66ab", null ],
-    [ "GetGuidData", "d8/d8c/a16603.html#a01da8216f57e19b5bf8697700089118c", null ],
-    [ "m_uiPortalGUID", "d8/d8c/a16603.html#a166db22fd409d0387085053852e5ad30", null ],
-    [ "portalCount", "d8/d8c/a16603.html#ab7cec8a8a80713e436e4e4e80c5c1383", null ]
+    [ "npc_anub_ar_crusher_champion", "d8/d8c/a16603.html#a8b8dc51f529d361b40447f6f1b398a4d", null ],
+    [ "DoEngagedWith", "d8/d8c/a16603.html#a2dcef4fe57880ba725dff52455a7a428", null ],
+    [ "DoEvent", "d8/d8c/a16603.html#a6dc41c4fa5531bd1999daaef3972c5a2", null ]
 ];

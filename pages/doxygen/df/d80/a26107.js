@@ -1,7 +1,7 @@
 var a26107 =
 [
-    [ "HandleProc", "df/d80/a26107.html#a9d23a4c0986f56e08c5e687ddae621f9", null ],
-    [ "PrepareAuraScript", "df/d80/a26107.html#a37d8d2e9c4618ecbbf314b98286e28b9", null ],
-    [ "Register", "df/d80/a26107.html#a2e1b7aed322de7023075fdd69660f2f6", null ],
-    [ "Validate", "df/d80/a26107.html#a6e807b19f98f8237e5d6f254cb0987a6", null ]
+    [ "HandleScriptEffect", "df/d80/a26107.html#acbcc05fa433f5bf75998b15e4e25fdad", null ],
+    [ "PrepareSpellScript", "df/d80/a26107.html#adf5a3b94012ac871c70f5782d57ae1cd", null ],
+    [ "Register", "df/d80/a26107.html#a00596a3f8f0699c25e52a5778d59a2b2", null ],
+    [ "SelectTarget", "df/d80/a26107.html#a6a59b7ce696f959b2026cf8088079e89", null ]
 ];

@@ -1,8 +1,7 @@
 var a09915 =
 [
-    [ "AllGameObjectsWithEntryInRange", "d9/d4f/a09915.html#ab5a57e9a5f8b927b28f1fc9d6f6fce56", null ],
-    [ "operator()", "d9/d4f/a09915.html#a342aa18d98413620fce4c676fcf75305", null ],
-    [ "m_fRange", "d9/d4f/a09915.html#a7cce16670c95c19f3eb68e5914160513", null ],
-    [ "m_pObject", "d9/d4f/a09915.html#a5c898c20992999f11204aab6479d71f6", null ],
-    [ "m_uiEntry", "d9/d4f/a09915.html#a64ff0c14c71e218b8f9a8888b1017fec", null ]
+    [ "AnyUnfriendlyAttackableVisibleUnitInObjectRangeCheck", "d9/d4f/a09915.html#a038f512c564e4ae18571ac1836897edb", null ],
+    [ "operator()", "d9/d4f/a09915.html#a3bc09bf6fc4481c67190f57dc4198f6e", null ],
+    [ "i_funit", "d9/d4f/a09915.html#a3a0742f36f0a0a22c4ae6a2c8b8269b6", null ],
+    [ "i_range", "d9/d4f/a09915.html#a953943e53e25b6887bfab8cc1c19620a", null ]
 ];

@@ -1,5 +1,5 @@
 var a02849 =
 [
-    [ "OutdoorPvP_silithus", "d7/da8/a22785.html", "d7/da8/a22785" ],
-    [ "AddSC_outdoorpvp_si", "d5/dd2/a02849.html#a6dfd2849f525333510ae4febbbc3ae1f", null ]
+    [ "anonymous_namespace{SpellAuraEffects.cpp}::PreDeathAuraTickScope", "db/dd1/a11975.html", "db/dd1/a11975" ],
+    [ "AuraEffectHandler", "d5/dd2/a02849.html#a2817e7c4c5917ae8deba00b38850e8db", null ]
 ];

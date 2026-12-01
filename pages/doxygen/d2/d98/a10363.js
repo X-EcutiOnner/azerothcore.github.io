@@ -1,6 +1,7 @@
 var a10363 =
 [
-    [ "UpdateRequest", "d2/d98/a10363.html#a23b3dbcff54691b2710109a822a486a0", null ],
-    [ "~UpdateRequest", "d2/d98/a10363.html#a240bdc56685c270c597588231c3bf8f8", null ],
-    [ "call", "d2/d98/a10363.html#a8221fa415f828a4866f85f3983f7dab9", null ]
+    [ "ZRangeBoundary", "d2/d98/a10363.html#ab9c77783e059de4478625f7c97713c49", null ],
+    [ "IsWithinBoundaryArea", "d2/d98/a10363.html#af1410b3eeb9e7096b1cc53caa7edd68f", null ],
+    [ "_maxZ", "d2/d98/a10363.html#a7226d6a69b9fb922a2ac06300ab060d8", null ],
+    [ "_minZ", "d2/d98/a10363.html#aee142d5bc4cfae80584b84ae451da05c", null ]
 ];

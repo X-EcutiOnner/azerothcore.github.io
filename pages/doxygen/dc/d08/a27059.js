@@ -1,6 +1,6 @@
 var a27059 =
 [
-    [ "HandleEffectScriptEffect", "dc/d08/a27059.html#a852a621f0b008dc1294dbeb9e9877a04", null ],
-    [ "PrepareSpellScript", "dc/d08/a27059.html#a8b0f656994289f260645a2ae60d9ee4b", null ],
-    [ "Register", "dc/d08/a27059.html#a1fa4dca7bae36c5e2acde0fe8b8cd801", null ]
+    [ "CheckCast", "dc/d08/a27059.html#a5f4979e1d164bee9e5a411e7d023810b", null ],
+    [ "PrepareSpellScript", "dc/d08/a27059.html#a33e86d770e926247c58c00143b55c418", null ],
+    [ "Register", "dc/d08/a27059.html#a453c7fa25baf458c9a319053ca726621", null ]
 ];

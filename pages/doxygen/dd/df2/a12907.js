@@ -1,20 +1,11 @@
 var a12907 =
 [
-    [ "boss_rend_blackhand", "dd/df2/a12907.html#a978a2a5262df73afa1e661b23c27a57a", null ],
-    [ "EnterEvadeMode", "dd/df2/a12907.html#a21ca0c54590356cc58675e71add93c3a", null ],
-    [ "IsSummonedBy", "dd/df2/a12907.html#aa9d1bfa716b0427d7f23578b8ca954e1", null ],
-    [ "JustDied", "dd/df2/a12907.html#a498218ab4298cdab728b8a5403d98de1", null ],
-    [ "JustEngagedWith", "dd/df2/a12907.html#a494550b92a25c99470c72697e87eff87", null ],
-    [ "JustSummoned", "dd/df2/a12907.html#aeebd94ed5b08587dfab88b8826f64173", null ],
-    [ "MovementInform", "dd/df2/a12907.html#ae8869425b1f03f6f430585d563de0b27", null ],
-    [ "Reset", "dd/df2/a12907.html#afcea6a09eabe661051fc58d5de9a3802", null ],
-    [ "SetData", "dd/df2/a12907.html#abe31d366de24aefd9c0c9c534494af11", null ],
-    [ "SummonedCreatureDespawn", "dd/df2/a12907.html#ae5a8775c0cf1ad5dee501a50a22e25f9", null ],
-    [ "SummonedCreatureDies", "dd/df2/a12907.html#a49d4011af4ee01ff3dc8708d0950b03b", null ],
-    [ "SummonWave", "dd/df2/a12907.html#a127365a60504f988bcd7bc1858e0fb94", null ],
-    [ "UpdateAI", "dd/df2/a12907.html#afdca704e8aca473986037ab2bc16194e", null ],
-    [ "_currentWave", "dd/df2/a12907.html#a9e4ffc20609e50188e0f5a552b164590", null ],
-    [ "_gythEvent", "dd/df2/a12907.html#a3699984d920375e9631105bf0a47469b", null ],
-    [ "_victorGUID", "dd/df2/a12907.html#a8337c912349eb2798c33fd5794a28437", null ],
-    [ "_waveDoorGUID", "dd/df2/a12907.html#a5a4085439515aeed3f3f6aba0764ba68", null ]
+    [ "boss_emperor_dagran_thaurissan", "dd/df2/a12907.html#a33efe0ee1573c4b43cdf58bdce303e5d", null ],
+    [ "JustDied", "dd/df2/a12907.html#a526a7726e2838ef4c49cca8dd6fc68c9", null ],
+    [ "JustEngagedWith", "dd/df2/a12907.html#a182564d95dc677ea33e47995638a9a58", null ],
+    [ "KilledUnit", "dd/df2/a12907.html#a7f7ae37e4abbe37f4fa46b98af3ac03a", null ],
+    [ "SetData", "dd/df2/a12907.html#a5ccda3d76afe43804c86e193afa9b80c", null ],
+    [ "UpdateAI", "dd/df2/a12907.html#ab1c7da00e8e1a20d2592ec26862867fc", null ],
+    [ "hasYelled", "dd/df2/a12907.html#aaadeb10c22c598cd10ccde83425fbf71", null ],
+    [ "SenatorYells", "dd/df2/a12907.html#ad94aef1875a5a863f78dc84a964638f9", null ]
 ];

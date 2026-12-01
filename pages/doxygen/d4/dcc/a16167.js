@@ -1,6 +1,7 @@
 var a16167 =
 [
-    [ "npc_qiraj_war_spawnAI", "d1/d00/a16171.html", "d1/d00/a16171" ],
-    [ "npc_qiraj_war_spawn", "d4/dcc/a16167.html#a2afba33e9fd879ac3fea206768b14334", null ],
-    [ "GetAI", "d4/dcc/a16167.html#a32339f20251c188b895c02b6cc9217e9", null ]
+    [ "HandleDummy", "d4/dcc/a16167.html#a38dafff805471b19ca3cca4ff5273a87", null ],
+    [ "PrepareSpellScript", "d4/dcc/a16167.html#a40db5a46491aa22b5347f99b0251f1b8", null ],
+    [ "Register", "d4/dcc/a16167.html#a2f297ab67d5e2e990658706f7c508bd4", null ],
+    [ "Validate", "d4/dcc/a16167.html#abb7946f53e6271ae69d34caacef61f47", null ]
 ];

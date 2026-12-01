@@ -1,6 +1,6 @@
 var a15255 =
 [
-    [ "FilterTargets", "df/d27/a15255.html#ab4e32c78307df1d0ea7e0a71ace11734", null ],
-    [ "PrepareSpellScript", "df/d27/a15255.html#a54fb8b4b7abd1c92d7d98f3b911a7cec", null ],
-    [ "Register", "df/d27/a15255.html#a164b8b946dc801db878603488c978adb", null ]
+    [ "PrepareAuraScript", "df/d27/a15255.html#a80660b1417ab33edaf2c4cd517e10e30", null ],
+    [ "RecalculateHook", "df/d27/a15255.html#af3952993947dfb24381083d21a9e64cb", null ],
+    [ "Register", "df/d27/a15255.html#ab7f0aa924dfe8043e44cd794f72e4555", null ]
 ];

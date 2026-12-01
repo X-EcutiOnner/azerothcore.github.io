@@ -1,5 +1,6 @@
 var a28147 =
 [
-    [ "achievement_bg_control_all_nodes", "dc/de9/a28147.html#afa3c06227adff7a03998ac7c5f8147cf", null ],
-    [ "OnCheck", "dc/de9/a28147.html#a69609eb5488519fa5a1f43b13a80e280", null ]
+    [ "HandleRemove", "dc/de9/a28147.html#a0ac8fe6a39ae00e50f219bf02c26f1a4", null ],
+    [ "PrepareAuraScript", "dc/de9/a28147.html#a0517fe77f15e1b9cf6153ed2aaf9cee8", null ],
+    [ "Register", "dc/de9/a28147.html#ac968ede75fd5d98ba9a10dc9f6bdbb85", null ]
 ];

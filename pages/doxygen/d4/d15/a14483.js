@@ -1,6 +1,5 @@
 var a14483 =
 [
-    [ "go", "d4/d15/a14483.html#ac14168f8c25efe7fa22ec802259b3a11", null ],
-    [ "npc", "d4/d15/a14483.html#a04d6e67fa2fb208ca747798ccc53083d", null ],
-    [ "pos", "d4/d15/a14483.html#a51175880a326101b29879d7a6a62c48d", null ]
+    [ "npc_andorhal_towerAI", "d4/d15/a14483.html#ad2f8a14f2adfe1418a23de274493f85e", null ],
+    [ "MoveInLineOfSight", "d4/d15/a14483.html#a1165ee0e066dcaeb300096e55758389b", null ]
 ];

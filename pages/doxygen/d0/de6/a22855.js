@@ -1,6 +1,5 @@
 var a22855 =
 [
-    [ "instance_sethekk_halls_InstanceMapScript", "d0/d57/a22859.html", "d0/d57/a22859" ],
-    [ "instance_sethekk_halls", "d0/de6/a22855.html#ab50d296266cf377bfb34750ec36963ef", null ],
-    [ "GetInstanceScript", "d0/de6/a22855.html#adc07afe1aa8132f70474f9a534ecb76c", null ]
+    [ "OutdoorPvP_terokkar_forest", "d0/de6/a22855.html#ac98a2b4c1dae9a8b75249eedeb7d8cb8", null ],
+    [ "GetOutdoorPvP", "d0/de6/a22855.html#acf268293812d7a1a233e7f1fcba1e733", null ]
 ];

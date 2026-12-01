@@ -1,12 +1,8 @@
 var a12599 =
 [
-    [ "message_commandscript", "da/d87/a12599.html#a2b0b67076e1cb4c51964d13ec4ab9829", null ],
-    [ "GetCommands", "da/d87/a12599.html#a9fc83cb2d161a4158f98ec0b580bcc32", null ],
-    [ "HandleAnnounceCommand", "da/d87/a12599.html#a85e2965e4a8fe01ba4a7775a28ef0005", null ],
-    [ "HandleGMAnnounceCommand", "da/d87/a12599.html#ac927dceadf96feebf4301ea37b5aec1d", null ],
-    [ "HandleGMNameAnnounceCommand", "da/d87/a12599.html#aa667bd6e81cf7c3dbabfa40d08c45475", null ],
-    [ "HandleGMNotifyCommand", "da/d87/a12599.html#a0ff57aadce36fddb3c0d36adea8a3e28", null ],
-    [ "HandleNameAnnounceCommand", "da/d87/a12599.html#a786902b70345712c6dba9f638695dd9e", null ],
-    [ "HandleNotifyCommand", "da/d87/a12599.html#a0d53b2414931451b30abd2fe5acee1af", null ],
-    [ "HandleWhispersCommand", "da/d87/a12599.html#a9a02c97677250136f9717968a9f47b73", null ]
+    [ "cache_commandscript", "da/d87/a12599.html#a709e1d02632aed18113c1adb52e962b5", null ],
+    [ "GetCommands", "da/d87/a12599.html#ae62aed5b701a408460d8fedcd08bb3a4", null ],
+    [ "HandleCacheDeleteCommand", "da/d87/a12599.html#a9ee0f4aceb031ad1c6b1870320fca88b", null ],
+    [ "HandleCacheInfoCommand", "da/d87/a12599.html#aa9bce5578450a35909a4e481bc21867f", null ],
+    [ "HandleCacheRefreshCommand", "da/d87/a12599.html#abf02cad15dabdcc5ed3df1fab0e87b6f", null ]
 ];

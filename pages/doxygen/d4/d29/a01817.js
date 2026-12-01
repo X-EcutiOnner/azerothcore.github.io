@@ -1,11 +1,7 @@
 var a01817 =
 [
-    [ "CombatReference", "da/d32/a08337.html", "da/d32/a08337" ],
-    [ "PvPCombatReference", "d9/de9/a08341.html", "d9/de9/a08341" ],
-    [ "CombatManager", "de/d91/a08345.html", "de/d91/a08345" ],
-    [ "EvadeState", "d4/d29/a01817.html#a330a2d238c7c7b5390c40e53436d0d74", [
-      [ "EVADE_STATE_NONE", "d4/d29/a01817.html#a330a2d238c7c7b5390c40e53436d0d74a742a27c0e47bf6cbe51ea3d3485e1ee6", null ],
-      [ "EVADE_STATE_COMBAT", "d4/d29/a01817.html#a330a2d238c7c7b5390c40e53436d0d74ac6bc3b656f0875f408ad159de8e47dab", null ],
-      [ "EVADE_STATE_HOME", "d4/d29/a01817.html#a330a2d238c7c7b5390c40e53436d0d74a7179da8d8fc2a4fb8897c5febb10b6d8", null ]
-    ] ]
+    [ "operator<<", "d4/d29/a01817.html#a71323635f122d24189054da615cb39e1", null ],
+    [ "operator<<", "d4/d29/a01817.html#ab63323f8a9ade40ddd90338538b5c9b5", null ],
+    [ "operator>>", "d4/d29/a01817.html#a72e22c3226b5f361848aef2c75a6d3fb", null ],
+    [ "operator>>", "d4/d29/a01817.html#af223d782e9dcf0f80ed4009360aa0d80", null ]
 ];

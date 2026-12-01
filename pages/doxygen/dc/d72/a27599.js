@@ -1,6 +1,10 @@
 var a27599 =
 [
-    [ "CheckCast", "dc/d72/a27599.html#aecbecbd753b8ed32d51971a090063ef4", null ],
-    [ "PrepareSpellScript", "dc/d72/a27599.html#a0efb319154edb2c798460de72d6a56ed", null ],
-    [ "Register", "dc/d72/a27599.html#acd6ecb0204dd369c410e465551328f56", null ]
+    [ "Absorb", "dc/d72/a27599.html#aedee311aa77597674b3665eaf74e98c8", null ],
+    [ "CalculateAmount", "dc/d72/a27599.html#a5fdabb367ab86589d733d1da906446ab", null ],
+    [ "Load", "dc/d72/a27599.html#a7418b17f23b9eeacceb0970df3cb1d99", null ],
+    [ "PrepareAuraScript", "dc/d72/a27599.html#a1de52fae7a5ed3eeeb46be11eb2eac21", null ],
+    [ "Register", "dc/d72/a27599.html#abfc540163e9eb34cbf8a48d39bede840", null ],
+    [ "Validate", "dc/d72/a27599.html#a6cca564b6d13063ce7cd72ed8b6adf67", null ],
+    [ "absorbChance", "dc/d72/a27599.html#a293be81af42d810126eda35b1d27e3bc", null ]
 ];

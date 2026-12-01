@@ -1,6 +1,7 @@
 var a23179 =
 [
-    [ "ShadowOfDeathSelector", "d5/d76/a23179.html#a1190094fbde74ccffd954fea742ab0ae", null ],
-    [ "operator()", "d5/d76/a23179.html#a3c91b315ce6d6c523d4bdb8a8206a3c8", null ],
-    [ "_tank", "d5/d76/a23179.html#adc238645eec306e00918dbab05549fc8", null ]
+    [ "CheckProc", "d5/d76/a23179.html#a0968b7b32f2d2bef6035e030f544088a", null ],
+    [ "PrepareAuraScript", "d5/d76/a23179.html#ac424e41948196a6e60b790ebcf40783f", null ],
+    [ "Register", "d5/d76/a23179.html#a06bdac68e36b43ee534e937ffd974086", null ],
+    [ "Update", "d5/d76/a23179.html#af6c228840f6af96e353ba964fdd01e54", null ]
 ];

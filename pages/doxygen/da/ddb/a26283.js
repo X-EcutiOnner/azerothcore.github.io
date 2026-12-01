@@ -1,7 +1,8 @@
 var a26283 =
 [
-    [ "HandleDummy", "da/ddb/a26283.html#ac3486a646322ef1b6098eeeedaec7d4b", null ],
-    [ "PrepareSpellScript", "da/ddb/a26283.html#a455bdb8fb98431d47b3e414dc3b59b13", null ],
-    [ "Register", "da/ddb/a26283.html#acdade97c38a75439b3da751a0c348e37", null ],
-    [ "Validate", "da/ddb/a26283.html#a2081334e6b7a4191801bc0556e26198c", null ]
+    [ "HandleDummy", "da/ddb/a26283.html#ad303a5c1bbbab3766bd5e9ab753b2a01", null ],
+    [ "Load", "da/ddb/a26283.html#a054d9083b24183f4427fc0cb4985ba62", null ],
+    [ "PrepareSpellScript", "da/ddb/a26283.html#aa4904ed55b5e216e0af5e32508372d4e", null ],
+    [ "Register", "da/ddb/a26283.html#a5679f34290f90dbcaf15f09eca0fb20f", null ],
+    [ "Validate", "da/ddb/a26283.html#a0a01f5e290b91e58b4b0f8ba443eb7bf", null ]
 ];

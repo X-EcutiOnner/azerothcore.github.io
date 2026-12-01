@@ -1,8 +1,6 @@
 var a23863 =
 [
-    [ "npc_warchief_portal", "da/d3b/a23863.html#a1a52395a5ae66f5cc5f92c6d4ce81893", null ],
-    [ "JustSummoned", "da/d3b/a23863.html#ad90c834dc059040f3922f58dc3bcf4a2", null ],
-    [ "SetData", "da/d3b/a23863.html#a538ab8c6e7683aa02e8c75f9dd900be8", null ],
-    [ "UpdateAI", "da/d3b/a23863.html#a8c400cf1b9f41696807e11f1f135c0ad", null ],
-    [ "_scheduler", "da/d3b/a23863.html#a76bb6a89f0922ed0bc0289ee4e0f20d4", null ]
+    [ "HandleScriptEffect", "da/d3b/a23863.html#adf350bccc5862252f6928faa4ae3a001", null ],
+    [ "PrepareSpellScript", "da/d3b/a23863.html#a0d1ff479da3b8f50ed698da9f9029589", null ],
+    [ "Register", "da/d3b/a23863.html#afaf23967ede6e120caa7758ff2d3c974", null ]
 ];

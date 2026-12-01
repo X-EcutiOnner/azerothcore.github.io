@@ -1,4 +1,8 @@
 var a09871 =
 [
-    [ "operator()", "d7/d03/a09871.html#a5abd3d4d6d94733f3f60751d9678abd7", null ]
+    [ "NearestGameObjectFishingHole", "d7/d03/a09871.html#ab0e4734202edf26b69881ab85abe1d93", null ],
+    [ "NearestGameObjectFishingHole", "d7/d03/a09871.html#a256c64e6c82d98349b958647d98bf4ce", null ],
+    [ "operator()", "d7/d03/a09871.html#a52e2c64f8209ab364f4e85e1f4e947dc", null ],
+    [ "i_obj", "d7/d03/a09871.html#a182fbf6b5cc68fb0eba6be26568c9d78", null ],
+    [ "i_range", "d7/d03/a09871.html#af27a870fb654a130bf1e4ac1472fdffc", null ]
 ];

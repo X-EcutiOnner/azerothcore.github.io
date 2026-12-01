@@ -1,7 +1,10 @@
 var a27983 =
 [
-    [ "HandleProc", "d7/de4/a27983.html#a4294ab4682ea26f78eb4c90c59e86953", null ],
-    [ "PrepareAuraScript", "d7/de4/a27983.html#ac5d22623791d195aa767d5a28e9639b7", null ],
-    [ "Register", "d7/de4/a27983.html#a135abc0548ba189fcf6bd662d7ae8940", null ],
-    [ "Validate", "d7/de4/a27983.html#ac10227e6423f61b0fd67803f01fd4a0e", null ]
+    [ "CalculateAPAmount", "d7/de4/a27983.html#ae76d10c68df1f149f83d4247122b47a7", null ],
+    [ "CalculateResistanceAmount", "d7/de4/a27983.html#ab21a4b135dfd70963f75eff7bffbf476", null ],
+    [ "CalculateSPAmount", "d7/de4/a27983.html#a421996ca946d5b04c264718e6dd63fa9", null ],
+    [ "CalculateStatAmount", "d7/de4/a27983.html#ae695515c915f2452dccb71aeb018f3a3", null ],
+    [ "HandleEffectApply", "d7/de4/a27983.html#a207864c73e485e0db0fe47bde97d87a2", null ],
+    [ "PrepareAuraScript", "d7/de4/a27983.html#a4179be48195872410bda69cac3454812", null ],
+    [ "Register", "d7/de4/a27983.html#a94b34a7e4c36bf1336b5611e82e2dd58", null ]
 ];

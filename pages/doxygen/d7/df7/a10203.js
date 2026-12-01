@@ -1,10 +1,8 @@
 var a10203 =
 [
-    [ "iterator", "d7/df7/a10203.html#a9fada63aa17222fc5e216f3904affafd", null ],
-    [ "begin", "d7/df7/a10203.html#aee3a4701c5bc51f4028fe53f18675989", null ],
-    [ "end", "d7/df7/a10203.html#ad61defd77296790a6c5d0a43bacbbe4b", null ],
-    [ "getFirst", "d7/df7/a10203.html#ae47bba95a17db31a42231da948245387", null ],
-    [ "getLast", "d7/df7/a10203.html#ac03e93ac8ad6fc91ec9d2961b8904217", null ],
-    [ "rbegin", "d7/df7/a10203.html#af68f1d93a80e13976798dfed0063a1e4", null ],
-    [ "rend", "d7/df7/a10203.html#a92c30fb269bc99820b6964a99ee86d98", null ]
+    [ "InstResetEvent", "d7/df7/a10203.html#aefa8f2b1b2cf29ad3472712278741fa4", null ],
+    [ "InstResetEvent", "d7/df7/a10203.html#af6f80b924e52cd5296d21f4a5d1374c2", null ],
+    [ "difficulty", "d7/df7/a10203.html#a67afe513dd42370ac4bb385a7128a324", null ],
+    [ "mapid", "d7/df7/a10203.html#ad02e00b2782304fbd75973fe58eefd33", null ],
+    [ "type", "d7/df7/a10203.html#ad211513c7ed39269d464190398dabaed", null ]
 ];

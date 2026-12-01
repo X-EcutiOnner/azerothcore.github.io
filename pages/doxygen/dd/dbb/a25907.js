@@ -1,7 +1,6 @@
 var a25907 =
 [
-    [ "HandleProc", "dd/dbb/a25907.html#a67fd28d9426ed4825db86bf155d8d395", null ],
-    [ "PrepareAuraScript", "dd/dbb/a25907.html#aba5b549d9a3b9fecdc16270732e3a5d7", null ],
-    [ "Register", "dd/dbb/a25907.html#a50f5c5e00a327325da2e49ab0ab2bcb6", null ],
-    [ "Validate", "dd/dbb/a25907.html#a769737b9f5971b684f52289873970930", null ]
+    [ "CalculateAmount", "dd/dbb/a25907.html#a83bf0327aade6f6a33293a442ad10911", null ],
+    [ "PrepareAuraScript", "dd/dbb/a25907.html#aa964f4eb7391dab54ff744fc94306de1", null ],
+    [ "Register", "dd/dbb/a25907.html#a37d29d87bec2fe2908b7d3e47f5e1caa", null ]
 ];

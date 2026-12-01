@@ -1,6 +1,7 @@
 var a24319 =
 [
-    [ "HandleEffectRemove", "d7/d8a/a24319.html#a2e73fd55dd7e6e658bc6c6623b650732", null ],
-    [ "PrepareAuraScript", "d7/d8a/a24319.html#a9aabae3a6c57be9b17394d4a39fe24ec", null ],
-    [ "Register", "d7/d8a/a24319.html#ac02217c103db141d75377e233e1e4242", null ]
+    [ "HandleDummy", "d7/d8a/a24319.html#a08f2f0aef00ce075572ff84643905a0a", null ],
+    [ "PrepareSpellScript", "d7/d8a/a24319.html#ac1aacfbd71224d80eaed0b9a76ff673f", null ],
+    [ "Register", "d7/d8a/a24319.html#a2046ac7f24989ff0bf50a3ee66dda104", null ],
+    [ "Validate", "d7/d8a/a24319.html#aded9f2e46cc3bf46f5699ce6fdf154ba", null ]
 ];

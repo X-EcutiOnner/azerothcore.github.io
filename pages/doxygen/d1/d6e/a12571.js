@@ -1,6 +1,7 @@
 var a12571 =
 [
-    [ "inventory_commandscript", "d1/d6e/a12571.html#a765d3606093dd3e15bb59c058333dca7", null ],
-    [ "GetCommands", "d1/d6e/a12571.html#ac002b65cbe2e5dafc7614c7afa4a20e6", null ],
-    [ "HandleInventoryCountCommand", "d1/d6e/a12571.html#a60d05e2fd4e23fdb6bc6513a1dc67ba3", null ]
+    [ "achievement_commandscript", "d1/d6e/a12571.html#ac1c40d7b3b628cc206c44eae18592292", null ],
+    [ "GetCommands", "d1/d6e/a12571.html#adeac4e6f74f006daa76b0ebb8ea1469c", null ],
+    [ "HandleAchievementAddCommand", "d1/d6e/a12571.html#a81a8dc82481b38763d846444b9846da7", null ],
+    [ "HandleAchievementCheckAllCommand", "d1/d6e/a12571.html#a0e3b83961ff20899a8492c8d8b7c13be", null ]
 ];

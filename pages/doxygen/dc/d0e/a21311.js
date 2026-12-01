@@ -1,6 +1,6 @@
 var a21311 =
 [
-    [ "HandleEffectPeriodic", "dc/d0e/a21311.html#a3dd6eaa3e5800b92e19c12e47b0ad132", null ],
-    [ "PrepareAuraScript", "dc/d0e/a21311.html#a0b24e94cfce6b57d2dc8b36c3fe1c39f", null ],
-    [ "Register", "dc/d0e/a21311.html#a4dd779cac93c2f847495dadc67c0beb2", null ]
+    [ "OnRemove", "dc/d0e/a21311.html#a3cac25c6136b5dce491b24b7fb0ed33a", null ],
+    [ "PrepareAuraScript", "dc/d0e/a21311.html#a2afc759693aa4dfbd0ac33b1b770e995", null ],
+    [ "Register", "dc/d0e/a21311.html#a8fbcf904caf526f37d4a7984791d9fd0", null ]
 ];

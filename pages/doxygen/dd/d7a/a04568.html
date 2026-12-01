@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Northrend/CrusadersColiseum/TrialOfTheChampion/boss_grand_champions.cpp File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Outland/GruulsLair/instance_gruuls_lair.cpp File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -106,365 +106,139 @@ $(document).ready(function(){initNavTree('dd/d7a/a04568.html','../../'); initRes
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#enum-members">Enumerations</a> &#124;
-<a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">boss_grand_champions.cpp File Reference</div></div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">instance_gruuls_lair.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">CombatAI.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ScriptedEscortAI.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Vehicle.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">trial_of_the_champion.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">InstanceMapScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">InstanceScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">gruuls_lair.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dd0/a16889.html">npc_toc5_player_vehicle</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db5/a23811.html">instance_gruuls_lair</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d7a/a16893.html">npc_toc5_grand_champion_minion</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/df1/a23815.html">instance_gruuls_lair::instance_gruuls_lair_InstanceMapScript</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d0e/a16897.html">boss_grand_champion</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:aa2ceb3484424d427f5a965f76e7a4557"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557">MountSpells</a> { <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a44d017273aef98fe3f421440c8b3265e">SPELL_LANCE_EQUIPPED</a> = 62853
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557acb88fbd527c0e83755107136cd54cc74">SPELL_PLAYER_VEHICLE_DEFEND</a> = 66482
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a3ce085d8b7d5682118a920d7ec5f4a86">SPELL_MINIONS_DEFEND</a> = 64100
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557aca59e970cd3c94572f7e99623ea668de">SPELL_BOSS_DEFEND_PERIODIC</a> = 64553
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557ad0c4aad3bc27bb2a531287f126dfb544">SPELL_SHIELD_LEVEL_1_VISUAL</a> = 63130
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557ac8d61718eca006149b9a8b884f5957aa">SPELL_SHIELD_LEVEL_2_VISUAL</a> = 63131
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a5becc82358ec97a9c6a6f19d2f55cb84">SPELL_SHIELD_LEVEL_3_VISUAL</a> = 63132
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a19df19400ca56ad4b6b4db2713abe98a">SPELL_NPC_SHIELD_BREAKER</a> = 68504
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a6d3166af43c901da262bda15be063dc4">SPELL_MINIONS_CHARGE</a> = 63010
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a905df96e199f346591d8cad5d5f40ac0">SPELL_PLAYER_VEHICLE_THRUST</a> = 68505
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557af66852007022364e3f5ac29cf29f688c">SPELL_TRAMPLE_STUN</a> = 67867
-<br />
- }</td></tr>
-<tr class="separator:aa2ceb3484424d427f5a965f76e7a4557"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adcb6c51cb632a951ce8fa27efa6235ca"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235ca">ChampionSpells</a> { <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa846055c995374082714483a6b39bc963">SPELL_FIREBALL</a> = 66042
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa70309c041527816c73053b7d9b387f88">SPELL_BLAST_WAVE</a> = 66044
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa4c56cbad6da8e7d609a031112e3e54ba">SPELL_HASTE</a> = 66045
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caae5e7dc76db7aa286357183a1b529841f">SPELL_POLYMORPH</a> = 66043
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac0997e72929070d8e30cc0f49cc4539d">SPELL_CHAIN_LIGHTNING</a> = 67529
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7ef7daa23932b450c80289511c0d3d9a">SPELL_EARTH_SHIELD</a> = 67530
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caab47ffc8cbbcb587bbe1a3e348c95bee3">SPELL_HEALING_WAVE</a> = 67528
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caad692b386d1fda5663322f3ce71eb26a0">SPELL_HEX_OF_MENDING</a> = 67534
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac4805ec8de8bfae0bfac10a7cd3d1e3c">SPELL_LIGHTNING_ARROWS</a> = 66083
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac7138c3b5a7250d35e73359c3d5e2987">SPELL_MULTI_SHOT</a> = 66081
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa1b728fa1bb0194534b5b491d35ed871c">SPELL_SHOOT</a> = 65868
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa386c7c293fe9941d62a933396f6e7fab">SPELL_EVISCERATE</a> = 67709
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa6fabd35fddc622c8f38eafe9daa71f66">SPELL_FAN_OF_KNIVES</a> = 67706
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caab5c7cf189387b2aadb9746071e7b7d87">SPELL_POISON_BOTTLE</a> = 67701
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a> = 68783
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caabc542daa55be8c65656cab5672d1cdf5">SPELL_BLADESTORM</a> = 63784
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a> = 67540
-<br />
- }</td></tr>
-<tr class="separator:adcb6c51cb632a951ce8fa27efa6235ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aab072245ab577ff0e12efe20a536b99a"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99a">Groups</a> { <br />
-&#160;&#160;<a class="el" href="../../d0/d84/a03872.html#aab072245ab577ff0e12efe20a536b99aa3e7953992f23b2eba8d8498bfc66e01d">GROUP_PRECOMBAT_TALK</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d1/dba/a03896.html#aab072245ab577ff0e12efe20a536b99aa8f7d8b62b79ce76fc356b355521db829">PORTAL_PHASE</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d1/dba/a03896.html#aab072245ab577ff0e12efe20a536b99aa07e6dd48512e34c3e302df6979235f0c">BANISH_PHASE</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d0/d60/a03878.html#aab072245ab577ff0e12efe20a536b99aadafe9cfa7e56c42fc1db09814712d7a7">GROUP_GROUND</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d0/d60/a03878.html#aab072245ab577ff0e12efe20a536b99aa2d1cdac72395e4d8222cd2ddd9b285db">GROUP_AIR</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d0/d60/a03878.html#aab072245ab577ff0e12efe20a536b99aae24a94bb64f545d667eefe35a36a1c0f">GROUP_LAND</a> = 2
-, <br />
-&#160;&#160;<a class="el" href="../../d9/d7a/a03902.html#aab072245ab577ff0e12efe20a536b99aa80ba99dcffa62244d61ae4cdfeae4f89">GROUP_DRINKING</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../df/dce/a04214.html#aab072245ab577ff0e12efe20a536b99aaff89ad484a46d0b7b06edeacb6a01395">GROUP_LYNX</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../df/dce/a04214.html#aab072245ab577ff0e12efe20a536b99aa796793e979d08c776caffceafb33aa85">GROUP_HUMAN</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../df/dce/a04214.html#aab072245ab577ff0e12efe20a536b99aac01236358f92d366822edd70b15d96e6">GROUP_MERGE</a> = 3
-, <br />
-&#160;&#160;<a class="el" href="../../df/dce/a04214.html#aab072245ab577ff0e12efe20a536b99aa24fb50270283b82bb36d8edf229a98c8">GROUP_SPLIT</a> = 4
-, <br />
-&#160;&#160;<a class="el" href="../../dd/dde/a04820.html#aab072245ab577ff0e12efe20a536b99aac6762b2873125ac73a850d2e103ec31a">GROUP_EMERGED</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../dd/dde/a04820.html#aab072245ab577ff0e12efe20a536b99aa4852ae10a6b1d7b9dddcdbf9a237a8a3">GROUP_SUBMERGED</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aaaaebb4c68c4455a44cf8a337642788f9">GROUP_DEFEND</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aab25952e09ce8a4777eda3ccddb1fb3b9">GROUP_MOUNT</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aac59055538524234b61f79ae0d6b14330">GROUP_UNMOUNTED</a> = 2
-, <br />
-&#160;&#160;<a class="el" href="../../d6/d5c/a04388.html#aab072245ab577ff0e12efe20a536b99aa5a49dee524450f24c68e860b88e86120">GROUP_FRENZY</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d4/dbd/a03563.html#aab072245ab577ff0e12efe20a536b99aa42a5b582d3481d3a6c19206d7d5089c2">GROUP_VOID_BLAST</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d2/d67/a03455.html#aab072245ab577ff0e12efe20a536b99aa8a276adfb1bc4c990d9fcd7622ee8b44">GROUP_COMBAT</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d2/d67/a03455.html#aab072245ab577ff0e12efe20a536b99aa9ec61b4a64bb040b8e116599fa55c192">GROUP_DEMON</a> = 2
-, <br />
-&#160;&#160;<a class="el" href="../../d8/d01/a03458.html#aab072245ab577ff0e12efe20a536b99aae2fcf2e615b3c4b3730a67d2fce34236">GROUP_WHIRL</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d8/d01/a03458.html#aab072245ab577ff0e12efe20a536b99aa1fdaf4a07bada6d867ab661c2e27f10c">GROUP_GEYSER</a> = 2
-, <br />
-&#160;&#160;<a class="el" href="../../da/d3b/a03641.html#aab072245ab577ff0e12efe20a536b99aa96283caf31f749500082e1812dcefef3">GROUP_EARLY_RELEASE_CHECK</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d7/df2/a03656.html#aab072245ab577ff0e12efe20a536b99aad9dedf51cb04f0fa875285ac3e21f994">GROUP_RP</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d7/da7/a03719.html#aab072245ab577ff0e12efe20a536b99aaf9e798664ee1611674a83cdc2f6aac67">GROUP_ARCANE_ORB</a> = 1
-<br />
- }</td></tr>
-<tr class="separator:aab072245ab577ff0e12efe20a536b99a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ae47cbd658715d6b011726de03b430167"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#ae47cbd658715d6b011726de03b430167">AddSC_boss_grand_champions</a> ()</td></tr>
-<tr class="separator:ae47cbd658715d6b011726de03b430167"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c9bd5a761d9018e8be9e0c11b8db2c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#a6c9bd5a761d9018e8be9e0c11b8db2c5">AddSC_instance_gruuls_lair</a> ()</td></tr>
+<tr class="separator:a6c9bd5a761d9018e8be9e0c11b8db2c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a69c4a0ca4694d5ed1d42f0373dd5d80c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/dd0/a10207.html">DoorData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#a69c4a0ca4694d5ed1d42f0373dd5d80c">doorData</a> []</td></tr>
+<tr class="separator:a69c4a0ca4694d5ed1d42f0373dd5d80c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a412286b689bd324fedd65ddd8dde8afb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/db2/a10223.html">ObjectData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#a412286b689bd324fedd65ddd8dde8afb">creatureData</a> []</td></tr>
+<tr class="separator:a412286b689bd324fedd65ddd8dde8afb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6720238df140a3c574a711042b7f5bd3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/de0/a10219.html">MinionData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d7a/a04568.html#a6720238df140a3c574a711042b7f5bd3">minionData</a> []</td></tr>
+<tr class="separator:a6720238df140a3c574a711042b7f5bd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="adcb6c51cb632a951ce8fa27efa6235ca" name="adcb6c51cb632a951ce8fa27efa6235ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adcb6c51cb632a951ce8fa27efa6235ca">&#9670;&#160;</a></span>ChampionSpells</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235ca">ChampionSpells</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa846055c995374082714483a6b39bc963" name="adcb6c51cb632a951ce8fa27efa6235caa846055c995374082714483a6b39bc963"></a>SPELL_FIREBALL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa70309c041527816c73053b7d9b387f88" name="adcb6c51cb632a951ce8fa27efa6235caa70309c041527816c73053b7d9b387f88"></a>SPELL_BLAST_WAVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa4c56cbad6da8e7d609a031112e3e54ba" name="adcb6c51cb632a951ce8fa27efa6235caa4c56cbad6da8e7d609a031112e3e54ba"></a>SPELL_HASTE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caae5e7dc76db7aa286357183a1b529841f" name="adcb6c51cb632a951ce8fa27efa6235caae5e7dc76db7aa286357183a1b529841f"></a>SPELL_POLYMORPH&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caac0997e72929070d8e30cc0f49cc4539d" name="adcb6c51cb632a951ce8fa27efa6235caac0997e72929070d8e30cc0f49cc4539d"></a>SPELL_CHAIN_LIGHTNING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa7ef7daa23932b450c80289511c0d3d9a" name="adcb6c51cb632a951ce8fa27efa6235caa7ef7daa23932b450c80289511c0d3d9a"></a>SPELL_EARTH_SHIELD&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caab47ffc8cbbcb587bbe1a3e348c95bee3" name="adcb6c51cb632a951ce8fa27efa6235caab47ffc8cbbcb587bbe1a3e348c95bee3"></a>SPELL_HEALING_WAVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caad692b386d1fda5663322f3ce71eb26a0" name="adcb6c51cb632a951ce8fa27efa6235caad692b386d1fda5663322f3ce71eb26a0"></a>SPELL_HEX_OF_MENDING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caac4805ec8de8bfae0bfac10a7cd3d1e3c" name="adcb6c51cb632a951ce8fa27efa6235caac4805ec8de8bfae0bfac10a7cd3d1e3c"></a>SPELL_LIGHTNING_ARROWS&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caac7138c3b5a7250d35e73359c3d5e2987" name="adcb6c51cb632a951ce8fa27efa6235caac7138c3b5a7250d35e73359c3d5e2987"></a>SPELL_MULTI_SHOT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa1b728fa1bb0194534b5b491d35ed871c" name="adcb6c51cb632a951ce8fa27efa6235caa1b728fa1bb0194534b5b491d35ed871c"></a>SPELL_SHOOT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa386c7c293fe9941d62a933396f6e7fab" name="adcb6c51cb632a951ce8fa27efa6235caa386c7c293fe9941d62a933396f6e7fab"></a>SPELL_EVISCERATE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa6fabd35fddc622c8f38eafe9daa71f66" name="adcb6c51cb632a951ce8fa27efa6235caa6fabd35fddc622c8f38eafe9daa71f66"></a>SPELL_FAN_OF_KNIVES&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caab5c7cf189387b2aadb9746071e7b7d87" name="adcb6c51cb632a951ce8fa27efa6235caab5c7cf189387b2aadb9746071e7b7d87"></a>SPELL_POISON_BOTTLE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa7794ace87705e2898f8b60f1f5228110" name="adcb6c51cb632a951ce8fa27efa6235caa7794ace87705e2898f8b60f1f5228110"></a>SPELL_MORTAL_STRIKE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caabc542daa55be8c65656cab5672d1cdf5" name="adcb6c51cb632a951ce8fa27efa6235caabc542daa55be8c65656cab5672d1cdf5"></a>SPELL_BLADESTORM&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="adcb6c51cb632a951ce8fa27efa6235caa7f9d9318fd95cc478d4d66ba51e54dbe" name="adcb6c51cb632a951ce8fa27efa6235caa7f9d9318fd95cc478d4d66ba51e54dbe"></a>SPELL_INTERCEPT&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>{</div>
-<div class="line"><span class="lineno">   48</span>    <span class="comment">// Mage (Ambrose Boltspark, Eressea Dawnsinger)</span></div>
-<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa846055c995374082714483a6b39bc963">SPELL_FIREBALL</a>                          = 66042,</div>
-<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa70309c041527816c73053b7d9b387f88">SPELL_BLAST_WAVE</a>                        = 66044,</div>
-<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa4c56cbad6da8e7d609a031112e3e54ba">SPELL_HASTE</a>                             = 66045,</div>
-<div class="line"><span class="lineno">   52</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caae5e7dc76db7aa286357183a1b529841f">SPELL_POLYMORPH</a>                         = 66043,</div>
-<div class="line"><span class="lineno">   53</span> </div>
-<div class="line"><span class="lineno">   54</span>    <span class="comment">// Shaman (Colosos, Runok Wildmane)</span></div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac0997e72929070d8e30cc0f49cc4539d">SPELL_CHAIN_LIGHTNING</a>                   = 67529,</div>
-<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7ef7daa23932b450c80289511c0d3d9a">SPELL_EARTH_SHIELD</a>                      = 67530,</div>
-<div class="line"><span class="lineno">   57</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caab47ffc8cbbcb587bbe1a3e348c95bee3">SPELL_HEALING_WAVE</a>                      = 67528,</div>
-<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caad692b386d1fda5663322f3ce71eb26a0">SPELL_HEX_OF_MENDING</a>                    = 67534,</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>    <span class="comment">// Hunter (Jaelyne Evensong, Zul&#39;tore)</span></div>
-<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac4805ec8de8bfae0bfac10a7cd3d1e3c">SPELL_LIGHTNING_ARROWS</a>                  = 66083,</div>
-<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac7138c3b5a7250d35e73359c3d5e2987">SPELL_MULTI_SHOT</a>                        = 66081,</div>
-<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa1b728fa1bb0194534b5b491d35ed871c">SPELL_SHOOT</a>                             = 65868,</div>
-<div class="line"><span class="lineno">   64</span> </div>
-<div class="line"><span class="lineno">   65</span>    <span class="comment">// Rogue (Lana Stouthammer, Deathstalker Visceri)</span></div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa386c7c293fe9941d62a933396f6e7fab">SPELL_EVISCERATE</a>                        = 67709,</div>
-<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa6fabd35fddc622c8f38eafe9daa71f66">SPELL_FAN_OF_KNIVES</a>                     = 67706,</div>
-<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caab5c7cf189387b2aadb9746071e7b7d87">SPELL_POISON_BOTTLE</a>                     = 67701,</div>
-<div class="line"><span class="lineno">   69</span> </div>
-<div class="line"><span class="lineno">   70</span>    <span class="comment">// Warrior (Marshal Jacob Alerius, Mokra the Skullcrusher)</span></div>
-<div class="line"><span class="lineno">   71</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a>                     = 68783,</div>
-<div class="line"><span class="lineno">   72</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caabc542daa55be8c65656cab5672d1cdf5">SPELL_BLADESTORM</a>                        = 63784,</div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a>                         = 67540,</div>
-<div class="line"><span class="lineno">   74</span>};</div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa1b728fa1bb0194534b5b491d35ed871c"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa1b728fa1bb0194534b5b491d35ed871c">SPELL_SHOOT</a></div><div class="ttdeci">@ SPELL_SHOOT</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:63</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa386c7c293fe9941d62a933396f6e7fab"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa386c7c293fe9941d62a933396f6e7fab">SPELL_EVISCERATE</a></div><div class="ttdeci">@ SPELL_EVISCERATE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:66</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa4c56cbad6da8e7d609a031112e3e54ba"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa4c56cbad6da8e7d609a031112e3e54ba">SPELL_HASTE</a></div><div class="ttdeci">@ SPELL_HASTE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:51</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa6fabd35fddc622c8f38eafe9daa71f66"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa6fabd35fddc622c8f38eafe9daa71f66">SPELL_FAN_OF_KNIVES</a></div><div class="ttdeci">@ SPELL_FAN_OF_KNIVES</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:67</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa70309c041527816c73053b7d9b387f88"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa70309c041527816c73053b7d9b387f88">SPELL_BLAST_WAVE</a></div><div class="ttdeci">@ SPELL_BLAST_WAVE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:50</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa7794ace87705e2898f8b60f1f5228110"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7794ace87705e2898f8b60f1f5228110">SPELL_MORTAL_STRIKE</a></div><div class="ttdeci">@ SPELL_MORTAL_STRIKE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:71</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa7ef7daa23932b450c80289511c0d3d9a"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7ef7daa23932b450c80289511c0d3d9a">SPELL_EARTH_SHIELD</a></div><div class="ttdeci">@ SPELL_EARTH_SHIELD</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:56</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa7f9d9318fd95cc478d4d66ba51e54dbe"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa7f9d9318fd95cc478d4d66ba51e54dbe">SPELL_INTERCEPT</a></div><div class="ttdeci">@ SPELL_INTERCEPT</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:73</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caa846055c995374082714483a6b39bc963"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caa846055c995374082714483a6b39bc963">SPELL_FIREBALL</a></div><div class="ttdeci">@ SPELL_FIREBALL</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:49</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caab47ffc8cbbcb587bbe1a3e348c95bee3"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caab47ffc8cbbcb587bbe1a3e348c95bee3">SPELL_HEALING_WAVE</a></div><div class="ttdeci">@ SPELL_HEALING_WAVE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:57</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caab5c7cf189387b2aadb9746071e7b7d87"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caab5c7cf189387b2aadb9746071e7b7d87">SPELL_POISON_BOTTLE</a></div><div class="ttdeci">@ SPELL_POISON_BOTTLE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:68</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caabc542daa55be8c65656cab5672d1cdf5"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caabc542daa55be8c65656cab5672d1cdf5">SPELL_BLADESTORM</a></div><div class="ttdeci">@ SPELL_BLADESTORM</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:72</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caac0997e72929070d8e30cc0f49cc4539d"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac0997e72929070d8e30cc0f49cc4539d">SPELL_CHAIN_LIGHTNING</a></div><div class="ttdeci">@ SPELL_CHAIN_LIGHTNING</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:55</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caac4805ec8de8bfae0bfac10a7cd3d1e3c"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac4805ec8de8bfae0bfac10a7cd3d1e3c">SPELL_LIGHTNING_ARROWS</a></div><div class="ttdeci">@ SPELL_LIGHTNING_ARROWS</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:61</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caac7138c3b5a7250d35e73359c3d5e2987"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caac7138c3b5a7250d35e73359c3d5e2987">SPELL_MULTI_SHOT</a></div><div class="ttdeci">@ SPELL_MULTI_SHOT</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:62</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caad692b386d1fda5663322f3ce71eb26a0"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caad692b386d1fda5663322f3ce71eb26a0">SPELL_HEX_OF_MENDING</a></div><div class="ttdeci">@ SPELL_HEX_OF_MENDING</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:58</div></div>
-<div class="ttc" id="aa04568_html_adcb6c51cb632a951ce8fa27efa6235caae5e7dc76db7aa286357183a1b529841f"><div class="ttname"><a href="../../dd/d7a/a04568.html#adcb6c51cb632a951ce8fa27efa6235caae5e7dc76db7aa286357183a1b529841f">SPELL_POLYMORPH</a></div><div class="ttdeci">@ SPELL_POLYMORPH</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:52</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="aab072245ab577ff0e12efe20a536b99a" name="aab072245ab577ff0e12efe20a536b99a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab072245ab577ff0e12efe20a536b99a">&#9670;&#160;</a></span>Groups</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../d0/d84/a03872.html#aab072245ab577ff0e12efe20a536b99a">Groups</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa3e7953992f23b2eba8d8498bfc66e01d" name="aab072245ab577ff0e12efe20a536b99aa3e7953992f23b2eba8d8498bfc66e01d"></a>GROUP_PRECOMBAT_TALK&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa8f7d8b62b79ce76fc356b355521db829" name="aab072245ab577ff0e12efe20a536b99aa8f7d8b62b79ce76fc356b355521db829"></a>PORTAL_PHASE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa07e6dd48512e34c3e302df6979235f0c" name="aab072245ab577ff0e12efe20a536b99aa07e6dd48512e34c3e302df6979235f0c"></a>BANISH_PHASE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aadafe9cfa7e56c42fc1db09814712d7a7" name="aab072245ab577ff0e12efe20a536b99aadafe9cfa7e56c42fc1db09814712d7a7"></a>GROUP_GROUND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa2d1cdac72395e4d8222cd2ddd9b285db" name="aab072245ab577ff0e12efe20a536b99aa2d1cdac72395e4d8222cd2ddd9b285db"></a>GROUP_AIR&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aae24a94bb64f545d667eefe35a36a1c0f" name="aab072245ab577ff0e12efe20a536b99aae24a94bb64f545d667eefe35a36a1c0f"></a>GROUP_LAND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa80ba99dcffa62244d61ae4cdfeae4f89" name="aab072245ab577ff0e12efe20a536b99aa80ba99dcffa62244d61ae4cdfeae4f89"></a>GROUP_DRINKING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aaff89ad484a46d0b7b06edeacb6a01395" name="aab072245ab577ff0e12efe20a536b99aaff89ad484a46d0b7b06edeacb6a01395"></a>GROUP_LYNX&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa796793e979d08c776caffceafb33aa85" name="aab072245ab577ff0e12efe20a536b99aa796793e979d08c776caffceafb33aa85"></a>GROUP_HUMAN&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aac01236358f92d366822edd70b15d96e6" name="aab072245ab577ff0e12efe20a536b99aac01236358f92d366822edd70b15d96e6"></a>GROUP_MERGE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa24fb50270283b82bb36d8edf229a98c8" name="aab072245ab577ff0e12efe20a536b99aa24fb50270283b82bb36d8edf229a98c8"></a>GROUP_SPLIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aac6762b2873125ac73a850d2e103ec31a" name="aab072245ab577ff0e12efe20a536b99aac6762b2873125ac73a850d2e103ec31a"></a>GROUP_EMERGED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa4852ae10a6b1d7b9dddcdbf9a237a8a3" name="aab072245ab577ff0e12efe20a536b99aa4852ae10a6b1d7b9dddcdbf9a237a8a3"></a>GROUP_SUBMERGED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aaaaebb4c68c4455a44cf8a337642788f9" name="aab072245ab577ff0e12efe20a536b99aaaaebb4c68c4455a44cf8a337642788f9"></a>GROUP_DEFEND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aab25952e09ce8a4777eda3ccddb1fb3b9" name="aab072245ab577ff0e12efe20a536b99aab25952e09ce8a4777eda3ccddb1fb3b9"></a>GROUP_MOUNT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aac59055538524234b61f79ae0d6b14330" name="aab072245ab577ff0e12efe20a536b99aac59055538524234b61f79ae0d6b14330"></a>GROUP_UNMOUNTED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa5a49dee524450f24c68e860b88e86120" name="aab072245ab577ff0e12efe20a536b99aa5a49dee524450f24c68e860b88e86120"></a>GROUP_FRENZY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa42a5b582d3481d3a6c19206d7d5089c2" name="aab072245ab577ff0e12efe20a536b99aa42a5b582d3481d3a6c19206d7d5089c2"></a>GROUP_VOID_BLAST&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa8a276adfb1bc4c990d9fcd7622ee8b44" name="aab072245ab577ff0e12efe20a536b99aa8a276adfb1bc4c990d9fcd7622ee8b44"></a>GROUP_COMBAT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa9ec61b4a64bb040b8e116599fa55c192" name="aab072245ab577ff0e12efe20a536b99aa9ec61b4a64bb040b8e116599fa55c192"></a>GROUP_DEMON&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aae2fcf2e615b3c4b3730a67d2fce34236" name="aab072245ab577ff0e12efe20a536b99aae2fcf2e615b3c4b3730a67d2fce34236"></a>GROUP_WHIRL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa1fdaf4a07bada6d867ab661c2e27f10c" name="aab072245ab577ff0e12efe20a536b99aa1fdaf4a07bada6d867ab661c2e27f10c"></a>GROUP_GEYSER&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aa96283caf31f749500082e1812dcefef3" name="aab072245ab577ff0e12efe20a536b99aa96283caf31f749500082e1812dcefef3"></a>GROUP_EARLY_RELEASE_CHECK&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aad9dedf51cb04f0fa875285ac3e21f994" name="aab072245ab577ff0e12efe20a536b99aad9dedf51cb04f0fa875285ac3e21f994"></a>GROUP_RP&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aab072245ab577ff0e12efe20a536b99aaf9e798664ee1611674a83cdc2f6aac67" name="aab072245ab577ff0e12efe20a536b99aaf9e798664ee1611674a83cdc2f6aac67"></a>GROUP_ARCANE_ORB&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
-<div class="line"><span class="lineno">   78</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aaaaebb4c68c4455a44cf8a337642788f9">GROUP_DEFEND</a>                            = 0, <span class="comment">// keeps the minions&#39; Defend aura refreshed</span></div>
-<div class="line"><span class="lineno">   79</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aab25952e09ce8a4777eda3ccddb1fb3b9">GROUP_MOUNT</a>                             = 1, <span class="comment">// abilities used while riding a mount</span></div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aac59055538524234b61f79ae0d6b14330">GROUP_UNMOUNTED</a>                         = 2, <span class="comment">// class abilities used once on foot</span></div>
-<div class="line"><span class="lineno">   81</span>};</div>
-<div class="ttc" id="aa04568_html_aab072245ab577ff0e12efe20a536b99aaaaebb4c68c4455a44cf8a337642788f9"><div class="ttname"><a href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aaaaebb4c68c4455a44cf8a337642788f9">GROUP_DEFEND</a></div><div class="ttdeci">@ GROUP_DEFEND</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:78</div></div>
-<div class="ttc" id="aa04568_html_aab072245ab577ff0e12efe20a536b99aab25952e09ce8a4777eda3ccddb1fb3b9"><div class="ttname"><a href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aab25952e09ce8a4777eda3ccddb1fb3b9">GROUP_MOUNT</a></div><div class="ttdeci">@ GROUP_MOUNT</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:79</div></div>
-<div class="ttc" id="aa04568_html_aab072245ab577ff0e12efe20a536b99aac59055538524234b61f79ae0d6b14330"><div class="ttname"><a href="../../dd/d7a/a04568.html#aab072245ab577ff0e12efe20a536b99aac59055538524234b61f79ae0d6b14330">GROUP_UNMOUNTED</a></div><div class="ttdeci">@ GROUP_UNMOUNTED</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:80</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="aa2ceb3484424d427f5a965f76e7a4557" name="aa2ceb3484424d427f5a965f76e7a4557"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa2ceb3484424d427f5a965f76e7a4557">&#9670;&#160;</a></span>MountSpells</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557">MountSpells</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557a44d017273aef98fe3f421440c8b3265e" name="aa2ceb3484424d427f5a965f76e7a4557a44d017273aef98fe3f421440c8b3265e"></a>SPELL_LANCE_EQUIPPED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557acb88fbd527c0e83755107136cd54cc74" name="aa2ceb3484424d427f5a965f76e7a4557acb88fbd527c0e83755107136cd54cc74"></a>SPELL_PLAYER_VEHICLE_DEFEND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557a3ce085d8b7d5682118a920d7ec5f4a86" name="aa2ceb3484424d427f5a965f76e7a4557a3ce085d8b7d5682118a920d7ec5f4a86"></a>SPELL_MINIONS_DEFEND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557aca59e970cd3c94572f7e99623ea668de" name="aa2ceb3484424d427f5a965f76e7a4557aca59e970cd3c94572f7e99623ea668de"></a>SPELL_BOSS_DEFEND_PERIODIC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557ad0c4aad3bc27bb2a531287f126dfb544" name="aa2ceb3484424d427f5a965f76e7a4557ad0c4aad3bc27bb2a531287f126dfb544"></a>SPELL_SHIELD_LEVEL_1_VISUAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557ac8d61718eca006149b9a8b884f5957aa" name="aa2ceb3484424d427f5a965f76e7a4557ac8d61718eca006149b9a8b884f5957aa"></a>SPELL_SHIELD_LEVEL_2_VISUAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557a5becc82358ec97a9c6a6f19d2f55cb84" name="aa2ceb3484424d427f5a965f76e7a4557a5becc82358ec97a9c6a6f19d2f55cb84"></a>SPELL_SHIELD_LEVEL_3_VISUAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557a19df19400ca56ad4b6b4db2713abe98a" name="aa2ceb3484424d427f5a965f76e7a4557a19df19400ca56ad4b6b4db2713abe98a"></a>SPELL_NPC_SHIELD_BREAKER&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557a6d3166af43c901da262bda15be063dc4" name="aa2ceb3484424d427f5a965f76e7a4557a6d3166af43c901da262bda15be063dc4"></a>SPELL_MINIONS_CHARGE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557a905df96e199f346591d8cad5d5f40ac0" name="aa2ceb3484424d427f5a965f76e7a4557a905df96e199f346591d8cad5d5f40ac0"></a>SPELL_PLAYER_VEHICLE_THRUST&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa2ceb3484424d427f5a965f76e7a4557af66852007022364e3f5ac29cf29f688c" name="aa2ceb3484424d427f5a965f76e7a4557af66852007022364e3f5ac29cf29f688c"></a>SPELL_TRAMPLE_STUN&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a44d017273aef98fe3f421440c8b3265e">SPELL_LANCE_EQUIPPED</a>                    = 62853,</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557acb88fbd527c0e83755107136cd54cc74">SPELL_PLAYER_VEHICLE_DEFEND</a>             = 66482,</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a3ce085d8b7d5682118a920d7ec5f4a86">SPELL_MINIONS_DEFEND</a>                    = 64100,</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557aca59e970cd3c94572f7e99623ea668de">SPELL_BOSS_DEFEND_PERIODIC</a>              = 64553,</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557ad0c4aad3bc27bb2a531287f126dfb544">SPELL_SHIELD_LEVEL_1_VISUAL</a>             = 63130,</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557ac8d61718eca006149b9a8b884f5957aa">SPELL_SHIELD_LEVEL_2_VISUAL</a>             = 63131,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a5becc82358ec97a9c6a6f19d2f55cb84">SPELL_SHIELD_LEVEL_3_VISUAL</a>             = 63132,</div>
-<div class="line"><span class="lineno">   36</span> </div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a19df19400ca56ad4b6b4db2713abe98a">SPELL_NPC_SHIELD_BREAKER</a>                = 68504,</div>
-<div class="line"><span class="lineno">   38</span> </div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a6d3166af43c901da262bda15be063dc4">SPELL_MINIONS_CHARGE</a>                    = 63010,</div>
-<div class="line"><span class="lineno">   40</span> </div>
-<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a905df96e199f346591d8cad5d5f40ac0">SPELL_PLAYER_VEHICLE_THRUST</a>             = 68505,</div>
-<div class="line"><span class="lineno">   42</span> </div>
-<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557af66852007022364e3f5ac29cf29f688c">SPELL_TRAMPLE_STUN</a>                      = 67867,</div>
-<div class="line"><span class="lineno">   44</span>};</div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557a19df19400ca56ad4b6b4db2713abe98a"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a19df19400ca56ad4b6b4db2713abe98a">SPELL_NPC_SHIELD_BREAKER</a></div><div class="ttdeci">@ SPELL_NPC_SHIELD_BREAKER</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:37</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557a3ce085d8b7d5682118a920d7ec5f4a86"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a3ce085d8b7d5682118a920d7ec5f4a86">SPELL_MINIONS_DEFEND</a></div><div class="ttdeci">@ SPELL_MINIONS_DEFEND</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:31</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557a44d017273aef98fe3f421440c8b3265e"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a44d017273aef98fe3f421440c8b3265e">SPELL_LANCE_EQUIPPED</a></div><div class="ttdeci">@ SPELL_LANCE_EQUIPPED</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:29</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557a5becc82358ec97a9c6a6f19d2f55cb84"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a5becc82358ec97a9c6a6f19d2f55cb84">SPELL_SHIELD_LEVEL_3_VISUAL</a></div><div class="ttdeci">@ SPELL_SHIELD_LEVEL_3_VISUAL</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:35</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557a6d3166af43c901da262bda15be063dc4"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a6d3166af43c901da262bda15be063dc4">SPELL_MINIONS_CHARGE</a></div><div class="ttdeci">@ SPELL_MINIONS_CHARGE</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:39</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557a905df96e199f346591d8cad5d5f40ac0"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557a905df96e199f346591d8cad5d5f40ac0">SPELL_PLAYER_VEHICLE_THRUST</a></div><div class="ttdeci">@ SPELL_PLAYER_VEHICLE_THRUST</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:41</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557ac8d61718eca006149b9a8b884f5957aa"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557ac8d61718eca006149b9a8b884f5957aa">SPELL_SHIELD_LEVEL_2_VISUAL</a></div><div class="ttdeci">@ SPELL_SHIELD_LEVEL_2_VISUAL</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:34</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557aca59e970cd3c94572f7e99623ea668de"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557aca59e970cd3c94572f7e99623ea668de">SPELL_BOSS_DEFEND_PERIODIC</a></div><div class="ttdeci">@ SPELL_BOSS_DEFEND_PERIODIC</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:32</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557acb88fbd527c0e83755107136cd54cc74"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557acb88fbd527c0e83755107136cd54cc74">SPELL_PLAYER_VEHICLE_DEFEND</a></div><div class="ttdeci">@ SPELL_PLAYER_VEHICLE_DEFEND</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:30</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557ad0c4aad3bc27bb2a531287f126dfb544"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557ad0c4aad3bc27bb2a531287f126dfb544">SPELL_SHIELD_LEVEL_1_VISUAL</a></div><div class="ttdeci">@ SPELL_SHIELD_LEVEL_1_VISUAL</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:33</div></div>
-<div class="ttc" id="aa04568_html_aa2ceb3484424d427f5a965f76e7a4557af66852007022364e3f5ac29cf29f688c"><div class="ttname"><a href="../../dd/d7a/a04568.html#aa2ceb3484424d427f5a965f76e7a4557af66852007022364e3f5ac29cf29f688c">SPELL_TRAMPLE_STUN</a></div><div class="ttdeci">@ SPELL_TRAMPLE_STUN</div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:43</div></div>
-</div><!-- fragment -->
-</div>
-</div>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="ae47cbd658715d6b011726de03b430167" name="ae47cbd658715d6b011726de03b430167"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae47cbd658715d6b011726de03b430167">&#9670;&#160;</a></span>AddSC_boss_grand_champions()</h2>
+<a id="a6c9bd5a761d9018e8be9e0c11b8db2c5" name="a6c9bd5a761d9018e8be9e0c11b8db2c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c9bd5a761d9018e8be9e0c11b8db2c5">&#9670;&#160;</a></span>AddSC_instance_gruuls_lair()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void AddSC_boss_grand_champions </td>
+          <td class="memname">void AddSC_instance_gruuls_lair </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  834</span>{</div>
-<div class="line"><span class="lineno">  835</span>    <a class="code hl_define" href="../../d0/dff/a04571.html#aeffb3dcfb596c3d55ff01fce5fbd6046">RegisterTrialOfTheChampionCreatureAI</a>(<a class="code hl_struct" href="../../d6/d0e/a16897.html">boss_grand_champion</a>);</div>
-<div class="line"><span class="lineno">  836</span>    <a class="code hl_define" href="../../d0/dff/a04571.html#aeffb3dcfb596c3d55ff01fce5fbd6046">RegisterTrialOfTheChampionCreatureAI</a>(<a class="code hl_struct" href="../../d3/d7a/a16893.html">npc_toc5_grand_champion_minion</a>);</div>
-<div class="line"><span class="lineno">  837</span>    <a class="code hl_define" href="../../d0/dff/a04571.html#aeffb3dcfb596c3d55ff01fce5fbd6046">RegisterTrialOfTheChampionCreatureAI</a>(<a class="code hl_struct" href="../../df/dd0/a16889.html">npc_toc5_player_vehicle</a>);</div>
-<div class="line"><span class="lineno">  838</span>}</div>
-<div class="ttc" id="aa04571_html_aeffb3dcfb596c3d55ff01fce5fbd6046"><div class="ttname"><a href="../../d0/dff/a04571.html#aeffb3dcfb596c3d55ff01fce5fbd6046">RegisterTrialOfTheChampionCreatureAI</a></div><div class="ttdeci">#define RegisterTrialOfTheChampionCreatureAI(ai_name)</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.h:333</div></div>
-<div class="ttc" id="aa16889_html"><div class="ttname"><a href="../../df/dd0/a16889.html">npc_toc5_player_vehicle</a></div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:84</div></div>
-<div class="ttc" id="aa16893_html"><div class="ttname"><a href="../../d3/d7a/a16893.html">npc_toc5_grand_champion_minion</a></div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:148</div></div>
-<div class="ttc" id="aa16897_html"><div class="ttname"><a href="../../d6/d0e/a16897.html">boss_grand_champion</a></div><div class="ttdef"><b>Definition:</b> boss_grand_champions.cpp:267</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  102</span>{</div>
+<div class="line"><span class="lineno">  103</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d3/db5/a23811.html">instance_gruuls_lair</a>();</div>
+<div class="line"><span class="lineno">  104</span>}</div>
+<div class="ttc" id="aa23811_html"><div class="ttname"><a href="../../d3/db5/a23811.html">instance_gruuls_lair</a></div><div class="ttdef"><b>Definition:</b> instance_gruuls_lair.cpp:46</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00333">RegisterTrialOfTheChampionCreatureAI</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00122">AddOutlandScripts()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00182">AddNorthrendScripts()</a>.</p>
+</div>
+</div>
+<h2 class="groupheader">Variable Documentation</h2>
+<a id="a412286b689bd324fedd65ddd8dde8afb" name="a412286b689bd324fedd65ddd8dde8afb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a412286b689bd324fedd65ddd8dde8afb">&#9670;&#160;</a></span>creatureData</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/db2/a10223.html">ObjectData</a> const creatureData[]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">{</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea61f2ef319d5203666bd8a86b5b9a2603">NPC_MAULGAR</a>, <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a> },</div>
+<div class="line">    { 0,           0            }</div>
+<div class="line">}</div>
+<div class="ttc" id="aa04571_html_a92f6fd626e1834a4cc509efc1186963ea61f2ef319d5203666bd8a86b5b9a2603"><div class="ttname"><a href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea61f2ef319d5203666bd8a86b5b9a2603">NPC_MAULGAR</a></div><div class="ttdeci">@ NPC_MAULGAR</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:39</div></div>
+<div class="ttc" id="aa04571_html_afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a"><div class="ttname"><a href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a></div><div class="ttdeci">@ DATA_MAULGAR</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:29</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00052">instance_gruuls_lair::instance_gruuls_lair_InstanceMapScript::instance_gruuls_lair_InstanceMapScript()</a>.</p>
+
+</div>
+</div>
+<a id="a69c4a0ca4694d5ed1d42f0373dd5d80c" name="a69c4a0ca4694d5ed1d42f0373dd5d80c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69c4a0ca4694d5ed1d42f0373dd5d80c">&#9670;&#160;</a></span>doorData</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/dd0/a10207.html">DoorData</a> const doorData[]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">{</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a57d2d4154291532e405ab880a40a999fadfeb06c530d78f6c5bfdc414ae505622">GO_MAULGAR_DOOR</a>,  <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a>,   <a class="code hl_enumvalue" href="../../d7/db2/a02036.html#ac3549b9e861c142e11e5ad86b8b6947eabf8a73ae3dd3b7fd667a2c7f58414905">DOOR_TYPE_PASSAGE</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a57d2d4154291532e405ab880a40a999fac19511a30a99f3d0cb9eafbce3745768">GO_GRUUL_DOOR</a>,    <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22accf4ac52aca57b15bc50cf47c8a3e5fc">DATA_GRUUL</a>,     <a class="code hl_enumvalue" href="../../d7/db2/a02036.html#ac3549b9e861c142e11e5ad86b8b6947ea0d4c5d0a346fffd6ae47ef760c9f8d70">DOOR_TYPE_ROOM</a>    },</div>
+<div class="line">    { 0,                0,              <a class="code hl_enumvalue" href="../../d7/db2/a02036.html#ac3549b9e861c142e11e5ad86b8b6947ea0d4c5d0a346fffd6ae47ef760c9f8d70">DOOR_TYPE_ROOM</a>    } </div>
+<div class="line">}</div>
+<div class="ttc" id="aa02036_html_ac3549b9e861c142e11e5ad86b8b6947ea0d4c5d0a346fffd6ae47ef760c9f8d70"><div class="ttname"><a href="../../d7/db2/a02036.html#ac3549b9e861c142e11e5ad86b8b6947ea0d4c5d0a346fffd6ae47ef760c9f8d70">DOOR_TYPE_ROOM</a></div><div class="ttdeci">@ DOOR_TYPE_ROOM</div><div class="ttdef"><b>Definition:</b> InstanceScript.h:68</div></div>
+<div class="ttc" id="aa02036_html_ac3549b9e861c142e11e5ad86b8b6947eabf8a73ae3dd3b7fd667a2c7f58414905"><div class="ttname"><a href="../../d7/db2/a02036.html#ac3549b9e861c142e11e5ad86b8b6947eabf8a73ae3dd3b7fd667a2c7f58414905">DOOR_TYPE_PASSAGE</a></div><div class="ttdeci">@ DOOR_TYPE_PASSAGE</div><div class="ttdef"><b>Definition:</b> InstanceScript.h:69</div></div>
+<div class="ttc" id="aa04571_html_a57d2d4154291532e405ab880a40a999fac19511a30a99f3d0cb9eafbce3745768"><div class="ttname"><a href="../../d0/dff/a04571.html#a57d2d4154291532e405ab880a40a999fac19511a30a99f3d0cb9eafbce3745768">GO_GRUUL_DOOR</a></div><div class="ttdeci">@ GO_GRUUL_DOOR</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:49</div></div>
+<div class="ttc" id="aa04571_html_a57d2d4154291532e405ab880a40a999fadfeb06c530d78f6c5bfdc414ae505622"><div class="ttname"><a href="../../d0/dff/a04571.html#a57d2d4154291532e405ab880a40a999fadfeb06c530d78f6c5bfdc414ae505622">GO_MAULGAR_DOOR</a></div><div class="ttdeci">@ GO_MAULGAR_DOOR</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:48</div></div>
+<div class="ttc" id="aa04571_html_afb6eb4f28419b652027fad41104a6d22accf4ac52aca57b15bc50cf47c8a3e5fc"><div class="ttname"><a href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22accf4ac52aca57b15bc50cf47c8a3e5fc">DATA_GRUUL</a></div><div class="ttdeci">@ DATA_GRUUL</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:30</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00052">instance_gruuls_lair::instance_gruuls_lair_InstanceMapScript::instance_gruuls_lair_InstanceMapScript()</a>.</p>
+
+</div>
+</div>
+<a id="a6720238df140a3c574a711042b7f5bd3" name="a6720238df140a3c574a711042b7f5bd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6720238df140a3c574a711042b7f5bd3">&#9670;&#160;</a></span>minionData</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/de0/a10219.html">MinionData</a> const minionData[]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">{</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea61f2ef319d5203666bd8a86b5b9a2603">NPC_MAULGAR</a>,              <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea7e440984b10a7a2300c1caab77949a74">NPC_KROSH_FIREHAND</a>,       <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963eab39dfed80a659ee419a65a9f70cfecec">NPC_OLM_THE_SUMMONER</a>,     <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea8bd4e976e7d8d6748ac16eeea3862a2b">NPC_KIGGLER_THE_CRAZED</a>,   <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a> },</div>
+<div class="line">    { <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963eaf12a0c8363fc94afbd555850e6a2482a">NPC_BLINDEYE_THE_SEER</a>,    <a class="code hl_enumvalue" href="../../d0/dff/a04571.html#afb6eb4f28419b652027fad41104a6d22ae405fe3c160f2ad583b0cfe2a99be93a">DATA_MAULGAR</a> },</div>
+<div class="line">    { 0, 0 } </div>
+<div class="line">}</div>
+<div class="ttc" id="aa04571_html_a92f6fd626e1834a4cc509efc1186963ea7e440984b10a7a2300c1caab77949a74"><div class="ttname"><a href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea7e440984b10a7a2300c1caab77949a74">NPC_KROSH_FIREHAND</a></div><div class="ttdeci">@ NPC_KROSH_FIREHAND</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:40</div></div>
+<div class="ttc" id="aa04571_html_a92f6fd626e1834a4cc509efc1186963ea8bd4e976e7d8d6748ac16eeea3862a2b"><div class="ttname"><a href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea8bd4e976e7d8d6748ac16eeea3862a2b">NPC_KIGGLER_THE_CRAZED</a></div><div class="ttdeci">@ NPC_KIGGLER_THE_CRAZED</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:42</div></div>
+<div class="ttc" id="aa04571_html_a92f6fd626e1834a4cc509efc1186963eab39dfed80a659ee419a65a9f70cfecec"><div class="ttname"><a href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963eab39dfed80a659ee419a65a9f70cfecec">NPC_OLM_THE_SUMMONER</a></div><div class="ttdeci">@ NPC_OLM_THE_SUMMONER</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:41</div></div>
+<div class="ttc" id="aa04571_html_a92f6fd626e1834a4cc509efc1186963eaf12a0c8363fc94afbd555850e6a2482a"><div class="ttname"><a href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963eaf12a0c8363fc94afbd555850e6a2482a">NPC_BLINDEYE_THE_SEER</a></div><div class="ttdeci">@ NPC_BLINDEYE_THE_SEER</div><div class="ttdef"><b>Definition:</b> gruuls_lair.h:43</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="../../#l00052">instance_gruuls_lair::instance_gruuls_lair_InstanceMapScript::instance_gruuls_lair_InstanceMapScript()</a>.</p>
 
 </div>
 </div>
@@ -473,8 +247,8 @@ Functions</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_9c4af5b2a272d4974379e18639c0292f.html">CrusadersColiseum</a></li><li class="navelem"><a class="el" href="../../dir_3c5bad3427979d3a913ef3b527a38b4f.html">TrialOfTheChampion</a></li><li class="navelem"><a class="el" href="../../dd/d7a/a04568.html">boss_grand_champions.cpp</a></li>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_aa56e8ce1c3e0d32a59f1a16b86dbc72.html">Outland</a></li><li class="navelem"><a class="el" href="../../dir_da01a965bae6fd871215c00876339143.html">GruulsLair</a></li><li class="navelem"><a class="el" href="../../dd/d7a/a04568.html">instance_gruuls_lair.cpp</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:33:29 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

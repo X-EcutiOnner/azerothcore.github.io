@@ -1,6 +1,6 @@
 var a13439 =
 [
-    [ "npc_grandmother", "d1/d36/a13439.html#a6cffe8c574859779f6561dde0aef9666", null ],
-    [ "OnGossipHello", "d1/d36/a13439.html#ae39335d22b5fd1fc4c0f9d34e8977124", null ],
-    [ "OnGossipSelect", "d1/d36/a13439.html#a0e2b684377ed593abfbb49b730cfe9b2", null ]
+    [ "npc_malchezaar_axe", "d1/d36/a13439.html#a1a5615f2def10add30e7917b770ebc74", null ],
+    [ "JustEngagedWith", "d1/d36/a13439.html#a4a9f90e66359b304622d4f79653f9fd0", null ],
+    [ "UpdateAI", "d1/d36/a13439.html#a202ba6922a426f87909eefbccd070175", null ]
 ];

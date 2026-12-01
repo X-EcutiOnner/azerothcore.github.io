@@ -1,6 +1,5 @@
 var a15915 =
 [
-    [ "npc_muglashAI", "d1/d5c/a15919.html", "d1/d5c/a15919" ],
-    [ "npc_muglash", "dc/dde/a15915.html#a5df1b1cff0acf8be4db77b66f8a0b5f4", null ],
-    [ "GetAI", "dc/dde/a15915.html#a7cfeaf756de85b1bd2fff9163e4bd5e3", null ]
+    [ "at_twin_emperors", "dc/dde/a15915.html#a343d482857fa0a45c42f593e591f7754", null ],
+    [ "_OnTrigger", "dc/dde/a15915.html#a466ba3bbf21b33f064a056eef63291ce", null ]
 ];

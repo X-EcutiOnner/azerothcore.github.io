@@ -1,7 +1,6 @@
 var a16699 =
 [
-    [ "HandleDummy", "d9/d1b/a16699.html#ad0782bfbd977954aac6170ee9111aef6", null ],
-    [ "PrepareSpellScript", "d9/d1b/a16699.html#ac456524856c4a3c4913423693a8fd50c", null ],
-    [ "Register", "d9/d1b/a16699.html#a82d88c5dac164eb9dee9883a91edd0df", null ],
-    [ "Validate", "d9/d1b/a16699.html#a2cf4ee02293cee5e383e99efe14e0008", null ]
+    [ "instance_obsidian_sanctum_InstanceMapScript", "df/dbd/a16703.html", "df/dbd/a16703" ],
+    [ "instance_obsidian_sanctum", "d9/d1b/a16699.html#a6cf2121c4167156f5748c144372b3c0b", null ],
+    [ "GetInstanceScript", "d9/d1b/a16699.html#a67acb36f65c1bc3d6eca59bf71a5c220", null ]
 ];

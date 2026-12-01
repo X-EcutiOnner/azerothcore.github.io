@@ -1,6 +1,6 @@
 var a15491 =
 [
-    [ "instance_dire_maul_InstanceMapScript", "d1/d9b/a15495.html", "d1/d9b/a15495" ],
-    [ "instance_dire_maul", "d1/dc2/a15491.html#a54ac2c7095a99481c7efbe4237533fac", null ],
-    [ "GetInstanceScript", "d1/dc2/a15491.html#a7fc2511e0c9475512286006f0bbaed0b", null ]
+    [ "npc_cos_stratholme_citizienAI", "d1/d9b/a15495.html", "d1/d9b/a15495" ],
+    [ "npc_cos_stratholme_citizien", "d1/dc2/a15491.html#a92f8d88ecfa9cc47d6799107e5de0107", null ],
+    [ "GetAI", "d1/dc2/a15491.html#a4f5f132b903241021a4e53dd60c0f43b", null ]
 ];

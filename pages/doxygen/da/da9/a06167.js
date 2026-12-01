@@ -1,10 +1,20 @@
 var a06167 =
 [
-    [ "MySQLConnectionInfo", "da/da9/a06167.html#ae60c54053d71eb9325df10701b1f42d3", null ],
-    [ "database", "da/da9/a06167.html#a7e65a418ad668772e4ce1b298d92f10a", null ],
-    [ "host", "da/da9/a06167.html#a2659372561aae5feb8da121984354ef3", null ],
-    [ "password", "da/da9/a06167.html#af5a51bd38ce1d58f65444d69b0283966", null ],
-    [ "port_or_socket", "da/da9/a06167.html#a37b89660afb3ee085e817836e9d1d01f", null ],
-    [ "ssl", "da/da9/a06167.html#a90e5a934b4ec46e5783248a1a80a4830", null ],
-    [ "user", "da/da9/a06167.html#a6bf4166ebb99ea30a3894e3d8833bde6", null ]
+    [ "RASession", "da/da9/a06167.html#a59333e209be4ab694ad5bc62f4c245ce", null ],
+    [ "CheckAccessLevel", "da/da9/a06167.html#a5e6456826b0cc2636ade4b62f6408659", null ],
+    [ "CheckPassword", "da/da9/a06167.html#a3f8d6a0826d06e8916036c2cb7a62707", null ],
+    [ "CommandFinished", "da/da9/a06167.html#a547d5f26b74209003a8a3c7f8aa4af5d", null ],
+    [ "CommandPrint", "da/da9/a06167.html#adda3b14e26103155c0a154e4673e8627", null ],
+    [ "GetRemoteIpAddress", "da/da9/a06167.html#aff8957db5a0cceec4fddeb7950bba557", null ],
+    [ "GetRemotePort", "da/da9/a06167.html#a8320914f7d0fc769e2e3861b8df75f5a", null ],
+    [ "ProcessCommand", "da/da9/a06167.html#ad4f4c2ccb371867a882351b3f8f8a9ef", null ],
+    [ "ReadString", "da/da9/a06167.html#a55f31c8b5181bf5d95b353b875267783", null ],
+    [ "Send", "da/da9/a06167.html#a0f87da6517747387b3899b608328a8c5", null ],
+    [ "SetAllowList", "da/da9/a06167.html#a14690f959786bebc65629254cd8cf4d7", null ],
+    [ "Start", "da/da9/a06167.html#af2cc6a74f520824fa739688e8d15d60c", null ],
+    [ "_allowList", "da/da9/a06167.html#ac49c039869b17c5e762fa5eeb823e9a4", null ],
+    [ "_commandExecuting", "da/da9/a06167.html#a817e53b23c54f2f6bbf7058eab0824b4", null ],
+    [ "_readBuffer", "da/da9/a06167.html#a899e34097702112e05e942a33ebcb1d2", null ],
+    [ "_socket", "da/da9/a06167.html#aade56b26c92b625bb6dabee51db1518c", null ],
+    [ "_writeBuffer", "da/da9/a06167.html#a82ccb9ab8abf1403fd5d2384beac99b7", null ]
 ];

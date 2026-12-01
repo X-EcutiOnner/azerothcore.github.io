@@ -1,8 +1,10 @@
 var a09419 =
 [
-    [ "MailLevelReward", "d5/d7e/a09419.html#accd52642cbbab457b69dba54a6ffa23b", null ],
-    [ "MailLevelReward", "d5/d7e/a09419.html#a3e98aa5c30b0b5648784f9aaf5349a76", null ],
-    [ "mailTemplateId", "d5/d7e/a09419.html#afdf6684bcd2751822bd00ba1509ef933", null ],
-    [ "raceMask", "d5/d7e/a09419.html#a341088acd89b79161d932367f4f1798d", null ],
-    [ "senderEntry", "d5/d7e/a09419.html#a2b678ac953209691b38d583cffab55b5", null ]
+    [ "mapId", "d5/d7e/a09419.html#a828d8b93918ea8ba695e0c5e597c855d", null ],
+    [ "name", "d5/d7e/a09419.html#a9dd0dacb5825cf3afd117c22ac5ebf21", null ],
+    [ "orientation", "d5/d7e/a09419.html#a49b4a83290dbe39ab0be79a8ae2f03a6", null ],
+    [ "position_x", "d5/d7e/a09419.html#a65e7390a1dbb615a155c4f163b830e11", null ],
+    [ "position_y", "d5/d7e/a09419.html#a3d3f398cd23566dce721fefeae7af33c", null ],
+    [ "position_z", "d5/d7e/a09419.html#a9ff9a74b00016df6df7c27ebce8ff3fb", null ],
+    [ "wnameLow", "d5/d7e/a09419.html#ac63cbb609eadc584fe61d33fb709c4d6", null ]
 ];

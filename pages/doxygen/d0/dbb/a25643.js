@@ -1,5 +1,9 @@
 var a25643 =
 [
-    [ "PrepareSpellScript", "d0/dbb/a25643.html#a096ce1292821f201af5f294877ee25e0", null ],
-    [ "Register", "d0/dbb/a25643.html#a804d6dec38ea4e59a72ed09882dc9e95", null ]
+    [ "spell_gen_lifebloom", "d0/dbb/a25643.html#a5cb52a4dda841d9d31fd00a31ddc3350", null ],
+    [ "AfterRemove", "d0/dbb/a25643.html#aea962f603e56c1bd33fccaef0c89d917", null ],
+    [ "PrepareAuraScript", "d0/dbb/a25643.html#ac11134bdc3588795ce6e256c5b02055f", null ],
+    [ "Register", "d0/dbb/a25643.html#ab4a552402ee9f90834320d6fc668cff3", null ],
+    [ "Validate", "d0/dbb/a25643.html#a599634d92b92a5635b89733b7bb3c3c8", null ],
+    [ "_spellId", "d0/dbb/a25643.html#a196484d01d2dc07163e18fdca9f60ca9", null ]
 ];

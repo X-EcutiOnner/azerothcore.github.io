@@ -1,8 +1,17 @@
 var a22399 =
 [
-    [ "npc_adventurous_dwarfAI", "db/d94/a22403.html", "db/d94/a22403" ],
-    [ "npc_adventurous_dwarf", "d0/dff/a22399.html#a15c39e217907189db9be7799e696f310", null ],
-    [ "GetAI", "d0/dff/a22399.html#ac3f124fab8520a16ccd73e058a0383b1", null ],
-    [ "OnGossipHello", "d0/dff/a22399.html#ab69e3e249f7075d5344ad79bf9c79b79", null ],
-    [ "OnGossipSelect", "d0/dff/a22399.html#aebb2cd209f71d8ab56a29e5bfd668def", null ]
+    [ "npc_blessed_bannerAI", "d0/dff/a22399.html#a563cd394d72a900d735f8639074deae1", null ],
+    [ "JustDied", "d0/dff/a22399.html#a06e0e0c1e673c13488bd47e130098915", null ],
+    [ "JustEngagedWith", "d0/dff/a22399.html#abfdd9e554fbbe16f6058d5cb10394a84", null ],
+    [ "JustSummoned", "d0/dff/a22399.html#a446dc0b76eb3549b0e86b02e541f6296", null ],
+    [ "MoveInLineOfSight", "d0/dff/a22399.html#a34a0a856a4a4c05954ba300d8031e374", null ],
+    [ "Reset", "d0/dff/a22399.html#a6fe7e49f2077ed549a6406592aec345e", null ],
+    [ "UpdateAI", "d0/dff/a22399.html#a8ca070c63dd48e22823ac26d11da75be", null ],
+    [ "events", "d0/dff/a22399.html#a79b7fbee1492860fe64d42928e494e3d", null ],
+    [ "guidDalfors", "d0/dff/a22399.html#a369a837b6fa57d0960f24d9ea629ed04", null ],
+    [ "guidHalof", "d0/dff/a22399.html#aef28a7624fb88e65a7f79fe34c320a29", null ],
+    [ "guidMason", "d0/dff/a22399.html#a05e6dc20409e2271de8fe4f4b3ae7bfa", null ],
+    [ "guidPriest", "d0/dff/a22399.html#a25f4056b2d7fda02885f58502f809a9c", null ],
+    [ "PhaseCount", "d0/dff/a22399.html#a983110caf86d94374a299d7268f7458c", null ],
+    [ "Summons", "d0/dff/a22399.html#a92d7543e31c5cb367379711cb767ebd6", null ]
 ];

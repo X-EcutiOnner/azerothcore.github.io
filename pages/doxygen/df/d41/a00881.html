@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/game/Spells/SpellInfo.cpp File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/apps/worldserver/ACSoap/ACSoap.cpp File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -105,97 +105,286 @@ $(document).ready(function(){initNavTree('df/d41/a00881.html','../../'); initRes
 
 <div class="header">
   <div class="summary">
-<a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">SpellInfo.cpp File Reference</div></div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">ACSoap.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Chat.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ConditionMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Corpse.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ScriptMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Spell.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SpellAuraDefines.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SpellAuraEffects.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">ACSoap.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">AccountMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Log.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">World.h</a>&quot;</code><br />
+<code>#include &quot;soapStub.h&quot;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:adc898dfddc20010c41bb771b6d6f274e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/dee/a00383.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d41/a00881.html#adc898dfddc20010c41bb771b6d6f274e">GetTargetFlagMask</a> (<a class="el" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087a">SpellTargetObjectTypes</a> objType)</td></tr>
-<tr class="separator:adc898dfddc20010c41bb771b6d6f274e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a741dfe0b828ef6195c2941950ea8b15f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d41/a00881.html#a741dfe0b828ef6195c2941950ea8b15f">ACSoapThread</a> (std::string const &amp;host, <a class="el" href="../../dc/d4d/a00620.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> port, <a class="el" href="../../d0/d31/a05327.html">Acore::Net::IpAllowList</a> const &amp;allowList)</td></tr>
+<tr class="separator:a741dfe0b828ef6195c2941950ea8b15f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf914e30c869f88f2fafb9f656320c6a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d41/a00881.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a> (struct soap *soap_message)</td></tr>
+<tr class="separator:abf914e30c869f88f2fafb9f656320c6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af9d30c869db1c560fead6671ff96ad82"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d41/a00881.html#af9d30c869db1c560fead6671ff96ad82">ns1__executeCommand</a> (soap *soap, char *command, char **result)</td></tr>
+<tr class="separator:af9d30c869db1c560fead6671ff96ad82"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:aabfac0a3b8d38498bc5e1e3bc465ead6"><td class="memItemLeft" align="right" valign="top">struct Namespace&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d41/a00881.html#aabfac0a3b8d38498bc5e1e3bc465ead6">namespaces</a> []</td></tr>
+<tr class="separator:aabfac0a3b8d38498bc5e1e3bc465ead6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="adc898dfddc20010c41bb771b6d6f274e" name="adc898dfddc20010c41bb771b6d6f274e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adc898dfddc20010c41bb771b6d6f274e">&#9670;&#160;</a></span>GetTargetFlagMask()</h2>
+<a id="a741dfe0b828ef6195c2941950ea8b15f" name="a741dfe0b828ef6195c2941950ea8b15f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a741dfe0b828ef6195c2941950ea8b15f">&#9670;&#160;</a></span>ACSoapThread()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../da/dee/a00383.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> GetTargetFlagMask </td>
+          <td class="memname">void ACSoapThread </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087a">SpellTargetObjectTypes</a>&#160;</td>
-          <td class="paramname"><em>objType</em></td><td>)</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>host</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d4d/a00620.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td>
+          <td class="paramname"><em>port</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d31/a05327.html">Acore::Net::IpAllowList</a> const &amp;&#160;</td>
+          <td class="paramname"><em>allowList</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   27</span>{</div>
+<div class="line"><span class="lineno">   28</span>    <span class="keyword">struct </span>soap soap;</div>
+<div class="line"><span class="lineno">   29</span>    soap_init(&amp;soap);</div>
+<div class="line"><span class="lineno">   30</span>    soap_set_imode(&amp;soap, SOAP_C_UTFSTRING);</div>
+<div class="line"><span class="lineno">   31</span>    soap_set_omode(&amp;soap, SOAP_C_UTFSTRING);</div>
+<div class="line"><span class="lineno">   32</span> </div>
+<div class="line"><span class="lineno">   33</span>    <span class="comment">// check every 3 seconds if world ended</span></div>
+<div class="line"><span class="lineno">   34</span>    soap.accept_timeout = 3;</div>
+<div class="line"><span class="lineno">   35</span>    soap.recv_timeout = 5;</div>
+<div class="line"><span class="lineno">   36</span>    soap.send_timeout = 5;</div>
+<div class="line"><span class="lineno">   37</span> </div>
+<div class="line"><span class="lineno">   38</span>    <span class="comment">// allow rebinding while the previous socket is still in TIME_WAIT (e.g. on a quick restart)</span></div>
+<div class="line"><span class="lineno">   39</span>    soap.bind_flags = SO_REUSEADDR;</div>
+<div class="line"><span class="lineno">   40</span> </div>
+<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">if</span> (!soap_valid_socket(soap_bind(&amp;soap, host.c_str(), port, 100)))</div>
+<div class="line"><span class="lineno">   42</span>    {</div>
+<div class="line"><span class="lineno">   43</span>        <a class="code hl_define" href="../../dc/dae/a00563.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: couldn&#39;t bind to {}:{}&quot;</span>, host, port);</div>
+<div class="line"><span class="lineno">   44</span>        <span class="comment">// graceful shutdown: exit() here would destroy SocketMgr before StopNetwork() and assert</span></div>
+<div class="line"><span class="lineno">   45</span>        <a class="code hl_function" href="../../df/dbc/a12539.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a>(<a class="code hl_enumvalue" href="../../df/daa/a05167.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08">ERROR_EXIT_CODE</a>);</div>
+<div class="line"><span class="lineno">   46</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   47</span>    }</div>
+<div class="line"><span class="lineno">   48</span> </div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_define" href="../../dc/dae/a00563.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: bound to http://{}:{}&quot;</span>, host, port);</div>
+<div class="line"><span class="lineno">   50</span> </div>
+<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">while</span> (!<a class="code hl_function" href="../../df/dbc/a12539.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a>())</div>
+<div class="line"><span class="lineno">   52</span>    {</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">if</span> (!soap_valid_socket(soap_accept(&amp;soap)))</div>
+<div class="line"><span class="lineno">   54</span>            <span class="keywordflow">continue</span>;   <span class="comment">// ran into an accept timeout</span></div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>        boost::asio::ip::address_v4 <span class="keyword">const</span> remoteAddress(soap.ip);</div>
+<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">if</span> (!allowList.IsAllowed(remoteAddress))</div>
+<div class="line"><span class="lineno">   58</span>        {</div>
+<div class="line"><span class="lineno">   59</span>            <a class="code hl_define" href="../../dc/dae/a00563.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: refused connection from IP={}: not in SOAP.AllowedIPs&quot;</span>, remoteAddress.to_string());</div>
+<div class="line"><span class="lineno">   60</span>            soap_closesock(&amp;soap);</div>
+<div class="line"><span class="lineno">   61</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>        <a class="code hl_define" href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: accepted connection from IP={}&quot;</span>, remoteAddress.to_string());</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keyword">struct </span>soap* thread_soap = soap_copy(&amp;soap);<span class="comment">// make a safe copy</span></div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>        <a class="code hl_function" href="../../df/d41/a00881.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a>(thread_soap);</div>
+<div class="line"><span class="lineno">   68</span>    }</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>    soap_destroy(&amp;soap);</div>
+<div class="line"><span class="lineno">   71</span>    soap_end(&amp;soap);</div>
+<div class="line"><span class="lineno">   72</span>    soap_done(&amp;soap);</div>
+<div class="line"><span class="lineno">   73</span>}</div>
+<div class="ttc" id="aa00563_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../dc/dae/a00563.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition:</b> Log.h:153</div></div>
+<div class="ttc" id="aa00563_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../dc/dae/a00563.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition:</b> Log.h:145</div></div>
+<div class="ttc" id="aa00563_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition:</b> Log.h:157</div></div>
+<div class="ttc" id="aa00881_html_abf914e30c869f88f2fafb9f656320c6a"><div class="ttname"><a href="../../df/d41/a00881.html#abf914e30c869f88f2fafb9f656320c6a">process_message</a></div><div class="ttdeci">void process_message(struct soap *soap_message)</div><div class="ttdef"><b>Definition:</b> ACSoap.cpp:75</div></div>
+<div class="ttc" id="aa05167_html_gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08"><div class="ttname"><a href="../../df/daa/a05167.html#gga06d1e4f345fc9b7a45e5b1b9f1919efcaf9a655efa1811bdc5e1b8ed0f1dfdd08">ERROR_EXIT_CODE</a></div><div class="ttdeci">@ ERROR_EXIT_CODE</div><div class="ttdef"><b>Definition:</b> World.h:54</div></div>
+<div class="ttc" id="aa12539_html_ab0c53f76dd85fb0f2dcfc29b33291d9d"><div class="ttname"><a href="../../df/dbc/a12539.html#ab0c53f76dd85fb0f2dcfc29b33291d9d">World::StopNow</a></div><div class="ttdeci">static void StopNow(uint8 exitcode)</div><div class="ttdef"><b>Definition:</b> World.h:195</div></div>
+<div class="ttc" id="aa12539_html_ae1716f62b00fe8ba87a92850bf4d054c"><div class="ttname"><a href="../../df/dbc/a12539.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a></div><div class="ttdeci">static bool IsStopped()</div><div class="ttdef"><b>Definition:</b> World.h:196</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00054">ERROR_EXIT_CODE</a>, <a class="el" href="../../#l00107">Acore::Net::IpAllowList::IsAllowed()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00157">LOG_DEBUG</a>, <a class="el" href="../../#l00145">LOG_ERROR</a>, <a class="el" href="../../#l00153">LOG_INFO</a>, <a class="el" href="../../#l00075">process_message()</a>, and <a class="el" href="../../#l00195">World::StopNow()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00123">main()</a>.</p>
+
+</div>
+</div>
+<a id="af9d30c869db1c560fead6671ff96ad82" name="af9d30c869db1c560fead6671ff96ad82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9d30c869db1c560fead6671ff96ad82">&#9670;&#160;</a></span>ns1__executeCommand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ns1__executeCommand </td>
+          <td>(</td>
+          <td class="paramtype">soap *&#160;</td>
+          <td class="paramname"><em>soap</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *&#160;</td>
+          <td class="paramname"><em>command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char **&#160;</td>
+          <td class="paramname"><em>result</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   90</span>{</div>
+<div class="line"><span class="lineno">   91</span>    <span class="comment">// security check</span></div>
+<div class="line"><span class="lineno">   92</span>    <span class="keywordflow">if</span> (!soap-&gt;userid || !soap-&gt;passwd)</div>
+<div class="line"><span class="lineno">   93</span>    {</div>
+<div class="line"><span class="lineno">   94</span>        <a class="code hl_define" href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: Client didn&#39;t provide login information&quot;</span>);</div>
+<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">return</span> 401;</div>
+<div class="line"><span class="lineno">   96</span>    }</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>    <a class="code hl_typedef" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> accountId = <a class="code hl_function" href="../../da/d5b/a06435.html#aa215c9a96c37b8a5d76d980ecf8de114">AccountMgr::GetId</a>(soap-&gt;userid);</div>
+<div class="line"><span class="lineno">   99</span>    <span class="keywordflow">if</span> (!accountId)</div>
+<div class="line"><span class="lineno">  100</span>    {</div>
+<div class="line"><span class="lineno">  101</span>        <a class="code hl_define" href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network&quot;</span>, <span class="stringliteral">&quot;ACSoap: Client used invalid username &#39;{}&#39;&quot;</span>, soap-&gt;userid);</div>
+<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span> 401;</div>
+<div class="line"><span class="lineno">  103</span>    }</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../da/d5b/a06435.html#a17c28dfcb31af8f4241bb5210408185a">AccountMgr::CheckPassword</a>(accountId, soap-&gt;passwd))</div>
+<div class="line"><span class="lineno">  106</span>    {</div>
+<div class="line"><span class="lineno">  107</span>        <a class="code hl_define" href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: invalid password for account &#39;{}&#39;&quot;</span>, soap-&gt;userid);</div>
+<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">return</span> 401;</div>
+<div class="line"><span class="lineno">  109</span>    }</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../da/d5b/a06435.html#a8280510b2564ec6ea76727218c1687b3">AccountMgr::GetSecurity</a>(accountId) &lt; <a class="code hl_enumvalue" href="../../d6/d80/a00371.html#adaa1cabfe05f8df3c272bdcfd89cdac7a6a04b5fbbc52adb152bfb45b600db102">SEC_ADMINISTRATOR</a>)</div>
+<div class="line"><span class="lineno">  112</span>    {</div>
+<div class="line"><span class="lineno">  113</span>        <a class="code hl_define" href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: {}&#39;s gmlevel is too low&quot;</span>, soap-&gt;userid);</div>
+<div class="line"><span class="lineno">  114</span>        <span class="keywordflow">return</span> 403;</div>
+<div class="line"><span class="lineno">  115</span>    }</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">if</span> (!command || !*command)</div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">return</span> soap_sender_fault(soap, <span class="stringliteral">&quot;Command can not be empty&quot;</span>, <span class="stringliteral">&quot;The supplied command was an empty string&quot;</span>);</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>    <a class="code hl_define" href="../../dc/dae/a00563.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;ACSoap: got command &#39;{}&#39;&quot;</span>, command);</div>
+<div class="line"><span class="lineno">  121</span> </div>
+<div class="line"><span class="lineno">  122</span>    <span class="comment">// Shared so the object survives if we stop waiting below: the queued command keeps a raw</span></div>
+<div class="line"><span class="lineno">  123</span>    <span class="comment">// pointer to it and the world thread may still run it after that. The extra reference is</span></div>
+<div class="line"><span class="lineno">  124</span>    <span class="comment">// released by commandFinished() once the world side is done with it.</span></div>
+<div class="line"><span class="lineno">  125</span>    <span class="keyword">auto</span> connection = std::make_shared&lt;SOAPCommand&gt;();</div>
+<div class="line"><span class="lineno">  126</span>    connection-&gt;m_self = connection;</div>
+<div class="line"><span class="lineno">  127</span> </div>
+<div class="line"><span class="lineno">  128</span>    <span class="comment">// commands are executed in the world thread. We have to wait for them to be completed</span></div>
+<div class="line"><span class="lineno">  129</span>    <a class="code hl_define" href="../../df/daa/a05167.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>-&gt;QueueCliCommand(<span class="keyword">new</span> <a class="code hl_struct" href="../../d4/d6a/a12515.html">CliCommandHolder</a>(connection.get(), command, &amp;<a class="code hl_function" href="../../d9/d40/a06159.html#a69a3287df41392488dbcb1be2f0349f3">SOAPCommand::print</a>, &amp;<a class="code hl_function" href="../../d9/d40/a06159.html#a18310d831429b084dc5cbf6310195001">SOAPCommand::commandFinished</a>));</div>
+<div class="line"><span class="lineno">  130</span> </div>
+<div class="line"><span class="lineno">  131</span>    <span class="comment">// Wait for the command to finish, but bail on shutdown: ProcessCliCommands() (which fulfils</span></div>
+<div class="line"><span class="lineno">  132</span>    <span class="comment">// the promise) stops once the world loop exits, so an unbounded wait here would deadlock.</span></div>
+<div class="line"><span class="lineno">  133</span>    std::future&lt;void&gt; finished = connection-&gt;finishedPromise.get_future();</div>
+<div class="line"><span class="lineno">  134</span>    <span class="keywordflow">while</span> (finished.wait_for(std::chrono::seconds(1)) != std::future_status::ready)</div>
+<div class="line"><span class="lineno">  135</span>    {</div>
+<div class="line"><span class="lineno">  136</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="../../df/dbc/a12539.html#ae1716f62b00fe8ba87a92850bf4d054c">World::IsStopped</a>())</div>
+<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">return</span> soap_receiver_fault(soap, <span class="stringliteral">&quot;Server is shutting down&quot;</span>, <span class="stringliteral">&quot;Command aborted: the server is shutting down&quot;</span>);</div>
+<div class="line"><span class="lineno">  138</span>    }</div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>    <span class="comment">// The command has finished executing already</span></div>
+<div class="line"><span class="lineno">  141</span>    <span class="keywordtype">char</span>* printBuffer = soap_strdup(soap, connection-&gt;m_printBuffer.c_str());</div>
+<div class="line"><span class="lineno">  142</span>    <span class="keywordflow">if</span> (connection-&gt;hasCommandSucceeded())</div>
+<div class="line"><span class="lineno">  143</span>    {</div>
+<div class="line"><span class="lineno">  144</span>        *result = printBuffer;</div>
+<div class="line"><span class="lineno">  145</span>        <span class="keywordflow">return</span> SOAP_OK;</div>
+<div class="line"><span class="lineno">  146</span>    }</div>
+<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">return</span> soap_sender_fault(soap, printBuffer, printBuffer);</div>
+<div class="line"><span class="lineno">  149</span>}</div>
+<div class="ttc" id="aa00371_html_adaa1cabfe05f8df3c272bdcfd89cdac7a6a04b5fbbc52adb152bfb45b600db102"><div class="ttname"><a href="../../d6/d80/a00371.html#adaa1cabfe05f8df3c272bdcfd89cdac7a6a04b5fbbc52adb152bfb45b600db102">SEC_ADMINISTRATOR</a></div><div class="ttdeci">@ SEC_ADMINISTRATOR</div><div class="ttdef"><b>Definition:</b> Common.h:60</div></div>
+<div class="ttc" id="aa00620_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition:</b> Define.h:107</div></div>
+<div class="ttc" id="aa05167_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/daa/a05167.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition:</b> World.h:337</div></div>
+<div class="ttc" id="aa06159_html_a18310d831429b084dc5cbf6310195001"><div class="ttname"><a href="../../d9/d40/a06159.html#a18310d831429b084dc5cbf6310195001">SOAPCommand::commandFinished</a></div><div class="ttdeci">static void commandFinished(void *callbackArg, bool success)</div><div class="ttdef"><b>Definition:</b> ACSoap.cpp:151</div></div>
+<div class="ttc" id="aa06159_html_a69a3287df41392488dbcb1be2f0349f3"><div class="ttname"><a href="../../d9/d40/a06159.html#a69a3287df41392488dbcb1be2f0349f3">SOAPCommand::print</a></div><div class="ttdeci">static void print(void *callbackArg, std::string_view msg)</div><div class="ttdef"><b>Definition:</b> ACSoap.h:53</div></div>
+<div class="ttc" id="aa06435_html_a17c28dfcb31af8f4241bb5210408185a"><div class="ttname"><a href="../../da/d5b/a06435.html#a17c28dfcb31af8f4241bb5210408185a">AccountMgr::CheckPassword</a></div><div class="ttdeci">static bool CheckPassword(uint32 accountId, std::string password)</div><div class="ttdef"><b>Definition:</b> AccountMgr.cpp:291</div></div>
+<div class="ttc" id="aa06435_html_a8280510b2564ec6ea76727218c1687b3"><div class="ttname"><a href="../../da/d5b/a06435.html#a8280510b2564ec6ea76727218c1687b3">AccountMgr::GetSecurity</a></div><div class="ttdeci">static uint32 GetSecurity(uint32 accountId)</div><div class="ttdef"><b>Definition:</b> AccountMgr.cpp:257</div></div>
+<div class="ttc" id="aa06435_html_aa215c9a96c37b8a5d76d980ecf8de114"><div class="ttname"><a href="../../da/d5b/a06435.html#aa215c9a96c37b8a5d76d980ecf8de114">AccountMgr::GetId</a></div><div class="ttdeci">static uint32 GetId(std::string const &amp;username)</div><div class="ttdef"><b>Definition:</b> AccountMgr.cpp:248</div></div>
+<div class="ttc" id="aa12515_html"><div class="ttname"><a href="../../d4/d6a/a12515.html">CliCommandHolder</a></div><div class="ttdoc">Storage class for commands issued for delayed execution.</div><div class="ttdef"><b>Definition:</b> IWorld.h:36</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00291">AccountMgr::CheckPassword()</a>, <a class="el" href="../../#l00151">SOAPCommand::commandFinished()</a>, <a class="el" href="../../#l00248">AccountMgr::GetId()</a>, <a class="el" href="../../#l00257">AccountMgr::GetSecurity()</a>, <a class="el" href="../../#l00196">World::IsStopped()</a>, <a class="el" href="../../#l00157">LOG_DEBUG</a>, <a class="el" href="../../#l00053">SOAPCommand::print()</a>, <a class="el" href="../../#l00060">SEC_ADMINISTRATOR</a>, and <a class="el" href="../../#l00337">sWorld</a>.</p>
+
+</div>
+</div>
+<a id="abf914e30c869f88f2fafb9f656320c6a" name="abf914e30c869f88f2fafb9f656320c6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf914e30c869f88f2fafb9f656320c6a">&#9670;&#160;</a></span>process_message()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void process_message </td>
+          <td>(</td>
+          <td class="paramtype">struct soap *&#160;</td>
+          <td class="paramname"><em>soap_message</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
-<div class="line"><span class="lineno">   33</span>    <span class="keywordflow">switch</span> (objType)</div>
-<div class="line"><span class="lineno">   34</span>    {</div>
-<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa64ac37e702bffc0ec975dbf66daefe06">TARGET_OBJECT_TYPE_DEST</a>:</div>
-<div class="line"><span class="lineno">   36</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa6743615e8912aefb100fe3f804c162be">TARGET_FLAG_DEST_LOCATION</a>;</div>
-<div class="line"><span class="lineno">   37</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa305e23c44d8e1b887ed9a4eee850b744">TARGET_OBJECT_TYPE_UNIT_AND_DEST</a>:</div>
-<div class="line"><span class="lineno">   38</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa6743615e8912aefb100fe3f804c162be">TARGET_FLAG_DEST_LOCATION</a> | <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a>;</div>
-<div class="line"><span class="lineno">   39</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa85ba7994b9a5a03c307262b8edb1adb7">TARGET_OBJECT_TYPE_CORPSE_ALLY</a>:</div>
-<div class="line"><span class="lineno">   40</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa38cb131e0c7ed94b462d3b610b6d7a11">TARGET_FLAG_CORPSE_ALLY</a>;</div>
-<div class="line"><span class="lineno">   41</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa9bb3e441f22a39f2080698cffca89caf">TARGET_OBJECT_TYPE_CORPSE_ENEMY</a>:</div>
-<div class="line"><span class="lineno">   42</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54facb6946c76f4df16a44d6575253869d2b">TARGET_FLAG_CORPSE_ENEMY</a>;</div>
-<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa2148778aa12343171cd38631f54417f8">TARGET_OBJECT_TYPE_CORPSE</a>:</div>
-<div class="line"><span class="lineno">   44</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa38cb131e0c7ed94b462d3b610b6d7a11">TARGET_FLAG_CORPSE_ALLY</a> | <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54facb6946c76f4df16a44d6575253869d2b">TARGET_FLAG_CORPSE_ENEMY</a>;</div>
-<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa07a11fb9bb20374e8b0b52385ebdac6a">TARGET_OBJECT_TYPE_UNIT</a>:</div>
-<div class="line"><span class="lineno">   46</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a>;</div>
-<div class="line"><span class="lineno">   47</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa81121f205f8ca67a630f129e732b3151">TARGET_OBJECT_TYPE_GOBJ</a>:</div>
-<div class="line"><span class="lineno">   48</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa0cc43eed3775f0742de2f496d9dadc49">TARGET_FLAG_GAMEOBJECT</a>;</div>
-<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa9c4e80b4ed9a14cfe9ec23229e3d0dc1">TARGET_OBJECT_TYPE_GOBJ_ITEM</a>:</div>
-<div class="line"><span class="lineno">   50</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa57bdcad724ff2971c1476f51034d2418">TARGET_FLAG_GAMEOBJECT_ITEM</a>;</div>
-<div class="line"><span class="lineno">   51</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa211a92f32e058191ed8d676eaab2f5e2">TARGET_OBJECT_TYPE_ITEM</a>:</div>
-<div class="line"><span class="lineno">   52</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa39c1b2ff3bdce8072d074f15c6c2af49">TARGET_FLAG_ITEM</a>;</div>
-<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aac72748d4f14d4084a7c612af3f08da51">TARGET_OBJECT_TYPE_SRC</a>:</div>
-<div class="line"><span class="lineno">   54</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa76062c8af712eecc1b87da7a458a86eb">TARGET_FLAG_SOURCE_LOCATION</a>;</div>
-<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">   56</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa26e47021cbf69aa137c5a028560ee0bc">TARGET_FLAG_NONE</a>;</div>
-<div class="line"><span class="lineno">   57</span>    }</div>
-<div class="line"><span class="lineno">   58</span>}</div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa0cc43eed3775f0742de2f496d9dadc49"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa0cc43eed3775f0742de2f496d9dadc49">TARGET_FLAG_GAMEOBJECT</a></div><div class="ttdeci">@ TARGET_FLAG_GAMEOBJECT</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:58</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa26e47021cbf69aa137c5a028560ee0bc"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa26e47021cbf69aa137c5a028560ee0bc">TARGET_FLAG_NONE</a></div><div class="ttdeci">@ TARGET_FLAG_NONE</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:46</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa38cb131e0c7ed94b462d3b610b6d7a11"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa38cb131e0c7ed94b462d3b610b6d7a11">TARGET_FLAG_CORPSE_ALLY</a></div><div class="ttdeci">@ TARGET_FLAG_CORPSE_ALLY</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:62</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa39c1b2ff3bdce8072d074f15c6c2af49"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa39c1b2ff3bdce8072d074f15c6c2af49">TARGET_FLAG_ITEM</a></div><div class="ttdeci">@ TARGET_FLAG_ITEM</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:51</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa57bdcad724ff2971c1476f51034d2418"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa57bdcad724ff2971c1476f51034d2418">TARGET_FLAG_GAMEOBJECT_ITEM</a></div><div class="ttdeci">@ TARGET_FLAG_GAMEOBJECT_ITEM</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:61</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa6743615e8912aefb100fe3f804c162be"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa6743615e8912aefb100fe3f804c162be">TARGET_FLAG_DEST_LOCATION</a></div><div class="ttdeci">@ TARGET_FLAG_DEST_LOCATION</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:53</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa76062c8af712eecc1b87da7a458a86eb"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa76062c8af712eecc1b87da7a458a86eb">TARGET_FLAG_SOURCE_LOCATION</a></div><div class="ttdeci">@ TARGET_FLAG_SOURCE_LOCATION</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:52</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a></div><div class="ttdeci">@ TARGET_FLAG_UNIT</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:48</div></div>
-<div class="ttc" id="aa00899_html_a3c11f0d0cd9689554b34ccbc325da54facb6946c76f4df16a44d6575253869d2b"><div class="ttname"><a href="../../d3/d8a/a00899.html#a3c11f0d0cd9689554b34ccbc325da54facb6946c76f4df16a44d6575253869d2b">TARGET_FLAG_CORPSE_ENEMY</a></div><div class="ttdeci">@ TARGET_FLAG_CORPSE_ENEMY</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:56</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa07a11fb9bb20374e8b0b52385ebdac6a"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa07a11fb9bb20374e8b0b52385ebdac6a">TARGET_OBJECT_TYPE_UNIT</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_UNIT</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:102</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa211a92f32e058191ed8d676eaab2f5e2"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa211a92f32e058191ed8d676eaab2f5e2">TARGET_OBJECT_TYPE_ITEM</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_ITEM</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:106</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa2148778aa12343171cd38631f54417f8"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa2148778aa12343171cd38631f54417f8">TARGET_OBJECT_TYPE_CORPSE</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_CORPSE</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:107</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa305e23c44d8e1b887ed9a4eee850b744"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa305e23c44d8e1b887ed9a4eee850b744">TARGET_OBJECT_TYPE_UNIT_AND_DEST</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_UNIT_AND_DEST</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:103</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa64ac37e702bffc0ec975dbf66daefe06"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa64ac37e702bffc0ec975dbf66daefe06">TARGET_OBJECT_TYPE_DEST</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_DEST</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:101</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa81121f205f8ca67a630f129e732b3151"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa81121f205f8ca67a630f129e732b3151">TARGET_OBJECT_TYPE_GOBJ</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_GOBJ</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:104</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa85ba7994b9a5a03c307262b8edb1adb7"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa85ba7994b9a5a03c307262b8edb1adb7">TARGET_OBJECT_TYPE_CORPSE_ALLY</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_CORPSE_ALLY</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:110</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa9bb3e441f22a39f2080698cffca89caf"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa9bb3e441f22a39f2080698cffca89caf">TARGET_OBJECT_TYPE_CORPSE_ENEMY</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_CORPSE_ENEMY</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:109</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aa9c4e80b4ed9a14cfe9ec23229e3d0dc1"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aa9c4e80b4ed9a14cfe9ec23229e3d0dc1">TARGET_OBJECT_TYPE_GOBJ_ITEM</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_GOBJ_ITEM</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:105</div></div>
-<div class="ttc" id="aa00899_html_abd452c9e8451ab6d47620dbda77f087aac72748d4f14d4084a7c612af3f08da51"><div class="ttname"><a href="../../d3/d8a/a00899.html#abd452c9e8451ab6d47620dbda77f087aac72748d4f14d4084a7c612af3f08da51">TARGET_OBJECT_TYPE_SRC</a></div><div class="ttdeci">@ TARGET_OBJECT_TYPE_SRC</div><div class="ttdef"><b>Definition:</b> SpellInfo.h:100</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   76</span>{</div>
+<div class="line"><span class="lineno">   77</span>    <a class="code hl_define" href="../../dc/dae/a00563.html#ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5">LOG_TRACE</a>(<span class="stringliteral">&quot;network.soap&quot;</span>, <span class="stringliteral">&quot;SOAPWorkingThread::process_message&quot;</span>);</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>    soap_serve(soap_message);</div>
+<div class="line"><span class="lineno">   80</span>    soap_destroy(soap_message); <span class="comment">// dealloc C++ data</span></div>
+<div class="line"><span class="lineno">   81</span>    soap_end(soap_message); <span class="comment">// dealloc data and clean up</span></div>
+<div class="line"><span class="lineno">   82</span>    soap_free(soap_message); <span class="comment">// detach soap struct and fre up the memory</span></div>
+<div class="line"><span class="lineno">   83</span>}</div>
+<div class="ttc" id="aa00563_html_ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5"><div class="ttname"><a href="../../dc/dae/a00563.html#ac0b4843dd5a1f2e3b7aaa7dbc9dc8ba5">LOG_TRACE</a></div><div class="ttdeci">#define LOG_TRACE(filterType__,...)</div><div class="ttdef"><b>Definition:</b> Log.h:161</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00062">TARGET_FLAG_CORPSE_ALLY</a>, <a class="el" href="../../#l00056">TARGET_FLAG_CORPSE_ENEMY</a>, <a class="el" href="../../#l00053">TARGET_FLAG_DEST_LOCATION</a>, <a class="el" href="../../#l00058">TARGET_FLAG_GAMEOBJECT</a>, <a class="el" href="../../#l00061">TARGET_FLAG_GAMEOBJECT_ITEM</a>, <a class="el" href="../../#l00051">TARGET_FLAG_ITEM</a>, <a class="el" href="../../#l00046">TARGET_FLAG_NONE</a>, <a class="el" href="../../#l00052">TARGET_FLAG_SOURCE_LOCATION</a>, <a class="el" href="../../#l00048">TARGET_FLAG_UNIT</a>, <a class="el" href="../../#l00107">TARGET_OBJECT_TYPE_CORPSE</a>, <a class="el" href="../../#l00110">TARGET_OBJECT_TYPE_CORPSE_ALLY</a>, <a class="el" href="../../#l00109">TARGET_OBJECT_TYPE_CORPSE_ENEMY</a>, <a class="el" href="../../#l00101">TARGET_OBJECT_TYPE_DEST</a>, <a class="el" href="../../#l00104">TARGET_OBJECT_TYPE_GOBJ</a>, <a class="el" href="../../#l00105">TARGET_OBJECT_TYPE_GOBJ_ITEM</a>, <a class="el" href="../../#l00106">TARGET_OBJECT_TYPE_ITEM</a>, <a class="el" href="../../#l00100">TARGET_OBJECT_TYPE_SRC</a>, <a class="el" href="../../#l00102">TARGET_OBJECT_TYPE_UNIT</a>, and <a class="el" href="../../#l00103">TARGET_OBJECT_TYPE_UNIT_AND_DEST</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00161">LOG_TRACE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00578">SpellEffectInfo::GetMissingTargetMask()</a>, <a class="el" href="../../#l00573">SpellEffectInfo::GetProvidedTargetMask()</a>, and <a class="el" href="../../#l00869">Spell::SelectSpellTargets()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00026">ACSoapThread()</a>.</p>
 
+</div>
+</div>
+<h2 class="groupheader">Variable Documentation</h2>
+<a id="aabfac0a3b8d38498bc5e1e3bc465ead6" name="aabfac0a3b8d38498bc5e1e3bc465ead6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabfac0a3b8d38498bc5e1e3bc465ead6">&#9670;&#160;</a></span>namespaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct Namespace namespaces[]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">=</div>
+<div class="line">{</div>
+<div class="line">    { <span class="stringliteral">&quot;SOAP-ENV&quot;</span>, <span class="stringliteral">&quot;http://schemas.xmlsoap.org/soap/envelope/&quot;</span>, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span> }, </div>
+<div class="line">    { <span class="stringliteral">&quot;SOAP-ENC&quot;</span>, <span class="stringliteral">&quot;http://schemas.xmlsoap.org/soap/encoding/&quot;</span>, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span> }, </div>
+<div class="line">    { <span class="stringliteral">&quot;xsi&quot;</span>, <span class="stringliteral">&quot;http://www.w3.org/1999/XMLSchema-instance&quot;</span>, <span class="stringliteral">&quot;http://www.w3.org/*/XMLSchema-instance&quot;</span>, <span class="keyword">nullptr</span> },</div>
+<div class="line">    { <span class="stringliteral">&quot;xsd&quot;</span>, <span class="stringliteral">&quot;http://www.w3.org/1999/XMLSchema&quot;</span>,          <span class="stringliteral">&quot;http://www.w3.org/*/XMLSchema&quot;</span>, <span class="keyword">nullptr</span> },</div>
+<div class="line">    { <span class="stringliteral">&quot;ns1&quot;</span>, <span class="stringliteral">&quot;urn:AC&quot;</span>, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span> },     </div>
+<div class="line">    { <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span> }</div>
+<div class="line">}</div>
+</div><!-- fragment -->
 </div>
 </div>
 </div><!-- contents -->
@@ -203,8 +392,8 @@ Functions</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_ef7aca743453a8310aabb86ba904b3f6.html">Spells</a></li><li class="navelem"><a class="el" href="../../df/d41/a00881.html">SpellInfo.cpp</a></li>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c8498b4bff487486cc5ffdac4c412cf7.html">apps</a></li><li class="navelem"><a class="el" href="../../dir_4a0dc471e712914507a0672b672729a4.html">worldserver</a></li><li class="navelem"><a class="el" href="../../dir_d5546cd048ce0388ac9df91d37210e56.html">ACSoap</a></li><li class="navelem"><a class="el" href="../../df/d41/a00881.html">ACSoap.cpp</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:32:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

@@ -1,7 +1,7 @@
 var a25735 =
 [
-    [ "HandleScript", "db/de0/a25735.html#a4788a8ce7c88378c8b55d1fe60200b71", null ],
-    [ "PrepareSpellScript", "db/de0/a25735.html#a3317bfc299c6c8c81ef6dfd75ff773f0", null ],
-    [ "Register", "db/de0/a25735.html#a1a44bfb68010c34470ee72c9dcdfc3b4", null ],
-    [ "Validate", "db/de0/a25735.html#ad242bd4bb5f9be8767b170fd2cc9c444", null ]
+    [ "HandleDamage", "db/de0/a25735.html#a9c9bbe49388cf5d04650572fdf789e5e", null ],
+    [ "PrepareSpellScript", "db/de0/a25735.html#ac89a628f1aba54aa2ade876a4f7911b8", null ],
+    [ "Register", "db/de0/a25735.html#a627bffccdd78c00f0f5a4241f36aeec8", null ],
+    [ "Validate", "db/de0/a25735.html#aed63b40f8e2cc6fd32dd536a2d56c7c3", null ]
 ];

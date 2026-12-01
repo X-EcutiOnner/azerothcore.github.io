@@ -1,17 +1,17 @@
 var dir_d35b7636bdd4a8db0bf316c0b0a1358d =
 [
-    [ "AuraScriptTestFramework.h", "d4/d8c/a00035.html", "d4/d8c/a00035" ],
-    [ "AuraStub.h", "d2/de7/a00014.html", "d2/de7/a00014" ],
-    [ "DamageHealInfoStub.h", "d6/d2d/a00047.html", "d6/d2d/a00047" ],
-    [ "IntegrationTestFixture.h", "dc/d87/a00032.html", "dc/d87/a00032" ],
-    [ "ProcChanceTestHelper.h", "dd/d32/a00041.html", "dd/d32/a00041" ],
-    [ "ProcEventInfoHelper.h", "db/db2/a00020.html", "db/db2/a00020" ],
-    [ "SpellInfoTestHelper.h", "d5/df9/a00044.html", "d5/df9/a00044" ],
-    [ "TestCreature.cpp", "d5/d16/a00029.html", null ],
-    [ "TestCreature.h", "d3/d52/a00023.html", "d3/d52/a00023" ],
-    [ "TestMap.cpp", "da/d45/a00011.html", null ],
-    [ "TestMap.h", "d8/d41/a00038.html", "d8/d41/a00038" ],
-    [ "TestPlayer.h", "d4/d51/a00017.html", "d4/d51/a00017" ],
-    [ "UnitStub.h", "d6/d5b/a00026.html", "d6/d5b/a00026" ],
-    [ "WorldMock.h", "d4/dee/a00008.html", "d4/dee/a00008" ]
+    [ "AuraScriptTestFramework.h", "d8/d8e/a00344.html", "d8/d8e/a00344" ],
+    [ "AuraStub.h", "de/d55/a00323.html", "de/d55/a00323" ],
+    [ "DamageHealInfoStub.h", "dd/de2/a00320.html", "dd/de2/a00320" ],
+    [ "IntegrationTestFixture.h", "d1/dc6/a00347.html", "d1/dc6/a00347" ],
+    [ "ProcChanceTestHelper.h", "dc/d50/a00332.html", "dc/d50/a00332" ],
+    [ "ProcEventInfoHelper.h", "d8/d23/a00326.html", "d8/d23/a00326" ],
+    [ "SpellInfoTestHelper.h", "d3/d93/a00341.html", "d3/d93/a00341" ],
+    [ "TestCreature.cpp", "d1/d5d/a00311.html", null ],
+    [ "TestCreature.h", "da/de0/a00317.html", "da/de0/a00317" ],
+    [ "TestMap.cpp", "d0/d39/a00314.html", null ],
+    [ "TestMap.h", "df/d91/a00335.html", "df/d91/a00335" ],
+    [ "TestPlayer.h", "d5/d0f/a00308.html", "d5/d0f/a00308" ],
+    [ "UnitStub.h", "dc/d84/a00338.html", "dc/d84/a00338" ],
+    [ "WorldMock.h", "dd/d4e/a00329.html", "dd/d4e/a00329" ]
 ];

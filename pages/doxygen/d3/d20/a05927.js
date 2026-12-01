@@ -1,8 +1,9 @@
 var a05927 =
 [
-    [ "category", "d3/d20/a05927.html#a6a53b4b68647fdde65e3c2363127fc4f", null ],
-    [ "char_type", "d3/d20/a05927.html#aaecf7407fc4cff91008168377114d7cd", null ],
-    [ "ACLogSink", "d3/d20/a05927.html#a070880d742fd84b44c4614a76952e589", null ],
-    [ "write", "d3/d20/a05927.html#adad5e421ed10b296eae8b9c52f5e76f5", null ],
-    [ "callback_", "d3/d20/a05927.html#a360b91b740efaa05309725f6678eb22a", null ]
+    [ "Base", "d7/d57/a05931.html", "d7/d57/a05931" ],
+    [ "Erase", "d3/d20/a05927.html#a2c7b450c8781824135765e5d82b0272e", null ],
+    [ "Get", "d3/d20/a05927.html#aa8f56bb08a6245792a75305ba2fcce82", null ],
+    [ "GetDefault", "d3/d20/a05927.html#ad53ddbe486c994277adbb96e1c644112", null ],
+    [ "Set", "d3/d20/a05927.html#a93bf2535b14236df9703e485ef816b36", null ],
+    [ "Container", "d3/d20/a05927.html#a3a559027ba0a64e4af2f02218ce1c910", null ]
 ];

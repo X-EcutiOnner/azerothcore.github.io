@@ -1,6 +1,8 @@
 var a09535 =
 [
-    [ "m_guid", "d4/d72/a09535.html#afa8383c81a2d75f9ead2e8f3daa29086", null ],
-    [ "m_instance", "d4/d72/a09535.html#a8bc0c5e1cf45073f054c5154c21b3d72", null ],
-    [ "m_state", "d4/d72/a09535.html#a3ac18fb8f5d386e3245a2435e31e45e1", null ]
+    [ "target_mapId", "d4/d72/a09535.html#af6d7558707c026a6d64f2d7b65a344be", null ],
+    [ "target_Orientation", "d4/d72/a09535.html#a5f6bf883e167b683e048ce9eeebb7cb0", null ],
+    [ "target_X", "d4/d72/a09535.html#a3ef5faea7a6fd9b173ea35036b3390b2", null ],
+    [ "target_Y", "d4/d72/a09535.html#a6660d360eaa47098506f246927130e32", null ],
+    [ "target_Z", "d4/d72/a09535.html#a32fee5f497804089feb738be84548dc1", null ]
 ];

@@ -1,6 +1,7 @@
 var a28107 =
 [
-    [ "HandleOnHit", "de/d44/a28107.html#a32a6f464057fbfb3bbffe0e10d1d4141", null ],
-    [ "PrepareSpellScript", "de/d44/a28107.html#adfa4da76e8c2486fbcc2b3bea0f50005", null ],
-    [ "Register", "de/d44/a28107.html#a1742dc0c039f7f981cae8114ff9ae59a", null ]
+    [ "HandleProc", "de/d44/a28107.html#a4294ab4682ea26f78eb4c90c59e86953", null ],
+    [ "PrepareAuraScript", "de/d44/a28107.html#ac5d22623791d195aa767d5a28e9639b7", null ],
+    [ "Register", "de/d44/a28107.html#a135abc0548ba189fcf6bd662d7ae8940", null ],
+    [ "Validate", "de/d44/a28107.html#ac10227e6423f61b0fd67803f01fd4a0e", null ]
 ];

@@ -1,6 +1,5 @@
 var a26511 =
 [
-    [ "HandleStackDrop", "d5/de4/a26511.html#a8e452c968558f3bd273b18a8055745d2", null ],
-    [ "PrepareAuraScript", "d5/de4/a26511.html#aa18e4975db4e2831c61f38d990886676", null ],
-    [ "Register", "d5/de4/a26511.html#a04ebc4be3fea42ca2352fd441841f76e", null ]
+    [ "PrepareSpellScript", "d5/de4/a26511.html#a5f3b3fb1c42f21d309923e12f1272408", null ],
+    [ "Register", "d5/de4/a26511.html#afc19789732c46589dca40d46cdb12d9e", null ]
 ];

@@ -1,9 +1,6 @@
 var a19815 =
 [
-    [ "npc_nexus_lord", "dd/d40/a19815.html#ab66ba12059e8a028972d21afc11fb309", null ],
-    [ "AttackStart", "dd/d40/a19815.html#aefd1ce41b00825bb81ddb6a59d835d21", null ],
-    [ "JustDied", "dd/d40/a19815.html#ae97f816c5fcb71343d8483345723c300", null ],
-    [ "JustEngagedWith", "dd/d40/a19815.html#a9a5c55b8c2f85908739d68c7487f629f", null ],
-    [ "UpdateAI", "dd/d40/a19815.html#acdd7954382f0de84e90d329ec0720a6d", null ],
-    [ "timer", "dd/d40/a19815.html#a42a9c4d7b1251357cd73a7ad2c410d82", null ]
+    [ "boss_thaddiusAI", "d0/d10/a19819.html", "d0/d10/a19819" ],
+    [ "boss_thaddius", "dd/d40/a19815.html#aff97b030b861feb646e1b22f60ee3605", null ],
+    [ "GetAI", "dd/d40/a19815.html#acf841c6897396f517a74932fc3480e69", null ]
 ];

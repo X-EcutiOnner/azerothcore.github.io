@@ -1,7 +1,7 @@
 var a22207 =
 [
-    [ "HandleScript", "d9/df8/a22207.html#a5e6265ae9928e204d429c3c1750f472d", null ],
-    [ "PrepareSpellScript", "d9/df8/a22207.html#a554846f934c3e14a404fec3ba534eb63", null ],
-    [ "Register", "d9/df8/a22207.html#aafd581ede5184abfe9033d7ad75c7780", null ],
-    [ "Validate", "d9/df8/a22207.html#a03ee24e2d9c784ca83515412246e836f", null ]
+    [ "HandleDummy", "d9/df8/a22207.html#a98e8a4b7bbe947b00f1bc32632736d59", null ],
+    [ "PrepareSpellScript", "d9/df8/a22207.html#a65b1ddf275eb5ee14ca32a1e25bf6e0e", null ],
+    [ "Register", "d9/df8/a22207.html#acdfa4e1fc8e26a887e80521b1bea5150", null ],
+    [ "Validate", "d9/df8/a22207.html#aeec15705a41ad2ac0e59d90086591d96", null ]
 ];

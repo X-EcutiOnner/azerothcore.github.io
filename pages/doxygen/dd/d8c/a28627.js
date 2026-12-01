@@ -1,8 +1,8 @@
 var a28627 =
 [
-    [ "npc_franklinAI", "d9/dfe/a28631.html", "d9/dfe/a28631" ],
-    [ "npc_franklin", "dd/d8c/a28627.html#aab059dfa69e52083892e3170c8838e0a", null ],
-    [ "GetAI", "dd/d8c/a28627.html#a10933878afe9d0cc78fa1113341fd522", null ],
-    [ "OnGossipHello", "dd/d8c/a28627.html#a318d512914b135800caabe0efbb1c467", null ],
-    [ "OnGossipSelect", "dd/d8c/a28627.html#a8c37ff7ff15cc9ac49dadabd1650964d", null ]
+    [ "go_bellsAI", "dd/d8c/a28627.html#a6f22847c66a3b5faded35da799359846", null ],
+    [ "UpdateAI", "dd/d8c/a28627.html#ab466f67665577f22bfe6cdb94d0a008b", null ],
+    [ "_events", "dd/d8c/a28627.html#a46c66442078cee28a76fc412746ca026", null ],
+    [ "_soundId", "dd/d8c/a28627.html#ab2491e9d27266ea69a5a9163e8c1b35b", null ],
+    [ "once", "dd/d8c/a28627.html#abf6ca2fc64f5764936a6d0179d40c2fa", null ]
 ];

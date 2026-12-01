@@ -1,11 +1,8 @@
 var a04859 =
 [
-    [ "npc_innkeeper", "db/da2/a28617.html", "db/da2/a28617" ],
-    [ "AddSC_npc_innkeeper", "da/d9f/a04859.html#a3ffce1ea6cca981888af85ba67364df9", null ],
-    [ "GOSSIP_MENU", "da/d9f/a04859.html#a3115623eb3e0408aad7cd637686aaaee", null ],
-    [ "GOSSIP_MENU_EVENT", "da/d9f/a04859.html#a6bb09725b9e6b10b76686a9059038e6b", null ],
-    [ "HALLOWEEN_EVENTID", "da/d9f/a04859.html#a2e23760d3d379f3fa92c139f067b5984", null ],
-    [ "SPELL_TREAT", "da/d9f/a04859.html#a072a033da374692139d9d33e63be89ca", null ],
-    [ "SPELL_TRICK", "da/d9f/a04859.html#ad2b2ba30383cca3be221f38a809e2da1", null ],
-    [ "SPELL_TRICKED_OR_TREATED", "da/d9f/a04859.html#a022e344eaf73aa8ab6655d2c6aaac688", null ]
+    [ "instance_onyxias_lair", "d3/d0f/a15623.html", "d3/d0f/a15623" ],
+    [ "instance_onyxias_lair::instance_onyxias_lair_InstanceMapScript", "db/db0/a15627.html", "db/db0/a15627" ],
+    [ "AddSC_instance_onyxias_lair", "da/d9f/a04859.html#a05fe21b6a553baae55b3b2523efaa9c3", null ],
+    [ "boundaries", "da/d9f/a04859.html#aa75d7d0ffe0cef214f982966c33db1c1", null ],
+    [ "creatureData", "da/d9f/a04859.html#a412286b689bd324fedd65ddd8dde8afb", null ]
 ];

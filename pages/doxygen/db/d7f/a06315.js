@@ -1,10 +1,23 @@
 var a06315 =
 [
-    [ "TransactionCallback", "db/d7f/a06315.html#a89e9ebf06ffbad9dcf77a78f9f989450", null ],
-    [ "TransactionCallback", "db/d7f/a06315.html#adeff62976c11d9d90169e4650640118b", null ],
-    [ "AfterComplete", "db/d7f/a06315.html#af2ec892bbca8d2cc694b36fb931fc1e8", null ],
-    [ "InvokeIfReady", "db/d7f/a06315.html#a7937d93dbd22617a2fd3893a6fe8c23c", null ],
-    [ "operator=", "db/d7f/a06315.html#ab73d1741c21ea9fd86f65a647768e972", null ],
-    [ "m_callback", "db/d7f/a06315.html#abb0dbcebb22ea716025ed6aca99f6afb", null ],
-    [ "m_future", "db/d7f/a06315.html#a381e889074bc5ca48574d37fe6eea00f", null ]
+    [ "PreparedStatementBase", "db/d7f/a06315.html#af804ff958eb51e96c0deccb59e6c79a6", null ],
+    [ "~PreparedStatementBase", "db/d7f/a06315.html#a96323eed4643ae8016b32215d6a902d4", null ],
+    [ "PreparedStatementBase", "db/d7f/a06315.html#aa7703fa7b7cf7cf033a45cccf4701f48", null ],
+    [ "GetIndex", "db/d7f/a06315.html#ac5e94130932a8975a95cd830051cbeab", null ],
+    [ "GetParameters", "db/d7f/a06315.html#add343f1f2017791df2434463f6114c68", null ],
+    [ "operator=", "db/d7f/a06315.html#abbf3c9d0f2d066bc40a53d53f45fcb79", null ],
+    [ "SetArguments", "db/d7f/a06315.html#a4b2ca4e3c01a4a26a42dc3a9a8d03660", null ],
+    [ "SetData", "db/d7f/a06315.html#abbd81f270eb6504ed04a661dc6da3139", null ],
+    [ "SetData", "db/d7f/a06315.html#ac44341575f53ed539f6ca471d27db9e1", null ],
+    [ "SetData", "db/d7f/a06315.html#ab05be7534a37abc4a7d38edd454ffb05", null ],
+    [ "SetData", "db/d7f/a06315.html#aa71863fdcace3c2fc666a0cf456d9e59", null ],
+    [ "SetData", "db/d7f/a06315.html#a52fc2e65042c1db51f0923725a0f0ed0", null ],
+    [ "SetData", "db/d7f/a06315.html#add697e08fa53fa173da40d48fd96fe28", null ],
+    [ "SetDataTuple", "db/d7f/a06315.html#aa4ff9aa53e042d424954b553d6912fa8", null ],
+    [ "SetValidData", "db/d7f/a06315.html#ae206b57c5ba8b621ab2e769089eb8045", null ],
+    [ "SetValidData", "db/d7f/a06315.html#a9dcba27137454af96729a7e3e897f86c", null ],
+    [ "SetValidData", "db/d7f/a06315.html#aa450d6784414246752c84556f6960fc9", null ],
+    [ "PreparedStatementTask", "db/d7f/a06315.html#a4c1bf9847756076bf3bba7b1178f0f99", null ],
+    [ "m_index", "db/d7f/a06315.html#a9af41817061c82bc5498c463b2f0fdf0", null ],
+    [ "statement_data", "db/d7f/a06315.html#ad5e60af68205c6a922b21f52ca3d9109", null ]
 ];

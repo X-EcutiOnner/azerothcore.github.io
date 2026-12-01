@@ -1,9 +1,6 @@
 var a24451 =
 [
-    [ "npc_kservantAI", "d7/df8/a24451.html#a0687712690f2bacd24da1c94d222e761", null ],
-    [ "IsSummonedBy", "d7/df8/a24451.html#a6aa9c1544fffdd9916eda7a0941dc828", null ],
-    [ "Reset", "d7/df8/a24451.html#a0756ffacb97c83a3028afc620b32f349", null ],
-    [ "UpdateAI", "d7/df8/a24451.html#a0f2b37f4575f32d9ce0a441157a80a8b", null ],
-    [ "WaypointReached", "d7/df8/a24451.html#a577a2ebb91c08bfe2e09bc67eeebb4ef", null ],
-    [ "WaypointReached", "d7/df8/a24451.html#a0d1122895c25211ca4c71cb651f13cef", null ]
+    [ "npc_invis_infernal_casterAI", "d9/d3a/a24455.html", "d9/d3a/a24455" ],
+    [ "npc_invis_infernal_caster", "d7/df8/a24451.html#a9aed081ef904075830428bbc76f53874", null ],
+    [ "GetAI", "d7/df8/a24451.html#aede0c5cc390ea423169b1cba66d929cd", null ]
 ];

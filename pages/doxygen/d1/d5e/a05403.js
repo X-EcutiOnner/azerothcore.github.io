@@ -1,11 +1,7 @@
 var a05403 =
 [
-    [ "ModelPosition", "d1/d5e/a05403.html#ac611d964ae36e4ccd5a3bf385457a0ac", null ],
-    [ "init", "d1/d5e/a05403.html#a5b7df306c28a7985fd3ab17d48350a27", null ],
-    [ "moveToBasePos", "d1/d5e/a05403.html#adb4da027178ca086fe72b4ccf4ea327a", null ],
-    [ "transform", "d1/d5e/a05403.html#a7e72fc425ad6aae4844090760c1938df", null ],
-    [ "iDir", "d1/d5e/a05403.html#a24ba62281166e60036ac8a57b26c6abd", null ],
-    [ "iPos", "d1/d5e/a05403.html#a36a3bd930273e0313e3b09c1289e9317", null ],
-    [ "iRotation", "d1/d5e/a05403.html#ae53c5b044021f5ef04ecb5d8898fd8b3", null ],
-    [ "iScale", "d1/d5e/a05403.html#a81bb029dce2aadec2f147a1329ee285e", null ]
+    [ "LiquidInfo", "d1/d5e/a05403.html#a0caefac43d2f5c59446e2a9f7e565c11", null ],
+    [ "LiquidInfo", "d1/d5e/a05403.html#abfae4e75223a93b5b71840f60710afb9", null ],
+    [ "level", "d1/d5e/a05403.html#ade8f31cc9adc77ff82724134b5ebba24", null ],
+    [ "type", "d1/d5e/a05403.html#a46eda7aed64f2a5b0bd5ce1f88942c20", null ]
 ];

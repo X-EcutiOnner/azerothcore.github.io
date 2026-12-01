@@ -1,9 +1,22 @@
 var a20819 =
 [
-    [ "npc_ulduar_rocket_strike_trigger", "d5/d87/a20819.html#a14fc5830fe192856bd7c99f78de91070", null ],
-    [ "InitializeAI", "d5/d87/a20819.html#a50b4312f060d62e1c4e3ff144add48d8", null ],
-    [ "SetData", "d5/d87/a20819.html#a9d896f09483369fcca2a45223514f855", null ],
-    [ "SpellHitTarget", "d5/d87/a20819.html#ad4a438c5143a6de2b469baa28f0893c5", null ],
-    [ "UpdateAI", "d5/d87/a20819.html#af5e5dec908f6e0f79a7f4a508d4c4403", null ],
-    [ "_events", "d5/d87/a20819.html#acdd7bdda1ecc5d6e5c18f1306153200a", null ]
+    [ "npc_ulduar_vx001", "d5/d87/a20819.html#a1fbaef8e14a2fa2e7a946bcce751c3a9", null ],
+    [ "AttackStart", "d5/d87/a20819.html#a47d955c4db0c8ceb30ae770a82aaf424", null ],
+    [ "DamageTaken", "d5/d87/a20819.html#ad1d0ec1e6a3905f3ede091383ce02116", null ],
+    [ "DoAction", "d5/d87/a20819.html#ae988d7c48b11e72b5d8e02966fd432ed", null ],
+    [ "EnterEvadeMode", "d5/d87/a20819.html#a4f019ff2bb5897c0c088f417f8ba4d45", null ],
+    [ "JustSummoned", "d5/d87/a20819.html#a0f2e9e76f3ec457350a54925558fcd0b", null ],
+    [ "KilledUnit", "d5/d87/a20819.html#ab25d0f2a79708c86d798f83e68100d03", null ],
+    [ "MoveInLineOfSight", "d5/d87/a20819.html#a0f02c02bcc93afe1059152e72f981ffd", null ],
+    [ "PassengerBoarded", "d5/d87/a20819.html#a34837d8ab0335605d7bf61eae5c29c2a", null ],
+    [ "Reset", "d5/d87/a20819.html#a27f5a5fe661fd896a89e534b109fc329", null ],
+    [ "SetData", "d5/d87/a20819.html#a8ae4ce7110f8ad7f7b800924220133b0", null ],
+    [ "SpellHit", "d5/d87/a20819.html#a0e42a18462a1f33e679462c26efa20b7", null ],
+    [ "UpdateAI", "d5/d87/a20819.html#ab8f9d5f73674dd351731210f5e053fd9", null ],
+    [ "_events", "d5/d87/a20819.html#adc9d977da6b2d24230fdc242461217da", null ],
+    [ "_fighting", "d5/d87/a20819.html#a07d5508590e09dcd6ceab37dfd380d2a", null ],
+    [ "_isEvading", "d5/d87/a20819.html#acdb4d264fea9a15c62b32173d0b674a3", null ],
+    [ "_leftArm", "d5/d87/a20819.html#a5c15b3c1aad51569cc8b6fe3a371f0bb", null ],
+    [ "_phase", "d5/d87/a20819.html#a09d6c576c0edf23d46e53c3909a82b00", null ],
+    [ "instance", "d5/d87/a20819.html#a720b4fdc32d067cdb91589bdc1724299", null ]
 ];

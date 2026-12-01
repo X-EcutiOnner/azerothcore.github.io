@@ -1,6 +1,7 @@
 var a19867 =
 [
-    [ "ChargeRifts", "da/d00/a19867.html#aec98a12dec1f2ad98e00d399b0e2a1d5", null ],
-    [ "Execute", "da/d00/a19867.html#a8d01bf861d37c25413dc14eee16a2939", null ],
-    [ "_caster", "da/d00/a19867.html#a3cbf5f7e26de337dadd9d96a43d728b0", null ]
+    [ "npc_naxxramas_trigger", "da/d00/a19867.html#a3dcf448c841236a413f0b9b728cba1fd", null ],
+    [ "Reset", "da/d00/a19867.html#a5bf85ab6027ca5101df32cda6df29b28", null ],
+    [ "UpdateAI", "da/d00/a19867.html#acd051dd7790aa37cd2375479433509cb", null ],
+    [ "_events", "da/d00/a19867.html#a1ab25fd0b40f373d30b0f60462dd276b", null ]
 ];

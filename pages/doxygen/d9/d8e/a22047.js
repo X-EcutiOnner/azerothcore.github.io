@@ -1,8 +1,6 @@
 var a22047 =
 [
-    [ "AfterApply", "d9/d8e/a22047.html#a57279552b867251e9d2ee6a4ff5d7914", null ],
-    [ "PeriodicTick", "d9/d8e/a22047.html#a2e86aa6efe6ab137926c1dfd1bd26a95", null ],
-    [ "PrepareAuraScript", "d9/d8e/a22047.html#a9e1b74bf2d28a367caefdc90c34743c8", null ],
-    [ "Register", "d9/d8e/a22047.html#a69eb0ca43a15d4995ad219459c2b39d6", null ],
-    [ "Validate", "d9/d8e/a22047.html#a946248656cb755f85dd93fd4d607c9a7", null ]
+    [ "SACActivateEvent", "d9/d8e/a22047.html#a7e5ba22c5500337f14ae067e2b404c5a", null ],
+    [ "Execute", "d9/d8e/a22047.html#ad3e4092941e8cd8953fdc251e97c458a", null ],
+    [ "_owner", "d9/d8e/a22047.html#ae930bd1f603ea296c5ccabd6fbd299f8", null ]
 ];

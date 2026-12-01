@@ -1,5 +1,6 @@
 var a12759 =
 [
-    [ "go_shadowforge_brazier", "d3/dea/a12759.html#a35a7aa318b20bc2b0e3081be506e835e", null ],
-    [ "GossipHello", "d3/dea/a12759.html#a1bbe1da11b4a15bb2ced7df0ae614626", null ]
+    [ "CapturedGroups", "d3/dea/a12759.html#a6842947e5fbe26c2c4aadc1209395902", null ],
+    [ "CurrentTemplate", "d3/dea/a12759.html#a6915499b95c29a00cde15c5a7f562158", null ],
+    [ "ZoneName", "d3/dea/a12759.html#a62633be7d11b2937b301e63f6d1e94e2", null ]
 ];

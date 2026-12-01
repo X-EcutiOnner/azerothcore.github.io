@@ -1,5 +1,5 @@
 var a09027 =
 [
-    [ "Rank", "de/ddb/a09027.html#a61797c7cb799308a7c20a954d287be17", null ],
-    [ "SkillId", "de/ddb/a09027.html#a3f28221b1c8e91bf9f2fa6337e81c952", null ]
+    [ "PositionXYZOStreamer", "de/ddb/a09027.html#afddf48b02eea5399d818468cdf8795c5", null ],
+    [ "m_pos", "de/ddb/a09027.html#a6c2be4021912b753ed7da07f1c6a7464", null ]
 ];

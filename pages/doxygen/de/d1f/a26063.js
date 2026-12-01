@@ -1,6 +1,8 @@
 var a26063 =
 [
-    [ "HandleProc", "de/d1f/a26063.html#a04796308cb57993dea310e0aca051c46", null ],
-    [ "PrepareAuraScript", "de/d1f/a26063.html#a1a0291eb2ca9073b0bac8dc8c7d22550", null ],
-    [ "Register", "de/d1f/a26063.html#a191d0bcc015b92a6f2481b3b5c196cab", null ]
+    [ "CheckProc", "de/d1f/a26063.html#adbd524ef767a8b5cde13a5358969e344", null ],
+    [ "HandleProc", "de/d1f/a26063.html#ab208e39ea63158688a6a028696b9adc5", null ],
+    [ "PrepareAuraScript", "de/d1f/a26063.html#ad078ad76f0d0f88b9d52c88127d1aae7", null ],
+    [ "Register", "de/d1f/a26063.html#a834868e504beece0ce5e1e1745f96f63", null ],
+    [ "Validate", "de/d1f/a26063.html#a779b560a877ac0e731fe50c25af3d4d9", null ]
 ];

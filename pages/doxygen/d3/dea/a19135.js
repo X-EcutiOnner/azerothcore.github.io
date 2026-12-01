@@ -1,7 +1,8 @@
 var a19135 =
 [
-    [ "npc_frost_freeze_trapAI", "d3/dea/a19135.html#a95c64fbbc97f55e4d0cd0b239939fdc6", null ],
-    [ "DoAction", "d3/dea/a19135.html#a8dbe0fc5c84f49363254562166c8c0a7", null ],
-    [ "UpdateAI", "d3/dea/a19135.html#ae8efccb090f38968f3c0ca51f022013b", null ],
-    [ "_events", "d3/dea/a19135.html#ae0abd3d7fcb51ac02f8d325efa93b2f2", null ]
+    [ "DecayPeriodicTimer", "d3/dea/a19135.html#a314ac33692cc352c490ec3d87177d67a", null ],
+    [ "Load", "d3/dea/a19135.html#af5a498253c4c382df3b2462a30448a64", null ],
+    [ "PrepareAuraScript", "d3/dea/a19135.html#ac5d4ee199b49e04499997355ac054554", null ],
+    [ "Register", "d3/dea/a19135.html#a1b59480ce384f09cecd47872b39cf3c5", null ],
+    [ "_decayRate", "d3/dea/a19135.html#a20c696ff06f9b48451d9eac43ccf5416", null ]
 ];

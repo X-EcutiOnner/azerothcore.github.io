@@ -1,7 +1,6 @@
 var a27779 =
 [
-    [ "HandleProc", "db/d5e/a27779.html#a8f2bbc26b297039a02a7f1a8ce7d79e3", null ],
-    [ "PrepareAuraScript", "db/d5e/a27779.html#aa55d2774f59d8e8435facba876521236", null ],
-    [ "Register", "db/d5e/a27779.html#a3fb6281aa70ce55d4b020e24c747a7f3", null ],
-    [ "Validate", "db/d5e/a27779.html#a09492d02ca945634ca8c4620debbefa8", null ]
+    [ "FilterTargets", "db/d5e/a27779.html#af7035627c3d6dd3fd8381ee258391a0b", null ],
+    [ "PrepareSpellScript", "db/d5e/a27779.html#a3211fda7263bc513d14a8f2fd1507ef8", null ],
+    [ "Register", "db/d5e/a27779.html#abe63ec69fe15fd8924fb63235489e088", null ]
 ];

@@ -1,5 +1,5 @@
 var a15167 =
 [
-    [ "achievement_pb_pilgrims_peril", "d8/dbb/a15167.html#a9516eab18d7e1401a5637913d8ec9595", null ],
-    [ "OnCheck", "d8/dbb/a15167.html#a78c92eab532448080c1d28dc8fcabaca", null ]
+    [ "PrepareSpellScript", "d8/dbb/a15167.html#a50ee42c11937759b6c52c2ab994481c4", null ],
+    [ "Register", "d8/dbb/a15167.html#a8dc12a723c2da948c38119e3fc34df35", null ]
 ];

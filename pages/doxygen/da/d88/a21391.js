@@ -1,14 +1,6 @@
 var a21391 =
 [
-    [ "npc_massive_jormungarAI", "da/d88/a21391.html#aa0b9acaec1aab155f7e4442d12d40c3e", null ],
-    [ "DoAction", "da/d88/a21391.html#a8084994ba056c907b2e487568fa7502a", null ],
-    [ "JustDied", "da/d88/a21391.html#a02b4e75227811250e2210f754e6e04f2", null ],
-    [ "JustEngagedWith", "da/d88/a21391.html#a93769dbb2f7d2136e5ab2603927a5f12", null ],
-    [ "JustReachedHome", "da/d88/a21391.html#a8ea0fe40cb4b113abadc091ab8085636", null ],
-    [ "MoveInLineOfSight", "da/d88/a21391.html#a55c817111fab479c3abcfca8942f16e8", null ],
-    [ "Reset", "da/d88/a21391.html#aca0d8ebe3b47a075a8b87666c0207620", null ],
-    [ "UpdateAI", "da/d88/a21391.html#a9201c4cdf74d55bb3cde52eb265aa3d9", null ],
-    [ "events", "da/d88/a21391.html#a92334b8178317a91a7d4336096d75f33", null ],
-    [ "m_pInstance", "da/d88/a21391.html#ad50a9852370798817fda318f71f27653", null ],
-    [ "summons", "da/d88/a21391.html#acfa84efc38b994706015e6d82fe1f653", null ]
+    [ "CheckRequirement", "da/d88/a21391.html#ad0a1865c8f534310ec2d4c8abc698761", null ],
+    [ "PrepareSpellScript", "da/d88/a21391.html#a06e1b98a589717bdef6444912a7ad602", null ],
+    [ "Register", "da/d88/a21391.html#a089a8055517acd9ddc31bf1bd16cbf17", null ]
 ];

@@ -1,6 +1,11 @@
 var a21703 =
 [
-    [ "npc_sinkhole_kill_creditAI", "d9/dc7/a21707.html", "d9/dc7/a21707" ],
-    [ "npc_sinkhole_kill_credit", "db/dc6/a21703.html#a627d01aaaa3408986f2b4d171624e680", null ],
-    [ "GetAI", "db/dc6/a21703.html#a4d734432f132bea2c4525d049fbcfa67", null ]
+    [ "npc_vh_void_sentry", "db/dc6/a21703.html#adeb66953fb7540aab5190b825ff98ec8", null ],
+    [ "DoAction", "db/dc6/a21703.html#a37ed72c221f23cd653694c10d536eec4", null ],
+    [ "JustDied", "db/dc6/a21703.html#aabf96934586d38d6f958c1571c0b3b56", null ],
+    [ "SummonedCreatureDespawn", "db/dc6/a21703.html#aa0ac1eb51911672653ec6fd48d2ef316", null ],
+    [ "UpdateAI", "db/dc6/a21703.html#a417af2ca21310ca105d7561e3ab21272", null ],
+    [ "_events", "db/dc6/a21703.html#a30899a2d4d8a82b26251911dc3b48008", null ],
+    [ "_instance", "db/dc6/a21703.html#a80dc77a2deaf0f922f3f096f40b253e1", null ],
+    [ "_summonedGuid", "db/dc6/a21703.html#a223e85ca87d89c51d0bc02e00d591aec", null ]
 ];

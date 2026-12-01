@@ -1,6 +1,5 @@
 var a23767 =
 [
-    [ "CheckProc", "d0/d4c/a23767.html#add583b34b9052fbb37c43c558f0f8b96", null ],
-    [ "PrepareAuraScript", "d0/d4c/a23767.html#a3d7ed0fa175daffcf11fc3ee04b189bf", null ],
-    [ "Register", "d0/d4c/a23767.html#ab91f611f59e83d4f1b7c71b1595db667", null ]
+    [ "npc_invisible_tractor_beam_source", "d0/d4c/a23767.html#a78f8adbc578ec005ae3f764e55895dc4", null ],
+    [ "IsSummonedBy", "d0/d4c/a23767.html#a4a47cd459013a783bb1cf47b6d670fce", null ]
 ];

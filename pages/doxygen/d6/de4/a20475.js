@@ -1,7 +1,7 @@
 var a20475 =
 [
-    [ "boss_freya_lifebinder", "d6/de4/a20475.html#a1784d6e975192a7442cabb14f688737d", null ],
-    [ "Reset", "d6/de4/a20475.html#a48a829c75000d93cfb3c6a02aa0af495", null ],
-    [ "UpdateAI", "d6/de4/a20475.html#ae43e7663ee263e223ff286ac1fedeef8", null ],
-    [ "_scheduler", "d6/de4/a20475.html#a5c19f04cec9cd899feee7ce2878563cf", null ]
+    [ "OnPeriodic", "d6/de4/a20475.html#a1dff4c7e181c86a9c6ac7df5304214c8", null ],
+    [ "PrepareAuraScript", "d6/de4/a20475.html#a93b006b762bd757c606ed44da5178134", null ],
+    [ "Register", "d6/de4/a20475.html#ac528c63dedbf16f1f88c3d6ffdb9ef69", null ],
+    [ "Validate", "d6/de4/a20475.html#a2ee1dbb056430b9db5e9e3ead05014a5", null ]
 ];

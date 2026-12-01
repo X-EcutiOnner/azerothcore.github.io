@@ -1,8 +1,9 @@
 var a27527 =
 [
-    [ "HandleRootRemove", "dc/d86/a27527.html#a9678ce2254825b67eb7a16312e960ba9", null ],
-    [ "HandleSnareRemove", "dc/d86/a27527.html#a6a0716f500b3926e66c62a038a1e03d3", null ],
-    [ "PrepareSpellScript", "dc/d86/a27527.html#ab9dc5e2516e269b968cb995040bc00a0", null ],
-    [ "Register", "dc/d86/a27527.html#a119675dccea898932ca090577022b6ba", null ],
-    [ "Validate", "dc/d86/a27527.html#a1a90cf531ba1131952161ff9d10b2cb7", null ]
+    [ "HandleKnockBack", "dc/d86/a27527.html#acaa8f445874270f34ea5b42a506671db", null ],
+    [ "HandleScript", "dc/d86/a27527.html#a29e47298601cb55c5442a3fa59bb3646", null ],
+    [ "Load", "dc/d86/a27527.html#a45700aba665b601b2c860af5a869d1af", null ],
+    [ "PrepareSpellScript", "dc/d86/a27527.html#aad1c175a2611152278d847ac59f93090", null ],
+    [ "Register", "dc/d86/a27527.html#ad790d435f422fabd128e601fb2dff103", null ],
+    [ "Validate", "dc/d86/a27527.html#a889a129ddc3ea6fcd7f440fc7c163e08", null ]
 ];

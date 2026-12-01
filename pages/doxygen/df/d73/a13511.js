@@ -1,12 +1,11 @@
 var a13511 =
 [
-    [ "boss_felblood_kaelthas", "df/d73/a13511.html#a85abfb330ccc1fed5b9dc851d780f386", null ],
-    [ "DamageTaken", "df/d73/a13511.html#ae29fb38a2f7dcf778b4443bc56f10e84", null ],
-    [ "DoAction", "df/d73/a13511.html#a984dcde8d78adbce00e307eb3c4d32b8", null ],
-    [ "GravityLapseSequence", "df/d73/a13511.html#aae902304d9e7ef27bdb9bde8cdf85605", null ],
-    [ "JustDied", "df/d73/a13511.html#affea155d0eb2b4dda1b9dc8847fc2444", null ],
-    [ "JustEngagedWith", "df/d73/a13511.html#a1d8806d7813d11aa61e043e420852218", null ],
-    [ "LapseAction", "df/d73/a13511.html#ae1ac5b5da2a548f5b1dc1bdffb303b25", null ],
-    [ "Reset", "df/d73/a13511.html#abde9a26abd8eef0b8cd25cbd6522d899", null ],
-    [ "_gravityLapseCounter", "df/d73/a13511.html#ab4e884a341fa25a555c160f6978861fc", null ]
+    [ "boss_terestian_illhoof", "df/d73/a13511.html#a5750bf4f12ac01216335a926f885e136", null ],
+    [ "JustDied", "df/d73/a13511.html#a9039c0fb905e72e659ce62f9d36593ce", null ],
+    [ "JustEngagedWith", "df/d73/a13511.html#a1c48b03152be7188e471399fad8979d7", null ],
+    [ "JustSummoned", "df/d73/a13511.html#a8b156654dbd75a4a7626edf30a8aae78", null ],
+    [ "KilledUnit", "df/d73/a13511.html#ab7de8b406de200eec981fab79a56dcd7", null ],
+    [ "Reset", "df/d73/a13511.html#a685b00f0e3317740412adfc48df1c3fb", null ],
+    [ "SpellHit", "df/d73/a13511.html#a2f25021cfbc9e466d73c13de8116d8f1", null ],
+    [ "SummonKilrek", "df/d73/a13511.html#a0007e35a38efce5edada2f47a9bb89c6", null ]
 ];

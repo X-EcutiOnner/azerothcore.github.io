@@ -1,5 +1,4 @@
 var a08183 =
 [
-    [ "IsColorValid", "d4/ddb/a08183.html#a5b13574c40a78f28d15e6b11bc7bd5bc", null ],
-    [ "IsTextValid", "d4/ddb/a08183.html#a1c9a027ff1f355b16fe629b7c4af7b98", null ]
+    [ "TryConsume", "d4/ddb/a08183.html#ad05fd0aa821ee47f5bbdac096c421dfa", null ]
 ];

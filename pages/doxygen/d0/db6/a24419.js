@@ -1,9 +1,9 @@
 var a24419 =
 [
-    [ "npc_enraged_spiritAI", "d0/db6/a24419.html#aa487c906c1c0d15dc7761c7288e7d3c6", null ],
-    [ "JustDied", "d0/db6/a24419.html#a9322622f679dbc311bd8983f5037bd2e", null ],
-    [ "JustEngagedWith", "d0/db6/a24419.html#a1d192d0dd563dc2735b23a171b2bf659", null ],
-    [ "Reset", "d0/db6/a24419.html#a2d56572acf042ba34f468f0ff3b0bd1a", null ],
-    [ "UpdateAI", "d0/db6/a24419.html#adc3d04d66f2b4de7a970f2cd5e476a2b", null ],
-    [ "_scheduler", "d0/db6/a24419.html#afa6825696b0622849f877b392df4b326", null ]
+    [ "npc_bessyAI", "d0/db6/a24419.html#ad1300a563888b34689bedf97c387707c", null ],
+    [ "JustDied", "d0/db6/a24419.html#af98e9235b2432b619e4cc01c0c1111ef", null ],
+    [ "JustSummoned", "d0/db6/a24419.html#a4197fb122299fd152e5da335bb832ae5", null ],
+    [ "Reset", "d0/db6/a24419.html#aed64386629e52c3b65abadde54a63cc4", null ],
+    [ "WaypointReached", "d0/db6/a24419.html#a4611a8f41f66a1a846fb42ba1d4062c8", null ],
+    [ "WaypointReached", "d0/db6/a24419.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

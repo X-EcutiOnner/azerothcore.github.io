@@ -1,7 +1,8 @@
 var a11967 =
 [
-    [ "WorldObjectSpellNearbyTargetCheck", "d7/da1/a11967.html#a221449b52f64ad03527f69a95f5b8b0f", null ],
-    [ "operator()", "d7/da1/a11967.html#a731ee07d028a5ee63ecd14321c83664d", null ],
-    [ "_position", "d7/da1/a11967.html#a7b19899dd015a73bd1ae4c71fa9ae79d", null ],
-    [ "_range", "d7/da1/a11967.html#abfec0df490876b2b83dcdee4da75a77f", null ]
+    [ "SkillPerfectItemEntry", "d7/da1/a11967.html#a683f3c6f5e9c5ef2a0f0fa09d546d2a3", null ],
+    [ "SkillPerfectItemEntry", "d7/da1/a11967.html#a678f9908440187faad38c0e1ffaf82de", null ],
+    [ "perfectCreateChance", "d7/da1/a11967.html#a750d5ab6bc3df0026e640f1c84de8547", null ],
+    [ "perfectItemType", "d7/da1/a11967.html#a057605f8867d4df5cb290318598a2908", null ],
+    [ "requiredSpecialization", "d7/da1/a11967.html#aa7ad968ab1b8804ee8f0f8f40bc6f762", null ]
 ];

@@ -1,12 +1,13 @@
 var a22791 =
 [
-    [ "npc_stolen_soul", "d7/da7/a22791.html#a84a0bb8320b2332545748e010d855884", null ],
-    [ "DoAction", "d7/da7/a22791.html#abcfed6b9b46ce48a15b31d062a1618f4", null ],
-    [ "JustDied", "d7/da7/a22791.html#a6a1d6da5a448fd4b8910835d3a346e3a", null ],
-    [ "Reset", "d7/da7/a22791.html#a9f18ffbb42c988067b6dfa8355a4aba6", null ],
-    [ "SetGUID", "d7/da7/a22791.html#a35b3478f2541f7b3d56e0873f96f479f", null ],
-    [ "UpdateAI", "d7/da7/a22791.html#a7bf369dd943ee36600a364d56b85db5a", null ],
-    [ "_myClass", "d7/da7/a22791.html#ade19b9cb41a674f6bd049a621970aeff", null ],
-    [ "_scheduler", "d7/da7/a22791.html#ab62526916f0ccd681383d37d19d94ccc", null ],
-    [ "_targetGuid", "d7/da7/a22791.html#a6efbe90928119902e4b5a7148b12cfac", null ]
+    [ "OPvPCapturePointEP_CGT", "d7/da7/a22791.html#a82d8e9bff56eed1870b098dcf21f77cd", null ],
+    [ "ChangeState", "d7/da7/a22791.html#ab9d32c9a60bbdca9fc54d7e0b2bf8a5d", null ],
+    [ "FillInitialWorldStates", "d7/da7/a22791.html#ae7d57fe449bb38de013b18ecf2f9f07c", null ],
+    [ "HandlePlayerEnter", "d7/da7/a22791.html#a48cb29473f25ed9b469c7ff54acc9d88", null ],
+    [ "HandlePlayerLeave", "d7/da7/a22791.html#ad1886046ecf8c382e1fd0e01d6394614", null ],
+    [ "LinkGraveyard", "d7/da7/a22791.html#ada14179a31fb6235b7882a190dc96c40", null ],
+    [ "SendChangePhase", "d7/da7/a22791.html#a30d9f8701dd6a78740f7df0d2c7ceb9d", null ],
+    [ "UpdateTowerState", "d7/da7/a22791.html#a764284d6143d4879b5bc003acc52048c", null ],
+    [ "m_GraveyardSide", "d7/da7/a22791.html#aaf1f8440dc891ed45857bb7d15149d9a", null ],
+    [ "m_TowerState", "d7/da7/a22791.html#a6f434f86ed97f88368e3194a3bc3183b", null ]
 ];

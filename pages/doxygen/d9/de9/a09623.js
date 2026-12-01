@@ -1,8 +1,7 @@
 var a09623 =
 [
-    [ "V8Type", "d9/de9/a09623.html#a004cbcd4de33cc555da6f6036d735dc0", null ],
-    [ "V9Type", "d9/de9/a09623.html#a3ec26bc3c9f2e579bf920bf169f3a223", null ],
-    [ "gridIntHeightMultiplier", "d9/de9/a09623.html#a626b7ad6821722d17bab6e21db618615", null ],
-    [ "v8", "d9/de9/a09623.html#a8b352fc11c1e705277f8d81b512e3103", null ],
-    [ "v9", "d9/de9/a09623.html#a37d2628b9fd45b5d5a12baa9eb6efc3c", null ]
+    [ "GetAntiDosPolicyForOpcode", "d9/de9/a09623.html#a9bbbc92f18c1c34c3359d0cad4299c2d", null ],
+    [ "instance", "d9/de9/a09623.html#a859596f153aa470fa503f67092e26160", null ],
+    [ "LoadAntiDosOpcodePolicies", "d9/de9/a09623.html#a9bd2c1a1ce11d9a50971d169a353e7f6", null ],
+    [ "_antiDosOpcodePolicies", "d9/de9/a09623.html#acb7a5639f7ba378483e50aba8e93d68a", null ]
 ];

@@ -1,5 +1,6 @@
 var a21975 =
 [
-    [ "at_q24545_frostmourne_cavern", "db/d98/a21975.html#a76e2d8424b5fcd037fabfa9b878d21e1", null ],
-    [ "OnTrigger", "db/d98/a21975.html#a9016ef31fde1bbcaf57a17e64ea8d503", null ]
+    [ "npc_future_youAI", "df/d79/a21979.html", "df/d79/a21979" ],
+    [ "npc_future_you", "db/d98/a21975.html#a36e363156bcb32fee468989062817bd5", null ],
+    [ "GetAI", "db/d98/a21975.html#a2e1529fef3ce307d98057dc93ce5e5fe", null ]
 ];

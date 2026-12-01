@@ -1,16 +1,5 @@
 var a13579 =
 [
-    [ "instance_scarlet_monastery_InstanceMapScript", "da/d8e/a13579.html#a4abdd53f735be815cb2d43497d1531e0", null ],
-    [ "GetData", "da/d8e/a13579.html#a07d9bcc1b1daa29f31be146aaa85993c", null ],
-    [ "GetGuidData", "da/d8e/a13579.html#a49ac1088399ef71b1fcd7c90c6a34fac", null ],
-    [ "OnCreatureCreate", "da/d8e/a13579.html#a71fcfc166f945325a4ee149645a9ccef", null ],
-    [ "OnGameObjectCreate", "da/d8e/a13579.html#a5e90e8cadff18b19c9a1d451dbe675c9", null ],
-    [ "SetData", "da/d8e/a13579.html#aaf498d563d070d6250a182f583651777", null ],
-    [ "_ashbringerNpcGUID", "da/d8e/a13579.html#a1abdafc284def7ab4069a17c0aeda535", null ],
-    [ "_ashencounter", "da/d8e/a13579.html#ac6f544cf00bb6d987c9128cce9c1aa10", null ],
-    [ "_doorChapelGUID", "da/d8e/a13579.html#a9f5070bfd7326ccaa1ebe697524a814b", null ],
-    [ "_doorHighInquisitorGUID", "da/d8e/a13579.html#a1c9c74f06b2e1db77d5e6c75e720290c", null ],
-    [ "_encounter", "da/d8e/a13579.html#a9d025f0d9740eaec42fe4f45971a6cf9", null ],
-    [ "_mograineGUID", "da/d8e/a13579.html#ad34fc11ed5bd36a8f3a84f183627deb1", null ],
-    [ "_whitemaneGUID", "da/d8e/a13579.html#af6c6214f8d506815afeeb2af4ad4a71b", null ]
+    [ "textid", "da/d8e/a13579.html#a7dac5c31d7df501f28eee3e1dec0523a", null ],
+    [ "timer", "da/d8e/a13579.html#ab7851f383e7221c6ff2700ee345d9504", null ]
 ];

@@ -1,7 +1,6 @@
 var a25903 =
 [
-    [ "FilterTargets", "df/dce/a25903.html#affede599b86e05e6475fd64a60268e8e", null ],
-    [ "Load", "df/dce/a25903.html#a1343407ca8b571140ed2ecf5501bf378", null ],
-    [ "PrepareSpellScript", "df/dce/a25903.html#a12ff05520225209b476b3ba8422de1c6", null ],
-    [ "Register", "df/dce/a25903.html#ac99786385187e21fb02e65e9b9719400", null ]
+    [ "CheckCast", "df/dce/a25903.html#a712900d0c9e9cc78b5de2886e416f34d", null ],
+    [ "PrepareSpellScript", "df/dce/a25903.html#a0bc2de519e0c84688fad609444d28afa", null ],
+    [ "Register", "df/dce/a25903.html#a7f438fb8ce7eda520a366437df65c6e8", null ]
 ];

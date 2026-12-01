@@ -1,7 +1,7 @@
 var a30183 =
 [
-    [ "SetUp", "d7/d27/a30183.html#ab58c026bc6bbcf94aaec896c654e949f", null ],
-    [ "DAGGER_SPEED", "d7/d27/a30183.html#a2e9b2005f350f0aec0a905eef5bc0bb6", null ],
-    [ "SWORD_SPEED", "d7/d27/a30183.html#ac960eb9c5e15274b63b684d8908ed68b", null ],
-    [ "TWO_HANDED_SPEED", "d7/d27/a30183.html#a7dbbfc5825a36bf3950a8dff54e0ca5a", null ]
+    [ "ExpectDate", "d7/d27/a30183.html#a4d45a7190580f2191020d031ad0aab10", null ],
+    [ "IsLeapYear", "d7/d27/a30183.html#af80c133dce034eed150593681fba594d", null ],
+    [ "IsValidDate", "d7/d27/a30183.html#af1ee91196bfb749605bf98f4441a03a4", null ],
+    [ "NormalizeTm", "d7/d27/a30183.html#af4587d4154c059f5e472f00f141a771a", null ]
 ];

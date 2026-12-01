@@ -1,15 +1,9 @@
 var a15827 =
 [
-    [ "boss_viscidus", "d8/d4c/a15827.html#a41dd3ce982a180a2ad415b559508f0ff", null ],
-    [ "CheckInRoom", "d8/d4c/a15827.html#a528a368eceb55cc7d41d615c6c1ebf15", null ],
-    [ "DamageTaken", "d8/d4c/a15827.html#adb41e6f64c1fe61cf623539353b0c959", null ],
-    [ "InitSpells", "d8/d4c/a15827.html#a24357bfc552ecb5205e50241cadb05f4", null ],
-    [ "JustEngagedWith", "d8/d4c/a15827.html#a7dfb0ba7d90697d3deac263249cfa977", null ],
-    [ "Reset", "d8/d4c/a15827.html#ac9153bd98e4c39b63547c3a9a8798d80", null ],
-    [ "SoftReset", "d8/d4c/a15827.html#ad2b4c6835ff113e4a538024f02ff968e", null ],
-    [ "SpellHit", "d8/d4c/a15827.html#a43df1ee33d5a9b4794b246ce680a6318", null ],
-    [ "SummonedCreatureDies", "d8/d4c/a15827.html#a6a52391b49ba3501a1bb5e8c55f07683", null ],
-    [ "UpdateAI", "d8/d4c/a15827.html#a1a194c161b485d2abbb862506b6c239f", null ],
-    [ "_hitcounter", "d8/d4c/a15827.html#a12ee60a91dab2f95aab6e9914351344a", null ],
-    [ "_phase", "d8/d4c/a15827.html#a321f1f96af51d3d70de0cca89512d965", null ]
+    [ "npc_eye_tentacle", "d8/d4c/a15827.html#a106deeb95d74597377d32e81695dc3c9", null ],
+    [ "JustDied", "d8/d4c/a15827.html#aac965d97034f4f623172297e4f82647e", null ],
+    [ "JustEngagedWith", "d8/d4c/a15827.html#a5f89f08634eeb79f0f9ac726cdf1841b", null ],
+    [ "Reset", "d8/d4c/a15827.html#a715439dfa31b4cf9df7ddd678d912108", null ],
+    [ "UpdateAI", "d8/d4c/a15827.html#a48f9067f27d61e609a014669c1daedb9", null ],
+    [ "_portalGUID", "d8/d4c/a15827.html#aeaa4ec0553480b9490d5e52820c2b77f", null ]
 ];

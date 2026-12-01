@@ -1,7 +1,6 @@
 var a26611 =
 [
-    [ "HandleProc", "d1/d29/a26611.html#a00864fa29b0f4e01f0ec3b007ba56913", null ],
-    [ "PrepareAuraScript", "d1/d29/a26611.html#a83020e052309f9905adde86bac3ef925", null ],
-    [ "Register", "d1/d29/a26611.html#a7d0a5ebb4f9f9742694967bf23a76ba8", null ],
-    [ "Validate", "d1/d29/a26611.html#ac296ca5433b5bf1fc0d8c3401e43d912", null ]
+    [ "PrepareSpellScript", "d1/d29/a26611.html#a8127429829afd4b82395a821a4bea19c", null ],
+    [ "Register", "d1/d29/a26611.html#a73717914aa23764fa16c8a2965798a6a", null ],
+    [ "SecondaryEffect", "d1/d29/a26611.html#a6150d8615c7f579aadd50e28aba0d569", null ]
 ];

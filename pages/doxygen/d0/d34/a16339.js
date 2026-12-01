@@ -1,5 +1,8 @@
 var a16339 =
 [
-    [ "go_elune_fire", "d0/d34/a16339.html#a84d1b8e5a10e57cf717e10e413cb6027", null ],
-    [ "OnGossipHello", "d0/d34/a16339.html#a31e3cad89090bb7d2933e8758dbb56c4", null ]
+    [ "npc_giltharesAI", "d0/d34/a16339.html#af22e42b2180987febd964784b6d49b5e", null ],
+    [ "JustEngagedWith", "d0/d34/a16339.html#ae9ba65652db3d2d32920d1a98594727a", null ],
+    [ "Reset", "d0/d34/a16339.html#a34d57ef71b60fe71c749f790cecf70b2", null ],
+    [ "WaypointReached", "d0/d34/a16339.html#a9308c73760e50e0f3d04031b508526d1", null ],
+    [ "WaypointReached", "d0/d34/a16339.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

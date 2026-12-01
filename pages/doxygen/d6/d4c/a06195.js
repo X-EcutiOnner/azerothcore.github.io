@@ -1,7 +1,7 @@
 var a06195 =
 [
-    [ "ToString", "d6/d4c/a06195.html#a252569604d54dedfbe28b320911aa7b7", null ],
-    [ "ToString", "d6/d4c/a06195.html#ab114258f0dc260983aceea6ca63c1a5c", null ],
-    [ "ToString", "d6/d4c/a06195.html#a61c3f0b723ff92ab388b5cd27cea3151", null ],
-    [ "data", "d6/d4c/a06195.html#ac0fb35a34d9ef399f00ab0bb146afd18", null ]
+    [ "~DatabaseUpdatePool", "d6/d4c/a06195.html#ac0431838d5a43c5323356b4c93c21157", null ],
+    [ "DirectExecute", "d6/d4c/a06195.html#a271fb5dffc1a589deaa5dd2fca756f82", null ],
+    [ "GetConnectionInfo", "d6/d4c/a06195.html#aab5bbf60204663389a536ea84c885538", null ],
+    [ "Query", "d6/d4c/a06195.html#a982c56cafb05142ed68d3e8a36a15ccd", null ]
 ];

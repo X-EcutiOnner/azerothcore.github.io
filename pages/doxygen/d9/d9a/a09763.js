@@ -1,9 +1,13 @@
 var a09763 =
 [
-    [ "PlayerLastSearcher", "d9/d9a/a09763.html#a0a4c736bbde38ccb0a0a8ceafdb751c7", null ],
-    [ "Visit", "d9/d9a/a09763.html#a25785fbe4cb8ac9a8753705b9df3b507", null ],
-    [ "Visit", "d9/d9a/a09763.html#a19e60fc9fc43ad3a718132a2884e41b0", null ],
-    [ "i_check", "d9/d9a/a09763.html#a93f5e1dd1f680cc9467671b59d2c5a12", null ],
-    [ "i_object", "d9/d9a/a09763.html#a2d9af6a6ef1105b19c49852fce17b8e6", null ],
-    [ "i_phaseMask", "d9/d9a/a09763.html#ad5bfaa4154c99e34515da98db7dccadf", null ]
+    [ "MessageDistDelivererToHostile", "d9/d9a/a09763.html#a4e1642660288eeb46867d4e19944cc78", null ],
+    [ "SendPacket", "d9/d9a/a09763.html#aced79e7b19918408fa4d81667fbeb7f0", null ],
+    [ "Visit", "d9/d9a/a09763.html#af9c5269b0266e9e28a70118e62d25e58", null ],
+    [ "Visit", "d9/d9a/a09763.html#a224eeb339614d7a9f5e43d498b245958", null ],
+    [ "Visit", "d9/d9a/a09763.html#a304c0be3c55bd2817abeaa1d53563a27", null ],
+    [ "Visit", "d9/d9a/a09763.html#ae2a44055a4363eeff81a799b8a93d74d", null ],
+    [ "i_distSq", "d9/d9a/a09763.html#a0fc7e00f191801869c3fd8eeae032af8", null ],
+    [ "i_message", "d9/d9a/a09763.html#ae10ac98c489ec48ed49daf835e7a361d", null ],
+    [ "i_phaseMask", "d9/d9a/a09763.html#a0a932cd193e847ee0cfddae0946e39d1", null ],
+    [ "i_source", "d9/d9a/a09763.html#a174aade6dc85233e8481a452f800ec0e", null ]
 ];

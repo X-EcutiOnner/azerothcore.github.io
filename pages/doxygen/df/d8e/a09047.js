@@ -1,8 +1,6 @@
 var a09047 =
 [
-    [ "BaseRune", "df/d8e/a09047.html#ad5a4b3afd246f5a4c071e3c4f350f132", null ],
-    [ "ConvertAura", "df/d8e/a09047.html#a41c55cb4c1b3f69c6a424359f60e34e1", null ],
-    [ "Cooldown", "df/d8e/a09047.html#a8eeb0f5208c29d43ab493a22f73eb0a6", null ],
-    [ "CurrentRune", "df/d8e/a09047.html#a2cebb551231f0364a1751e5d1a37fcda", null ],
-    [ "GracePeriod", "df/d8e/a09047.html#a3fa13f205dbaaca5bdcc7406f73b4e6a", null ]
+    [ "active", "df/d8e/a09047.html#a9460571d6fc219ab8c475aab34fc9494", null ],
+    [ "state", "df/d8e/a09047.html#a0600418cb460fdaf8093bfa609e796c8", null ],
+    [ "type", "df/d8e/a09047.html#a4c4a7d0f299ae4e2ceb146a741057032", null ]
 ];

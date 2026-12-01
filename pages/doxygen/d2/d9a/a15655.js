@@ -1,6 +1,6 @@
 var a15655 =
 [
-    [ "FilterTargets", "d2/d9a/a15655.html#ac4f353ac54e7a461d5411fd8eae33cc1", null ],
-    [ "PrepareSpellScript", "d2/d9a/a15655.html#a8cb8041b71dd3175b627fe7ec5b2c2f3", null ],
-    [ "Register", "d2/d9a/a15655.html#a07d56d19b95c8d24f6908815e4ceb13f", null ]
+    [ "npc_idol_room_spawnerAI", "d1/d30/a15659.html", "d1/d30/a15659" ],
+    [ "npc_idol_room_spawner", "d2/d9a/a15655.html#ac51fed89c27ebf6ae3cf65ca8909eab1", null ],
+    [ "GetAI", "d2/d9a/a15655.html#a3017caa645e98a7647ec42a43c025624", null ]
 ];

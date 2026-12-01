@@ -1,6 +1,7 @@
 var a28771 =
 [
-    [ "npc_spring_rabbitAI", "d1/d64/a28775.html", "d1/d64/a28775" ],
-    [ "npc_spring_rabbit", "d4/d1a/a28771.html#a4e2ed1f556edd535a8d262d7e0bdfa1a", null ],
-    [ "GetAI", "d4/d1a/a28771.html#a968933658fbcc7f7cbdfca90fd9a68dc", null ]
+    [ "npc_riggle_bassbaitAI", "d4/d1a/a28771.html#ad7a1a7a6f4c4ebb7ab93878ebb3a9a5b", null ],
+    [ "CheckTournamentState", "d4/d1a/a28771.html#aa7b4393b93be92fbb595648cede832be", null ],
+    [ "UpdateAI", "d4/d1a/a28771.html#ad0fca96e2c770ef179d98dcdd9aaca6e", null ],
+    [ "m_uiTimer", "d4/d1a/a28771.html#aec45a971a5b7aa574e905e9a2338fe90", null ]
 ];

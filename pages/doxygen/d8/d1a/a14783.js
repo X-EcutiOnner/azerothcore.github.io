@@ -1,20 +1,12 @@
 var a14783 =
 [
-    [ "npc_dark_iron_attack_generator", "d8/d1a/a14783.html#aef208e008b00af62710c8479bf7b6618", null ],
-    [ "AllowStart", "d8/d1a/a14783.html#a4c0bdf682ced38cd1555ac6c6dd82361", null ],
-    [ "FinishAttackDueToWin", "d8/d1a/a14783.html#abe15db24f6cd2c0c4c7fb5572635f09a", null ],
-    [ "FinishEventDueToLoss", "d8/d1a/a14783.html#ab2dc568f820e3b0b7c863f83e6ca45fc", null ],
-    [ "GetRandomBartender", "d8/d1a/a14783.html#aefe0e7e40ca5aad089aa27c5151e01fa", null ],
-    [ "JustEngagedWith", "d8/d1a/a14783.html#a7588ef6382ae081d76423f8233667c5b", null ],
-    [ "MoveInLineOfSight", "d8/d1a/a14783.html#ae21b69752a1e45eeef318ccf1e5a3b24", null ],
-    [ "PrepareEvent", "d8/d1a/a14783.html#a4371fcc13d221b843275d1d0e7f896fb", null ],
-    [ "Reset", "d8/d1a/a14783.html#ab9b3a7d524b8764ef9d00dac3ea75418", null ],
-    [ "SpellHit", "d8/d1a/a14783.html#a829946c679b3eff97b1eb3ede6cd91d8", null ],
-    [ "UpdateAI", "d8/d1a/a14783.html#a1038fdc5453c78ebaef26b305be23963", null ],
-    [ "events", "d8/d1a/a14783.html#a6692f1a74acae5ddebbe8dc8790db07a", null ],
-    [ "guzzlerCounter", "d8/d1a/a14783.html#a1a5cc21ee54e3d8d7acb1e3235d4e427", null ],
-    [ "kegCounter", "d8/d1a/a14783.html#a3282d8a556e6e3b84a9597c317722d8e", null ],
-    [ "revelerGUIDs", "d8/d1a/a14783.html#a873ec2bf87b3d616e60d26aa561258bf", null ],
-    [ "summons", "d8/d1a/a14783.html#a5ac0502b880031c937f915a7dbca2262", null ],
-    [ "thrown", "d8/d1a/a14783.html#ac372ce0664ec10b7f60026fa808a74d0", null ]
+    [ "npc_chained_spirit", "d8/d1a/a14783.html#a5f407e700a2086f971bed0e8c0def0db", null ],
+    [ "DoAction", "d8/d1a/a14783.html#a7205ef13ca0d164a9222c049bc582254", null ],
+    [ "JustDied", "d8/d1a/a14783.html#a3b405503231173e7ff7aa52e34f63da5", null ],
+    [ "MovementInform", "d8/d1a/a14783.html#a469a8fdc4a40857ff1dc0af9ead74d3c", null ],
+    [ "Reset", "d8/d1a/a14783.html#a2a8a8a429492511aac697878b5dc4cc3", null ],
+    [ "SetGUID", "d8/d1a/a14783.html#a794cf63fabc0c3f7ab9214750fa232a9", null ],
+    [ "UpdateAI", "d8/d1a/a14783.html#a38d14b69c71bf2902a916028580fbfad", null ],
+    [ "instance", "d8/d1a/a14783.html#ad5dd92208d6a23954fef6348f4abbd23", null ],
+    [ "revivePlayerGUID", "d8/d1a/a14783.html#a193fddae1d3eb84bc36842adbb1fe86a", null ]
 ];

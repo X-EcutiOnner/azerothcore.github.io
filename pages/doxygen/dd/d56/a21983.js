@@ -1,6 +1,6 @@
 var a21983 =
 [
-    [ "SACDeactivateEvent", "dd/d56/a21983.html#a14f1db2f3bf7e82d0e5c5b5135d46cf9", null ],
-    [ "Execute", "dd/d56/a21983.html#a12179c55d1999b3cd0cfc5d51d039a31", null ],
-    [ "_owner", "dd/d56/a21983.html#acc87b2f689bf2e6a3f19440dceb6ea6d", null ]
+    [ "npc_mindless_ghoulAI", "d3/d49/a21987.html", "d3/d49/a21987" ],
+    [ "npc_mindless_ghoul", "dd/d56/a21983.html#ac5bf71e719c0df04687f426a022fd65e", null ],
+    [ "GetAI", "dd/d56/a21983.html#ac5a087aa742827dc8eb0f3dc195920ec", null ]
 ];

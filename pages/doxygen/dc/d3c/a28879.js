@@ -1,5 +1,6 @@
 var a28879 =
 [
-    [ "npc_suns_reach_reclamation", "dc/d3c/a28879.html#aa66b75aa1a4a96a97c4d2c4e42e3d6bb", null ],
-    [ "OnQuestReward", "dc/d3c/a28879.html#aa403d14fccda7adbec1ffeb765079c25", null ]
+    [ "npc_fireworkAI", "d6/d26/a28883.html", "d6/d26/a28883" ],
+    [ "npc_firework", "dc/d3c/a28879.html#a9efb6ed098e4eb3e24c30393cb5cb45d", null ],
+    [ "GetAI", "dc/d3c/a28879.html#a9732f7b6eb8b3638bb6280ff7a71bcf7", null ]
 ];

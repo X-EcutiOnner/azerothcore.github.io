@@ -1,6 +1,8 @@
 var a24395 =
 [
-    [ "npc_lord_illidan_stormrageAI", "da/dea/a24399.html", "da/dea/a24399" ],
-    [ "npc_lord_illidan_stormrage", "d5/d4a/a24395.html#ad2f213749e170ec4f9903396d132f5f3", null ],
-    [ "GetAI", "d5/d4a/a24395.html#a9aaedc4326b90621965dad522f4af897", null ]
+    [ "npc_captain_saeedAI", "da/dea/a24399.html", "da/dea/a24399" ],
+    [ "npc_captain_saeed", "d5/d4a/a24395.html#a8a5bee9f908b10451b8d4720dff85670", null ],
+    [ "GetAI", "d5/d4a/a24395.html#aa6a232f6c2dd39483273cac41af9a7d7", null ],
+    [ "OnGossipHello", "d5/d4a/a24395.html#a7db9b76578743d4ee96b2c4f11dc265c", null ],
+    [ "OnGossipSelect", "d5/d4a/a24395.html#a8ace4d924b6f33312d914fb6ce1e0ea6", null ]
 ];

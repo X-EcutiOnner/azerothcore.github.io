@@ -1,7 +1,6 @@
 var a15631 =
 [
-    [ "FilterTargets", "d6/d01/a15631.html#a59e477333a54ec828a429d15b35d4936", null ],
-    [ "HandleScript", "d6/d01/a15631.html#a983fe53aa52e53a45685055fde04a3b7", null ],
-    [ "PrepareSpellScript", "d6/d01/a15631.html#a873e7766aa1cb6ebabbc77c31db6701c", null ],
-    [ "Register", "d6/d01/a15631.html#a45ac61990990f16c98eaa7136297afc5", null ]
+    [ "instance_ragefire_chasm_InstanceMapScript", "de/dd4/a15635.html", "de/dd4/a15635" ],
+    [ "instance_ragefire_chasm", "d6/d01/a15631.html#ab7f27d3e73b24d16dcf9b114f7dd4b36", null ],
+    [ "GetInstanceScript", "d6/d01/a15631.html#a0568996a61ef91688b9f223cb3782e5a", null ]
 ];

@@ -1,11 +1,14 @@
 var a12631 =
 [
-    [ "pet_commandscript", "dc/d20/a12631.html#a84595dcb908398e80deee0b0aa47e335", null ],
-    [ "GetCommands", "dc/d20/a12631.html#a01026a4936774d2225d10e0f6e27b08c", null ],
-    [ "HandlePetCreateCommand", "dc/d20/a12631.html#a993d06169aa0b0c4bbda38e124b6eea9", null ],
-    [ "HandlePetDeleteCommand", "dc/d20/a12631.html#a728201526e905b025aba5e6b030c288b", null ],
-    [ "HandlePetLearnCommand", "dc/d20/a12631.html#a59a2a6bd9af23fe3a775319216337bda", null ],
-    [ "HandlePetListCommand", "dc/d20/a12631.html#aeaa05b073553c0c0758ea99d982ce1cc", null ],
-    [ "HandlePetRenameCommand", "dc/d20/a12631.html#a556529bfe267eb618410b63065b7096c", null ],
-    [ "HandlePetUnlearnCommand", "dc/d20/a12631.html#ae6d785cdde773b107ba5e619b039f7b8", null ]
+    [ "deserter_commandscript", "dc/d20/a12631.html#aebaaf99b9c5959f3f3418e13e252fb95", null ],
+    [ "GetCommands", "dc/d20/a12631.html#ab5b48b9dde89c9215c51560f26324649", null ],
+    [ "HandleDeserterAdd", "dc/d20/a12631.html#abe8c428ec09d341bb9f49882b7c071e2", null ],
+    [ "HandleDeserterBGAdd", "dc/d20/a12631.html#a11fba09d369e7244244887947a91369e", null ],
+    [ "HandleDeserterBGRemove", "dc/d20/a12631.html#a9bf4e146ef0f4f0cb2508c4953f8a647", null ],
+    [ "HandleDeserterBGRemoveAll", "dc/d20/a12631.html#a419d404315e91b6cac1bfd3ac225a8fd", null ],
+    [ "HandleDeserterInstanceAdd", "dc/d20/a12631.html#aabd2b23e2dc61fac10890077b41d8179", null ],
+    [ "HandleDeserterInstanceRemove", "dc/d20/a12631.html#a3197e5228284ba50da7f3a31b3e76060", null ],
+    [ "HandleDeserterInstanceRemoveAll", "dc/d20/a12631.html#adc6ad2f406fcb58ba64d2b6fd47281e2", null ],
+    [ "HandleDeserterRemove", "dc/d20/a12631.html#a210dc9a7eddede6fe976157d6b22b683", null ],
+    [ "HandleDeserterRemoveAll", "dc/d20/a12631.html#a6274f79b9884586069f94137b44d89e9", null ]
 ];

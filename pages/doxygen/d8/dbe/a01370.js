@@ -1,5 +1,4 @@
 var a01370 =
 [
-    [ "FleeingMovementGenerator< T >", "d7/db8/a10529.html", "d7/db8/a10529" ],
-    [ "TimedFleeingMovementGenerator", "d0/d23/a10533.html", "d0/d23/a10533" ]
+    [ "ScriptRegistry< GlobalScript >", "d8/dbe/a01370.html#aab5e9d371cdc72eb5a60f210f00cdc34", null ]
 ];

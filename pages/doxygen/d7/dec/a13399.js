@@ -1,11 +1,15 @@
 var a13399 =
 [
-    [ "npc_kilrek", "d7/dec/a13399.html#a853aa53d3e03aebe07c939eaf1b1c9c2", null ],
-    [ "JustDied", "d7/dec/a13399.html#a314ed9f73c6a9c991c7eb2690e0f7c1c", null ],
-    [ "JustEngagedWith", "d7/dec/a13399.html#a3a60a3bdb5a2876e325a26964bab21ac", null ],
-    [ "Reset", "d7/dec/a13399.html#ae0b375abe5ec909cfaff96c257da0325", null ],
-    [ "UpdateAI", "d7/dec/a13399.html#acf402b43e91b1f488ef8b9e3ed5092c4", null ],
-    [ "_scheduler", "d7/dec/a13399.html#a93663ee806385f617e81a03062dd94d6", null ],
-    [ "instance", "d7/dec/a13399.html#a13b969fa86ef57f9508117a73252a36b", null ],
-    [ "TerestianGUID", "d7/dec/a13399.html#a411476da379bf687cd007e25ba11280e", null ]
+    [ "boss_moroes", "d7/dec/a13399.html#ae477dcfd679dd7943ddd133bb0dd89df", null ],
+    [ "CheckGuestsInRoom", "d7/dec/a13399.html#ad34daa424532003e8da616aed3df6c82", null ],
+    [ "GetRandomGuest", "d7/dec/a13399.html#a73f4b3c1a3a46261cf62143f8359b55e", null ],
+    [ "InitializeGuests", "d7/dec/a13399.html#a815ca169e0787c92c09a5803007355aa", null ],
+    [ "JustDied", "d7/dec/a13399.html#a7d425d58b1e64ef174ff92e1263de544", null ],
+    [ "JustEngagedWith", "d7/dec/a13399.html#aa0bf31d8298b4ec6ce205cefd0766194", null ],
+    [ "KilledUnit", "d7/dec/a13399.html#a3d28056a0d26d426d84363fb0c4f7e4d", null ],
+    [ "Reset", "d7/dec/a13399.html#a677f2b8375981d904183dd804f4b32b8", null ],
+    [ "UpdateAI", "d7/dec/a13399.html#aa639032a49b3e9bd4209d17e0863db32", null ],
+    [ "_activeGuests", "d7/dec/a13399.html#a651f53f476f205785d596ed9d52fdb89", null ],
+    [ "_events2", "d7/dec/a13399.html#ae1c0474e0a940a803d82d3fe6d3ff37f", null ],
+    [ "_vanished", "d7/dec/a13399.html#a60d99b80815a2b2626638d6410ce64a2", null ]
 ];

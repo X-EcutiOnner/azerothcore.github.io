@@ -1,7 +1,7 @@
 var a21723 =
 [
-    [ "HandleScriptEffect", "d8/dc2/a21723.html#a0c6b2f8713f59b3048224f0cb7786913", null ],
-    [ "PrepareSpellScript", "d8/dc2/a21723.html#adf4c5fb99c1ea11c984bffd9b54ee7ce", null ],
-    [ "Register", "d8/dc2/a21723.html#acef977e377c9d6e638056223256da4ef", null ],
-    [ "Validate", "d8/dc2/a21723.html#aaecfe98d6c72c2675bf83d586588dbc0", null ]
+    [ "npc_azure_invader", "d8/dc2/a21723.html#a6b7fcdd4e5166a932e85fcc6ec57d086", null ],
+    [ "Reset", "d8/dc2/a21723.html#a51d349d0254f2d5a67f27298952fbb06", null ],
+    [ "UpdateAI", "d8/dc2/a21723.html#a6677b18604e15017d15f1d3b0386cfae", null ],
+    [ "_events", "d8/dc2/a21723.html#ac178244e22f71a15d7af91946cf961ef", null ]
 ];

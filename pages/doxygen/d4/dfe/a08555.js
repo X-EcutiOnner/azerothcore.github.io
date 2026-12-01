@@ -1,11 +1,10 @@
 var a08555 =
 [
-    [ "FormationMgr", "d4/dfe/a08555.html#ade1aa22473c112aed65d537929b07908", null ],
-    [ "~FormationMgr", "d4/dfe/a08555.html#a8f3ee00e25ebacfb71b71b9e7d63f6e0", null ],
-    [ "AddCreatureToGroup", "d4/dfe/a08555.html#aef758bdbc8f93c8981aedd51d7e10a07", null ],
-    [ "instance", "d4/dfe/a08555.html#a871fec234a94e4adae07315a008acec3", null ],
-    [ "LoadCreatureFormations", "d4/dfe/a08555.html#af0ecde62fc5c4a3a2b3be16c58f51fde", null ],
-    [ "RemoveCreatureFromGroup", "d4/dfe/a08555.html#a6ecac2b9dcdc8db2cd7a0bd1be0fd364", null ],
-    [ "CreatureGroupMap", "d4/dfe/a08555.html#ac11a3dfbe6a4f7df01d966f14b0aecd9", null ],
-    [ "CreatureGroupMembers", "d4/dfe/a08555.html#a565b84716797791f01e7be19b65fd996", null ]
+    [ "AssistDelayEvent", "d4/dfe/a08555.html#a022b9cf38b8e059df2dceca38e366b7d", null ],
+    [ "AssistDelayEvent", "d4/dfe/a08555.html#a5371fc2a2f9334b821058b96d0c6bc13", null ],
+    [ "AddAssistant", "d4/dfe/a08555.html#a987303ec41927528e9a5abfd9ab75512", null ],
+    [ "Execute", "d4/dfe/a08555.html#a5afd295abeb1295e43f48b8951b24c35", null ],
+    [ "m_assistants", "d4/dfe/a08555.html#ac6de6befda582bd38f92afda01204e94", null ],
+    [ "m_owner", "d4/dfe/a08555.html#aabcce364c8009e8172b9d090059ce48c", null ],
+    [ "m_victim", "d4/dfe/a08555.html#a47aff9ce39f5fec3718d6564e53b799e", null ]
 ];

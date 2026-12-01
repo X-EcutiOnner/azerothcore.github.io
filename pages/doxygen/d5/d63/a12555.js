@@ -1,12 +1,7 @@
 var a12555 =
 [
-    [ "group_commandscript", "d5/d63/a12555.html#ad2890427cfe3649b2e0fe0896693372c", null ],
-    [ "GetCommands", "d5/d63/a12555.html#a5e7e069c58ecc5baca4ef1118e6c143e", null ],
-    [ "HandleGroupDisbandCommand", "d5/d63/a12555.html#a538539340a697e02453ddcfa669fb646", null ],
-    [ "HandleGroupInvitesCommand", "d5/d63/a12555.html#a614878b840aee6bab067db81fa59a8c7", null ],
-    [ "HandleGroupJoinCommand", "d5/d63/a12555.html#a382e8532c653464e90b45569e813ae37", null ],
-    [ "HandleGroupLeaderCommand", "d5/d63/a12555.html#a899858a63add3c68e0e1446d29216c00", null ],
-    [ "HandleGroupListCommand", "d5/d63/a12555.html#a1b841d1c4bc59b56f2d166767089b93f", null ],
-    [ "HandleGroupRemoveCommand", "d5/d63/a12555.html#a2bbb27e0f221ce533f0b0e94e944f7fb", null ],
-    [ "HandleGroupReviveCommand", "d5/d63/a12555.html#a13968d61ec037aacc8070bc675290f94", null ]
+    [ "map", "d5/d63/a12555.html#ab52fa79b07a9fad5b0cf8a28669a94eb", null ],
+    [ "pallid", "d5/d63/a12555.html#a0693df9090f40b7b1b8dba0003b6092e", null ],
+    [ "pallidGuid", "d5/d63/a12555.html#ae78b3d7448e8f43a993f46208039f0b1", null ],
+    [ "zoneId", "d5/d63/a12555.html#ad035d67dce95aa1ad7a1f39b1cf7b847", null ]
 ];

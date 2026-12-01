@@ -1,5 +1,12 @@
 var a15583 =
 [
-    [ "npc_hive_zara_swarmer", "d8/dd7/a15583.html#a374fa63e210e0be8a074af9199126a9e", null ],
-    [ "PathEndReached", "d8/dd7/a15583.html#a3b3510bd00853395b756e1d83d96a474", null ]
+    [ "boss_isalien", "d8/dd7/a15583.html#a736a25e60ae367a45c7d6451be96126d", null ],
+    [ "DamageTaken", "d8/dd7/a15583.html#a95d461e099193b5e2c1363acb1b5939a", null ],
+    [ "JustDied", "d8/dd7/a15583.html#a6544b5eb398eb2fc9cae05709e4a5cc1", null ],
+    [ "JustEngagedWith", "d8/dd7/a15583.html#a719b2b72f86732f90d55efb90dd6a5a5", null ],
+    [ "JustSummoned", "d8/dd7/a15583.html#a84a94a1a8889b48cd02d5cb6a205a487", null ],
+    [ "Reset", "d8/dd7/a15583.html#a4995c18e2baa62d05717617d0b1e3529", null ],
+    [ "UpdateAI", "d8/dd7/a15583.html#aa067bea34557a4b2fe840ef305852bc0", null ],
+    [ "_phase", "d8/dd7/a15583.html#a954bbd32948e6c416197199d96142056", null ],
+    [ "_scheduler", "d8/dd7/a15583.html#a8eb56a907e3395b9e81588aab7c07ca6", null ]
 ];

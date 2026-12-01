@@ -1,9 +1,6 @@
 var a24303 =
 [
-    [ "npc_bessyAI", "d1/d45/a24303.html#ad1300a563888b34689bedf97c387707c", null ],
-    [ "JustDied", "d1/d45/a24303.html#af98e9235b2432b619e4cc01c0c1111ef", null ],
-    [ "JustSummoned", "d1/d45/a24303.html#a4197fb122299fd152e5da335bb832ae5", null ],
-    [ "Reset", "d1/d45/a24303.html#aed64386629e52c3b65abadde54a63cc4", null ],
-    [ "WaypointReached", "d1/d45/a24303.html#a4611a8f41f66a1a846fb42ba1d4062c8", null ],
-    [ "WaypointReached", "d1/d45/a24303.html#a0d1122895c25211ca4c71cb651f13cef", null ]
+    [ "go_apexis_relic", "d1/d45/a24303.html#a91ff5a986ee62b628456e9f5c75f6bc9", null ],
+    [ "OnGossipHello", "d1/d45/a24303.html#ae8f7167ba5b973881e32d604691dc15a", null ],
+    [ "OnGossipSelect", "d1/d45/a24303.html#a025cc7cc9c69f0eb461445170972ab52", null ]
 ];

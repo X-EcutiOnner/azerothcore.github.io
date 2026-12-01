@@ -1,8 +1,10 @@
 var a27167 =
 [
-    [ "HandleEffectApply", "d9/d8a/a27167.html#aed959961fcd07649cd4914fcd38a3214", null ],
-    [ "if", "d9/d8a/a27167.html#a1518c08cb3b5cb716b8bd01692a5160d", null ],
-    [ "PrepareAuraScript", "d9/d8a/a27167.html#a42167bc6bf7992debea8582680251da4", null ],
-    [ "Register", "d9/d8a/a27167.html#aa2c23abd2b90a276bd7980cadc0397a4", null ],
-    [ "AuraEffectHandleModes", "d9/d8a/a27167.html#ac886dec8a2ce55af4ec58ab068c589fa", null ]
+    [ "CalculateAmount", "d9/d8a/a27167.html#a5d4549ac73b46382c1beddbb65257ad0", null ],
+    [ "CheckDropCharge", "d9/d8a/a27167.html#a69bcdbce43cee47873a2ba54ff03d928", null ],
+    [ "HandleUpdateSpellclick", "d9/d8a/a27167.html#a89956d7f3a6404d5b60e46034867c82c", null ],
+    [ "InitializeAmount", "d9/d8a/a27167.html#a4b0656e78d748d974d6d77a43cfa7910", null ],
+    [ "PrepareAuraScript", "d9/d8a/a27167.html#a7cbdc79c63306a8fcfcc06180998a290", null ],
+    [ "Register", "d9/d8a/a27167.html#a2252719e6ea995b85b7b0c5ecb6a26d3", null ],
+    [ "_remainingAmount", "d9/d8a/a27167.html#aa9a60ff01b89cb7c800d068e92c00ce3", null ]
 ];

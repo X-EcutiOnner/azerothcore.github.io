@@ -1,8 +1,6 @@
 var a24771 =
 [
-    [ "HandleDamage", "d2/d64/a24771.html#a2c5149eb0b6698240c25b63e71af0854", null ],
-    [ "PrepareSpellScript", "d2/d64/a24771.html#a8a19b594de9ba23a59e22db7d05eb60d", null ],
-    [ "Register", "d2/d64/a24771.html#ad29179d9159700b52b0c21a779cd060b", null ],
-    [ "Suicide", "d2/d64/a24771.html#a981f8547eae9b317111bf9a7016510ab", null ],
-    [ "Validate", "d2/d64/a24771.html#aa2c3399146b15f754e073e4fa08f3d5a", null ]
+    [ "HandlePeriodic", "d2/d64/a24771.html#a9d94b55656848d5b9f943b9b3bbfd889", null ],
+    [ "PrepareAuraScript", "d2/d64/a24771.html#a6b76add02d3a1eeddd845c4f97d0632a", null ],
+    [ "Register", "d2/d64/a24771.html#aa8c6fc66e1483370681ae6f7fdf5b676", null ]
 ];

@@ -1,9 +1,8 @@
 var a30051 =
 [
-    [ "CountQuestOnCreature", "df/d43/a30051.html#a4bf05b65d940e61567667d0939e177e5", null ],
-    [ "SetUp", "df/d43/a30051.html#a4788953a58bbea222cf59662b4427e72", null ],
-    [ "SimulateReload", "df/d43/a30051.html#a8eab2618428296763f8fd3d2159ce7a3", null ],
-    [ "SimulateSpawn1Object", "df/d43/a30051.html#a82c53349ba3754a75b2c1570fe413d09", null ],
-    [ "TearDown", "df/d43/a30051.html#acf6a952f91cf2eaeea693aaf761cde91", null ],
-    [ "creatureQuestMap", "df/d43/a30051.html#a7bdf871c2e47b693c1ede58c1f596ae1", null ]
+    [ "SetUp", "df/d43/a30051.html#a72263bcd7a57c9dde376a55d491c16be", null ],
+    [ "TearDown", "df/d43/a30051.html#a0212d5e3ace33a35adce8dfc782babf9", null ],
+    [ "PERM_A", "df/d43/a30051.html#af731a3059dc701385facc03041a6c9b5", null ],
+    [ "PERM_B", "df/d43/a30051.html#aaa3046adc81ef5afaf83d914638a46d4", null ],
+    [ "PERM_C", "df/d43/a30051.html#a9a9e678ca868669ec99f8e2fc0348372", null ]
 ];

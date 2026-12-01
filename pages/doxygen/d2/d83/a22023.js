@@ -1,6 +1,6 @@
 var a22023 =
 [
-    [ "npc_spiritual_insightAI", "d2/d83/a22023.html#ab173cd8b623fcf8c36406155c91bc4db", null ],
-    [ "GetSpeachId", "d2/d83/a22023.html#ad2dd22651470f47e7a7ba6f687ba54e9", null ],
-    [ "IsSummonedBy", "d2/d83/a22023.html#ab6b39190d1195915ea0b4b191d864da6", null ]
+    [ "HandleSendEvent", "d2/d83/a22023.html#a8b8276833404f3f69c3b7f97d95b6982", null ],
+    [ "PrepareSpellScript", "d2/d83/a22023.html#aa632d381ac415feaf226f55fc2cd8520", null ],
+    [ "Register", "d2/d83/a22023.html#a72673f5054cf269cc8da511441f7bd66", null ]
 ];

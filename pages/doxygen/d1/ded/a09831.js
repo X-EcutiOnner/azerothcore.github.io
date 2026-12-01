@@ -1,8 +1,9 @@
 var a09831 =
 [
-    [ "NearestAttackableNoTotemUnitInObjectRangeCheck", "d1/ded/a09831.html#a1f0bf90a7b9c57d05c54e3db6827aec1", null ],
-    [ "operator()", "d1/ded/a09831.html#a08f8e473914c8a7bddbf26568294c18b", null ],
-    [ "i_obj", "d1/ded/a09831.html#a949ff3bcc3530206d83512d293647a2b", null ],
-    [ "i_owner", "d1/ded/a09831.html#a64f58427bbab3276bdc53450b33eca12", null ],
-    [ "i_range", "d1/ded/a09831.html#af52388830cec17e32b1d368739b4555a", null ]
+    [ "PlayerSearcher", "d1/ded/a09831.html#a7247fcab3841996ed5d699696fb21557", null ],
+    [ "Visit", "d1/ded/a09831.html#ab2544b79869ba4de9772b1bff7c40704", null ],
+    [ "Visit", "d1/ded/a09831.html#abdb4dfeb80101e9e4bf0e46cab5a1f7b", null ],
+    [ "i_check", "d1/ded/a09831.html#a58c24b81eec33c9ba8fe8145ee3679b4", null ],
+    [ "i_object", "d1/ded/a09831.html#a70b071a2fccb4ff29fd614d1447e87ad", null ],
+    [ "i_phaseMask", "d1/ded/a09831.html#a6dd83612b7f0d00035a7efb8d970afc6", null ]
 ];

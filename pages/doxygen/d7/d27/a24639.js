@@ -1,7 +1,8 @@
 var a24639 =
 [
-    [ "CheckCast", "d7/d27/a24639.html#a0e4e62a9b1763619170b6da8487e7ee1", null ],
-    [ "HandleDummy", "d7/d27/a24639.html#ac7084a563e98760d58dfbcafdd7cde11", null ],
-    [ "PrepareSpellScript", "d7/d27/a24639.html#a465da282630352a289d5daae7ccb1d01", null ],
-    [ "Register", "d7/d27/a24639.html#ae668f0c45a74d56d1be5be29309c9f6d", null ]
+    [ "npc_pet_dk_ghoul", "d7/d27/a24639.html#aff3b8dc660a7e263c6e30960819b4ffa", null ],
+    [ "IsSummonedBy", "d7/d27/a24639.html#ae6ea5ad522229289a16d5be1e52181f6", null ],
+    [ "JustDied", "d7/d27/a24639.html#a6095e3619b470283b9875b90e2805b54", null ],
+    [ "UpdateAI", "d7/d27/a24639.html#a55ed58a264bd30cc4f891dc1e6d2fe03", null ],
+    [ "_summonTargetGUID", "d7/d27/a24639.html#aaca50b80273c75a48ee366fc07a3a3d0", null ]
 ];

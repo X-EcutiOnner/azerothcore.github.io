@@ -1,15 +1,18 @@
 var a08599 =
 [
-    [ "Minion", "d6/d49/a08599.html#a3979ae40c594699ac2a276184543b2c5", null ],
-    [ "GetDebugInfo", "d6/d49/a08599.html#a1f9800abdfa2126e593a6ae169f20024", null ],
-    [ "GetFollowAngle", "d6/d49/a08599.html#a6b4a4409bd7a8ff455bb13f8c4e5560a", null ],
-    [ "GetOwner", "d6/d49/a08599.html#a4610f459936e40b530dae8429f139cfe", null ],
-    [ "InitStats", "d6/d49/a08599.html#ad11b2900e990e2b5ba7d10b811cd1e5d", null ],
-    [ "IsGuardianPet", "d6/d49/a08599.html#a63335ad34731e8a26ab027bf690f9d4d", null ],
-    [ "IsPetGhoul", "d6/d49/a08599.html#ae56acaeea6d1cf9735345cb784f3dcd3", null ],
-    [ "RemoveFromWorld", "d6/d49/a08599.html#a35f8314d0a4bafeba1987eb0b1ececf3", null ],
-    [ "setDeathState", "d6/d49/a08599.html#ab954627fc409e08616cf080974d30a82", null ],
-    [ "SetFollowAngle", "d6/d49/a08599.html#a3b7be3e8dc649b939056ee6a5a66c506", null ],
-    [ "m_followAngle", "d6/d49/a08599.html#a02806f2eae429a33e0d2b0c115892c77", null ],
-    [ "m_owner", "d6/d49/a08599.html#a135c4341d5f617d1f69ee9f7deeea755", null ]
+    [ "CreatureData", "d6/d49/a08599.html#a0d796f16134182d2c66d60e950ec570c", null ],
+    [ "curhealth", "d6/d49/a08599.html#a8d792fe1be63517b89beeb7dc16bc59e", null ],
+    [ "curmana", "d6/d49/a08599.html#a9282b4137e892574d3326273c19b7333", null ],
+    [ "currentwaypoint", "d6/d49/a08599.html#ac58e514339c9c60ce78876a7c1ef50f1", null ],
+    [ "displayid", "d6/d49/a08599.html#a51bd5a47d052accca3944095253d0d7a", null ],
+    [ "dynamicflags", "d6/d49/a08599.html#a25d7752e9510c8019469b8a09ce1b059", null ],
+    [ "equipmentId", "d6/d49/a08599.html#ac2d910ad95ea363dbe0a685d5db6cc79", null ],
+    [ "id", "d6/d49/a08599.html#a2e2c3a5008f3d5aba0b6903586d3f83e", null ],
+    [ "id2", "d6/d49/a08599.html#a7632a7510b2a868b926a6ea21bf07e7f", null ],
+    [ "id3", "d6/d49/a08599.html#a934d70093ff85a859a80f672c96888b2", null ],
+    [ "movementType", "d6/d49/a08599.html#a5574b3c7c3976325c72f2d49a91d1ef3", null ],
+    [ "npcflag", "d6/d49/a08599.html#a3de7f5eeb02d6c90c2ef4da7752ea87e", null ],
+    [ "spawntimesecs", "d6/d49/a08599.html#a1f0910de3138ea16397173c9821acf35", null ],
+    [ "unit_flags", "d6/d49/a08599.html#a6dc0af68922ece07d5a0d86e361ce51e", null ],
+    [ "wander_distance", "d6/d49/a08599.html#a05ac0d5358ba012c40155efee608772e", null ]
 ];

@@ -104,24 +104,33 @@ $(document).ready(function(){initNavTree('d6/d91/a12279.html','../../'); initRes
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">CreatureTextLocalizer&lt; Builder &gt; Member List</div></div>
+  <div class="headertitle"><div class="title">AuraScript::EffectCalcSpellModHandler Member List</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>This is the complete list of members for <a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a>, including all inherited members.</p>
+<p>This is the complete list of members for <a class="el" href="../../d6/d91/a12279.html">AuraScript::EffectCalcSpellModHandler</a>, including all inherited members.</p>
 <table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#a1d8d97d3e423810d044a8155b182899d">_builder</a></td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#adf9260955b0141e85ff47c66350244e2">_msgType</a></td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#a660b352a1c1855f4b10a8aebef88133f">_packetCache</a></td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#a799f1007b9977224d71da1451c3454e1">CreatureTextLocalizer</a>(Builder const &amp;builder, ChatMsg msgType)</td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#ab2c364aa9d45ca2267db2641b26821f7">operator()</a>(Player *player)</td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#a1a03d45dfd3c6c5f6f4995d5efe238a5">~CreatureTextLocalizer</a>()</td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">CreatureTextLocalizer&lt; Builder &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#a5ca2a9c329a7dbbb7e835849ca4479aa">Call</a>(AuraScript *auraScript, AuraEffect const *aurEff, SpellModifier *&amp;spellMod)</td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">AuraScript::EffectCalcSpellModHandler</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../dd/dbf/a12203.html#a7fff405a99c65d3e846463ca29a8ddfd">Check</a>(SpellInfo const *spellInfo, uint8 effIndex)</td><td class="entry"><a class="el" href="../../dd/dbf/a12203.html">_SpellScript::EffectAuraNameCheck</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../da/d4f/a12259.html#a8c300ca68c3ff6f74b230835c566fd60">CheckEffect</a>(SpellInfo const *spellInfo, uint8 effIndex) override</td><td class="entry"><a class="el" href="../../da/d4f/a12259.html">AuraScript::EffectBase</a></td><td class="entry"><span class="mlabel">virtual</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../dd/dbf/a12203.html#abcf90ed5a832b5fe5ce3913a812da05d">effAurName</a></td><td class="entry"><a class="el" href="../../dd/dbf/a12203.html">_SpellScript::EffectAuraNameCheck</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../dd/dbf/a12203.html#a4b10ec0fcb3ffd841cf790574875017d">EffectAuraNameCheck</a>(uint16 _effAurName)</td><td class="entry"><a class="el" href="../../dd/dbf/a12203.html">_SpellScript::EffectAuraNameCheck</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../da/d4f/a12259.html#ab02f9f344e2f32ad59b35993d5c8f819">EffectBase</a>(uint8 _effIndex, uint16 _effName)</td><td class="entry"><a class="el" href="../../da/d4f/a12259.html">AuraScript::EffectBase</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#abe81396a3f1c1b3b07c10cf0e191546c">EffectCalcSpellModHandler</a>(AuraEffectCalcSpellModFnType _pEffectHandlerScript, uint8 _effIndex, uint16 _effName)</td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">AuraScript::EffectCalcSpellModHandler</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#a4a197e061d918dfba2bc486f3393b00d">EffectHook</a>(uint8 _effIndex)</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#ab5eb48ef7ac903938f92db0e856e0295">effIndex</a></td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#ab818ed274cfd66ecc565b8535b751517">EffIndexToString</a>()</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#a31faa86590e22f5ab3ca518f4df02840">GetAffectedEffectsMask</a>(SpellInfo const *spellInfo)</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#a697041ffa562bb6fff792beb159c7af2">IsEffectAffected</a>(SpellInfo const *spellInfo, uint8 effIndex)</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d6/d91/a12279.html#a15c0b24641cb04f31bb3d651dae59448">pEffectHandlerScript</a></td><td class="entry"><a class="el" href="../../d6/d91/a12279.html">AuraScript::EffectCalcSpellModHandler</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../da/d4f/a12259.html#ab6f5b2a7ec1183206110eac9a21a7de5">ToString</a>()</td><td class="entry"><a class="el" href="../../da/d4f/a12259.html">AuraScript::EffectBase</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#aa234f63b530764d12064acbe3f5c9299">~EffectHook</a>()</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"><span class="mlabel">inline</span><span class="mlabel">virtual</span></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Oct 13 2026 02:15:22 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:33:37 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

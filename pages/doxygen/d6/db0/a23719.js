@@ -1,7 +1,12 @@
 var a23719 =
 [
-    [ "PeriodicTick", "d6/db0/a23719.html#a53541105e40202e4a73ecc38d84e9eca", null ],
-    [ "PrepareAuraScript", "d6/db0/a23719.html#a79c8829a86db535e254db009d5286430", null ],
-    [ "Register", "d6/db0/a23719.html#a58cd762eb10d224bb188aaf167c816b9", null ],
-    [ "Validate", "d6/db0/a23719.html#a0a4a1c0b460f7a0ade6ddbbedc893c6f", null ]
+    [ "boss_swamplord_muselek", "d6/db0/a23719.html#a94ca982b8b9c1785a59040d23e72fc0e", null ],
+    [ "AttackStart", "d6/db0/a23719.html#a0732fdf14c972ae955eb43417a6d86a1", null ],
+    [ "CanShootVictim", "d6/db0/a23719.html#af84af5e4b344fc5f5da9f2047519710a", null ],
+    [ "JustDied", "d6/db0/a23719.html#a4020748c43bf03cb338e3d64a1dfd840", null ],
+    [ "JustEngagedWith", "d6/db0/a23719.html#a777a9c53491e6b29713c515ea13469bc", null ],
+    [ "KilledUnit", "d6/db0/a23719.html#a9f2afd6aacb9befa956079a42fbace37", null ],
+    [ "Reset", "d6/db0/a23719.html#a6e03d7feca2de668c82d8f056d95fc6a", null ],
+    [ "_canChase", "d6/db0/a23719.html#aca3298f0e9bbbd7366f4e6456cfff621", null ],
+    [ "_markTarget", "d6/db0/a23719.html#a957d3f9ad935dbfa0537c75e39316ce3", null ]
 ];

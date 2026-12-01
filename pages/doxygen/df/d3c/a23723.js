@@ -1,10 +1,8 @@
 var a23723 =
 [
-    [ "boss_kelidan_the_breaker", "df/d3c/a23723.html#a6774e4a0315b30266f6c55da608cd193", null ],
-    [ "ApplyImmunities", "df/d3c/a23723.html#adc84fae23d68c0c75ac21c3f3b32973a", null ],
-    [ "DoAction", "df/d3c/a23723.html#a3fa0117ce1079f651025116684f5e2f4", null ],
-    [ "JustDied", "df/d3c/a23723.html#a4d3f0171b7889a96f19999b28e549866", null ],
-    [ "JustEngagedWith", "df/d3c/a23723.html#a12eb8fb73353042e4bb4ea31cbdc1c3c", null ],
-    [ "KilledUnit", "df/d3c/a23723.html#a1c1613b165c25025a2a11bf3c38d6747", null ],
-    [ "Reset", "df/d3c/a23723.html#a46c592f6c46ea568ad368702e1640e06", null ]
+    [ "boss_the_black_stalker", "df/d3c/a23723.html#ac33519b374509cefe43b8e97701719ee", null ],
+    [ "JustEngagedWith", "df/d3c/a23723.html#a9031543d8ad4b7869e8472a1bf369a4e", null ],
+    [ "JustSummoned", "df/d3c/a23723.html#a9e0299a99df83abb7de476a765b667b9", null ],
+    [ "SummonedCreatureDies", "df/d3c/a23723.html#aede25dbe426ec26ccb0509eca0c9c6af", null ],
+    [ "UpdateAI", "df/d3c/a23723.html#a441d3a7e3d9b98703f5870c4ddb4b88c", null ]
 ];

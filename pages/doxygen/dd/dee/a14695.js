@@ -1,6 +1,5 @@
 var a14695 =
 [
-    [ "LaunchHit", "dd/dee/a14695.html#a715c86c4057fe8c60abf02d895ac3c5a", null ],
-    [ "PrepareSpellScript", "dd/dee/a14695.html#a4ad316b68d84921255577aedabb5ad3f", null ],
-    [ "Register", "dd/dee/a14695.html#a50fa3ede9bebb2b54c4ec10091017c07", null ]
+    [ "at_zulgurub_bridge_speech", "dd/dee/a14695.html#a0ef9d44dc98ddee8fe5133862339808d", null ],
+    [ "_OnTrigger", "dd/dee/a14695.html#a1a3dbb3cbfbeb50c653134b8bae773f0", null ]
 ];

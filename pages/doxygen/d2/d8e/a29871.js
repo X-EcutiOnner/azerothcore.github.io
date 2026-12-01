@@ -1,6 +1,15 @@
 var a29871 =
 [
-    [ "SetUp", "d2/d8e/a29871.html#abb19e39864b83953d4521914a78ed608", null ],
-    [ "TearDown", "d2/d8e/a29871.html#a72dfb16bc49f5ebc3cfc34e7058e4ac9", null ],
-    [ "rbacData", "d2/d8e/a29871.html#a96c1c7558b15f241f429f479ae36f497", null ]
+    [ "AuraStubBuilder", "d2/d8e/a29871.html#a534384a8763b8c95fab8158e83db2def", null ],
+    [ "Build", "d2/d8e/a29871.html#a7d5b970e591a239849e42a0c444f62d4", null ],
+    [ "BuildRaw", "d2/d8e/a29871.html#a6d18b0c3762b471fba8cf895e9a07b50", null ],
+    [ "WithCharges", "d2/d8e/a29871.html#a0e11ce060ed827bfc2b72d2b26a6693b", null ],
+    [ "WithDuration", "d2/d8e/a29871.html#ac5c74952acab3c54a79e28355f423a8f", null ],
+    [ "WithEffect", "d2/d8e/a29871.html#ad25896a25811e0e563dcac1c46e77ff3", null ],
+    [ "WithId", "d2/d8e/a29871.html#aa8dc59189364f6be82822588a47d32fd", null ],
+    [ "WithPassive", "d2/d8e/a29871.html#a056bd26636b67b54562306a42b3d7c3e", null ],
+    [ "WithPeriodicEffect", "d2/d8e/a29871.html#a93fd0ed97589e98446251f9b078a3f9d", null ],
+    [ "WithSpellFamilyName", "d2/d8e/a29871.html#afa4a16fb9c020c568472102fff972408", null ],
+    [ "WithStackAmount", "d2/d8e/a29871.html#a04b37ad66dde7b61695a80db00c9ab66", null ],
+    [ "_stub", "d2/d8e/a29871.html#a22cc8b0309b64c1ecc482d77170a2b09", null ]
 ];

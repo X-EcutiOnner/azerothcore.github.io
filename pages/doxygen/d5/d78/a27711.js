@@ -1,7 +1,8 @@
 var a27711 =
 [
-    [ "HandleDummy", "d5/d78/a27711.html#abd35c974f5ebec4c8845c05ab4f6d309", null ],
-    [ "PrepareSpellScript", "d5/d78/a27711.html#a99deca1c5c8631342be400cb863eefb2", null ],
-    [ "Register", "d5/d78/a27711.html#aa5ecc51b030fe7280e824ade641216d3", null ],
-    [ "Validate", "d5/d78/a27711.html#a731503d3769718695d109ad71160e67a", null ]
+    [ "CheckProc", "d5/d78/a27711.html#a1ab8a38c4d78bd53a4dc3c1452c309a2", null ],
+    [ "PrepareAuraScript", "d5/d78/a27711.html#a14e5c6cd509f8c9f93e185c8ca9d6001", null ],
+    [ "Register", "d5/d78/a27711.html#a79a79a3d7d45eb6bf0a284aadb4cb0d0", null ],
+    [ "WasUsedByMutilate", "d5/d78/a27711.html#a58924c10a44b57f1b64d4b06955749b0", null ],
+    [ "_usedByMutilate", "d5/d78/a27711.html#a9ad38f8799f3e8ae82421e51e97bfbb6", null ]
 ];

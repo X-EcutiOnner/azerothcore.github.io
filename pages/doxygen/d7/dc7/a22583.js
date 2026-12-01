@@ -1,6 +1,6 @@
 var a22583 =
 [
-    [ "go_wg_vehicle_teleporterAI", "da/d68/a22587.html", "da/d68/a22587" ],
-    [ "go_wg_vehicle_teleporter", "d7/dc7/a22583.html#a074ead770a3da6e9ffa4180a3525f4c8", null ],
-    [ "GetAI", "d7/dc7/a22583.html#a113aaf42c095000c1a016bfe60df11e7", null ]
+    [ "CheckCast", "d7/dc7/a22583.html#a9244f2b0a03d408006ef4de0c680baeb", null ],
+    [ "PrepareSpellScript", "d7/dc7/a22583.html#ab4025d8a4acee4723dcca972bce01f45", null ],
+    [ "Register", "d7/dc7/a22583.html#a816afa9351039bd3006ad8e6aa641c3c", null ]
 ];

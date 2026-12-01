@@ -1,6 +1,6 @@
 var a15195 =
 [
-    [ "instance_blackfathom_deeps_InstanceMapScript", "db/dfa/a15199.html", "db/dfa/a15199" ],
-    [ "instance_blackfathom_deeps", "dd/d79/a15195.html#a4600a7e6191582c1bee684989a970e0f", null ],
-    [ "GetInstanceScript", "dd/d79/a15195.html#a62cdab4f3118ab030b4ef55243690f73", null ]
+    [ "HandleAfterEffectApply", "dd/d79/a15195.html#a54b406a450bb2b56cd32ee152ea1414e", null ],
+    [ "PrepareAuraScript", "dd/d79/a15195.html#a917379c33352721b5b76c1d9dac0c025", null ],
+    [ "Register", "dd/d79/a15195.html#a846d79564d76d6000c2276045775d7da", null ]
 ];

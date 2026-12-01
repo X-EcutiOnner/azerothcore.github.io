@@ -1,11 +1,8 @@
 var a12867 =
 [
-    [ "boss_gyth", "d6/dbe/a12867.html#a18fea0e0fb6c734b818bb8989b1e66c9", null ],
-    [ "EnterEvadeMode", "d6/dbe/a12867.html#a172ea902e3bd162bf8fe8b23e7b9dcfa", null ],
-    [ "IsSummonedBy", "d6/dbe/a12867.html#ad7c64e772a8959ad0e58fc13512e0088", null ],
-    [ "JustDied", "d6/dbe/a12867.html#a305bf5c4913f429b44592e4a7e99b8ae", null ],
-    [ "JustEngagedWith", "d6/dbe/a12867.html#a16de6cf7e2925fd49df6a412c6df9533", null ],
-    [ "JustSummoned", "d6/dbe/a12867.html#aab0152a90a341839279cb6d0e7e19eb6", null ],
-    [ "Reset", "d6/dbe/a12867.html#aef0345d29833b13045b374a219335018", null ],
-    [ "UpdateAI", "d6/dbe/a12867.html#a8829ad229ee09aea55f9603058d095e8", null ]
+    [ "brd_ironhand_guardian", "d6/dbe/a12867.html#a635a59a53948b6e252a15384d784a969", null ],
+    [ "SetData", "d6/dbe/a12867.html#a7677681c4d39ed73f4143caa66a1a5de", null ],
+    [ "UpdateAI", "d6/dbe/a12867.html#a8840ead9b577888ec2ac15d68ddffe71", null ],
+    [ "_flamesEnabled", "d6/dbe/a12867.html#a1b162039fc21a7eddddd22ed9c97e9cb", null ],
+    [ "events", "d6/dbe/a12867.html#a01047164b0728cb6d08a7f41cf092a58", null ]
 ];

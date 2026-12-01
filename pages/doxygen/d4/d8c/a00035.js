@@ -1,9 +1,5 @@
 var a00035 =
 [
-    [ "ProcTestResult", "d5/d39/a29769.html", "d5/d39/a29769" ],
-    [ "ProcTestContext", "d8/d30/a29773.html", "d8/d30/a29773" ],
-    [ "AuraScriptProcTestFixture", "d8/d69/a29777.html", "d8/d69/a29777" ],
-    [ "ProcScenarioBuilder", "de/d94/a29781.html", "de/d94/a29781" ],
-    [ "EXPECT_PROC_DOES_NOT_TRIGGER", "d4/d8c/a00035.html#ab8dc66c27ffce0980153941e8e7ab701", null ],
-    [ "EXPECT_PROC_TRIGGERS", "d4/d8c/a00035.html#ad89bc4ac2d1077d7e73a7e08336ff303", null ]
+    [ "ExtractGameobjectModels", "d4/d8c/a00035.html#a7b3d0cbf404ed32359e354ccf6e34392", null ],
+    [ "ExtractSingleModel", "d4/d8c/a00035.html#a6a96194f748b715f0400249583336ae5", null ]
 ];

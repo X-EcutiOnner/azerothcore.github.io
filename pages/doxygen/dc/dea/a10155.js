@@ -1,5 +1,5 @@
 var a10155 =
 [
-    [ "MinionInfo", "dc/dea/a10155.html#a537dd49ffb504aeab8b2b1734d5f44d7", null ],
-    [ "bossInfo", "dc/dea/a10155.html#a04750e14ecb53ce6e3fac35844a713cd", null ]
+    [ "_Delay", "dc/dea/a10155.html#a8c4024f5818f327f29b44a26892b89a1", null ],
+    [ "_Emote", "dc/dea/a10155.html#a701c902af6f7f472511727bcc88ceeef", null ]
 ];

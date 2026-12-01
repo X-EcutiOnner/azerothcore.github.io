@@ -1,5 +1,5 @@
 var a00326 =
 [
-    [ "_CRT_SECURE_NO_DEPRECATE", "d8/d23/a00326.html#a411c46599e926f8cdf49c63957255359", null ],
-    [ "MverMagic", "d8/d23/a00326.html#a076cdc3e61f69e52913492840fc864cf", null ]
+    [ "ProcEventInfoBuilder", "d0/d10/a29943.html", "d0/d10/a29943" ],
+    [ "SpellProcEntryBuilder", "d8/d48/a29947.html", "d8/d48/a29947" ]
 ];

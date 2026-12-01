@@ -1,9 +1,19 @@
 var a05687 =
 [
-    [ "Count", "d2/de1/a05687.html#a05f606f459c905632d1452727bc93a0d", null ],
-    [ "GetElements", "d2/de1/a05687.html#a260f2bd14ae022a5810539ba87cec51e", null ],
-    [ "GetElements", "d2/de1/a05687.html#ab67e427fb3f82553e2253288e036d1ae", null ],
-    [ "Insert", "d2/de1/a05687.html#a791a9c0d1c878323960e529e0c7b66c8", null ],
-    [ "Remove", "d2/de1/a05687.html#abfb5e987b1c711d259896708887ca6d7", null ],
-    [ "i_elements", "d2/de1/a05687.html#a095f3a1caf74ca4e9e12ecca538a0cc4", null ]
+    [ "Iterator", "d8/d58/a05691.html", "d8/d58/a05691" ],
+    [ "iterator", "d2/de1/a05687.html#a57ec2565e503df8ef86e1df2889c8ee3", null ],
+    [ "LinkedListHead", "d2/de1/a05687.html#ab9a10897505b9315f7abef37ca53ae3d", null ],
+    [ "decSize", "d2/de1/a05687.html#ada0bbfaadb9944b904fd023291d7454e", null ],
+    [ "getFirst", "d2/de1/a05687.html#a3bdb6df345043767ce9b319593102371", null ],
+    [ "getFirst", "d2/de1/a05687.html#a2b67ea8030683685e442b534f6ac14ae", null ],
+    [ "getLast", "d2/de1/a05687.html#a523c918451eb358014e821b11f000b9b", null ],
+    [ "getLast", "d2/de1/a05687.html#a4f858b06a17f5bc17db10aebd3493142", null ],
+    [ "getSize", "d2/de1/a05687.html#aa9c03e05aa61c1fc9fad84efd8f82db7", null ],
+    [ "incSize", "d2/de1/a05687.html#a46d97d5710de2958555d37687df58fcb", null ],
+    [ "insertFirst", "d2/de1/a05687.html#af28714c2195a3609871f42fa7a9dc74b", null ],
+    [ "insertLast", "d2/de1/a05687.html#a20c91c0ace1d4404b55802fbc7704bb5", null ],
+    [ "IsEmpty", "d2/de1/a05687.html#a5f450b83a615d010bedc7b0c6aa18d70", null ],
+    [ "iFirst", "d2/de1/a05687.html#aee68918c2ddc42306a60a6858a2994f1", null ],
+    [ "iLast", "d2/de1/a05687.html#a6b9e8b60fdabf4780567265f5e1ba9fa", null ],
+    [ "iSize", "d2/de1/a05687.html#a7ebab224bc9412426c18fa3a8a9ea345", null ]
 ];

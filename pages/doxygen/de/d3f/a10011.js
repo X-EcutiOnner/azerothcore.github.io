@@ -1,17 +1,9 @@
 var a10011 =
 [
-    [ "EmblemInfo", "de/d3f/a10011.html#af7ca32f8db2c64a27c84c74c28615413", null ],
-    [ "GetBackgroundColor", "de/d3f/a10011.html#a66da2cd78cee9e929ff0f2439caed0e5", null ],
-    [ "GetBorderColor", "de/d3f/a10011.html#ac5ea55d7fd129524630dd0d486b457a7", null ],
-    [ "GetBorderStyle", "de/d3f/a10011.html#a7a791a3f467e72a3e8e941e3179d7709", null ],
-    [ "GetColor", "de/d3f/a10011.html#a15108f3a2a93ebbc01111672dd238d63", null ],
-    [ "GetStyle", "de/d3f/a10011.html#a0e6d684542535d537bdeba4104b7a18d", null ],
-    [ "LoadFromDB", "de/d3f/a10011.html#a17de371e72a2b29a7f249dbe912636bc", null ],
-    [ "ReadPacket", "de/d3f/a10011.html#abd73ea3db00fa900d7b3a8eeffa8b1bf", null ],
-    [ "SaveToDB", "de/d3f/a10011.html#aea1326261d893ef3beff026402bf8272", null ],
-    [ "m_backgroundColor", "de/d3f/a10011.html#a0bc92e459910ab6aad3ac35c8b613a5f", null ],
-    [ "m_borderColor", "de/d3f/a10011.html#a5aff1dcb9db9bc1477f2f37ac5b2c6cf", null ],
-    [ "m_borderStyle", "de/d3f/a10011.html#aa3e49b5f76fdb4e2139aeccb79c19390", null ],
-    [ "m_color", "de/d3f/a10011.html#ace48f189e9a1ae685dfbe97f35f49ec5", null ],
-    [ "m_style", "de/d3f/a10011.html#a08191c3c9cc48bde61ef0de81be34c90", null ]
+    [ "MostHPMissingGroupInRange", "de/d3f/a10011.html#a84258c1d8309fdd1d87580356bb09629", null ],
+    [ "operator()", "de/d3f/a10011.html#ad1b4a4894dd652237a7a789ef5619f4b", null ],
+    [ "i_assister", "de/d3f/a10011.html#a55a23b24e8ef881804b02639c806722a", null ],
+    [ "i_hp", "de/d3f/a10011.html#ae61cafc52cb6d33cd78422c41bd3bb08", null ],
+    [ "i_obj", "de/d3f/a10011.html#ae0d85f9738301b40c3e950b02ee20026", null ],
+    [ "i_range", "de/d3f/a10011.html#a712e9b1ff341ccde4a6d6962ba6002a4", null ]
 ];

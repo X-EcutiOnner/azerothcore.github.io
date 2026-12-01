@@ -1,6 +1,6 @@
 var a26143 =
 [
-    [ "HandleEffectApply", "dc/d58/a26143.html#a9e8b226f3ebb33c47de584850643994f", null ],
-    [ "PrepareAuraScript", "dc/d58/a26143.html#a30b74d44bb81a04ea1cfe1b6d5f926c7", null ],
-    [ "Register", "dc/d58/a26143.html#a1d3d32c057877b5cf00f5970e583c25e", null ]
+    [ "HandleDummy", "dc/d58/a26143.html#aafc9efb0f8070566579724853a88ab03", null ],
+    [ "PrepareSpellScript", "dc/d58/a26143.html#a248c1203a4f15b2cd60afed9fa33cb59", null ],
+    [ "Register", "dc/d58/a26143.html#a362e2ab6921aaa0c10b70795a5eda0de", null ]
 ];

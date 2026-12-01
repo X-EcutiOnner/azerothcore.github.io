@@ -1,8 +1,7 @@
 var a28039 =
 [
-    [ "HandleDummy", "d8/dd9/a28039.html#ad2eec86cff225cc0bd806e31596fb127", null ],
-    [ "PrepareSpellScript", "d8/dd9/a28039.html#a59a04dcfee911c70e13ea8d27b4a49c4", null ],
-    [ "Register", "d8/dd9/a28039.html#a6c72b4c813368774283ae94036a43ee2", null ],
-    [ "SendMiss", "d8/dd9/a28039.html#a7c6d300e60ed492c82d5c017d3e73ed1", null ],
-    [ "Validate", "d8/dd9/a28039.html#a9a5014de08f73ad5dad29354812030ac", null ]
+    [ "HandleRemove", "d8/dd9/a28039.html#a0f5a3e4d75dbb5c699ea1acbf89db318", null ],
+    [ "PrepareAuraScript", "d8/dd9/a28039.html#a9e153c86e29a17b0cc20c65c635aa070", null ],
+    [ "Register", "d8/dd9/a28039.html#a338ee9c0eddd309ce2a791160059bad6", null ],
+    [ "Validate", "d8/dd9/a28039.html#ae8272b65a070fc959af003f701567c3c", null ]
 ];

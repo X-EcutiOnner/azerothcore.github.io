@@ -1,9 +1,11 @@
 var a15035 =
 [
-    [ "npc_love_in_air_snivel", "d3/de5/a15035.html#ab04596fb96292f54cf2a10f662dc94a3", null ],
-    [ "AllowAction", "d3/de5/a15035.html#af1097317f62bbb8f8456124001c73576", null ],
-    [ "MoveInLineOfSight", "d3/de5/a15035.html#ae6537707109b95fad20e521d07867cdd", null ],
-    [ "Reset", "d3/de5/a15035.html#a2385ea44d9f44735b193add4a0d0485b", null ],
-    [ "UpdateAI", "d3/de5/a15035.html#a9e712994663e3442359d2f574ebc812c", null ],
-    [ "delay", "d3/de5/a15035.html#a548db6245ef875ec47279246e437934c", null ]
+    [ "o", "d3/de5/a15035.html#af0a1551e7a1ced5413b6096ba15db8b2", null ],
+    [ "rot0", "d3/de5/a15035.html#a1cc2b7787c803a4e126e06ab5b5c0ee6", null ],
+    [ "rot1", "d3/de5/a15035.html#a71696fa3f95eb20d950b6ba2ada153f4", null ],
+    [ "rot2", "d3/de5/a15035.html#ac2e4113330ebc9d9db379fb87eb55c03", null ],
+    [ "rot3", "d3/de5/a15035.html#a3fc28475914b0ed4afe46fd4f4ff66b1", null ],
+    [ "x", "d3/de5/a15035.html#a6e527854cf0959995d6b0133dedc94c9", null ],
+    [ "y", "d3/de5/a15035.html#a7536047696bd4883237369976b503131", null ],
+    [ "z", "d3/de5/a15035.html#a33ba4ca8ce5f406aaa5f571ba7236eb5", null ]
 ];

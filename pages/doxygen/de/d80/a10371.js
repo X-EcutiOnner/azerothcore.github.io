@@ -1,7 +1,8 @@
 var a10371 =
 [
-    [ "MapPreloadRequest", "de/d80/a10371.html#abb217a11f2b2ed7716cad33e0fd667e7", null ],
-    [ "call", "de/d80/a10371.html#a688f4e2c5517c29c10c0810325211b50", null ],
-    [ "_mapId", "de/d80/a10371.html#aa207469ff8369f9b5559b35404d16847", null ],
-    [ "_updater", "de/d80/a10371.html#ae6d0d229c7cd04152fd54d03aa69306a", null ]
+    [ "BoundaryIntersectBoundary", "de/d80/a10371.html#ad92d938418434a1cb6a0eb68c88d281c", null ],
+    [ "~BoundaryIntersectBoundary", "de/d80/a10371.html#ad8bbf96e48d18ef87ac31dea8bcb023b", null ],
+    [ "IsWithinBoundaryArea", "de/d80/a10371.html#a09c8440d1ddb8264bff4065910b7e0a5", null ],
+    [ "_b1", "de/d80/a10371.html#ab0239437fa92e39d144bf3856eb347c7", null ],
+    [ "_b2", "de/d80/a10371.html#a41e100c17db99990981293399660824c", null ]
 ];

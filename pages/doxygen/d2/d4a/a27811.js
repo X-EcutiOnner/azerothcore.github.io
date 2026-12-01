@@ -1,7 +1,8 @@
 var a27811 =
 [
-    [ "HandleProc", "d2/d4a/a27811.html#aa28268bdb7e3063cff0880baefe02824", null ],
-    [ "PrepareAuraScript", "d2/d4a/a27811.html#a8b19c9d128d568be695f985e5ed28b2d", null ],
-    [ "Register", "d2/d4a/a27811.html#a5a0f0e1558c1d4c687b94fe8874512ef", null ],
-    [ "Validate", "d2/d4a/a27811.html#a8461f9dc90d1df9a91350d3e277fffeb", null ]
+    [ "CheckProc", "d2/d4a/a27811.html#a33412f2b5abb1ce2160408ef13e7f0cb", null ],
+    [ "HandleProc", "d2/d4a/a27811.html#ab24c3d3f697a7ebd146d6135305c7741", null ],
+    [ "PrepareAuraScript", "d2/d4a/a27811.html#a8eccfbb749b85bbb850874324f17bbde", null ],
+    [ "Register", "d2/d4a/a27811.html#a482dd09de6cba9f5a36a6cdad1b82a0a", null ],
+    [ "Validate", "d2/d4a/a27811.html#a0c3020d44608920a2820e73e0b9e4b42", null ]
 ];

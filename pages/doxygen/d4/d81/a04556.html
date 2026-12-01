@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Northrend/CrusadersColiseum/TrialOfTheChampion/trial_of_the_champion.cpp File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Outland/CoilfangReservoir/SlavePens/the_slave_pens.cpp File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -106,132 +106,48 @@ $(document).ready(function(){initNavTree('d4/d81/a04556.html','../../'); initRes
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">trial_of_the_champion.cpp File Reference</div></div>
+  <div class="headertitle"><div class="title">the_slave_pens.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">the_slave_pens.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">AreaTriggerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">InstanceScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ScriptedGossip.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">trial_of_the_champion.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/a16913.html">npc_announcer_toc5</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d1b/a23663.html">at_quagmirran_lair</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:ae9c2d09ae83ee52e37980b134d67f164"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164">GossipIds</a> { <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a468d0a3a423de419ece3beb913b394b7">NPC_TEXT_NOT_MOUNTED_H</a> = 15043
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164adfcae59f1ecb69193139540751b63566">NPC_TEXT_NOT_MOUNTED_A</a> = 14757
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a35da2de3288022df68a6ba7c06601d5d">NPC_TEXT_CHALLENGE_1</a> = 14688
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164af1834042b38498aba7a5f96a1ad45c8a">NPC_TEXT_CHALLENGE_2</a> = 14737
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aa3010bc7cfd18a85fdd33053d073a204">NPC_TEXT_CHALLENGE_3</a> = 14738
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a6ae1c8240ded32778398e4d21c1f2f3c">GOSSIP_MENU_STAGE</a> = 10614
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aecabad3faea06eea3d7351ca76671746">GOSSIP_START_EVENT_1A</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a207b52a98fe743bd023873d8aca44a1e">GOSSIP_START_EVENT_1B</a> = 3
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aaf6999381a76e86e3b9c7982815b18ef">GOSSIP_START_EVENT_2</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a33ac80be638517741bbfda307044213b">GOSSIP_START_EVENT_3</a> = 2
-<br />
- }</td></tr>
-<tr class="separator:ae9c2d09ae83ee52e37980b134d67f164"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a9362c29e0c33473d5b55f832d4ba6b00"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d81/a04556.html#a9362c29e0c33473d5b55f832d4ba6b00">AddSC_trial_of_the_champion</a> ()</td></tr>
-<tr class="separator:a9362c29e0c33473d5b55f832d4ba6b00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc273464c0a5ce338fdb03fdd7877dd9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d81/a04556.html#acc273464c0a5ce338fdb03fdd7877dd9">AddSC_the_slave_pens</a> ()</td></tr>
+<tr class="separator:acc273464c0a5ce338fdb03fdd7877dd9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="ae9c2d09ae83ee52e37980b134d67f164" name="ae9c2d09ae83ee52e37980b134d67f164"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9c2d09ae83ee52e37980b134d67f164">&#9670;&#160;</a></span>GossipIds</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164">GossipIds</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164a468d0a3a423de419ece3beb913b394b7" name="ae9c2d09ae83ee52e37980b134d67f164a468d0a3a423de419ece3beb913b394b7"></a>NPC_TEXT_NOT_MOUNTED_H&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164adfcae59f1ecb69193139540751b63566" name="ae9c2d09ae83ee52e37980b134d67f164adfcae59f1ecb69193139540751b63566"></a>NPC_TEXT_NOT_MOUNTED_A&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164a35da2de3288022df68a6ba7c06601d5d" name="ae9c2d09ae83ee52e37980b134d67f164a35da2de3288022df68a6ba7c06601d5d"></a>NPC_TEXT_CHALLENGE_1&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164af1834042b38498aba7a5f96a1ad45c8a" name="ae9c2d09ae83ee52e37980b134d67f164af1834042b38498aba7a5f96a1ad45c8a"></a>NPC_TEXT_CHALLENGE_2&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164aa3010bc7cfd18a85fdd33053d073a204" name="ae9c2d09ae83ee52e37980b134d67f164aa3010bc7cfd18a85fdd33053d073a204"></a>NPC_TEXT_CHALLENGE_3&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164a6ae1c8240ded32778398e4d21c1f2f3c" name="ae9c2d09ae83ee52e37980b134d67f164a6ae1c8240ded32778398e4d21c1f2f3c"></a>GOSSIP_MENU_STAGE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164aecabad3faea06eea3d7351ca76671746" name="ae9c2d09ae83ee52e37980b134d67f164aecabad3faea06eea3d7351ca76671746"></a>GOSSIP_START_EVENT_1A&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164a207b52a98fe743bd023873d8aca44a1e" name="ae9c2d09ae83ee52e37980b134d67f164a207b52a98fe743bd023873d8aca44a1e"></a>GOSSIP_START_EVENT_1B&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164aaf6999381a76e86e3b9c7982815b18ef" name="ae9c2d09ae83ee52e37980b134d67f164aaf6999381a76e86e3b9c7982815b18ef"></a>GOSSIP_START_EVENT_2&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae9c2d09ae83ee52e37980b134d67f164a33ac80be638517741bbfda307044213b" name="ae9c2d09ae83ee52e37980b134d67f164a33ac80be638517741bbfda307044213b"></a>GOSSIP_START_EVENT_3&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a468d0a3a423de419ece3beb913b394b7">NPC_TEXT_NOT_MOUNTED_H</a> = 15043,  <span class="comment">// Horde text</span></div>
-<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164adfcae59f1ecb69193139540751b63566">NPC_TEXT_NOT_MOUNTED_A</a> = 14757,  <span class="comment">// Alliance text</span></div>
-<div class="line"><span class="lineno">   28</span> </div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a35da2de3288022df68a6ba7c06601d5d">NPC_TEXT_CHALLENGE_1</a>   = 14688,</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164af1834042b38498aba7a5f96a1ad45c8a">NPC_TEXT_CHALLENGE_2</a>   = 14737,</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aa3010bc7cfd18a85fdd33053d073a204">NPC_TEXT_CHALLENGE_3</a>   = 14738,</div>
-<div class="line"><span class="lineno">   32</span> </div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a6ae1c8240ded32778398e4d21c1f2f3c">GOSSIP_MENU_STAGE</a>      = 10614,</div>
-<div class="line"><span class="lineno">   34</span> </div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aecabad3faea06eea3d7351ca76671746">GOSSIP_START_EVENT_1A</a>  = 0,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a207b52a98fe743bd023873d8aca44a1e">GOSSIP_START_EVENT_1B</a>  = 3, <span class="comment">// Skip roleplay</span></div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aaf6999381a76e86e3b9c7982815b18ef">GOSSIP_START_EVENT_2</a>   = 1,</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a33ac80be638517741bbfda307044213b">GOSSIP_START_EVENT_3</a>   = 2,</div>
-<div class="line"><span class="lineno">   39</span> </div>
-<div class="line"><span class="lineno">   40</span>};</div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164a207b52a98fe743bd023873d8aca44a1e"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a207b52a98fe743bd023873d8aca44a1e">GOSSIP_START_EVENT_1B</a></div><div class="ttdeci">@ GOSSIP_START_EVENT_1B</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:36</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164a33ac80be638517741bbfda307044213b"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a33ac80be638517741bbfda307044213b">GOSSIP_START_EVENT_3</a></div><div class="ttdeci">@ GOSSIP_START_EVENT_3</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:38</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164a35da2de3288022df68a6ba7c06601d5d"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a35da2de3288022df68a6ba7c06601d5d">NPC_TEXT_CHALLENGE_1</a></div><div class="ttdeci">@ NPC_TEXT_CHALLENGE_1</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:29</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164a468d0a3a423de419ece3beb913b394b7"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a468d0a3a423de419ece3beb913b394b7">NPC_TEXT_NOT_MOUNTED_H</a></div><div class="ttdeci">@ NPC_TEXT_NOT_MOUNTED_H</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:26</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164a6ae1c8240ded32778398e4d21c1f2f3c"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164a6ae1c8240ded32778398e4d21c1f2f3c">GOSSIP_MENU_STAGE</a></div><div class="ttdeci">@ GOSSIP_MENU_STAGE</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:33</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164aa3010bc7cfd18a85fdd33053d073a204"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aa3010bc7cfd18a85fdd33053d073a204">NPC_TEXT_CHALLENGE_3</a></div><div class="ttdeci">@ NPC_TEXT_CHALLENGE_3</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:31</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164aaf6999381a76e86e3b9c7982815b18ef"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aaf6999381a76e86e3b9c7982815b18ef">GOSSIP_START_EVENT_2</a></div><div class="ttdeci">@ GOSSIP_START_EVENT_2</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:37</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164adfcae59f1ecb69193139540751b63566"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164adfcae59f1ecb69193139540751b63566">NPC_TEXT_NOT_MOUNTED_A</a></div><div class="ttdeci">@ NPC_TEXT_NOT_MOUNTED_A</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:27</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164aecabad3faea06eea3d7351ca76671746"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164aecabad3faea06eea3d7351ca76671746">GOSSIP_START_EVENT_1A</a></div><div class="ttdeci">@ GOSSIP_START_EVENT_1A</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:35</div></div>
-<div class="ttc" id="aa04556_html_ae9c2d09ae83ee52e37980b134d67f164af1834042b38498aba7a5f96a1ad45c8a"><div class="ttname"><a href="../../d4/d81/a04556.html#ae9c2d09ae83ee52e37980b134d67f164af1834042b38498aba7a5f96a1ad45c8a">NPC_TEXT_CHALLENGE_2</a></div><div class="ttdeci">@ NPC_TEXT_CHALLENGE_2</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:30</div></div>
-</div><!-- fragment -->
-</div>
-</div>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="a9362c29e0c33473d5b55f832d4ba6b00" name="a9362c29e0c33473d5b55f832d4ba6b00"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9362c29e0c33473d5b55f832d4ba6b00">&#9670;&#160;</a></span>AddSC_trial_of_the_champion()</h2>
+<a id="acc273464c0a5ce338fdb03fdd7877dd9" name="acc273464c0a5ce338fdb03fdd7877dd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc273464c0a5ce338fdb03fdd7877dd9">&#9670;&#160;</a></span>AddSC_the_slave_pens()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void AddSC_trial_of_the_champion </td>
+          <td class="memname">void AddSC_the_slave_pens </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  102</span>{</div>
-<div class="line"><span class="lineno">  103</span>    <a class="code hl_define" href="../../d0/dff/a04571.html#aeffb3dcfb596c3d55ff01fce5fbd6046">RegisterTrialOfTheChampionCreatureAI</a>(<a class="code hl_struct" href="../../d9/d4a/a16913.html">npc_announcer_toc5</a>);</div>
-<div class="line"><span class="lineno">  104</span>}</div>
-<div class="ttc" id="aa04571_html_aeffb3dcfb596c3d55ff01fce5fbd6046"><div class="ttname"><a href="../../d0/dff/a04571.html#aeffb3dcfb596c3d55ff01fce5fbd6046">RegisterTrialOfTheChampionCreatureAI</a></div><div class="ttdeci">#define RegisterTrialOfTheChampionCreatureAI(ai_name)</div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.h:333</div></div>
-<div class="ttc" id="aa16913_html"><div class="ttname"><a href="../../d9/d4a/a16913.html">npc_announcer_toc5</a></div><div class="ttdef"><b>Definition:</b> trial_of_the_champion.cpp:43</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   43</span>{</div>
+<div class="line"><span class="lineno">   44</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d2/d1b/a23663.html">at_quagmirran_lair</a>();</div>
+<div class="line"><span class="lineno">   45</span>}</div>
+<div class="ttc" id="aa23663_html"><div class="ttname"><a href="../../d2/d1b/a23663.html">at_quagmirran_lair</a></div><div class="ttdef"><b>Definition:</b> the_slave_pens.cpp:24</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00333">RegisterTrialOfTheChampionCreatureAI</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="../../#l00182">AddNorthrendScripts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00122">AddOutlandScripts()</a>.</p>
 
 </div>
 </div>
@@ -240,8 +156,8 @@ Functions</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_9c4af5b2a272d4974379e18639c0292f.html">CrusadersColiseum</a></li><li class="navelem"><a class="el" href="../../dir_3c5bad3427979d3a913ef3b527a38b4f.html">TrialOfTheChampion</a></li><li class="navelem"><a class="el" href="../../d4/d81/a04556.html">trial_of_the_champion.cpp</a></li>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:39 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_aa56e8ce1c3e0d32a59f1a16b86dbc72.html">Outland</a></li><li class="navelem"><a class="el" href="../../dir_22de0d38c781b430619603c756a2179f.html">CoilfangReservoir</a></li><li class="navelem"><a class="el" href="../../dir_590b16d6d046219e2ca98c1d401615fd.html">SlavePens</a></li><li class="navelem"><a class="el" href="../../d4/d81/a04556.html">the_slave_pens.cpp</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:33:28 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

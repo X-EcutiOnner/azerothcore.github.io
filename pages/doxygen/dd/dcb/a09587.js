@@ -1,9 +1,17 @@
 var a09587 =
 [
-    [ "GridReference", "dd/dcb/a09587.html#a9c27f99f74cd0cc99b39f9a6ec614e83", null ],
-    [ "~GridReference", "dd/dcb/a09587.html#afd6a4f88eb066818afde1b752600bb12", null ],
-    [ "next", "dd/dcb/a09587.html#a792323f4b0f66b58d1f9dd0f65f26f0c", null ],
-    [ "sourceObjectDestroyLink", "dd/dcb/a09587.html#a96cb6e8287ceba4de31681bddb1e5838", null ],
-    [ "targetObjectBuildLink", "dd/dcb/a09587.html#a16dc6dc9a5a7bfcd5de9691ad469f5f8", null ],
-    [ "targetObjectDestroyLink", "dd/dcb/a09587.html#ac4c863d059b5c826e9597056dc7c887a", null ]
+    [ "ActionMenuID", "dd/dcb/a09587.html#a486f9af68a02ae52d51772a3421db377", null ],
+    [ "ActionPoiID", "dd/dcb/a09587.html#a9a20a64e29d0464c40f57286b9c1804d", null ],
+    [ "BoxBroadcastTextID", "dd/dcb/a09587.html#a12882942190a9a568b9dc30214ee6a88", null ],
+    [ "BoxCoded", "dd/dcb/a09587.html#a4f7ba04e2d1078909d9587569504f4cd", null ],
+    [ "BoxMoney", "dd/dcb/a09587.html#ab00c368181ccaba98e878d49de6138e2", null ],
+    [ "BoxText", "dd/dcb/a09587.html#ad794b3c4e84dedce43ff2c80d3c38d4a", null ],
+    [ "Conditions", "dd/dcb/a09587.html#aa1632404bbc869b17dab8833f660c52b", null ],
+    [ "MenuID", "dd/dcb/a09587.html#a6e5b1b2c86bd05b81626a7230349be9a", null ],
+    [ "OptionBroadcastTextID", "dd/dcb/a09587.html#af8af4b4c27405908482db73797cd2d49", null ],
+    [ "OptionIcon", "dd/dcb/a09587.html#a0b73f7ce36e7703725e6b0d01c2a4564", null ],
+    [ "OptionID", "dd/dcb/a09587.html#adf2a8d247a88a062a75eb726dd43d019", null ],
+    [ "OptionNpcFlag", "dd/dcb/a09587.html#a6f41e9adfcb11adabdd79b55c1d47bfc", null ],
+    [ "OptionText", "dd/dcb/a09587.html#a2606ac76a4f3607e45676ed3f1df3a83", null ],
+    [ "OptionType", "dd/dcb/a09587.html#af53a42c8d4ec23be46dfdb16abc9c4ff", null ]
 ];

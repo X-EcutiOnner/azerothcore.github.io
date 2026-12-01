@@ -1,8 +1,7 @@
 var a26123 =
 [
-    [ "CheckProc", "df/d72/a26123.html#a06d76f258699bd4f78834ef33752a351", null ],
-    [ "HandleProc", "df/d72/a26123.html#af22f22cbc38fabe4181b853727df83f8", null ],
-    [ "PrepareAuraScript", "df/d72/a26123.html#adbc2bc54974837a9784cbf8b30ef2c1e", null ],
-    [ "Register", "df/d72/a26123.html#a8db2cf628d44fa962bb3889b20f5dfb1", null ],
-    [ "Validate", "df/d72/a26123.html#aa5604d45c0c11bef130d9242c4357163", null ]
+    [ "HandleDummy", "df/d72/a26123.html#a5a82cbe58f57c94441cfda618e0eecca", null ],
+    [ "HandleScriptEffect", "df/d72/a26123.html#a30d760a8708b49a185eb000249a9a5eb", null ],
+    [ "PrepareSpellScript", "df/d72/a26123.html#a102d8493d285757c789cbba4a1bdc688", null ],
+    [ "Register", "df/d72/a26123.html#ab4031ddb745995128854c149f7706045", null ]
 ];

@@ -1,7 +1,7 @@
 var a28027 =
 [
-    [ "HandleDummy", "d5/d99/a28027.html#a0eae8fe2faee05bad7a34e84dddd3317", null ],
-    [ "PrepareSpellScript", "d5/d99/a28027.html#a24634405a8d0ccdd22f4832815262446", null ],
-    [ "Register", "d5/d99/a28027.html#a3394b9b9e5899550251d553ac9f77f8a", null ],
-    [ "Validate", "d5/d99/a28027.html#ae56a900b3484fd6397d38c4ad8efe5c2", null ]
+    [ "HandleTeleport", "d5/d99/a28027.html#a7ba7b82988dab5fd8e691b5b87c3d959", null ],
+    [ "PrepareAuraScript", "d5/d99/a28027.html#a2307b7eccd4dd08d7e97ece704ddc4fb", null ],
+    [ "Register", "d5/d99/a28027.html#a82432a4448d8c23ea2a39b4b26eb1b58", null ],
+    [ "Validate", "d5/d99/a28027.html#adabf22bd591a10662ffbf0354a18a936", null ]
 ];

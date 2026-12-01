@@ -1,5 +1,5 @@
 var a28455 =
 [
-    [ "go_tele_to_violet_stand", "d0/d24/a28455.html#a63350db1dfd400c565e30775378d48cc", null ],
-    [ "OnGossipHello", "d0/d24/a28455.html#a4d075584f065501a2c3be9ef82387f43", null ]
+    [ "go_seer_of_zebhalak", "d0/d24/a28455.html#a423f16e878d67f7dc6ec3860afabacf4", null ],
+    [ "OnGossipHello", "d0/d24/a28455.html#a84009789ce8e8d0d7c42996fde161135", null ]
 ];

@@ -1,9 +1,7 @@
 var a27199 =
 [
-    [ "HandleAfterCast", "dc/dc7/a27199.html#ac08e632064c407346649f525d030d335", null ],
-    [ "HandleDummy", "dc/dc7/a27199.html#a9c1dadd5a3e2e039b50a414ac589ebf4", null ],
-    [ "Load", "dc/dc7/a27199.html#a177525c755b036a79263c0fa6fa4082e", null ],
-    [ "PrepareSpellScript", "dc/dc7/a27199.html#aed99b07a53068b19bddb4daff3449a52", null ],
-    [ "Register", "dc/dc7/a27199.html#a946e56a325d83656d9b43af80d065e45", null ],
-    [ "_triggerSpellId", "dc/dc7/a27199.html#a6697a22b684784853cb1999d41fcaaa7", null ]
+    [ "HandleHeal", "dc/dc7/a27199.html#a22e3dd3ac57c7cb95162ee56ab43bc93", null ],
+    [ "PrepareSpellScript", "dc/dc7/a27199.html#a9de9260bc1e2582138c58a708e5d899c", null ],
+    [ "Register", "dc/dc7/a27199.html#ab613ce86521f1381b79f6f9f3eaea3cc", null ],
+    [ "Validate", "dc/dc7/a27199.html#aa300822cf5455404482124a6853fb314", null ]
 ];

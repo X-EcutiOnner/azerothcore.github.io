@@ -1,10 +1,7 @@
 var a23567 =
 [
-    [ "boss_warlord_kalithresh", "d5/d79/a23567.html#afcf2288fbea2d5010c41344ce0247559", null ],
-    [ "JustDied", "d5/d79/a23567.html#a1947562aa9dafea371e2f2da824a3f65", null ],
-    [ "JustEngagedWith", "d5/d79/a23567.html#a2712f5c363c3929550b77ef2536b1385", null ],
-    [ "KilledUnit", "d5/d79/a23567.html#a06855288497f5335a236867ef681d3f8", null ],
-    [ "MoveInLineOfSight", "d5/d79/a23567.html#a544da19b6c3a6f159ed6b1639def1071", null ],
-    [ "Reset", "d5/d79/a23567.html#a89e3bac7eeb3a77e0a7a22d8de9f1024", null ],
-    [ "_introDone", "d5/d79/a23567.html#a8e07118bb6fa249178cc081e2b393d2d", null ]
+    [ "HandleEffectRemove", "d5/d79/a23567.html#abfd43cd8e9df873e6c0867779bad13c1", null ],
+    [ "HandlePeriodic", "d5/d79/a23567.html#a5137e24394fa14129c44d92c79eef117", null ],
+    [ "PrepareAuraScript", "d5/d79/a23567.html#ac1f10b9e9d9883c25e28ae313242d41e", null ],
+    [ "Register", "d5/d79/a23567.html#a69108d90f7c3fa95adfc29c14bd8c9fe", null ]
 ];

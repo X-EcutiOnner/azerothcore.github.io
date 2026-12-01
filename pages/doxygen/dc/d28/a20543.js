@@ -1,7 +1,7 @@
 var a20543 =
 [
-    [ "HandleAfterHit", "dc/d28/a20543.html#a75953cbb3a288fd373e602ed07d84441", null ],
-    [ "PrepareSpellScript", "dc/d28/a20543.html#a55c604f072fd0bbdcb886635fb53eaa8", null ],
-    [ "Register", "dc/d28/a20543.html#af963f0dcdf2a1bc040a597c06983f0a7", null ],
-    [ "Validate", "dc/d28/a20543.html#aea2b951dd2353800958f654df58d8fd8", null ]
+    [ "boss_freya_lifebinder", "dc/d28/a20543.html#a1784d6e975192a7442cabb14f688737d", null ],
+    [ "Reset", "dc/d28/a20543.html#a48a829c75000d93cfb3c6a02aa0af495", null ],
+    [ "UpdateAI", "dc/d28/a20543.html#ae43e7663ee263e223ff286ac1fedeef8", null ],
+    [ "_scheduler", "dc/d28/a20543.html#a5c19f04cec9cd899feee7ce2878563cf", null ]
 ];

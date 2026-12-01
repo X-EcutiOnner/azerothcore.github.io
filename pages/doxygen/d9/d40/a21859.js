@@ -1,9 +1,9 @@
 var a21859 =
 [
-    [ "npc_mageguard_dalaranAI", "d9/d40/a21859.html#adb9c8b0003c070114b63f3b8e538bceb", null ],
-    [ "AttackStart", "d9/d40/a21859.html#ac1e73ad92bd5db0d3b9fe23b36cd8dd7", null ],
-    [ "JustEngagedWith", "d9/d40/a21859.html#aac463689ae5a488ec2acb8a0310689d8", null ],
-    [ "MoveInLineOfSight", "d9/d40/a21859.html#aafb32462693e0efd9c80cf335f489754", null ],
-    [ "Reset", "d9/d40/a21859.html#aa6dde0732bac407a62403bb8f0f24c26", null ],
-    [ "UpdateAI", "d9/d40/a21859.html#a4d6ce701a4cc463a7e9c295c664d4440", null ]
+    [ "npc_bloodmage_laurithAI", "d9/d40/a21859.html#a75dca4f2e90318f334e7e6385d4f7a6f", null ],
+    [ "Reset", "d9/d40/a21859.html#afe9b10dfcee3b241a48e6f2e40eec657", null ],
+    [ "SetGUID", "d9/d40/a21859.html#a6fa0d042dda8b709925aa04a3d0a17c8", null ],
+    [ "UpdateAI", "d9/d40/a21859.html#a9752f518441071dd4a60cd63423bf9a3", null ],
+    [ "_events", "d9/d40/a21859.html#a35facab84094071d952792a4c3e5015d", null ],
+    [ "_playerGUID", "d9/d40/a21859.html#a6aab8db1d55d4fe3251b544c292711e8", null ]
 ];

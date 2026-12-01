@@ -1,11 +1,5 @@
 var a28631 =
 [
-    [ "npc_franklinAI", "d9/dfe/a28631.html#a8385d2e39f2d051553cf84a54f3bc5ad", null ],
-    [ "DamageTaken", "d9/dfe/a28631.html#afa494098126ce3291e234cfc2b36336f", null ],
-    [ "JustEngagedWith", "d9/dfe/a28631.html#ab15fc7bcd912a6c583d4c219ba37c756", null ],
-    [ "Reset", "d9/dfe/a28631.html#a51a260460facf06ec6bb1486f434d885", null ],
-    [ "ScheduleEncounterStart", "d9/dfe/a28631.html#a2dcd6d0467eada6bd0d244e275c07d22", null ],
-    [ "SpellHit", "d9/dfe/a28631.html#aed6b5cfccbbe258f501b2da5c9dadb40", null ],
-    [ "UpdateAI", "d9/dfe/a28631.html#a8c3158b1e6c482dd82a6326954b8bbc5", null ],
-    [ "events", "d9/dfe/a28631.html#a2f72f9659aa62f80c5d8159df0d14e9f", null ]
+    [ "go_duskwither_spire_power_source", "d9/dfe/a28631.html#aab69de16e8b744af2671e2ed882ee94a", null ],
+    [ "OnGossipHello", "d9/dfe/a28631.html#a2c7fd017e7985b99bff187119157a041", null ]
 ];

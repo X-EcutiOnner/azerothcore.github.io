@@ -1,6 +1,9 @@
 var a23343 =
 [
-    [ "HandleEffectApply", "d4/d96/a23343.html#adbfce9b247a8a36d143243955372dc91", null ],
-    [ "PrepareAuraScript", "d4/d96/a23343.html#a7a04c4f4c9cb1070d02d58bfa3d0c8e6", null ],
-    [ "Register", "d4/d96/a23343.html#afb919ed484440d382b9d1ac7cf6f3f14", null ]
+    [ "HandleEffectApply", "d4/d96/a23343.html#aca8ff864832d30e45bccfca12256560a", null ],
+    [ "HandleEffectRemove", "d4/d96/a23343.html#a2e16e86ce6e3231cf3fabc1d5bb1a6e7", null ],
+    [ "Load", "d4/d96/a23343.html#a3b9838f26673ce344ca40f9f487ef878", null ],
+    [ "PrepareAuraScript", "d4/d96/a23343.html#a79b93c86a01d31d08cba15436856b794", null ],
+    [ "Register", "d4/d96/a23343.html#aa6c04279944abd31c42bb5dc4319aaf2", null ],
+    [ "_turtleSet", "d4/d96/a23343.html#a308b9e032576ae058e9f2469dcc8ff23", null ]
 ];

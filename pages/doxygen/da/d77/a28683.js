@@ -1,9 +1,8 @@
 var a28683 =
 [
-    [ "npc_chicken_cluckAI", "da/d77/a28683.html#a4f2eaa107e2a8b4900fac54780ac9693", null ],
-    [ "JustEngagedWith", "da/d77/a28683.html#a854eae196c68cb1e4dd1c1773870ef9a", null ],
-    [ "ReceiveEmote", "da/d77/a28683.html#aa5d6d3ea3ad4d0f81781581a39933fc8", null ],
-    [ "Reset", "da/d77/a28683.html#a5a32f458a7f09282e7ac53fa7d6255b4", null ],
-    [ "UpdateAI", "da/d77/a28683.html#a86c8f74d0a55b9a041a789f16de8189d", null ],
-    [ "ResetFlagTimer", "da/d77/a28683.html#a0d0507ae7a1eca369df288515856e1b5", null ]
+    [ "trigger_periodicAI", "da/d77/a28683.html#a696d62fed28de9c67827dad111cf320b", null ],
+    [ "UpdateAI", "da/d77/a28683.html#aed31d60765eff7dd11790714e28e729e", null ],
+    [ "interval", "da/d77/a28683.html#a6e9dd149ce11dcc1c2adf039c73e8023", null ],
+    [ "spell", "da/d77/a28683.html#a618b707155edf6d9179bbedc0f0ecf1e", null ],
+    [ "timer", "da/d77/a28683.html#ac434f6a60065ae3b1adcb11d58af4299", null ]
 ];

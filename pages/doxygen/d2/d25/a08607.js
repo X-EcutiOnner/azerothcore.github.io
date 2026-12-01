@@ -1,10 +1,10 @@
 var a08607 =
 [
-    [ "Puppet", "d2/d25/a08607.html#ab0082936291e6b7f5370656c7c9ed948", null ],
-    [ "GetOwner", "d2/d25/a08607.html#a38760bce8e8ebf28ae0143ad2931afd5", null ],
-    [ "InitStats", "d2/d25/a08607.html#ac5dd23d7cf6d4b4a2ba073ae1128181b", null ],
-    [ "InitSummon", "d2/d25/a08607.html#abfc97f1d25cb1ac27b1bed6f61867fa3", null ],
-    [ "RemoveFromWorld", "d2/d25/a08607.html#a61dcfc821c2221d1747fcb2180e03bfd", null ],
-    [ "Update", "d2/d25/a08607.html#a5281497d7689e1dd10f89b5a9f83006f", null ],
-    [ "m_owner", "d2/d25/a08607.html#adae18eabdba52ef8a9f7c5c8768e060c", null ]
+    [ "auras", "d2/d25/a08607.html#a20695ff7997e1ebd6fe898a8b41aeddb", null ],
+    [ "bytes1", "d2/d25/a08607.html#ae337bd59e1e1eb7f4c9cdee4e8c6a7b9", null ],
+    [ "bytes2", "d2/d25/a08607.html#aedf06568867bbb5db5ca8017727dab9d", null ],
+    [ "emote", "d2/d25/a08607.html#a82f7be10807af7b25dd41c643be066fc", null ],
+    [ "mount", "d2/d25/a08607.html#a4d84276a45de1b62e507ac5c763dce3a", null ],
+    [ "path_id", "d2/d25/a08607.html#aa86bac734e0e652b6bb4ea273cf62571", null ],
+    [ "visibilityDistanceType", "d2/d25/a08607.html#ad3ae39b8c5be151e15ab6f1494943bc3", null ]
 ];

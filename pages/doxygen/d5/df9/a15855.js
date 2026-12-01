@@ -1,6 +1,5 @@
 var a15855 =
 [
-    [ "aqsentinelAI", "dd/d3e/a15859.html", "dd/d3e/a15859" ],
-    [ "npc_anubisath_sentinel", "d5/df9/a15855.html#ada1ab0d1857fe52020e798d9710a66cb", null ],
-    [ "GetAI", "d5/df9/a15855.html#ae19b8ba3766ede8f715dad5ff8d4b2d2", null ]
+    [ "at_cthun_center", "d5/df9/a15855.html#a75cf2b77215e0d50c1c89ec9b522ebc3", null ],
+    [ "OnTrigger", "d5/df9/a15855.html#af744df9577e84ab64749076324e574c9", null ]
 ];

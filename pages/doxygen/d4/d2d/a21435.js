@@ -1,15 +1,10 @@
 var a21435 =
 [
-    [ "boss_skadi_graufAI", "d4/d2d/a21435.html#a852687a2fa6ed97aefa230db8ff73b72", null ],
-    [ "DoAction", "d4/d2d/a21435.html#a51a189e6f1f6c9c6948194d3181a7426", null ],
-    [ "JustDied", "d4/d2d/a21435.html#a64a4e6cd927f89c11ec55806e403588f", null ],
-    [ "MovementInform", "d4/d2d/a21435.html#a081fed07ce51e3bfd7a4ce051a4d79ee", null ],
-    [ "Reset", "d4/d2d/a21435.html#ab04a1a98da7d318ee54c4af9aaabcfae", null ],
-    [ "UpdateAI", "d4/d2d/a21435.html#add5671b1f9e20590e1121f8c18d064cc", null ],
-    [ "_events", "d4/d2d/a21435.html#a446de23b703512497888b42ff781da39", null ],
-    [ "_flyingToSide", "d4/d2d/a21435.html#a92b1963484d7d88f6b4904039db10c9e", null ],
-    [ "_instance", "d4/d2d/a21435.html#adfcccde7d61c9fa8e850e3d4678d1ad0", null ],
-    [ "_lastSide", "d4/d2d/a21435.html#a6b4ef194bf96b7fc8dae2b22536e31b1", null ],
-    [ "_passFreshStart", "d4/d2d/a21435.html#a5c49a178b6729cd555c38e106deeb0a5", null ],
-    [ "_summons", "d4/d2d/a21435.html#abacd3a15554571bce8f70a519ce1bb0b", null ]
+    [ "npc_enslaved_proto_drake", "d4/d2d/a21435.html#aec835fdc8b1beb270176d5341d26c265", null ],
+    [ "MovementInform", "d4/d2d/a21435.html#ad2a25f78a82e0f2cef1e7809cb1d7d89", null ],
+    [ "Reset", "d4/d2d/a21435.html#a3c1ea80e356e33c4a4b7ed5d083fc7b5", null ],
+    [ "SetData", "d4/d2d/a21435.html#a888219a604e4c95a5a3e442fcf8c1a39", null ],
+    [ "UpdateAI", "d4/d2d/a21435.html#a252f84198df610bac44b6bd9cd80602e", null ],
+    [ "_events", "d4/d2d/a21435.html#a89b48d6fb010bc9611b625e5f02b94d3", null ],
+    [ "_setData", "d4/d2d/a21435.html#adb997badd8831dea7763eaecc93b7773", null ]
 ];

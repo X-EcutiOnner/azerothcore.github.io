@@ -1,9 +1,6 @@
 var a15763 =
 [
-    [ "boss_fankriss", "db/d35/a15763.html#ab6b0ee6c1605aaf148dddd6a6f4788b9", null ],
-    [ "JustEngagedWith", "db/d35/a15763.html#a9eaae719a271a95f64ac8076fe807c13", null ],
-    [ "Reset", "db/d35/a15763.html#af84010ee103eb81c1e269b03fc640f81", null ],
-    [ "SummonHatchlingWaves", "db/d35/a15763.html#a91420e51be346e1b9cfa4efbdec00d76", null ],
-    [ "SummonWorms", "db/d35/a15763.html#ada23537921c3a11195450db89eb8fcfe", null ],
-    [ "summonWormSpells", "db/d35/a15763.html#a4f9722f1c6aa27be798d4bacbdb5fac6", null ]
+    [ "HandleDamageCalc", "db/d35/a15763.html#a03eb92eff300872cd5fca452a99375ab", null ],
+    [ "PrepareSpellScript", "db/d35/a15763.html#ac07421b62bb6044dad89431839a70bd8", null ],
+    [ "Register", "db/d35/a15763.html#a70cbf764ab475e2358fa6630798cab9d", null ]
 ];

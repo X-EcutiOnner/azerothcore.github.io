@@ -1,6 +1,7 @@
 var a12135 =
 [
-    [ "ObjectTargetSelectHandler", "d1/d64/a12135.html#abe96c3e266375ab64f8dec54a047a5b8", null ],
-    [ "Call", "d1/d64/a12135.html#a7e18103fb5c68b2cf85f54bf7caf4b3b", null ],
-    [ "pObjectTargetSelectHandlerScript", "d1/d64/a12135.html#a6982985537c0ddb8dd79647766c9ae70", null ]
+    [ "attributeMask", "d1/d64/a12135.html#a6bbb4046cd4c068c990aa28844e4588b", null ],
+    [ "customChance", "d1/d64/a12135.html#ac5d048f7ee803d61d5d3c59bb80a015d", null ],
+    [ "PPMChance", "d1/d64/a12135.html#adb76c11f0073a2738374c98c01fda009", null ],
+    [ "procEx", "d1/d64/a12135.html#a28bcdd11e64ad96be5a3ca0e0dd447c7", null ]
 ];

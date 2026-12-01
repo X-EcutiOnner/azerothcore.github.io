@@ -1,6 +1,8 @@
 var a17355 =
 [
-    [ "PrepareSpellScript", "d8/d28/a17355.html#a5ed268ac2642b2df3c5eb1dc93a675fc", null ],
-    [ "RecalculateDamage", "d8/d28/a17355.html#a3fae6ceaa67716004c664dd40a4679ed", null ],
-    [ "Register", "d8/d28/a17355.html#a1a740e697fc84f5f035f2ec251872009", null ]
+    [ "HandleEffectApply", "d8/d28/a17355.html#a92b98d9b9be98c330b6efbe34dae235b", null ],
+    [ "HandleEffectRemove", "d8/d28/a17355.html#a04504220319ec562b1b6691f471c1b8d", null ],
+    [ "PrepareAuraScript", "d8/d28/a17355.html#a10fd29809373bcfaf38fd587fcdd1dee", null ],
+    [ "Register", "d8/d28/a17355.html#a9160c940913e4829bd0a6fe269c3b5d3", null ],
+    [ "Validate", "d8/d28/a17355.html#a7f7750933e122e8c672b6b93f4801cd7", null ]
 ];

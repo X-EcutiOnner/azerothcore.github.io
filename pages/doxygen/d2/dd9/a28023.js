@@ -1,6 +1,8 @@
 var a28023 =
 [
-    [ "HandleRemove", "d2/dd9/a28023.html#a0ac8fe6a39ae00e50f219bf02c26f1a4", null ],
-    [ "PrepareAuraScript", "d2/dd9/a28023.html#a0517fe77f15e1b9cf6153ed2aaf9cee8", null ],
-    [ "Register", "d2/dd9/a28023.html#ac968ede75fd5d98ba9a10dc9f6bdbb85", null ]
+    [ "HandleDummyTick", "d2/dd9/a28023.html#ad35d90e5cdd68f4c1d3172a0860274bd", null ],
+    [ "HandleRemove", "d2/dd9/a28023.html#a92f2bb73ec58832eaada3c7140f7868d", null ],
+    [ "PrepareAuraScript", "d2/dd9/a28023.html#a06e45d5f63ef1395b5949482e8393098", null ],
+    [ "Register", "d2/dd9/a28023.html#abf1d49720ae43d4ed2fb1c2920387ace", null ],
+    [ "Validate", "d2/dd9/a28023.html#a9a2da4d163a96526e14f5de76798a784", null ]
 ];

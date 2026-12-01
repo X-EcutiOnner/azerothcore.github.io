@@ -1,6 +1,5 @@
 var a15155 =
 [
-    [ "OnAuraRemove", "db/d54/a15155.html#ad16e8b64999771154360afad71454c07", null ],
-    [ "PrepareAuraScript", "db/d54/a15155.html#a70963be80861e10ecd093e40b77e7078", null ],
-    [ "Register", "db/d54/a15155.html#a7381cbea873fb57485e4539aa478d236", null ]
+    [ "MidsummerPlayerScript", "db/d54/a15155.html#ace19c3dfaec5aa5bdfab46552a759306", null ],
+    [ "OnPlayerUpdateZone", "db/d54/a15155.html#af512e1744264ac69fe2b7f7ba3836760", null ]
 ];

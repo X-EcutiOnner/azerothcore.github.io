@@ -1,6 +1,9 @@
 var a17263 =
 [
-    [ "HandleDummy", "dd/d4a/a17263.html#a84fb6e08a523f375cd8bc43e9cc73eab", null ],
-    [ "PrepareSpellScript", "dd/d4a/a17263.html#accbf8f40b1ab123a2be81a514c94c836", null ],
-    [ "Register", "dd/d4a/a17263.html#a1805904d5e50bbf5aeccf37d2cadd09e", null ]
+    [ "npc_concentrated_ball", "dd/d4a/a17263.html#a54db8d7b062182f0d9719de7470b4a43", null ],
+    [ "JustDied", "dd/d4a/a17263.html#a66368548d52cc1e6ed32e11b68d583a0", null ],
+    [ "MovementInform", "dd/d4a/a17263.html#a389b651ae57298c5a3af4515e448d9a6", null ],
+    [ "MoveToRandomStalker", "dd/d4a/a17263.html#a0b20f693dba8ace22b6f8491eb27d39d", null ],
+    [ "Reset", "dd/d4a/a17263.html#a3bcf24df05b1fd27330a038333272209", null ],
+    [ "UpdateAI", "dd/d4a/a17263.html#a5ca21c069af9c843f6378cb2fef6b0db", null ]
 ];

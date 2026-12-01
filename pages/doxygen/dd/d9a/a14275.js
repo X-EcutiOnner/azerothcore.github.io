@@ -1,8 +1,8 @@
 var a14275 =
 [
-    [ "CheckCast", "dd/d9a/a14275.html#add6229e3f0241ccedf446a5a37cf72ce", null ],
-    [ "HandleScriptEffect", "dd/d9a/a14275.html#a36bb2b95651889eaa0321a7a327e173f", null ],
-    [ "PrepareSpellScript", "dd/d9a/a14275.html#a053451bd9ae6f7d639d0a977be843bc0", null ],
-    [ "Register", "dd/d9a/a14275.html#a6d16f25c93eef3c17ae6b4a43d884279", null ],
-    [ "Validate", "dd/d9a/a14275.html#ab0ed12fadaea4c96c7f6e43b7b385653", null ]
+    [ "npc_deathstalker_erlandAI", "dd/d9a/a14275.html#aa3c6822db09bc40dc87d556f6b3cc880", null ],
+    [ "JustEngagedWith", "dd/d9a/a14275.html#ae4789c26cbb00b4ac04d646617a48a40", null ],
+    [ "Reset", "dd/d9a/a14275.html#a3def0a0dd57ed732242a09d6390ab1f0", null ],
+    [ "WaypointReached", "dd/d9a/a14275.html#af200e269d3f4b51bb5cfd08e9bf7ecc5", null ],
+    [ "WaypointReached", "dd/d9a/a14275.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

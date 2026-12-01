@@ -1,7 +1,6 @@
 var a16707 =
 [
-    [ "HandlePeriodic", "dc/dab/a16707.html#ab49a636eaddea5c91f86f21a1d4d182e", null ],
-    [ "PrepareAuraScript", "dc/dab/a16707.html#a3a9a26b3e0964e08d67a89cd950b5a97", null ],
-    [ "Register", "dc/dab/a16707.html#aed8d41a9bf289b21caa9e93e66b004d2", null ],
-    [ "Validate", "dc/dab/a16707.html#a3a428e0e4f63770a35cdf6a6ac85e403", null ]
+    [ "boss_baltharus_the_warbornAI", "d2/df6/a16711.html", "d2/df6/a16711" ],
+    [ "boss_baltharus_the_warborn", "dc/dab/a16707.html#aababb8862273d60f140dce675131783d", null ],
+    [ "GetAI", "dc/dab/a16707.html#afe7ecf8635c8c0a051047a801c2a8d54", null ]
 ];

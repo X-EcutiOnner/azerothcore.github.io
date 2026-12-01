@@ -1,11 +1,8 @@
 var a23099 =
 [
-    [ "boss_essence_of_sufferingAI", "d6/d90/a23099.html#a98de7f0b7d12d0981854129cbeab0d0d", null ],
-    [ "DamageTaken", "d6/d90/a23099.html#a347ef26e4ecdc83ca80c9fd9a93bd97d", null ],
-    [ "DoAction", "d6/d90/a23099.html#a08724d74523866969b12d13846eb4c1e", null ],
-    [ "JustEngagedWith", "d6/d90/a23099.html#aa2fce36768ad6e23a955cd215ca759db", null ],
-    [ "KilledUnit", "d6/d90/a23099.html#a3699b19f23cf15115ff8c92691a6d334", null ],
-    [ "MovementInform", "d6/d90/a23099.html#a4ff66e57277bc3bc6e8d2fb8bc585cd7", null ],
-    [ "Reset", "d6/d90/a23099.html#affa55b69784d8f881598189c361c986e", null ],
-    [ "UpdateAI", "d6/d90/a23099.html#abb60432720b3720832ccc83d454a3808", null ]
+    [ "FilterTargets", "d6/d90/a23099.html#a4d4ebe332e9b9f9592e34327b6b62385", null ],
+    [ "HandleDummy", "d6/d90/a23099.html#af349d524bb8e66455b842c7557750ba8", null ],
+    [ "PrepareSpellScript", "d6/d90/a23099.html#ac9da1a6dc020533a867a03f99dc0bb4c", null ],
+    [ "Register", "d6/d90/a23099.html#afd0c00470206a86ee42f85c8fa2ecf7b", null ],
+    [ "Validate", "d6/d90/a23099.html#a67b02473ac0c7c014fc489b531eb3e1c", null ]
 ];

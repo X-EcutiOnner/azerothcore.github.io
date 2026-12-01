@@ -1,6 +1,5 @@
 var a17547 =
 [
-    [ "boss_tyrannusAI", "d5/d68/a17551.html", "d5/d68/a17551" ],
-    [ "boss_tyrannus", "db/d3f/a17547.html#a81373192ffea8817cb72b80f4629da43", null ],
-    [ "GetAI", "db/d3f/a17547.html#ad107030de1427d070305f5dcef96c016", null ]
+    [ "at_hor_battered_hilt_start", "db/d3f/a17547.html#a1b9e6d892525cf28d71757f7861e1d1a", null ],
+    [ "OnTrigger", "db/d3f/a17547.html#a5d2d0a05b17dafe7ebb5447cfd168f69", null ]
 ];

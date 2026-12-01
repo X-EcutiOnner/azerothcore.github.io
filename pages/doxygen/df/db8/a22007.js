@@ -1,6 +1,6 @@
 var a22007 =
 [
-    [ "npc_q24545_vegard_dummyAI", "df/db8/a22007.html#ad354ccbe97b12f8df1186de4bf52bfcc", null ],
-    [ "UpdateAI", "df/db8/a22007.html#aa31baac9ce3c4c951f93917b88390797", null ],
-    [ "done", "df/db8/a22007.html#a0208fbae8e6c46d0671107530279c50c", null ]
+    [ "CheckCast", "df/db8/a22007.html#a9c7e08a8a9b1c1b44ae290818826d43a", null ],
+    [ "PrepareSpellScript", "df/db8/a22007.html#abff433d61c798d17882292b6b0956a58", null ],
+    [ "Register", "df/db8/a22007.html#a1034967a4bf633f160cc40ae6e0fc567", null ]
 ];

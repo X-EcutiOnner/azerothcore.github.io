@@ -1,10 +1,9 @@
 var a05327 =
 [
-    [ "AreaInfo", "d0/d31/a05327.html#a7cd6d0845a1fea33d4f51deb5890f9f1", null ],
-    [ "AreaInfo", "d0/d31/a05327.html#acdd6c482f37134fdc962a55771003b5c", null ],
-    [ "adtId", "d0/d31/a05327.html#aee38e987da24645d36792a1024235035", null ],
-    [ "groupId", "d0/d31/a05327.html#a6472ad95a025769da84943fc490860e1", null ],
-    [ "mogpFlags", "d0/d31/a05327.html#ae97f4c32ecee4844f2cb0fec92cb21ec", null ],
-    [ "rootId", "d0/d31/a05327.html#a5af47da55bdcb6a92356a33112a41da5", null ],
-    [ "uniqueId", "d0/d31/a05327.html#a4496a2c21c4bca0e8acbd563de282338", null ]
+    [ "AddNetworkV6", "d0/d31/a05327.html#a35ea3d6f9c06bbc7530ea83eae5a3b91", null ],
+    [ "IsAllowed", "d0/d31/a05327.html#a5d746da7f52c1e6c94d6b84988fa128e", null ],
+    [ "Load", "d0/d31/a05327.html#a700670a376e94a89d70496b8ba04fa4c", null ],
+    [ "_allowAll", "d0/d31/a05327.html#a0159568a92bdaa94e04c14bbb9e3ab38", null ],
+    [ "_networksV4", "d0/d31/a05327.html#ad72bf2995558e7fde0a6ebb7cede9dbd", null ],
+    [ "_networksV6", "d0/d31/a05327.html#a2065a5d25c9228806145081732b0d6c1", null ]
 ];

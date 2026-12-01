@@ -1,16 +1,10 @@
 var a29807 =
 [
-    [ "ProcTestScenario", "dc/df5/a29807.html#aba69369df56d3d631a9a62bcde791537", null ],
-    [ "AdvanceTime", "dc/df5/a29807.html#a3b6e8c7f5207be98b7696b478559b24a", null ],
-    [ "GetActor", "dc/df5/a29807.html#a52dcbfa52c49f54ce29cb73253746f70", null ],
-    [ "GetActor", "dc/df5/a29807.html#a7b2084c740b51289f6e2f7ec74dacf17", null ],
-    [ "GetAura", "dc/df5/a29807.html#aa5e30fdf4a8b4912a48ce12aa7763624", null ],
-    [ "GetNow", "dc/df5/a29807.html#a014a9082421c022c2fac91070f8f062e", null ],
-    [ "SimulateProc", "dc/df5/a29807.html#af3f83abbfbd4a902689b232853fdbcfb", null ],
-    [ "WithActorLevel", "dc/df5/a29807.html#ad0ca3530818d3091ab420bd76aab8dcb", null ],
-    [ "WithAura", "dc/df5/a29807.html#a6c6dc6438b7503dcda2a89f1e53bc324", null ],
-    [ "WithWeaponSpeed", "dc/df5/a29807.html#a05d00a17b60c3fd94e85c75d896ca2bb", null ],
-    [ "_actor", "dc/df5/a29807.html#a8928fbb771f94e66af2a24c6c2a3351d", null ],
-    [ "_aura", "dc/df5/a29807.html#a81e71f6e78e8c715899c85dcb9423589", null ],
-    [ "_now", "dc/df5/a29807.html#ae20c57ecb893219e52fe055d1662e527", null ]
+    [ "BugfixVersion", "dc/df5/a29807.html#a461f8c749a874405584dc1fd3fe1d805", null ],
+    [ "Build", "dc/df5/a29807.html#a6cc7aff1b397df7333b9bb0003282abd", null ],
+    [ "HotfixVersion", "dc/df5/a29807.html#a0df61c036a57b8a3efde5d180dc38131", null ],
+    [ "MacHash", "dc/df5/a29807.html#ad59772e86371318fe975760e303fa7d9", null ],
+    [ "MajorVersion", "dc/df5/a29807.html#a0eb78564680f771e325536a0ab77382a", null ],
+    [ "MinorVersion", "dc/df5/a29807.html#a7140f7ef9540eff08fabf74ded68b9cc", null ],
+    [ "WindowsHash", "dc/df5/a29807.html#a96abd69a458dfc4363c4e545fc7fabab", null ]
 ];

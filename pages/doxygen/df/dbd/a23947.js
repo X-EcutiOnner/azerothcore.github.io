@@ -1,8 +1,6 @@
 var a23947 =
 [
-    [ "boss_laj", "df/dbd/a23947.html#a3c9323ab4b5530504588ea62aed2edff", null ],
-    [ "Reset", "df/dbd/a23947.html#ace690a0662376addaa40093f3f119c31", null ],
-    [ "ScheduleTasks", "df/dbd/a23947.html#a6bd0db1ed4c963cdceb681c84469b06c", null ],
-    [ "_lastTransform", "df/dbd/a23947.html#a097eacaaf77a09bec087530bad587b11", null ],
-    [ "_transformContainer", "df/dbd/a23947.html#a313e66ceeb4e359251dad65383e7f568", null ]
+    [ "boss_porung", "df/dbd/a23947.html#acef31010461bbf716ac9b13d950807ee", null ],
+    [ "JustDied", "df/dbd/a23947.html#ac5c36f875692f49d1d0195694d85e5c1", null ],
+    [ "JustEngagedWith", "df/dbd/a23947.html#a9d44f51e4710e01bdc7d345ff3bba9dc", null ]
 ];

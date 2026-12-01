@@ -1,5 +1,8 @@
 var a28179 =
 [
-    [ "achievement_everything_counts", "d4/d82/a28179.html#af18e6b3128a9d722c98f33f7ec6430b3", null ],
-    [ "OnCheck", "d4/d82/a28179.html#a81741a8df4d10b37314ec8ef09eb888b", null ]
+    [ "HandleDamage", "d4/d82/a28179.html#a371d3112e619453b7c92933a145bf4d2", null ],
+    [ "HandleDummy", "d4/d82/a28179.html#a051f68946f3c246b410bbaa2ac14e4b1", null ],
+    [ "PrepareSpellScript", "d4/d82/a28179.html#a41d69ed3f8372c4e157aefbec6ad525c", null ],
+    [ "Register", "d4/d82/a28179.html#aaa1e53f38a2ba835c12fa726c030ab08", null ],
+    [ "Validate", "d4/d82/a28179.html#a180ab99bc257b841e0bbbfc0ddb83814", null ]
 ];

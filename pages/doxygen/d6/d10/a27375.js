@@ -1,6 +1,5 @@
 var a27375 =
 [
-    [ "HandleDummy", "d6/d10/a27375.html#a86ec9b4606ae92b070edd4ca863fe93e", null ],
-    [ "PrepareSpellScript", "d6/d10/a27375.html#a4411e4317053450a0ac5217d546952b2", null ],
-    [ "Register", "d6/d10/a27375.html#a9eea8631e0723555a9c328bdfc1e30b7", null ]
+    [ "spell_q55_sacred_cleansing", "d6/d10/a27375.html#a4aa8a16350a7a55706841471fd985ca2", null ],
+    [ "GetSpellScript", "d6/d10/a27375.html#a50a8f2d777169aaeef88533b66b88fb2", null ]
 ];

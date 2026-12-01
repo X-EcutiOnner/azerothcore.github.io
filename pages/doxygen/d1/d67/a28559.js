@@ -1,5 +1,5 @@
 var a28559 =
 [
-    [ "item_generic_limit_chance_above_60", "d1/d67/a28559.html#abc18809810f0a7668020d01c482be84b", null ],
-    [ "OnCastItemCombatSpell", "d1/d67/a28559.html#aa34809cfd53edb6a77d3fa415a079d72", null ]
+    [ "go_sacred_fire_of_life", "d1/d67/a28559.html#a7f14c8397803f8b21e492ec52c6d81e8", null ],
+    [ "OnGossipHello", "d1/d67/a28559.html#aaa078fffe5570fa532d27d1c4ea831a7", null ]
 ];

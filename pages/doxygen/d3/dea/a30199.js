@@ -1,9 +1,8 @@
 var a30199 =
 [
-    [ "CreateSpellInfo", "d3/dea/a30199.html#a83fe2676ce2ae1374600de46967aeae5", null ],
-    [ "SetUp", "d3/dea/a30199.html#abd89fcaf8f8c38b5d992a21430f9ecdb", null ],
-    [ "TearDown", "d3/dea/a30199.html#acb5697251398888a4cc282c359cfc4ec", null ],
-    [ "_originalWorld", "d3/dea/a30199.html#ae44f699ee1acedae6ead179c3f012594", null ],
-    [ "_spellInfos", "d3/dea/a30199.html#ac06654664782d249c4233f79990c817b", null ],
-    [ "_worldMock", "d3/dea/a30199.html#a98d5f98dfc4d63705920b7b164530022", null ]
+    [ "TestOocPlayerScript", "d3/dea/a30199.html#ad8a63387a46b252a555b5d48b0f73d55", null ],
+    [ "EnsureRegistered", "d3/dea/a30199.html#a485c732b5cc87e418e1e8b0fdb80e5b7", null ],
+    [ "OnPlayerCompleteQuest", "d3/dea/a30199.html#a7288e4227b28edebe4723c14ef56bce1", null ],
+    [ "OnPlayerLevelChanged", "d3/dea/a30199.html#a0d2fa7743649d3443f49654d55ca1558", null ],
+    [ "Instance", "d3/dea/a30199.html#a58269b1a038bfbdc8c9dafd058d16b5e", null ]
 ];

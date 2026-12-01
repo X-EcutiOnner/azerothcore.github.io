@@ -1,7 +1,7 @@
 var a11915 =
 [
-    [ "DynObjAura", "d4/d51/a11915.html#aef75bb5d60c10ac63821b0e9baf6eb7a", null ],
-    [ "FillTargetMap", "d4/d51/a11915.html#af8e36643ed675ff5652e4665bee9b0c3", null ],
-    [ "Remove", "d4/d51/a11915.html#ada3f65b4a817e2337da43da437b93a3b", null ],
-    [ "Aura::Create", "d4/d51/a11915.html#ae2c0fdfb409846fec5e861de60797112", null ]
+    [ "Player", "d4/d51/a11915.html#a7f4241aa9ecc051c75f779af132a52ed", null ],
+    [ "WorldSession", "d4/d51/a11915.html#a65b5c30bf4f5f118a199e378d903aaf6", null ],
+    [ "FactionChange", "d4/d51/a11915.html#adff657ead29df26ead5e20a8ecf44e87", null ],
+    [ "Race", "d4/d51/a11915.html#a98d5fd43205a0c9e2d3be75d384ce00c", null ]
 ];

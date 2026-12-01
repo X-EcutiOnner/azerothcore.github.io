@@ -1,6 +1,5 @@
 var a21387 =
 [
-    [ "npc_massive_jormungarAI", "da/d88/a21391.html", "da/d88/a21391" ],
-    [ "npc_massive_jormungar", "d1/d1b/a21387.html#ad17b632fcfe78019dcb9e6b58fa1ac01", null ],
-    [ "GetAI", "d1/d1b/a21387.html#a68e3557e967ef633ba59fa81e661b80c", null ]
+    [ "npc_salvaged_siege_engine", "d1/d1b/a21387.html#aa8cde891a19ebb1e53be2a81a2432442", null ],
+    [ "BeforeSpellClick", "d1/d1b/a21387.html#aed2500b2315b5e508ea3d06a2355d023", null ]
 ];

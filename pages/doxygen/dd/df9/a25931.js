@@ -1,7 +1,10 @@
 var a25931 =
 [
-    [ "HandleProc", "dd/df9/a25931.html#a675a17a574539f2da85a5401afc18fec", null ],
-    [ "PrepareAuraScript", "dd/df9/a25931.html#a9e5ea1da302356a41b4eff338956ab93", null ],
-    [ "Register", "dd/df9/a25931.html#a2bade504b1ab2c2869ecaf8873864d19", null ],
-    [ "Validate", "dd/df9/a25931.html#aec327c219229ae9d59cb491eef2d95d3", null ]
+    [ "CheckProc", "dd/df9/a25931.html#a8a7a0ac560eecc3777087622fb3f3951", null ],
+    [ "HandleProc", "dd/df9/a25931.html#a90eee01f380f97f033c82d7c6ec48d00", null ],
+    [ "OnApply", "dd/df9/a25931.html#a93818ec97cfd47da1dee454bb0a9318c", null ],
+    [ "OnRemove", "dd/df9/a25931.html#a5e978d4d46f42ba5098eaecd9473fccb", null ],
+    [ "PrepareAuraScript", "dd/df9/a25931.html#a73ae8e378b906a420955fd33d02ba6b7", null ],
+    [ "Register", "dd/df9/a25931.html#a7070f64c9c47c8c1bc26e49b2b60a110", null ],
+    [ "Validate", "dd/df9/a25931.html#a91c5a0e10c308332e18dc40033049996", null ]
 ];

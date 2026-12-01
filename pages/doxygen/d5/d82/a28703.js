@@ -1,6 +1,10 @@
 var a28703 =
 [
-    [ "npc_injured_patientAI", "da/d68/a28707.html", "da/d68/a28707" ],
-    [ "npc_injured_patient", "d5/d82/a28703.html#a0b7ef214aa1b20df088dee0976c73783", null ],
-    [ "GetAI", "d5/d82/a28703.html#a0c042bb81e684f903d28d7879af99d4a", null ]
+    [ "npc_prof_tailor", "d5/d82/a28703.html#a481157e49fb1c09f62a3cb9de85c9da1", null ],
+    [ "HasTailorSpell", "d5/d82/a28703.html#a188c0ac66b1972bccd031aca26f7fecd", null ],
+    [ "OnGossipHello", "d5/d82/a28703.html#a686098ac43916ea2f82b7c321527863d", null ],
+    [ "OnGossipSelect", "d5/d82/a28703.html#a03545eaacf3bae0d407e0e20c32740dc", null ],
+    [ "SendActionMenu", "d5/d82/a28703.html#a03ced7d6541535097a5e4e3bd9f415f2", null ],
+    [ "SendConfirmLearn", "d5/d82/a28703.html#a93a8692cb2c0b30ee752ae3ecd5561e5", null ],
+    [ "SendConfirmUnlearn", "d5/d82/a28703.html#ada0be1dc79f72b7b033191c8e17a8baf", null ]
 ];

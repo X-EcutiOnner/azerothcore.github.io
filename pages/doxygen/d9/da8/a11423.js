@@ -1,7 +1,8 @@
 var a11423 =
 [
-    [ "SocketGems", "d9/da8/a11423.html#a29700bfeaee0bbfec3700d48c3d37dfd", null ],
-    [ "Read", "d9/da8/a11423.html#a0e3a56488604a59a8da0bb77a1b26681", null ],
-    [ "GemGuids", "d9/da8/a11423.html#acd8001a74aa4e2b4b7614c20e4ddfd5a", null ],
-    [ "ItemGuid", "d9/da8/a11423.html#a2be27cf0fdd4ed6e6b7a9618eebe8914", null ]
+    [ "SetRaidDifficulty", "d9/da8/a11423.html#af8d6189ed0209b4f70e32f92c00e13fb", null ],
+    [ "Write", "d9/da8/a11423.html#a3da812593b22ef506a9d61e16b5485d1", null ],
+    [ "Difficulty", "d9/da8/a11423.html#a1952e2d54b77437731b693f4eace83ac", null ],
+    [ "IsInGroup", "d9/da8/a11423.html#a8833543c4f179be97476a26152ec049b", null ],
+    [ "Unk", "d9/da8/a11423.html#a61a4f0fb74db04cdc11c0729bc104f7a", null ]
 ];

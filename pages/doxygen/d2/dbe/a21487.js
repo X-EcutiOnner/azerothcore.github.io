@@ -1,6 +1,5 @@
 var a21487 =
 [
-    [ "CalculateAmount", "d2/dbe/a21487.html#a79019ef395c9b66f6a88759b0517005d", null ],
-    [ "PrepareAuraScript", "d2/dbe/a21487.html#a1336ab2b7f560deeeeaaf017578bd524", null ],
-    [ "Register", "d2/dbe/a21487.html#a9bce52699983fe798c903385faa42462", null ]
+    [ "go_palehoof_sphere", "d2/dbe/a21487.html#a9e31fe7531980a5f75af95e24cbc272d", null ],
+    [ "OnGossipHello", "d2/dbe/a21487.html#ad939fd46f8bdf32d4e158f32f2bcd8da", null ]
 ];

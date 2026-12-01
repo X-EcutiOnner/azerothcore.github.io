@@ -1,7 +1,8 @@
 var a10383 =
 [
-    [ "flags", "dc/ded/a10383.html#a7db863994aa6692d1e2359d2c6814cd2", null ],
-    [ "groupId", "dc/ded/a10383.html#ac7efc48c61e715027a8d651fda543ada", null ],
-    [ "mapId", "dc/ded/a10383.html#ad53e068ead632ca66fbebe81e783fc52", null ],
-    [ "name", "dc/ded/a10383.html#a55368217a847f946def13b2123b22ed3", null ]
+    [ "PositionFullTerrainStatus", "dc/ded/a10383.html#ae0349ed89530b35af91b7b1862acaffe", null ],
+    [ "areaId", "dc/ded/a10383.html#ac04966fa31b30f341a937906223463d4", null ],
+    [ "floorZ", "dc/ded/a10383.html#abbd186ca681e532d567b5a221a62c02b", null ],
+    [ "liquidInfo", "dc/ded/a10383.html#ac96230ad8521342ec97cf4f94013d0b4", null ],
+    [ "outdoors", "dc/ded/a10383.html#ae531eb0a4abc029f82d699c98d6aa565", null ]
 ];

@@ -1,6 +1,6 @@
 var a23327 =
 [
-    [ "OnPeriodic", "d3/d4a/a23327.html#a769d30c78e4feaa9cc0c581af5264c02", null ],
-    [ "PrepareAuraScript", "d3/d4a/a23327.html#a076e4b548de5cad64b7d81ddd8c5194f", null ],
-    [ "Register", "d3/d4a/a23327.html#af1c2b7baf0ff7164cafab8f1a53bbb18", null ]
+    [ "HandleSchoolDamage", "d3/d4a/a23327.html#ab105ff1efd0fe20585ac3dc6c60f81a2", null ],
+    [ "PrepareSpellScript", "d3/d4a/a23327.html#a0296aa3d00d0d12e213d95b8520c50dc", null ],
+    [ "Register", "d3/d4a/a23327.html#a4cd7135ff9e4ef605635f1eccc01ba65", null ]
 ];

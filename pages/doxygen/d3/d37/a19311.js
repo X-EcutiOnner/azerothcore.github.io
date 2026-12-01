@@ -1,6 +1,11 @@
 var a19311 =
 [
-    [ "PrepareSpellScript", "d3/d37/a19311.html#aac12da39c503615036120e3e0cd55622", null ],
-    [ "Register", "d3/d37/a19311.html#a808d2283be9714c14f22a2df0a52dd61", null ],
-    [ "RelocateDest", "d3/d37/a19311.html#a843c9dc403404ddd2de667e57e01f00c", null ]
+    [ "go_empowering_blood_orb", "d3/d37/a19311.html#a4d6719a0ba25b25ca61baa7e1785636b", null ],
+    [ "GossipHello", "d3/d37/a19311.html#a2b176a2b97ebb96e60ed381533cc4ebb", null ],
+    [ "HandleObjectUse", "d3/d37/a19311.html#a4fffcbe7526951562cfc063fe7b39255", null ],
+    [ "Reset", "d3/d37/a19311.html#a284de01132efc6ed4d865e14ae100bd8", null ],
+    [ "SetGUID", "d3/d37/a19311.html#ab5eb2c24e81600a6f295e38a32324f2d", null ],
+    [ "UpdateAI", "d3/d37/a19311.html#a19b23d9b9ae467eb5be7fc30b1c2154f", null ],
+    [ "_scheduler", "d3/d37/a19311.html#a40cf117590ac657c216478cb43725bf5", null ],
+    [ "_triggerGuid", "d3/d37/a19311.html#a70721a6c8f1a27e6fa31ad52184883f3", null ]
 ];

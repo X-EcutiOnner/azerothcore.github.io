@@ -1,5 +1,4 @@
 var a01325 =
 [
-    [ "ScriptRegistry< AllItemScript >", "dd/d5d/a01325.html#a0f69164743e657905c670df85e97a29c", null ],
-    [ "ScriptRegistry< ItemScript >", "dd/d5d/a01325.html#a9f258d1e2f9fb6ce144923451b63f995", null ]
+    [ "ScriptRegistry< AchievementCriteriaScript >", "dd/d5d/a01325.html#a691565a1335cabfa534300dece8e65e8", null ]
 ];

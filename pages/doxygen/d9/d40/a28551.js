@@ -1,5 +1,5 @@
 var a28551 =
 [
-    [ "item_petrov_cluster_bombs", "d9/d40/a28551.html#a1a76760f7c4617a40d96b9833e7466df", null ],
-    [ "OnUse", "d9/d40/a28551.html#aeecb6a7756b4af06f46951dfb51c054f", null ]
+    [ "go_tablet_of_the_seven", "d9/d40/a28551.html#aa5bcd36c6d0250571f6721f71864ab59", null ],
+    [ "OnGossipHello", "d9/d40/a28551.html#a54d27dc2a52d69d8fd9605c358a855fc", null ]
 ];

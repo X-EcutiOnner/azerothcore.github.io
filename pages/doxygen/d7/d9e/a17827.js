@@ -1,6 +1,6 @@
 var a17827 =
 [
-    [ "npc_kinetic_bombAI", "de/d64/a17831.html", "de/d64/a17831" ],
-    [ "npc_kinetic_bomb", "d7/d9e/a17827.html#abca5a72d3ac0d50a27e604e8e1491957", null ],
-    [ "GetAI", "d7/d9e/a17827.html#ae00630d96dc7a93ea13841c1f9e9be3b", null ]
+    [ "StandUpEvent", "d7/d9e/a17827.html#a2f68b19898c65b9229159d9133b3d7cf", null ],
+    [ "Execute", "d7/d9e/a17827.html#a56bc1071300ff8f81e62839685e8f53a", null ],
+    [ "_owner", "d7/d9e/a17827.html#a456a494140657d81b203834f7b88d5d1", null ]
 ];

@@ -1,6 +1,6 @@
 var a15319 =
 [
-    [ "instance_mount_hyjal_InstanceMapScript", "d7/d5a/a15323.html", "d7/d5a/a15323" ],
-    [ "instance_hyjal", "d7/d6c/a15319.html#ade946c0fcaa4bad790bfcb4b6ffb6420", null ],
-    [ "GetInstanceScript", "d7/d6c/a15319.html#ae6e39933d7cfd6563f6d37636f1c6f68", null ]
+    [ "FilterTargets", "d7/d6c/a15319.html#ae2d33bee9d8d8c29f07ed60bbaf3e7b0", null ],
+    [ "PrepareSpellScript", "d7/d6c/a15319.html#a2b7ec1db13418f2e369faab6ec8422b4", null ],
+    [ "Register", "d7/d6c/a15319.html#a6375482bd9d1fc6c6941607273c506dc", null ]
 ];

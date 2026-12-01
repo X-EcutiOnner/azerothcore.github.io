@@ -1,10 +1,6 @@
 var a25407 =
 [
-    [ "Load", "d5/de1/a25407.html#a18e05511c2dc0b934a97e323fccc3f50", null ],
-    [ "OnApply", "d5/de1/a25407.html#a1fe8240f5c553ba56ce9c2ff9338f75b", null ],
-    [ "OnRemove", "d5/de1/a25407.html#a29834c598d6ef8299d54e48a3461e603", null ],
-    [ "PrepareAuraScript", "d5/de1/a25407.html#a0529b56b30fa7bb97c014bbc2ee4a96a", null ],
-    [ "Register", "d5/de1/a25407.html#a5174f07fde3469c2314a3c1fbba5f432", null ],
-    [ "Validate", "d5/de1/a25407.html#aeaf16594f569af671d221234a4aa2c8b", null ],
-    [ "prevItem", "d5/de1/a25407.html#ad4c0402ae71e663534ed8fd137a9afd2", null ]
+    [ "HandleOnEffectHit", "d5/de1/a25407.html#a07b15e180ee79149cad15b32b3c94359", null ],
+    [ "PrepareSpellScript", "d5/de1/a25407.html#afbea54d2dad7a969d7e7558d43ecbc95", null ],
+    [ "Register", "d5/de1/a25407.html#ad2426cf9076d3fe4f33984ab28df11f6", null ]
 ];

@@ -1,6 +1,5 @@
 var a20715 =
 [
-    [ "OnRemoveStun", "d5/d12/a20715.html#a67aeca34d32c43ff647dc2dbe83cbb7f", null ],
-    [ "PrepareAuraScript", "d5/d12/a20715.html#a0be1d9a7dcba0bff75d59aed926efe55", null ],
-    [ "Register", "d5/d12/a20715.html#a3166cfcd2acdcd4460217503d4008367", null ]
+    [ "achievement_i_could_say_that_this_cache_was_rare", "d5/d12/a20715.html#a8ec1949d92f21fe57f967e510453da3e", null ],
+    [ "OnCheck", "d5/d12/a20715.html#af68ad314c9b7be57964ca9baa8015bc9", null ]
 ];

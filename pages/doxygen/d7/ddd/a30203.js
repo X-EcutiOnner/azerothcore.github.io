@@ -1,25 +1,10 @@
 var a30203 =
 [
-    [ "AddsValueBeyondDBC", "d7/ddd/a30203.html#ada68807ba3950313c5a7652a7fe85c40", null ],
-    [ "HasDBCData", "d7/ddd/a30203.html#a70c20b8efd966a3051591e4292957f21", null ],
-    [ "ToSpellProcEntry", "d7/ddd/a30203.html#a70ebb9c47633f6c55f863593d1f1b0d7", null ],
-    [ "AttributesMask", "d7/ddd/a30203.html#a32a562ccd8812c33b385fb6a4812693f", null ],
-    [ "Chance", "d7/ddd/a30203.html#a9e4e897bb784e63d991e76f8efd393ab", null ],
-    [ "Charges", "d7/ddd/a30203.html#a1795067c9622f90fe10afaa9086729d2", null ],
-    [ "Cooldown", "d7/ddd/a30203.html#a8ae054e7700edebf204b6b9d5285b570", null ],
-    [ "DBC_ProcChance", "d7/ddd/a30203.html#a687725337f68ab28c9f862997666b979", null ],
-    [ "DBC_ProcCharges", "d7/ddd/a30203.html#a674bdd693e94bea55c93985a04a3cde5", null ],
-    [ "DBC_ProcFlags", "d7/ddd/a30203.html#aba345f90612d66a1ae8ff83b863c3752", null ],
-    [ "DisableEffectsMask", "d7/ddd/a30203.html#a255f45e42d9ad7f4a1a71b12289f6280", null ],
-    [ "HitMask", "d7/ddd/a30203.html#aac7528939d9f28432649a5e947cb112b", null ],
-    [ "ProcFlags", "d7/ddd/a30203.html#ac62ba46b22a759991731a15b17ccf3d9", null ],
-    [ "ProcsPerMinute", "d7/ddd/a30203.html#a1005dd21ca315c4ee18cc1f0b1147590", null ],
-    [ "SchoolMask", "d7/ddd/a30203.html#ab76502dd0f6d6e9fa8608800547b097c", null ],
-    [ "SpellFamilyMask0", "d7/ddd/a30203.html#a8b316b64763de61fabe8eee119a3c33b", null ],
-    [ "SpellFamilyMask1", "d7/ddd/a30203.html#a0f2454783d5fcd2b751b40b8e32d8476", null ],
-    [ "SpellFamilyMask2", "d7/ddd/a30203.html#a74093101a8fe41b8bb641da9957d6ef2", null ],
-    [ "SpellFamilyName", "d7/ddd/a30203.html#a11a0c26f6d3e6f3b8e47e1c968841094", null ],
-    [ "SpellId", "d7/ddd/a30203.html#ad78ff047d8971788febae990abc86698", null ],
-    [ "SpellPhaseMask", "d7/ddd/a30203.html#ab2356da98d2b2c9d250d1c86056a427c", null ],
-    [ "SpellTypeMask", "d7/ddd/a30203.html#a8ac8ca4ac8ed7eb60de720bb0bac36b1", null ]
+    [ "SetUp", "d7/ddd/a30203.html#a3fdec2bf96f4e567b3ed2a8103d175ec", null ],
+    [ "SimulateGlyphsForLevel", "d7/ddd/a30203.html#ac0b04d88968102ac5cf34be21a44eed9", null ],
+    [ "TearDown", "d7/ddd/a30203.html#aa381706733e71ee3d426c4e0d0c4b4e9", null ],
+    [ "originalWorld", "d7/ddd/a30203.html#a5e142dc81a057b4ecc3084177942b91d", null ],
+    [ "player", "d7/ddd/a30203.html#ac57623d8e963cdb8de2258f36c1281bd", null ],
+    [ "session", "d7/ddd/a30203.html#ac92bad60994d699564da54739ac0b4f0", null ],
+    [ "worldMock", "d7/ddd/a30203.html#af4605e78650f67c3a3af4d91e1e485c5", null ]
 ];

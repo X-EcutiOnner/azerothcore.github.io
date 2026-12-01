@@ -1,7 +1,8 @@
 var a14807 =
 [
-    [ "FilterTargets", "d8/d9b/a14807.html#a3498c9eb96bf1a6a85ded114e995850c", null ],
-    [ "HandleDummyEffect", "d8/d9b/a14807.html#a3985ca8b79a234e44d9f46ffe6d5b232", null ],
-    [ "PrepareSpellScript", "d8/d9b/a14807.html#a03f752d4d4762698e5777a4ae0e395cf", null ],
-    [ "Register", "d8/d9b/a14807.html#a9af46e5f2fdb4719d65bb96f2b68a7f8", null ]
+    [ "npc_spawn_of_marli", "d8/d9b/a14807.html#a1dcd5066de108203903f5767c4b375ea", null ],
+    [ "JustEngagedWith", "d8/d9b/a14807.html#a1b8afff5d90df02d16b81785026b2ff0", null ],
+    [ "Reset", "d8/d9b/a14807.html#a79ef192d41af75e0dad0494776c75189", null ],
+    [ "UpdateAI", "d8/d9b/a14807.html#a1c456e7deb43d2e4dd1abc6f702c3f75", null ],
+    [ "_scheduler", "d8/d9b/a14807.html#ae9d30ec62ff25a454824ff4334ad2d99", null ]
 ];

@@ -1,7 +1,6 @@
 var a13339 =
 [
-    [ "FilterTargets", "d7/d2a/a13339.html#ab00f1a67df39f01aa0ead3459c3c3183", null ],
-    [ "Load", "d7/d2a/a13339.html#a5bb1cb64090e1ebb3f6f7bcd1fa1ec21", null ],
-    [ "PrepareSpellScript", "d7/d2a/a13339.html#a17bebef0c4c59c3fd0ccfb28e103ee3e", null ],
-    [ "Register", "d7/d2a/a13339.html#ae366530ddacf45a92eaa36be7e706a84", null ]
+    [ "instance_gnomeregan_InstanceMapScript", "d2/d6d/a13343.html", "d2/d6d/a13343" ],
+    [ "instance_gnomeregan", "d7/d2a/a13339.html#a3fca2b3399f41e88c0c30ae05763a09c", null ],
+    [ "GetInstanceScript", "d7/d2a/a13339.html#ad2130ba5eb3cd37cd2cc464a62381eda", null ]
 ];

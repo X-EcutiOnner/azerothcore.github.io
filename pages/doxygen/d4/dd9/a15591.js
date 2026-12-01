@@ -1,7 +1,18 @@
 var a15591 =
 [
-    [ "HandleScript", "d4/dd9/a15591.html#ad1654a408e94012a0ac2ade09d61a63e", null ],
-    [ "PrepareSpellScript", "d4/dd9/a15591.html#a53e1a8632ca51beefe4fc97a3e471ad7", null ],
-    [ "Register", "d4/dd9/a15591.html#aff966352a2babe6e6daed91f02e1190a", null ],
-    [ "Validate", "d4/dd9/a15591.html#a6ffcf81642f31ee93f3ec213cdc8f92e", null ]
+    [ "instance_dire_maul_InstanceMapScript", "d4/dd9/a15591.html#aacdc6a4029fceddfa56155b296012aa3", null ],
+    [ "GetData", "d4/dd9/a15591.html#ad3eaa065114b6a0d2a38844df9289dc7", null ],
+    [ "Initialize", "d4/dd9/a15591.html#a5b0977c0b20d6302ce6c5f8a14e78e90", null ],
+    [ "OnCreatureCreate", "d4/dd9/a15591.html#aa903356acce9401a139e30fb6839f4df", null ],
+    [ "OnGameObjectCreate", "d4/dd9/a15591.html#aad49d9f3f3c974e5c2f3a42b22759b9a", null ],
+    [ "ReadSaveDataMore", "d4/dd9/a15591.html#ae8c49e7531b89074cc07ac0555650f05", null ],
+    [ "SetData", "d4/dd9/a15591.html#a93e7b63eae8d1e21b7e5c57fa370e801", null ],
+    [ "WriteSaveDataMore", "d4/dd9/a15591.html#ad6f52ef932cc09e377325e83482a3b5c", null ],
+    [ "_eastWingProgress", "d4/dd9/a15591.html#a7f9d7f14c3223fa7bf7b7999d1f41105", null ],
+    [ "_immoltharGUID", "d4/dd9/a15591.html#a4b63e6062765fc1df53c6a95b366e9f1", null ],
+    [ "_northWingBosses", "d4/dd9/a15591.html#ab7130c806073258f4efae9e9177587be", null ],
+    [ "_northWingProgress", "d4/dd9/a15591.html#a55e78ac91cf6073192594758e447cb19", null ],
+    [ "_pylonsState", "d4/dd9/a15591.html#a5a16e7c47b42d1f8da9dde7b14f5c513", null ],
+    [ "_westWingProgress", "d4/dd9/a15591.html#ab4d27deece6b8274300904571fb62e90", null ],
+    [ "HighborneSummoners", "d4/dd9/a15591.html#af0e2c615ca136f4fffd1ed41e471f492", null ]
 ];

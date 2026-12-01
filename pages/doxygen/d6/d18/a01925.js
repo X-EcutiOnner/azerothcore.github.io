@@ -1,14 +1,11 @@
 var a01925 =
 [
-    [ "BattlefieldScript", "de/d72/a10841.html", "de/d72/a10841" ],
-    [ "BattlefieldHook", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089", [
-      [ "BATTLEFIELDHOOK_ON_PLAYER_ENTER_ZONE", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089a67b6bd7873a35e7e27c70dacc5e52235", null ],
-      [ "BATTLEFIELDHOOK_ON_PLAYER_LEAVE_ZONE", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089a428ace8bd338bf9389559c879d992007", null ],
-      [ "BATTLEFIELDHOOK_ON_PLAYER_JOIN_WAR", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089ad85ff3705408ad23b8a46f679a8b57e6", null ],
-      [ "BATTLEFIELDHOOK_ON_PLAYER_LEAVE_WAR", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089a9d5720677a42bd0c901e44a36ce0c2ab", null ],
-      [ "BATTLEFIELDHOOK_BEFORE_INVITE_PLAYER_TO_WAR", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089abda5140b086781d45ec30c8286fe7710", null ],
-      [ "BATTLEFIELDHOOK_ON_WAR_END", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089ae6cb0ec1b6b57a92da57020d23d8985f", null ],
-      [ "BATTLEFIELDHOOK_ON_PLAYER_KILL", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089ac25d3b497f3028ed587b69de4611687e", null ],
-      [ "BATTLEFIELDHOOK_END", "d6/d18/a01925.html#ad9fb0d66e6cd28e54d79830f1d725089a9cf810f91cd96143031bfde1f463ebac", null ]
-    ] ]
+    [ "AddTime", "d6/d18/a01925.html#aae074176c44fa3d99280320c869fde46", null ],
+    [ "AddTime", "d6/d18/a01925.html#a430fcc06d66963c8dbbd1c988923511e", null ],
+    [ "GetTime", "d6/d18/a01925.html#ae44f550ac340528abe454269c2273d73", null ],
+    [ "GetTime", "d6/d18/a01925.html#a0bc4b2da3db35b3fbcd4dbe01181f05f", null ],
+    [ "IsCorrectDelay", "d6/d18/a01925.html#a18121c73cd31656af9ee5e5da754e4bd", null ],
+    [ "IsCorrectDelay", "d6/d18/a01925.html#ab753898b2bbc94059274e9a9483b0e70", null ],
+    [ "_brackets", "d6/d18/a01925.html#a57b562a95d0fb9c2ee34520175d63a92", null ],
+    [ "_players", "d6/d18/a01925.html#af8ad5db2c36ddfbca0b6b18e3478c2c5", null ]
 ];

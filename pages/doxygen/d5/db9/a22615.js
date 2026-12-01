@@ -1,6 +1,7 @@
 var a22615 =
 [
-    [ "PrepareSpellScript", "d5/db9/a22615.html#ae9a4734c9b12473f86c91a49860d56dd", null ],
-    [ "RecalculateDamage", "d5/db9/a22615.html#ad47d51e68c6ffe60f15beceaffc60b19", null ],
-    [ "Register", "d5/db9/a22615.html#a0dbeb30ba0eb22f4eb762f0a14cc6f39", null ]
+    [ "OnApply", "d5/db9/a22615.html#ad026db5f19c376d9a87f7a1554502809", null ],
+    [ "OnRemove", "d5/db9/a22615.html#a0264c6f6f41da3644a803265399f1d82", null ],
+    [ "PrepareAuraScript", "d5/db9/a22615.html#ab5d21484b078aee6eeff3738ef7c5a10", null ],
+    [ "Register", "d5/db9/a22615.html#ae9822fa0f191ac4eeca1061c22abf319", null ]
 ];

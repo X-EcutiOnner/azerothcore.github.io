@@ -1,10 +1,10 @@
 var a29591 =
 [
-    [ "ID", "da/d0e/a29591.html#a090069d13cbbcc5762ecca600c506492", null ],
-    [ "map_id", "da/d0e/a29591.html#a685931e2a361f9e0fc81c004c7467d19", null ],
-    [ "MountCreatureID", "da/d0e/a29591.html#ab59ab7e8b302ac8858bfd67bc10d803f", null ],
-    [ "name", "da/d0e/a29591.html#ae00db3ea736c3a470f6f0690c178e758", null ],
-    [ "x", "da/d0e/a29591.html#a7cbd40848094fa367862d653b0f7170d", null ],
-    [ "y", "da/d0e/a29591.html#a9380befd45cab3104003b2487464bd71", null ],
-    [ "z", "da/d0e/a29591.html#a2e6ce98f7c96ba1469fca8ff3946404a", null ]
+    [ "PvPDifficultyEntry", "da/d0e/a29591.html#acdf17ca6dce80b7311bd6ae79ce16001", null ],
+    [ "GetBracketId", "da/d0e/a29591.html#a4bcbc99d34ef8eaa7c15dbd33332c480", null ],
+    [ "bracketId", "da/d0e/a29591.html#a670bce11b1d934167d8b3e990ea49d4a", null ],
+    [ "difficulty", "da/d0e/a29591.html#a33ac017d785a4586a78e715d97836720", null ],
+    [ "mapId", "da/d0e/a29591.html#a58c251f56a928bedbc7b9e8c6cbdbc5d", null ],
+    [ "maxLevel", "da/d0e/a29591.html#a1385166568239f2118b65377df8b4b55", null ],
+    [ "minLevel", "da/d0e/a29591.html#acd07e8d759af1b73ec7543f6e70df242", null ]
 ];

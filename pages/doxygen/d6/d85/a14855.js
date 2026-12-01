@@ -1,6 +1,6 @@
 var a14855 =
 [
-    [ "go_direbrew_mole_machineAI", "d8/da6/a14859.html", "d8/da6/a14859" ],
-    [ "go_direbrew_mole_machine", "d6/d85/a14855.html#a759d291a5be227d8beae3bbc779e56f4", null ],
-    [ "GetAI", "d6/d85/a14855.html#a793e5e544664d6c2c3897161c9cccbbb", null ]
+    [ "instance_zulgurub_InstanceMapScript", "d8/da6/a14859.html", "d8/da6/a14859" ],
+    [ "instance_zulgurub", "d6/d85/a14855.html#aedc8c70e880ed9ccaf58b7154f9ba341", null ],
+    [ "GetInstanceScript", "d6/d85/a14855.html#a51f17d1135c7e97ff082d0d95ec3ffa4", null ]
 ];

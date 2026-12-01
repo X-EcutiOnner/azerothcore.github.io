@@ -1,6 +1,5 @@
 var a11431 =
 [
-    [ "ItemRefundInfo", "d1/d63/a11431.html#ab43208228bc0c6d1dc9dcc3154589b49", null ],
-    [ "Read", "d1/d63/a11431.html#a9aaf7ecb1f757708c541e4957a72c610", null ],
-    [ "ItemGuid", "d1/d63/a11431.html#a23cce0e086b7c640fd744403f3cfe45e", null ]
+    [ "ResetInstances", "d1/d63/a11431.html#a64d9627a48ae2bfcda68b7d04273fe18", null ],
+    [ "Read", "d1/d63/a11431.html#a7f190f2bb133fa18e46830f68695b050", null ]
 ];

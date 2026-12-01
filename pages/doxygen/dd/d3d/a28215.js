@@ -1,8 +1,7 @@
 var a28215 =
 [
-    [ "CharacterActionIpLogger", "dd/d3d/a28215.html#a39861f7348a79031a8215b435ba81059", null ],
-    [ "CharacterIPLogAction", "dd/d3d/a28215.html#abf461fe7e7d89057aeb122abbd27e30e", null ],
-    [ "OnPlayerCreate", "dd/d3d/a28215.html#a48844efac9d9af9c6415ad49d2473688", null ],
-    [ "OnPlayerLogin", "dd/d3d/a28215.html#a753ed387ea50eaf4c56846eab33cdfc0", null ],
-    [ "OnPlayerLogout", "dd/d3d/a28215.html#a3a4bcaf033e71e2dbeddc2ee6528494e", null ]
+    [ "HandleScript", "dd/d3d/a28215.html#ab3f88b7443eb4f32339c3b687431fda2", null ],
+    [ "PrepareSpellScript", "dd/d3d/a28215.html#ab363d596d2d1e030f0cc07126b40e921", null ],
+    [ "Register", "dd/d3d/a28215.html#ab9041b811e80e220828d5db59b724682", null ],
+    [ "Validate", "dd/d3d/a28215.html#a1b9a4c78a43cf406f1db75c518a343ea", null ]
 ];

@@ -1,6 +1,5 @@
 var a00413 =
 [
-    [ "VMAP::IntersectionCallBack< TValue >", "d2/d99/a05529.html", "d2/d99/a05529" ],
-    [ "VMAP::MyCollisionDetection", "d1/dfe/a05533.html", "d1/dfe/a05533" ],
-    [ "IR", "da/d9c/a00413.html#aa54c7fcd0c551f1db5fc34a2f6b11e74", null ]
+    [ "WorldModelStore", "d7/d4f/a05431.html", "d7/d4f/a05431" ],
+    [ "sWorldModelStore", "da/d9c/a00413.html#ac34a0ffef200907436157f7ccb40be46", null ]
 ];

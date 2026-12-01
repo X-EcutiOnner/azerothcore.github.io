@@ -1,4 +1,4 @@
 var a01367 =
 [
-    [ "AbstractFollower", "db/d56/a10489.html", "db/d56/a10489" ]
+    [ "ScriptRegistry< WorldObjectScript >", "dd/d86/a01367.html#a2e5b964820eedff4e7b34c6c79cfca6d", null ]
 ];

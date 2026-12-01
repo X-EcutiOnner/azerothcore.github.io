@@ -1,6 +1,7 @@
 var a23111 =
 [
-    [ "boss_essence_of_angerAI", "d3/d96/a23115.html", "d3/d96/a23115" ],
-    [ "boss_essence_of_anger", "d7/d86/a23111.html#adf8151d1fbb4a258f174c4bdb8410cd6", null ],
-    [ "GetAI", "d7/d86/a23111.html#a70a460f31b7f878e532b695ca822ab5d", null ]
+    [ "VerasEnvenom", "d7/d86/a23111.html#ac8c5f4fcb63ea5141a71b56324de0b1f", null ],
+    [ "Execute", "d7/d86/a23111.html#a4b7853bb835cf28aefe2d5b955372d70", null ],
+    [ "_owner", "d7/d86/a23111.html#af9cf231119ab5592be9829784f20d2e0", null ],
+    [ "_targetGUID", "d7/d86/a23111.html#a90d62907c775565765fa87903adb94ea", null ]
 ];

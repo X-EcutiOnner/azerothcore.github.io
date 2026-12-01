@@ -1,10 +1,8 @@
 var a09111 =
 [
-    [ "PlayerSetting", "da/dac/a09111.html#a77d1fb11aa0039bbdae3ccc523f391ea", null ],
-    [ "PlayerSetting", "da/dac/a09111.html#a93a30a0d6104bdda8fd9b5778179a353", null ],
-    [ "AddFlag", "da/dac/a09111.html#a1e81343732cd86cdf9974a1d96b73ba7", null ],
-    [ "HasFlag", "da/dac/a09111.html#af6e3149ff40b6b4ea2310b5c3254fce0", null ],
-    [ "IsEnabled", "da/dac/a09111.html#a3621021d9c0c41c08b6300cd5dfcaf71", null ],
-    [ "RemoveFlag", "da/dac/a09111.html#a4ca3645233a466345d6be217d7a0df2b", null ],
-    [ "value", "da/dac/a09111.html#a74592e45f8ae4c5f411a982227f809f3", null ]
+    [ "PlayerCreateInfoAction", "da/dac/a09111.html#a50d56595c71374e132dfe9f988144e75", null ],
+    [ "PlayerCreateInfoAction", "da/dac/a09111.html#a1e1d33b18074031e408da10f44a9a9c4", null ],
+    [ "action", "da/dac/a09111.html#a957d05ae25fd1ca801e097f03f9cc43e", null ],
+    [ "button", "da/dac/a09111.html#ac0c4658cfb1fc01cbb55116dd6dbe899", null ],
+    [ "type", "da/dac/a09111.html#a41e4a38f2c12f9e68b835fe17e56bc7e", null ]
 ];

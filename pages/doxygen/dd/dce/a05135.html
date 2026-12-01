@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: Todo List</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Spells/spell_mage.cpp File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -103,516 +103,566 @@ $(document).ready(function(){initNavTree('dd/dce/a05135.html','../../'); initRes
 </div>
 </div>
 
-<div><div class="header">
-  <div class="headertitle"><div class="title">Todo List </div></div>
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#func-members">Functions</a>  </div>
+  <div class="headertitle"><div class="title">spell_mage.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><dl class="reflist">
-<dt>Member <a class="el" href="../../d5/d17/a12513.html#a4bb0b76ef822011054d699df31f60d7e">account_commandscript::HandleAccountDeleteCommand</a>  (<a class="el" href="../../dd/d9e/a08013.html">ChatHandler</a> *handler, char const *args)</dt>
-<dd><a class="anchor" id="_todo000155"></a>This function has to be enhanced to respect the login/realm split (delete char, delete account chars in realm then delete account)  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a796cde2fc6e2eaed4c657203ed43cd19a1c9c3d1a45772ad18200f38e9b1e7372">ACHIEVEMENT_CRITERIA_TYPE_EQUIP_ITEM</a>  </dt>
-<dd><a class="anchor" id="_todo000207"></a>: in some cases map not present, and in some cases need do without die  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a796cde2fc6e2eaed4c657203ed43cd19a3e4e4464f928fd20a393dfaa2668b72b">ACHIEVEMENT_CRITERIA_TYPE_GOLD_EARNED_BY_AUCTIONS</a>  </dt>
-<dd><a class="anchor" id="_todo000209"></a>: creature type (demon, undead etc.) is not stored in dbc  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a796cde2fc6e2eaed4c657203ed43cd19adb1494b2b00908ad701523e46c358aef">ACHIEVEMENT_CRITERIA_TYPE_HIGHEST_TEAM_RATING</a>  </dt>
-<dd><a class="anchor" id="_todo000205"></a>: the archievements 1162 and 1163 requires a special rating which can't be found in the dbc  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a796cde2fc6e2eaed4c657203ed43cd19a9711668bbaf4cc4c0fe50e1e98c9a665">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILL_LINE</a>  </dt>
-<dd><a class="anchor" id="_todo000210"></a>: target entry is missing  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a796cde2fc6e2eaed4c657203ed43cd19a691c5f18ec58b7ec931f8c9cf064e4e4">ACHIEVEMENT_CRITERIA_TYPE_LEARN_SKILLLINE_SPELLS</a>  </dt>
-<dd><a class="anchor" id="_todo000208"></a>: title id is not mentioned in dbc  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a796cde2fc6e2eaed4c657203ed43cd19a4a2deefd8dad56d1937b2860d5efdcda">ACHIEVEMENT_CRITERIA_TYPE_ROLL_GREED_ON_LOOT</a>  </dt>
-<dd><a class="anchor" id="_todo000206"></a>: itemlevel is mentioned in text but not present in dbc  </dd>
-<dt>Member <a class="el" href="../../d4/d26/a28989.html#a12a67591c7cf625adcbf5c673aa53929">AchievementCriteriaEntry::areaReference</a>  </dt>
-<dd><a class="anchor" id="_todo000243"></a>: This rank is <em>NOT</em> the index from AreaTable.dbc  </dd>
-<dt>Member <a class="el" href="../../d4/d26/a28989.html#a0876e459ce1725f37f5d5f5b8844c9c9">AchievementCriteriaEntry::do_emote</a>  </dt>
-<dd><a class="anchor" id="_todo000241"></a>: where is the information about the target stored?  </dd>
-<dt>Member <a class="el" href="../../d4/d26/a28989.html#a8ecf55264dba6b4e95aceaef92c8a84d">AchievementCriteriaEntry::equip_epic_item</a>  </dt>
-<dd><a class="anchor" id="_todo000240"></a>: where is the required itemlevel stored?  </dd>
-<dt>Member <a class="el" href="../../d4/d26/a28989.html#a6dcf145b6da924070a3339803c77939b">AchievementCriteriaEntry::kill_creature</a>  </dt>
-<dd><a class="anchor" id="_todo000239"></a>: also used for player deaths..  </dd>
-<dt>Member <a class="el" href="../../d4/d26/a28989.html#af9eca82a8aa556662c113bee4140e855">AchievementCriteriaEntry::rank</a>  </dt>
-<dd><a class="anchor" id="_todo000244"></a>: This rank is <em>NOT</em> the index from CharTitles.dbc  </dd>
-<dt>Member <a class="el" href="../../d4/d26/a28989.html#ab3a277c29ce9a0dd8e8a71040091857e">AchievementCriteriaEntry::special_pvp_kill</a>  </dt>
-<dd><a class="anchor" id="_todo000242"></a>: are those special criteria stored in the dbc or do we have to add another sql table?  </dd>
-<dt>Member <a class="el" href="../../de/dd7/a06529.html#a1df3011c0874ab90f4a7766f49cd5527">AchievementMgr::BuildAllDataPacket</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> *data) const</dt>
-<dd><a class="anchor" id="_todo000007"></a>: This should be 1 if it is a failed timed criteria  </dd>
-<dt>Namespace <a class="el" href="../../dc/ded/a05184.html">anonymous_namespace{SmartScript.cpp}</a>  </dt>
-<dd><a class="anchor" id="_todo000014"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d6/d4e/a04271.html#a5909181236bb4736208a6dab8aa72de3">ApparitionMisc</a>  </dt>
-<dd><a class="anchor" id="_todo000161"></a>: Actual emote and BroadcastTextId need to be sniffed. Probably the entire event to begin with.... There is a possibility that the unused texts are chosen by random for specific parts of the speech. (making it look like they are preset, when in fact, they are not) </dd>
-<dt>Member <a class="el" href="../../d2/d8a/a07777.html#a3c70c654d0d5a2f04c27c1e22d35e0bd">ArenaTeam::GetRatingMod</a>  (uint32 ownRating, uint32 opponentRating, bool won)</dt>
-<dd><a class="anchor" id="_todo000024"></a>: Replace this hack with using the confidence factor (limiting the factor to 2.0f)  </dd>
-<dt>Member <a class="el" href="../../d7/d43/a11957.html#a068cc46b636b35d317aea47a2de6253e">Aura::_UnapplyForTarget</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *target, <a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster, <a class="el" href="../../d4/dcc/a11953.html">AuraApplication</a> *auraApp)</dt>
-<dd><a class="anchor" id="_todo000110"></a>: Figure out why this happens  </dd>
-<dt>Member <a class="el" href="../../d7/d43/a11957.html#ac6a690bd3e87d00af4c6a562b250f6f1">Aura::HandleAuraSpecificMods</a>  (<a class="el" href="../../d4/dcc/a11953.html">AuraApplication</a> const *aurApp, <a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster, bool apply, bool onReapply)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000111"></a>: This should be moved to similar function in spell::hit </p>
-<p class="enddd"><a class="anchor" id="_todo000112"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </p>
-</dd>
-<dt>Member <a class="el" href="../../d7/d43/a11957.html#a2f108f33766c253a827d41c2f3fdc45e">Aura::RefreshDuration</a>  (bool withMods=false)</dt>
-<dd><a class="anchor" id="_todo000114"></a>- Look to convert to std::chrono  </dd>
-<dt>Member <a class="el" href="../../d1/d63/a11945.html#a5b0a6694f62bf72c41a1f461f9894581">AuraEffect::CalculatePeriodic</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster, bool create=false, bool load=false)</dt>
-<dd><a class="anchor" id="_todo000104"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
-<dt>Member <a class="el" href="../../d1/d63/a11945.html#ac313992b1527bbeddf09365da0d28ebc">AuraEffect::CleanupTriggeredSpells</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *target)</dt>
-<dd><a class="anchor" id="_todo000105"></a>: is there a spell flag, which can solve this in a more sophisticated way?  </dd>
-<dt>Member <a class="el" href="../../d1/d63/a11945.html#a45ef0e9663bb6e5c2fe8d1d90ac670a1">AuraEffect::HandleAuraModSchoolImmunity</a>  (<a class="el" href="../../d4/dcc/a11953.html">AuraApplication</a> const *aurApp, uint8 mode, bool apply) const</dt>
-<dd><a class="anchor" id="_todo000107"></a>: optimalize this cycle - use RemoveAurasWithInterruptFlags call or something else  </dd>
-<dt>Member <a class="el" href="../../d1/d63/a11945.html#a545377a3f6c71f42c3897206a2dc0919">AuraEffect::HandlePeriodicTriggerSpellAuraTick</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *target, <a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster) const</dt>
-<dd><a class="anchor" id="_todo000108"></a>: effect trigger spell may be independant on spell targets, and executed in spell finish phase  </dd>
-<dt>Member <a class="el" href="../../d1/d63/a11945.html#a03f0b850af3051c8815fba75d502c658">AuraEffect::HandlePreventFleeing</a>  (<a class="el" href="../../d4/dcc/a11953.html">AuraApplication</a> const *aurApp, uint8 mode, bool apply) const</dt>
-<dd><a class="anchor" id="_todo000106"></a>: find a way to cancel fleeing for assistance. Currently this will only stop creatures fleeing due to low health that could not find nearby allies to flee towards.  </dd>
-<dt>Member <a class="el" href="../../d2/dd0/a07661.html#af5ee36760425c10d8b979c6caa45c78a">Battlefield::Battlefield</a>  ()</dt>
-<dd><a class="anchor" id="_todo000019"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d2/dd0/a07661.html#afbc41a4bc278ed1f252e8bd40e59a32c">Battlefield::HandlePlayerEnterZone</a>  (<a class="el" href="../../d1/d04/a09145.html">Player</a> *player, uint32 zone)</dt>
-<dd><a class="anchor" id="_todo000020"></a>: Send a packet to announce it to player  </dd>
-<dt>Member <a class="el" href="../../d2/dd0/a07661.html#a62640a78e1885a6f99e95155d5dc74e9">Battlefield::InvitePlayerToWar</a>  (<a class="el" href="../../d1/d04/a09145.html">Player</a> *player)</dt>
-<dd><a class="anchor" id="_todo000021"></a>: needed ?  </dd>
-<dt>Member <a class="el" href="../../db/db9/a07681.html#a468c1c4f6697439951001a0ef1c9934d">BattlefieldWG::~BattlefieldWG</a>  () override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000022"></a>: Implement proper support for vehicle+player teleportation </p>
-<p class="interdd"></p>
-<p class="interdd">: Use spell victory/defeat in wg instead of RewardMarkOfHonor() &amp;&amp; RewardHonor </p>
-<p class="interdd"></p>
-<p class="enddd">: Add proper implement of achievement  </p>
-</dd>
-<dt>Member <a class="el" href="../../d8/dea/a07801.html#a0c51accd8da002ba439ef97a73f3c5e4">Battleground::AddSpiritGuide</a>  (uint32 type, float x, float y, float z, float o, TeamId teamId)</dt>
-<dd><a class="anchor" id="_todo000025"></a>: Fix display here  </dd>
-<dt>Member <a class="el" href="../../d8/dea/a07801.html#a476285ec168eec279bf3d1a4bb99603d">Battleground::BGObjects</a>  </dt>
-<dd><a class="anchor" id="_todo000026"></a>: make this protected:  </dd>
-<dt>Member <a class="el" href="../../d7/d0e/a07869.html#aa27f18f04d61004939c64e849edd8597">BattlegroundAV::AddAVCreature</a>  (uint16 cinfoid, uint16 type)</dt>
-<dd><a class="anchor" id="_todo000027"></a>: look if this can be done by database + also add this for the wingcommanders  </dd>
-<dt>Member <a class="el" href="../../d9/df8/a03023.html#a0170bb25aee4171b17fd972a5eb000a9">blySays</a>  </dt>
-<dd><a class="anchor" id="_todo000171"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d1/daf/a16869.html#a90420a13e1a3702db8e84666aca76031">boss_black_knight::DoAction</a>  (int32 action) override</dt>
-<dd><a class="anchor" id="_todo000175"></a>: Multiple variations + not always happening, from video sources, needs sniff to transition from DB.  </dd>
-<dt>Member <a class="el" href="../../d2/d72/a16965.html#ad5d17a7895d0c92f8c63fe5689564569">boss_faction_championsAI::EventMapGCD</a>  (<a class="el" href="../../d9/d61/a05905.html">EventMap</a> &amp;e, Milliseconds delay, uint32 gcd=0)</dt>
-<dd><a class="anchor" id="_todo000179"></a>- Convert to std::chrono  </dd>
-<dt>Member <a class="el" href="../../de/df9/a16621.html#a1f1a235d4d5654e273ef821ebf962491">boss_sartharion_shadron::ExecuteEvent</a>  (uint32 eventId) override</dt>
-<dd><a class="anchor" id="_todo000174"></a>: inspect JustSummoned  </dd>
-<dt>Member <a class="el" href="../../da/dd3/a19969.html#acc1ac3c2bf5cb1a7732f375285467423">boss_varos::boss_varosAI::UpdateAI</a>  (uint32 diff) override</dt>
-<dd><a class="anchor" id="_todo000181"></a>: sniff speed for NPC_ARCANE_BEAM (ID: 28239)  </dd>
-<dt>Member <a class="el" href="../../dd/d94/a05102.html#a31d035bbbf2d8edc4942e9f676b32878">ByteBuffer::read&lt; std::string &gt;</a>  ()</dt>
-<dd><a class="anchor" id="_todo000245"></a>Make a <a class="el" href="../../dc/db7/a05105.html">ByteBuffer.cpp</a> and move all this inlining to it.  </dd>
-<dt>Member <a class="el" href="../../d5/d10/a01571.html#aaba5b1cb73e3834489f98e5f6f0fc6de">CharacterFlags</a>  </dt>
-<dd><a class="anchor" id="_todo000046"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../da/d0f/a08505.html#ab6b53aeb869c6542525bddfad563098a">Creature::CanAssistTo</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> const *u, <a class="el" href="../../da/dd9/a09273.html">Unit</a> const *enemy, bool checkfaction=true) const</dt>
-<dd><a class="anchor" id="_todo000031"></a>: Implement aggro range, detection range and assistance range templates  </dd>
-<dt>Member <a class="el" href="../../da/d0f/a08505.html#a4900f245d9e3cdf9bae4c91e7d3acb9c">Creature::SelectLevel</a>  (bool changelevel=true)</dt>
-<dd><a class="anchor" id="_todo000030"></a>: set UNIT_FIELD_POWER*, for some creature class case (energy, etc)  </dd>
-<dt>Member <a class="el" href="../../d9/df5/a01673.html#adba829875dd489aa94fdbe9ebcfe7e84">CREATURE_MOVEMENT_FLAGS_REFRESH_DIST_SQ</a>  </dt>
-<dd><a class="anchor" id="_todo000029"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../de/df6/a01670.html#a0ce2c6787ec2444d3b23ca43b0c5a6ae">CreatureFlagsExtra</a>  </dt>
-<dd><a class="anchor" id="_todo000032"></a>: Implement missing flags from TC in places that custom flags from xinef&amp;pussywizzard use flag values.  </dd>
-<dt>Member <a class="el" href="../../d9/d6f/a06149.html#a8a5f26f02948171fb65212b852e0c790">DatabaseWorkerPool&lt; T &gt;::DirectCommitTransaction</a>  (SQLTransaction&lt; T &gt; &amp;transaction)</dt>
-<dd><a class="anchor" id="_todo000005"></a>More elegant way  </dd>
-<dt>Class <a class="el" href="../../d1/d54/a30401.html">DBCFile::Exception</a>  </dt>
-<dd><a class="anchor" id="_todo000250"></a>: Add a close function?  </dd>
-<dt>Member <a class="el" href="../../d3/d99/a02942.html#a70990262974db7bc1730b177eb17a499">DeathKnightSpells</a>  </dt>
-<dd><a class="anchor" id="_todo000189"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d5/d74/a03596.html#ad2cbcccde158bb594439b8fbc724989f">deathsdoorfell</a>  </dt>
-<dd><a class="anchor" id="_todo000187"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d5/dab/a04850.html#af50bef9d3527931a86ff2289526e2d8e">elderClearwater</a>  </dt>
-<dd><a class="anchor" id="_todo000202"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d2/d11/a03797.html#acc34e46dfed69cd31ed452468575c7b0">eTrickSpells</a>  </dt>
-<dd><a class="anchor" id="_todo000163"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d7/dc8/a02264.html#ab2f418e71fc5dc8a330e41e1dcc7826d">eWGText</a>  </dt>
-<dd><a class="anchor" id="_todo000023"></a>: Handle this with creature_text ?  </dd>
-<dt>Member <a class="el" href="../../db/d7b/a00296.html#a7b3d0cbf404ed32359e354ccf6e34392">ExtractGameobjectModels</a>  ()</dt>
-<dd><a class="anchor" id="_todo000251"></a>: extract .mdl files, if needed  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0ac111080e4fd5bfd7bce161ae7a143e1a">FACTION_TEMPLATE_FLAG_ASSIST_PLAYERS</a>  </dt>
-<dd><a class="anchor" id="_todo000221"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a39cf1ecd2566723d8abeebe6de0e7f16">FACTION_TEMPLATE_FLAG_BROADCAST_TO_ENEMIES_HIGH_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000213"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0af38176055561f981f10458680d260167">FACTION_TEMPLATE_FLAG_BROADCAST_TO_ENEMIES_LOW_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000211"></a>: Not Yet Implemented (NYI)  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a46557ae6c65dc30ef867b16cb25813dc">FACTION_TEMPLATE_FLAG_BROADCAST_TO_ENEMIES_MED_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000212"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a1451eb7c264ecccc16793e9eda3593d9">FACTION_TEMPLATE_FLAG_FLEE_FROM_CALL_FOR_HELP</a>  </dt>
-<dd><a class="anchor" id="_todo000220"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a186d3fc959cfd52d1b36f54027f4fe48">FACTION_TEMPLATE_FLAG_SEARCH_FOR_ENEMIES_HIGH_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000216"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a33b87a59f6dd73f10a4b392218750612">FACTION_TEMPLATE_FLAG_SEARCH_FOR_ENEMIES_LOW_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000214"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a93cf1e2b7e9576157f1212a192426002">FACTION_TEMPLATE_FLAG_SEARCH_FOR_ENEMIES_MED_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000215"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a0817e1626c3d48a30f5493559e37e81e">FACTION_TEMPLATE_FLAG_SEARCH_FOR_FRIENDS_HIGH_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000219"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0a53e746bb081b30e18f418510e04d92ea">FACTION_TEMPLATE_FLAG_SEARCH_FOR_FRIENDS_LOW_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000217"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#aea9f1d659ec336b7f3975ea1e135f0b0ac36ed93859bb9e75edf635661cb5a937">FACTION_TEMPLATE_FLAG_SEARCH_FOR_FRIENDS_MED_PRIORITY</a>  </dt>
-<dd><a class="anchor" id="_todo000218"></a>: NYI  </dd>
-<dt>Member <a class="el" href="../../de/d4d/a09361.html#a20af2f4af3d8b6e4310f04bc9ed86879">GameEventMgr::LoadEventSeasonalQuestRelations</a>  ()</dt>
-<dd><a class="anchor" id="_todo000077"></a>: Change to uint8  </dd>
-<dt>Member <a class="el" href="../../d1/d10/a08693.html#af7301d48623a8b169565a540ae42fdf5">GameObject::ModifyHealth</a>  (int32 change, <a class="el" href="../../da/dd9/a09273.html">Unit</a> *attackerOrHealer=nullptr, uint32 spellId=0)</dt>
-<dd><a class="anchor" id="_todo000037"></a>: is there any packet for healing?  </dd>
-<dt>Member <a class="el" href="../../d1/d10/a08693.html#ae38c7dd568ca56e2736bd0bb1c89ed8b">GameObject::Update</a>  (uint32 p_time) override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000036"></a>Move activated state code to GO_ACTIVATED, in this place just check for activation and set state. </p>
-<p class="interdd"><a class="anchor" id="_todo000035"></a></p>
-<p class="enddd"><a class="anchor" id="_todo000034"></a>This is activation radius. Casting radius must be selected from spell data.  </p>
-</dd>
-<dt>Member <a class="el" href="../../d5/dab/a04850.html#a3c4edfa73ac0c163e64077c6b1ce6038">Garments</a>  </dt>
-<dd><a class="anchor" id="_todo000203"></a>get text for each NPC  </dd>
-<dt>Member <a class="el" href="../../d3/d35/a02360.html#a06a0aa0a30a110150b9f76a3be9ee59dac9ccde1e7afe63543cc6d9be6f14ddff">GE_BANK_TAB_PURCHASED</a>  </dt>
-<dd><a class="anchor" id="_todo000078"></a>: Sent when items are moved in gbank - all players with bank open will send tab query  </dd>
-<dt>Member <a class="el" href="../../d4/dfc/a12329.html#aa3bda4b80c802c9fd173005b2997edfb">GmTicket::_needMoreHelp</a>  </dt>
-<dd><a class="anchor" id="_todo000149"></a>: find out the use of this, and then store it in DB  </dd>
-<dt>Member <a class="el" href="../../d0/ded/a28537.html#a542530a0b84879b21a4b9982cf4300d0">go_dragonflayer_cage::OnGossipHello</a>  (<a class="el" href="../../d1/d04/a09145.html">Player</a> *player, <a class="el" href="../../d1/d10/a08693.html">GameObject</a> *go) override</dt>
-<dd><a class="anchor" id="_todo000201"></a>prisoner should help player for a short period of time  </dd>
-<dt>Member <a class="el" href="../../d3/d17/a12597.html#a23717867956cc0da99e3640d2b790346">gobject_commandscript::HandleGameObjectAddCommand</a>  (<a class="el" href="../../dd/d9e/a08013.html">ChatHandler</a> *handler, GameObjectEntry objectId, Optional&lt; int32 &gt; spawnTimeSecs)</dt>
-<dd><a class="anchor" id="_todo000156"></a>is it really necessary to add both the real and DB table guid here ?  </dd>
-<dt>Member <a class="el" href="../../d7/d14/a08637.html#a7d0ae55d55f4c3ea35de601c2c6c6e6b">Guardian::InitStatsForLevel</a>  (uint8 level)</dt>
-<dd><a class="anchor" id="_todo000045"></a>: Move stat mods code to pet passive auras  </dd>
-<dt>Member <a class="el" href="../../d9/dc5/a02924.html#a87efb4c7cf60464c813daf57f8006a7e">HunterSpells</a>  </dt>
-<dd><a class="anchor" id="_todo000195"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d0/d5f/a13133.html#a71e2889ad19c4d445b1a9e3e852f5408">instance_blackwing_lair::SetBossState</a>  (uint32 type, EncounterState state) override</dt>
-<dd><a class="anchor" id="_todo000159"></a>: after dynamic spawns  </dd>
-<dt>Class <a class="el" href="../../d7/d1a/a16905.html">instance_trial_of_the_champion</a>  </dt>
-<dd><a class="anchor" id="_todo000176"></a>: Missing dialog/RP (already populated in DB) &amp;&amp; spawns (can use ToC25 locations?) for: </dd>
-<dt>Member <a class="el" href="../../d4/dbe/a16909.html#aa757f9f15c2eb55b8e78e2867875e777">instance_trial_of_the_champion::instance_trial_of_the_champion_InstanceMapScript::DoSummonGrandChampion</a>  (uint32 championIndex, uint8 bossOrder)</dt>
-<dd><a class="anchor" id="_todo000177"></a>: Missing Argent Raid Spectator cheers.  </dd>
-<dt>Member <a class="el" href="../../d8/d93/a12621.html#a6adae7cb08c0e69ac0a20c107f818a57">item_commandscript::HandleItemMoveCommand</a>  (<a class="el" href="../../dd/d9e/a08013.html">ChatHandler</a> *handler, uint8 srcSlot, uint8 dstSlot)</dt>
-<dd><a class="anchor" id="_todo000157"></a>- move item to other slot  </dd>
-<dt>Member <a class="el" href="../../d4/d1e/a04745.html#a0b01dc061c57d5260b5013020f833e53">LeviathanSpells</a>  </dt>
-<dd><a class="anchor" id="_todo000182"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../db/dd6/a08493.html#a3b4e8775787feb8266edc52fddc7ab3a">lfg::LFGPlayerScript::OnPlayerLogin</a>  (<a class="el" href="../../d1/d04/a09145.html">Player</a> *player) override</dt>
-<dd><a class="anchor" id="_todo000028"></a>- Restore <a class="el" href="../../d7/d15/a08477.html">LfgPlayerData</a> and send proper status to player if it was in a group  </dd>
-<dt>Member <a class="el" href="../../d5/dab/a04850.html#a777b4c83dc24884b435af5e618927ef2">LockSmith</a>  </dt>
-<dd><a class="anchor" id="_todo000204"></a>: Key to the Focusing Iris (And Heroic) Should be given by Alexstrasza, check broadcasttext ID 32832 &amp; 32836  </dd>
-<dt>Member <a class="el" href="../../df/dfb/a05781.html#a28f2b0881d40f20481dc38cda915f84b">Log::ShouldLog</a>  (std::string const &amp;type, LogLevel level) const</dt>
-<dd><a class="anchor" id="_todo000002"></a>: Use cache to store "Type.sub1.sub2": "Type" equivalence, should  </dd>
-<dt>Member <a class="el" href="../../d4/d05/a10221.html#a5486b1c43c6af31681d5c442957d5cf1">LootTemplate::LootGroup::Verify</a>  (<a class="el" href="../../db/d22/a10237.html">LootStore</a> const &amp;lootstore, uint32 id, uint8 group_id) const</dt>
-<dd><a class="anchor" id="_todo000088"></a>: replace with 100% when DBs will be ready  </dd>
-<dt>Member <a class="el" href="../../da/d33/a10241.html#adedb1f03278aaeac63deb3dd32e07329">LootTemplate::Verify</a>  (<a class="el" href="../../db/d22/a10237.html">LootStore</a> const &amp;store, uint32 Id) const</dt>
-<dd><a class="anchor" id="_todo000089"></a>: References validity checks  </dd>
-<dt>Member <a class="el" href="../../dc/db6/a10361.html#a6fa4399d7c32cd8691c92e1a15ffb5b6">Map::ScriptsProcess</a>  ()</dt>
-<dd><a class="anchor" id="_todo000098"></a>: Allow gameobjects to be targets and casters  </dd>
-<dt>Member <a class="el" href="../../d7/daf/a10397.html#a6529ef62e98760d2fb32a8ddd7c33f3f">MapMgr::IsValidMAP</a>  (uint32 mapid, bool startUp)</dt>
-<dd><a class="anchor" id="_todo000091"></a>: add check for battleground template  </dd>
-<dt>Member <a class="el" href="../../d7/daf/a10397.html#aca0b1fab5723eeb079a018925c505e62">MapMgr::PlayerCannotEnter</a>  (uint32 mapid, <a class="el" href="../../d1/d04/a09145.html">Player</a> *player, bool loginCheck=false)</dt>
-<dd><a class="anchor" id="_todo000090"></a>: this is not a good place to send the message  </dd>
-<dt>Member <a class="el" href="../../d5/dc0/a05801.html#a22934a06eb31e77c7ae3e26265a12272">Metric::FormatInfluxDBTagValue</a>  (std::string const &amp;value)</dt>
-<dd><a class="anchor" id="_todo000003"></a>: should handle '=' and ',' characters too  </dd>
-<dt>Member <a class="el" href="../../d5/dc0/a05801.html#a5a3d74daf5dcaf419ef9e58360d7bfe7">Metric::Metric</a>  ()</dt>
-<dd><a class="anchor" id="_todo000004"></a>: should format TagKey and FieldKey too in the same way as TagValue  </dd>
-<dt>Member <a class="el" href="../../dd/dfb/a30513.html#af8243a8931f7b0dbbb1f1ff4e2465327">MMAP::MapBuilder::buildSingleTile</a>  (uint32 mapID, uint32 tileX, uint32 tileY)</dt>
-<dd><a class="anchor" id="_todo000247"></a>: delete the old tile as the user clearly wants to rebuild it  </dd>
-<dt>Member <a class="el" href="../../d0/d5a/a30509.html#add45abc9c1f79f95dae9d7616b100dc0">MMAP::TileBuilder::buildMoveMapTile</a>  (uint32 mapID, uint32 tileX, uint32 tileY, <a class="el" href="../../d4/de6/a30517.html">MeshData</a> &amp;meshData, float bmin[3], float bmax[3], dtNavMesh *navMesh)</dt>
-<dd><a class="anchor" id="_todo000248"></a>: special flags for DYNAMIC polygons, ie surfaces that can be turned on and off  </dd>
-<dt>Member <a class="el" href="../../d6/d99/a10637.html#aeb3c35be27ccfe81113d169c2ab83c38">Movement::MoveSpline::init_spline</a>  (<a class="el" href="../../de/db6/a10665.html">MoveSplineInitArgs</a> const &amp;args)</dt>
-<dd><a class="anchor" id="_todo000097"></a>: what to do in such cases? problem is in input data (all points are at same coords)  </dd>
-<dt>Member <a class="el" href="../../d2/d20/a01790.html#a083358a25d084fb928e170c453128f9da5f6f8bf1403590eeec62be5985a456c0">MOVEMENTFLAG_MASK_MOVING</a>  </dt>
-<dd><a class="anchor" id="_todo000075"></a>: Check if PITCH_UP and PITCH_DOWN really belong here..  </dd>
-<dt>Member <a class="el" href="../../d2/d20/a01790.html#a083358a25d084fb928e170c453128f9da025fc8349887310b1f1e564e7be468c2">MOVEMENTFLAG_MASK_PLAYER_ONLY</a>  </dt>
-<dd><a class="anchor" id="_todo000076"></a>if needed: add more flags to this masks that are exclusive to players  </dd>
-<dt>Class <a class="el" href="../../d3/dd6/a16341.html">npc_cairne_bloodhoof</a>  </dt>
-<dd><a class="anchor" id="_todo000170"></a>verify abilities/timers  </dd>
-<dt>Member <a class="el" href="../../d1/dc3/a24217.html#a353e27c1485b88f0751a64260898d35b">npc_daranelle::npc_daranelleAI::MoveInLineOfSight</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *who) override</dt>
-<dd><a class="anchor" id="_todo000188"></a>Move the below to updateAI and run if this statement == true  </dd>
-<dt>Class <a class="el" href="../../d2/d64/a16037.html">npc_kerlonian</a>  </dt>
-<dd><a class="anchor" id="_todo000166"></a>make concept similar as "ringo" -escort. Find a way to run the scripted attacks, <em>if</em> player are choosing road.  </dd>
-<dt>Class <a class="el" href="../../dd/d64/a14261.html">npc_king_varian_wrynn</a>  </dt>
-<dd><a class="anchor" id="_todo000162"></a>add abilities/timers  </dd>
-<dt>Class <a class="el" href="../../da/dd9/a14149.html">npc_lor_themar_theron</a>  </dt>
-<dd><a class="anchor" id="_todo000160"></a>add abilities/timers  </dd>
-<dt>Member <a class="el" href="../../dc/d19/a17565.html#a1507ab4bdade501cf92f843cec20842d">npc_pos_leader::npc_pos_leaderAI::UpdateAI</a>  (uint32 diff) override</dt>
-<dd><a class="anchor" id="_todo000180"></a>: (Initial RP, when zoning in the instance) is not complete.  </dd>
-<dt>Class <a class="el" href="../../d7/dfc/a16017.html">npc_prophet_velen</a>  </dt>
-<dd><a class="anchor" id="_todo000165"></a>add abilities/timers  </dd>
-<dt>Member <a class="el" href="../../d0/dff/a04571.html#a92f6fd626e1834a4cc509efc1186963ea85c4ee0029ae28cd05de8022a6f2bae5">NPC_SPECTATOR_HORDE</a>  </dt>
-<dd><a class="anchor" id="_todo000178"></a>: Argent Raid Spectator - FX - Missing spawns for Toc5 (map 650), ToC25 probably matches positions, needs a sniff to confirm.  </dd>
-<dt>Class <a class="el" href="../../d5/d74/a16181.html">npc_thrall_warchief</a>  </dt>
-<dd><a class="anchor" id="_todo000168"></a>verify abilities/timers  </dd>
-<dt>Member <a class="el" href="../../dc/d11/a16481.html#a4f27ae97ccf2c349a6352a0f5ba1681a">npc_twilight_volunteer::MovementInform</a>  (uint32 type, uint32 id) override</dt>
-<dd><a class="anchor" id="_todo000173"></a>: Visual is not working. (cosmetic)  </dd>
-<dt>Class <a class="el" href="../../d1/df0/a16277.html">npc_tyrande_whisperwind</a>  </dt>
-<dd><a class="anchor" id="_todo000169"></a>add abilities/timers  </dd>
-<dt>Member <a class="el" href="../../d3/d53/a08893.html#a746a9cdc3aac47c535b8e015fffab93a">Object::BuildMovementUpdate</a>  (<a class="el" href="../../da/da6/a29725.html">ByteBuffer</a> *data, uint16 flags) const</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000039"></a>Research the proper formula </p>
-<p class="enddd"><a class="anchor" id="_todo000040"></a>Allow players to aquire this updateflag.  </p>
-</dd>
-<dt>Member <a class="el" href="../../d5/d4c/a02846.html#a933dca48e43f02c2e7846375e0e3a3e2">OutdoorPvPNASpells</a>  </dt>
-<dd><a class="anchor" id="_todo000185"></a>: "sometimes" set to neutral  </dd>
-<dt>Member <a class="el" href="../../d3/df6/a10569.html#acb82526eba306633683bcced07258c2a">PathGenerator::BuildPointPath</a>  (float const *startPoint, float const *endPoint)</dt>
-<dd><a class="anchor" id="_todo000095"></a>check the exact cases  </dd>
-<dt>Member <a class="el" href="../../d3/df6/a10569.html#a9b2aabc098350fbaa706a9f665a90290">PathGenerator::BuildPolyPath</a>  (G3D::Vector3 const &amp;startPos, G3D::Vector3 const &amp;endPos)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000094"></a>play with the values here </p>
-<p class="enddd"><a class="anchor" id="_todo000093"></a>we can merge it with getPathPolyByPosition() loop  </p>
-</dd>
-<dt>Member <a class="el" href="../../de/d68/a09013.html#a6628391579f132dd36b5e8af5ea97f12">Pet::LoadPetFromDB</a>  (<a class="el" href="../../d1/d04/a09145.html">Player</a> *owner, uint32 petEntry, uint32 petnumber, bool current, uint32 healthPct=0, bool fullMana=false)</dt>
-<dd><a class="anchor" id="_todo000044"></a>pets should be summoned from real cast instead of just faking it?  </dd>
-<dt>Member <a class="el" href="../../dd/d0f/a06605.html#add179efcb9c2ed0dd01aa3b2ac74004b">PetAI::SelectNextTarget</a>  (bool allowAutoSelect) const</dt>
-<dd><a class="anchor" id="_todo000009"></a>: try for another target  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a4d6ac9ca233885391a0c725f35a5a4d0">Player::_addSpell</a>  (uint32 spellId, uint8 addSpecMask, bool temporary, bool learnFromSkill=false, bool sendPacket=true)</dt>
-<dd><a class="anchor" id="_todo000052"></a>confirm if rogues start wth lockpicking skill at level 1 but only recieve the spell to use it at level 16  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a880f923297cbcb633e779211cb0491d5">Player::CanUninviteFromGroup</a>  (<a class="el" href="../../d2/dc7/a08945.html">ObjectGuid</a> targetPlayerGUID=<a class="el" href="../../d2/dc7/a08945.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>) const</dt>
-<dd><a class="anchor" id="_todo000054"></a>: Should also be sent when anyone has recently left combat, with an aprox ~5 seconds timer.  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#afe61127b89674eafbd247abd747de7cb">Player::CanUseItem</a>  (<a class="el" href="../../d3/d58/a08849.html">Item</a> *pItem, bool not_loading=true) const</dt>
-<dd><a class="anchor" id="_todo000057"></a>: when you right-click already equipped item it throws EQUIP_ERR_NO_REQUIRED_PROFICIENCY.  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a65bb3db597d1270dc003940447d1c594">Player::Create</a>  (<a class="el" href="../../d2/dc7/a08945.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> guidlow, <a class="el" href="../../d8/d81/a11869.html">CharacterCreateInfo</a> *createInfo)</dt>
-<dd><a class="anchor" id="_todo000047"></a>: need more checks against packet modifications  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a3cfde27f7bf5836d52e9219c53035399">Player::GetDodgeFromAgility</a>  (float &amp;diminishing, float &amp;nondiminishing)</dt>
-<dd><a class="anchor" id="_todo000053"></a>: research if talents/effects that increase total agility by x% should increase non-diminishing part  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a21733ac1a37808b9c1b76b2167d17fb1">Player::GiveLevel</a>  (uint8 level)</dt>
-<dd><a class="anchor" id="_todo000051"></a>find some better solution  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#acd2de16de2e3ffc77b0440a4b4447136">Player::HandleDrowning</a>  (uint32 time_diff)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000049"></a>: Check this formula </p>
-<p class="enddd"><a class="anchor" id="_todo000048"></a>: Check this formula  </p>
-</dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a236ffb188a4dc65c0493c6c0254add8e">Player::Regenerate</a>  (Powers power)</dt>
-<dd><a class="anchor" id="_todo000050"></a>: possible use of miscvalueb instead of amount  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a558ae516e2abd8e8be169518d7209053">Player::SendPreparedQuest</a>  (<a class="el" href="../../d2/dc7/a08945.html">ObjectGuid</a> guid)</dt>
-<dd><a class="anchor" id="_todo000055"></a>verify if check for !quest-&gt;IsDaily() is really correct (possibly not)  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#ae23f409c33c100b59edddc9986335bbb">Player::SetVirtualItemSlot</a>  (uint8 i, <a class="el" href="../../d3/d58/a08849.html">Item</a> *item)</dt>
-<dd><a class="anchor" id="_todo000056"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#a3d1d239c7d4c925f73e036371f3679c2">Player::Update</a>  (uint32 time) override</dt>
-<dd><a class="anchor" id="_todo000059"></a>add weapon, skill check  </dd>
-<dt>Member <a class="el" href="../../d1/d04/a09145.html#ab0a89fbfeb233f45420d3b7ff016ada6">Player::UpdateFFAPvPState</a>  (bool reset=true)</dt>
-<dd><a class="anchor" id="_todo000060"></a>: should we always synchronize UNIT_FIELD_BYTES_2, 1 of controller  </dd>
-<dt>Member <a class="el" href="../../d5/d0c/a12373.html#a17457008e1262c0aed284469e55841c6">PlayerDumpWriter::GetDump</a>  (<a class="el" href="../../d2/dc7/a08945.html#aa278d50613c05dc1333df5185a6993eb">ObjectGuid::LowType</a> guid, std::string &amp;dump)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000152"></a>Add a dump level option to skip some non-important tables </p>
-<p class="interdd"><a class="anchor" id="_todo000150"></a>Add instance/group.. </p>
-<p class="enddd"><a class="anchor" id="_todo000151"></a> </p>
-</dd>
-<dt>Member <a class="el" href="../../d0/d0d/a10573.html#af9e5b0c6f330f1a8e6382556d4c719f0">PointMovementGenerator&lt; T &gt;::DoInitialize</a>  (T *)</dt>
-<dd><a class="anchor" id="_todo000096"></a>: rename this flag to something more appropriate since it is set to true even without speed change now.  </dd>
-<dt>Member <a class="el" href="../../d1/d03/a04778.html#a19f2c5217c4e583e2a2e3d499977a177">PortalEvents</a>  </dt>
-<dd><a class="anchor" id="_todo000183"></a>: Missing Sinclari Trigger announcements (32204) Look at its creature_text for more info.  </dd>
-<dt>Member <a class="el" href="../../db/d6c/a02969.html#a72b7e5a7b680a19d8c3fe8378e61f1b9">PosSummonSpawner</a>  [3]</dt>
-<dd><a class="anchor" id="_todo000164"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../dc/df2/a06321.html#a37e10b7cfcd2a496c95a0bc49b912f62">PreparedResultSet::PreparedResultSet</a>  (<a class="el" href="../../db/d98/a06221.html">MySQLStmt</a> *stmt, <a class="el" href="../../d4/ddc/a06209.html">MySQLResult</a> *result, uint64 rowCount, uint32 fieldCount)</dt>
-<dd><a class="anchor" id="_todo000006"></a>: remove Field::GetCString and use std::string_view in C++17  </dd>
-<dt>Member <a class="el" href="../../d2/d43/a08641.html#a5281497d7689e1dd10f89b5a9f83006f">Puppet::Update</a>  (uint32 time) override</dt>
-<dd><a class="anchor" id="_todo000033"></a>: why long distance .die does not remove it  </dd>
-<dt>Member <a class="el" href="../../df/d8c/a04904.html#a24ef89c28423d02750eff95a35b3a275a378a874d36260f01327d51d537b33d94">QUEST_MISSING_DIPLO_PT14</a>  </dt>
-<dd><a class="anchor" id="_todo000200"></a>Find the correct spell  </dd>
-<dt>Member <a class="el" href="../../d2/d1c/a11009.html#a3984f3c31eeded2f09214d6e9d732559">ScriptMgr::CreateBattleground</a>  (BattlegroundTypeId typeId)</dt>
-<dd><a class="anchor" id="_todo000099"></a>: Implement script-side battlegrounds.  </dd>
-<dt>Member <a class="el" href="../../db/dce/a01529.html#a7b5604e647b8ac28cc6a4a64deceeebca3856aa21add3ab5d8831e8421c861aae">SMART_ACTION_INVOKER_CAST</a>  </dt>
-<dd><a class="anchor" id="_todo000018"></a>: NOT SUPPORTED YET  </dd>
-<dt>Member <a class="el" href="../../db/dce/a01529.html#a7b5604e647b8ac28cc6a4a64deceeebcab48d718e08d3da70ff6fb62421507ed0">SMART_ACTION_PLAY_ANIMKIT</a>  </dt>
-<dd><a class="anchor" id="_todo000017"></a>: NOT SUPPORTED YET  </dd>
-<dt>Member <a class="el" href="../../db/dce/a01529.html#a7b5604e647b8ac28cc6a4a64deceeebca48d4f304e2667614d30dc608cd8dbd63">SMART_ACTION_REMOVE_AURAS_BY_TYPE</a>  </dt>
-<dd><a class="anchor" id="_todo000015"></a>: NOT SUPPORTED YET  </dd>
-<dt>Member <a class="el" href="../../db/dce/a01529.html#a7b5604e647b8ac28cc6a4a64deceeebcab39ce9d146271601be9c2c1057d56f9e">SMART_ACTION_SET_SIGHT_DIST</a>  </dt>
-<dd><a class="anchor" id="_todo000016"></a>: NOT SUPPORTED YET  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#aa03328d3cd0d04d923500dd2d801be2d">Spell::AddUnitTarget</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *target, uint32 effectMask, bool checkIfValid=true, bool implicit=true)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000120"></a>: seduction should be casted only on humanoids (not demons) </p>
-<p class="enddd"><a class="anchor" id="_todo000119"></a>: this is a hack  </p>
-</dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ad881b64f25523dcc660475e7c0180e5e">Spell::CheckCast</a>  (bool strict, uint32 *param1=nullptr, uint32 *param2=nullptr)</dt>
-<dd><a class="anchor" id="_todo000125"></a>: determine if there is some flag to enable/disable the check  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a94b9d3dd0ca28b8c6e14d33beeeb1c77">Spell::CheckEffectTarget</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> const *target, uint32 eff) const</dt>
-<dd><a class="anchor" id="_todo000128"></a>: below shouldn't be here, but it's temporary  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ad874ca57657bed47527a38aa2c98f701">Spell::CheckItems</a>  (uint32 *param1=nullptr, uint32 *param2=nullptr)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000127"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked. </p>
-<p class="enddd"><a class="anchor" id="_todo000126"></a>Needs review  </p>
-</dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#afecdd65c73b267d8cb2b9525bed5f851">Spell::DoAllEffectOnTarget</a>  (<a class="el" href="../../d5/d0b/a11989.html">TargetInfo</a> *target)</dt>
-<dd><a class="anchor" id="_todo000121"></a>: check how broad this rule should be  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a9e7303d514d8049b1ad037e0494735ba">Spell::DoSpellHitOnUnit</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *unit, uint32 effectMask, bool scaleAura)</dt>
-<dd><a class="anchor" id="_todo000122"></a>: this cause soul transfer bugged  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#af8a30a5113889306c0203f4a4298080f">Spell::DoTriggersOnSpellHit</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *unit, uint8 effMask)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000123"></a>: move this code to scripts </p>
-<p class="enddd"><a class="anchor" id="_todo000124"></a>: remove/cleanup this, as this table is not documented and people are doing stupid things with it  </p>
-</dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a8168f4dc6b6f422852dac9a1abdcb98c">Spell::EffectCreateItem2</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000136"></a>: ExecuteLogEffectCreateItem(i, m_spellInfo-&gt;Effects[i].ItemType);  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ac70457d470e16f64e3d6e416628eca8f">Spell::EffectCreateRandomItem</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000137"></a>: ExecuteLogEffectCreateItem(i, m_spellInfo-&gt;Effects[i].ItemType);  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ac04cdabc61259a1181635d2d6aa902ab">Spell::EffectFeedPet</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000142"></a>: fix crash when a spell has two effects, both pointed at the same item target  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a70bdee08b185f3228e0ee3e5fa2640bf">Spell::EffectInterruptCast</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000140"></a>: not all spells that used this effect apply cooldown at school spells  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a271f546a6c399c423ac38e29d060ded0">Spell::EffectOpenLock</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000138"></a>: Add script for spell 41920 - Filling, becouse server it freze when use this spell  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#abf28b07eded38c6da74431484e65d95d">Spell::EffectPull</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000139"></a>: create a proper pull towards distract spell center for distract  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a3410dfd5def917fb41e5a9c923246d2f">Spell::EffectResurrectPet</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000143"></a>: Better to fail Hunter's "Revive Pet" at cast instead of here when casting ends  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a8db10f2779ed2b049658d1179b49c276">Spell::EffectSchoolDMG</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000133"></a>: should this be put on taken but not done?  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ae3ff6e213139366b153d8d5a7ff309b0">Spell::EffectScriptEffect</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000141"></a>: we must implement hunter pet summon at login there (spell 6962)  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a2eda0fa03bb717283c0e171240ea9876">Spell::EffectSendEvent</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000135"></a>: there should be a possibility to pass dest target to event script  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ace41bbee90895aa3ec6c97f6a1ab8f30">Spell::EffectTriggerSpell</a>  (SpellEffIndex effIndex)</dt>
-<dd><a class="anchor" id="_todo000134"></a>: move those to spell scripts  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ae725849679772b2ba09107720606bea4">Spell::IsAutoActionResetSpell</a>  () const</dt>
-<dd><a class="anchor" id="_todo000129"></a>changed SPELL_INTERRUPT_FLAG_AUTOATTACK -&gt; SPELL_INTERRUPT_FLAG_INTERRUPT to fix compile - is this check correct at all?  </dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#a1072304b8d45c2a33fbb6802583cbef0">Spell::PrepareTriggersExecutedOnHit</a>  ()</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000131"></a>: move this to scripts </p>
-<p class="enddd"><a class="anchor" id="_todo000130"></a>: move this to scripts  </p>
-</dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#abab498e09375d4d37fb48f8f5daeb30f">Spell::SelectEffectTypeImplicitTargets</a>  (uint8 effIndex)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000118"></a>: this is a workaround - corpses should be added to spell target map too, but we can't do that so we add owner instead </p>
-<p class="enddd"><a class="anchor" id="_todo000117"></a>: this is a workaround - target shouldn't be stored in target map for those spells  </p>
-</dd>
-<dt>Member <a class="el" href="../../d3/ddf/a11997.html#ae0145f14c4a608000c5b928e9cb4e099">Spell::SelectImplicitCasterDestTargets</a>  (SpellEffIndex effIndex, <a class="el" href="../../da/d58/a12057.html">SpellImplicitTargetInfo</a> const &amp;targetType)</dt>
-<dd><a class="anchor" id="_todo000116"></a>fix this check  </dd>
-<dt>Member <a class="el" href="../../d4/d19/a16457.html#a5d619c13c620fedeea803a0802fd9ee6">spell_ahn_kahet_swarmer_aura::HandleDummy</a>  (SpellEffIndex)</dt>
-<dd><a class="anchor" id="_todo000172"></a>: move spell id to enum  </dd>
-<dt>Member <a class="el" href="../../d3/d79/a24769.html#a1194d2bd96632cbc3eab58300a5f9a46">spell_dk_anti_magic_shell_raid::CalculateAmount</a>  (<a class="el" href="../../d1/d63/a11945.html">AuraEffect</a> const *, int32 &amp;amount, bool &amp;)</dt>
-<dd><a class="anchor" id="_todo000190"></a>: this should absorb limited amount of damage, but no info on calculation formula  </dd>
-<dt>Class <a class="el" href="../../dd/da4/a25177.html">spell_gen_5000_gold</a>  </dt>
-<dd><a class="anchor" id="_todo000191"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d3/d26/a25577.html#aeec3688e66a7e9f0207b219e9dcdb265">spell_gen_summon_elemental::AfterRemove</a>  (<a class="el" href="../../d1/d63/a11945.html">AuraEffect</a> const *, AuraEffectHandleModes)</dt>
-<dd><a class="anchor" id="_todo000194"></a>this check is maybe wrong  </dd>
-<dt>Member <a class="el" href="../../db/d02/a25477.html#a40ba021accd581745f07f2586545853c">spell_gen_vehicle_scaling_aura::CalculateAmount</a>  (<a class="el" href="../../d1/d63/a11945.html">AuraEffect</a> const *, int32 &amp;amount, bool &amp;)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000192"></a>Reserach coeffs for different vehicles </p>
-<p class="enddd"><a class="anchor" id="_todo000193"></a>Research possibility of scaling down  </p>
-</dd>
-<dt>Class <a class="el" href="../../d7/d42/a26425.html">spell_item_elixir_of_shadows</a>  </dt>
-<dd><a class="anchor" id="_todo000196"></a>Temporary fix until pet restrictions vs player restrictions are investigated  </dd>
-<dt>Member <a class="el" href="../../db/d19/a26741.html#ae99e08e78cf8192ea2d6210432d7a72d">spell_mage_ice_barrier::CalculateSpellAmount</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster, int32 amount, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../d1/d63/a11945.html">AuraEffect</a> const *aurEff)</dt>
-<dd><a class="anchor" id="_todo000199"></a>: Rework  </dd>
-<dt>Member <a class="el" href="../../de/d95/a26737.html#a4ec8eb1000a32fe3909e0ce32f5a83cd">spell_mage_ice_barrier_aura::CalculateSpellAmount</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster, int32 amount, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../d1/d63/a11945.html">AuraEffect</a> const *aurEff)</dt>
-<dd><a class="anchor" id="_todo000198"></a>: Rework  </dd>
-<dt>Class <a class="el" href="../../d1/d15/a26761.html">spell_mage_polymorph_cast_visual</a>  </dt>
-<dd><a class="anchor" id="_todo000197"></a>move out of here and rename - not a mage spell  </dd>
-<dt>Member <a class="el" href="../../d4/d70/a22445.html#abe856e2c3b986eeac0c1a62aa301eb6d">spell_q12589_shoot_rjr::HandleDummy</a>  (SpellEffIndex)</dt>
-<dd><a class="anchor" id="_todo000184"></a>Make crunchy perform emote eat when he reaches the bird  </dd>
-<dt>Member <a class="el" href="../../db/d5f/a03239.html#a1706df7feb0ef4f693c388033ace5fb7">SPELL_STUCK</a>  </dt>
-<dd><a class="anchor" id="_todo000158"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d5/dd3/a00902.html#a294b5954f08aebdafe9e5a6f00e2dc82">SpellEffects</a>  [TOTAL_SPELL_EFFECTS]</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000132"></a>: this import is not necessary for compilation and marked as unused by the IDE </p>
-<p class="enddd"><a class="anchor" id="_todo000115"></a>: this import is not necessary for compilation and marked as unused by the IDE  </p>
-</dd>
-<dt>Member <a class="el" href="../../d7/d46/a00890.html#a3a218f116ccfd1adeb81fc8b82b90620a679d126c8b099282bf161092f9bf1cf2">SPELLFAMILYFLAG_SHAMAN_TOTEM_EFFECTS</a>  </dt>
-<dd><a class="anchor" id="_todo000148"></a>: Figure out a more accurate name for the following familyflag(s)  </dd>
-<dt>Member <a class="el" href="../../da/de0/a12073.html#a26313abc0abdcb24255443a9074ac028">SpellInfo::CheckShapeshift</a>  (uint32 form) const</dt>
-<dd><a class="anchor" id="_todo000144"></a>: Find a way to disable use of these spells clientside  </dd>
-<dt>Member <a class="el" href="../../da/de0/a12073.html#a20c43b3c24e4cfb1b41d00259f9343c4">SpellInfo::LoadSpellSpecific</a>  () const</dt>
-<dd><a class="anchor" id="_todo000145"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
-<dt>Member <a class="el" href="../../dd/d08/a12133.html#a2a7101c0a7d47abe2c8814684794aa5b">SpellMgr::LoadEnchantCustomAttr</a>  ()</dt>
-<dd><a class="anchor" id="_todo000146"></a>: find a better check  </dd>
-<dt>Member <a class="el" href="../../dd/d08/a12133.html#a57a52b9d7490bc3e73d5906c6c7780a0">SpellMgr::LoadSpellInfoCustomAttributes</a>  ()</dt>
-<dd><a class="anchor" id="_todo000147"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
-<dt>Member <a class="el" href="../../d3/dbc/a01451.html#ae56af266ccaa1794f1f014938b07e9cc">SpellSummary</a>  </dt>
-<dd><a class="anchor" id="_todo000013"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Class <a class="el" href="../../db/dfc/a06625.html">SpellTargetSelector</a>  </dt>
-<dd><a class="anchor" id="_todo000011"></a>: Add more checks from <a class="el" href="../../d3/ddf/a11997.html#ad881b64f25523dcc660475e7c0180e5e">Spell::CheckCast</a>  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa535c32e8cb7be506e0b0983519303312">SUMMON_PROP_FLAG_ASSIST_COMBAT_SUMMON</a>  </dt>
-<dd><a class="anchor" id="_todo000225"></a>: NYI 75 spells in 3.0.3, something unfriendly  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afaadbabe3496ad48f5b5218e15ae23bebe">SUMMON_PROP_FLAG_DESPAWN_ON_SUMMONER_DEATH</a>  </dt>
-<dd><a class="anchor" id="_todo000227"></a>: NYI 22 spells in 3.0.3, no idea...  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afacd8e2bfce09bf68954877518d06152ff">SUMMON_PROP_FLAG_DESPAWN_WHEN_EXPIRED</a>  </dt>
-<dd><a class="anchor" id="_todo000234"></a>: NYI 3 spells, requires something near?  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa54219ada026bd4eee7d61875f9380bbd">SUMMON_PROP_FLAG_DO_NOT_TOGGLE</a>  </dt>
-<dd><a class="anchor" id="_todo000233"></a>: NYI 51 spells in 3.0.3, something defensive  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afabc5807837d925e4e96c7268991820be7">SUMMON_PROP_FLAG_IGNORE_SUMMONER_PHASE</a>  </dt>
-<dd><a class="anchor" id="_todo000237"></a>: NYI Force of Nature, Shadowfiend, Feral Spirit, Summon Water Elemental  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa4bfe2e8d4cb6b7544e4dca6c1dce1eb6">SUMMON_PROP_FLAG_JOIN_SUMMONER_SPAWN_GROUP</a>  </dt>
-<dd><a class="anchor" id="_todo000232"></a>: NYI 51 spells in 3.0.3, no idea, many quest related  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa6cac239f6b1593f7648ee4ee5f62416f">SUMMON_PROP_FLAG_ONLY_VISIBLE_TO_SUMMONER</a>  </dt>
-<dd><a class="anchor" id="_todo000228"></a>: NYI 49 spells in 3.0.3, some mounts  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afaee56f51bbdd48bc9a935b4eea11a07fb">SUMMON_PROP_FLAG_SAVE_PET_AUTOCAST</a>  </dt>
-<dd><a class="anchor" id="_todo000236"></a>: NYI Guides, player follows  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa0118d3b0ce9580d01e5370357b0982ad">SUMMON_PROP_FLAG_UNLIMITED_SUMMONS</a>  </dt>
-<dd><a class="anchor" id="_todo000230"></a>: NYI 12 spells in 3.0.3, no idea  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa4e1b32248b9de096ed76d229d90be2e2">SUMMON_PROP_FLAG_USE_CREATURE_LEVEL</a>  </dt>
-<dd><a class="anchor" id="_todo000231"></a>: NYI 4 spells in 3.0.3, no idea  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afaec8596135743e4a52bf23961874b03d1">SUMMON_PROP_FLAG_USE_DEMON_TIMEOUT</a>  </dt>
-<dd><a class="anchor" id="_todo000229"></a>: NYI 0 spells in 3.3.5, unused  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa60914aeaf20ee07ed0d9a41493cf3e1e">SUMMON_PROP_FLAG_USE_LEVEL_OFFSET</a>  </dt>
-<dd><a class="anchor" id="_todo000226"></a>: NYI 616 spells in 3.0.3, something friendly  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a3cd8070d9b609b098c34c22d9120f2afa560673416c36691b83a6a41b7ad40fc1">SUMMON_PROP_FLAG_USE_SUMMONER_FACTION</a>  </dt>
-<dd><a class="anchor" id="_todo000235"></a>: NYI 30 spells in 3.0.3, no idea  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a24fca3b9586dfe1d08bbea5f78626640aebeff2c2e262cfa419b24bfdb4d097d1">SUMMON_PROP_GROUP_CONTROLLABLE</a>  </dt>
-<dd><a class="anchor" id="_todo000223"></a>: NYI 52 spells in 3.0.3, pets mostly  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a24fca3b9586dfe1d08bbea5f78626640a4d0533929599bc8711fd2152978a2426">SUMMON_PROP_GROUP_PETS</a>  </dt>
-<dd><a class="anchor" id="_todo000222"></a>: NYI 861 spells in 3.0.3  </dd>
-<dt>Member <a class="el" href="../../d5/d56/a05084.html#a24fca3b9586dfe1d08bbea5f78626640a2a828932207a47c43eaab88326b0ad7a">SUMMON_PROP_GROUP_VEHICLE</a>  </dt>
-<dd><a class="anchor" id="_todo000224"></a>: NYI 13 spells in 3.0.3, mostly controllable  </dd>
-<dt>Member <a class="el" href="../../d3/dd5/a00215.html#ac23831b7258f696b9e9a4972c42b5a4c">TEST</a>  (FormulasTest, Gain)</dt>
-<dd><a class="anchor" id="_todo000246"></a>: create mocks of <a class="el" href="../../d1/d04/a09145.html">Player</a> and <a class="el" href="../../da/d0f/a08505.html">Creature</a>  </dd>
-<dt>Member <a class="el" href="../../dc/d96/a06613.html#a75a0cdb27da98b47cf3ccbd2e594cd18">TotemAI::Permissible</a>  (<a class="el" href="../../da/d0f/a08505.html">Creature</a> const *creature)</dt>
-<dd><a class="anchor" id="_todo000010"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d6/df0/a10453.html#afff76c3893f5a76d83d48f0074e77349">TransportMgr::SpawnContinentTransports</a>  ()</dt>
-<dd><a class="anchor" id="_todo000092"></a>: This is a temporary workaround. Consider removing <a class="el" href="../../d6/df0/a10453.html#abbb04cc2b20a061c8044735cd1db7446">TransportMgr::PreloadGridsFromQuery()</a> as part of fix.  </dd>
-<dt>Member <a class="el" href="../../d3/d8b/a02996.html#ad65e95bd98edfed3fed682911d8737a3">trollmodel</a>  []</dt>
-<dd><a class="anchor" id="_todo000167"></a>generalize these models with race from dbc  </dd>
-<dt>Member <a class="el" href="../../dc/dd3/a06565.html#a47c1c38ddcc1f473104fb698fe338684">TurretAI::CanAIAttack</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> const *who) const override</dt>
-<dd><a class="anchor" id="_todo000008"></a>: use one function to replace it  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a8d910c36ac5d61171ee5ddaeb696292c">Unit::Attack</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *victim, bool meleeAttack)</dt>
-<dd><a class="anchor" id="_todo000063"></a>: Implement aggro range, detection range and assistance range templates  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#aa3ca95f7a14041f562ed69c3994afdfc">Unit::CastSpell</a>  (<a class="el" href="../../d6/d82/a11977.html">SpellCastTargets</a> const &amp;targets, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellInfo, <a class="el" href="../../df/d0b/a12037.html">CustomSpellValues</a> const *value, TriggerCastFlags triggerFlags=TRIGGERED_NONE, <a class="el" href="../../d3/d58/a08849.html">Item</a> *castItem=nullptr, <a class="el" href="../../d1/d63/a11945.html">AuraEffect</a> const *triggeredByAura=nullptr, <a class="el" href="../../d2/dc7/a08945.html">ObjectGuid</a> originalCaster=<a class="el" href="../../d2/dc7/a08945.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>)</dt>
-<dd><a class="anchor" id="_todo000061"></a>: this is a workaround - not needed anymore, but required for some scripts :(  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#ad330a634cb3f9e8f57f83381da974f5a">Unit::DealDamageShieldDamage</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *victim)</dt>
-<dd><a class="anchor" id="_todo000062"></a>: Move this to a packet handler  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a16a73fea59a6ef3595093aa29225b37b">Unit::GetOwner</a>  () const</dt>
-<dd><a class="anchor" id="_todo000072"></a>: move this in <a class="el" href="../../d3/d53/a08893.html">Object</a> class or move GetUInt32value here but keep consistency  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a413f3a85a1e57ce8c13b8870347830f5">Unit::Kill</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *killer, <a class="el" href="../../da/dd9/a09273.html">Unit</a> *victim, bool durabilityLoss=true, WeaponAttackType attackType=BASE_ATTACK, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellProto=nullptr, <a class="el" href="../../d3/ddf/a11997.html">Spell</a> const *spell=nullptr)</dt>
-<dd><a class="anchor" id="_todo000069"></a>: do instance binding anyway if the charmer/owner is offline  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#ab0e60001cb1e64b243e1874b82ce93ac">Unit::RemovePlayerFromVision</a>  (<a class="el" href="../../d1/d04/a09145.html">Player</a> *player)</dt>
-<dd><a class="anchor" id="_todo000065"></a>: This isn't right, if a previously active object was set to active with e.g. Mind Vision this will make them no longer active  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#ae7f942c448b14628617639978bf6bd00">Unit::resetAttackTimer</a>  (WeaponAttackType type=BASE_ATTACK)</dt>
-<dd><a class="anchor" id="_todo000074"></a>- Look to convert to std::chrono  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a4c962e74f029779c6250302636a5f8e6">Unit::SetCharm</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *target, bool apply)</dt>
-<dd><a class="anchor" id="_todo000064"></a>: maybe we can use this flag to check if controlled by player  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a0e580411696501dcadadf1db0c34bd19">Unit::SetFacingToObject</a>  (<a class="el" href="../../dc/d04/a08929.html">WorldObject</a> *object, Milliseconds timed=0ms)</dt>
-<dd><a class="anchor" id="_todo000070"></a>figure out under what conditions creature will move towards object instead of facing it where it currently is.  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#aa6ce8b2e82075c03c6086fdb83b9ab35">Unit::SpellCriticalHealingBonus</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> const *caster, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellProto, uint32 damage, <a class="el" href="../../da/dd9/a09273.html">Unit</a> const *victim)</dt>
-<dd><a class="anchor" id="_todo000067"></a>: write here full calculation for melee/ranged spells  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a19b843f2c35e489dbaf84213288e1bbe">Unit::SpellTakenCritChance</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> const *caster, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellProto, SpellSchoolMask schoolMask, float doneChance, WeaponAttackType attackType, bool skipEffectCheck) const</dt>
-<dd><a class="anchor" id="_todo000066"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#a16c186b19f846fbce1252427943caefc">Unit::ToPet</a>  ()</dt>
-<dd><a class="anchor" id="_todo000073"></a>: move this in <a class="el" href="../../d3/d53/a08893.html">Object</a> ckass as others casting pointers  </dd>
-<dt>Member <a class="el" href="../../da/dd9/a09273.html#ac85eb152580735addb4e7022ae2b3d4c">Unit::UpdateSpeed</a>  (UnitMoveType mtype, bool forced)</dt>
-<dd><a class="anchor" id="_todo000068"></a>possible affect only on MOVE_RUN  </dd>
-<dt>Member <a class="el" href="../../df/d2f/a06641.html#a201d5172cecf024e16cd3cad9ed99623">UnitAI::JustEnteredCombat</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *)</dt>
-<dd><a class="anchor" id="_todo000012"></a>Never invoked right now. Preparation for Combat Threat refactor  </dd>
-<dt>Member <a class="el" href="../../d5/dcd/a11961.html#add5ce04446338e078c5986420abfd16e">UnitAura::FillTargetMap</a>  (std::map&lt; Unit *, uint8 &gt; &amp;targets, <a class="el" href="../../da/dd9/a09273.html">Unit</a> *caster) override</dt>
-<dd><a class="anchor" id="_todo000113"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
-<dt>Member <a class="el" href="../../d0/d85/a00908.html#a49c1eff45f8eb67e523f8593923a5df0">UPDATE_TARGET_MAP_INTERVAL</a>  </dt>
-<dd><a class="anchor" id="_todo000109"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d0/d9d/a01760.html#a6165c6736a6e152a38f7dea1aa2c956b">VisibilityDistances</a>  [AsUnderlyingType(VisibilityDistanceType::Max)]</dt>
-<dd><a class="anchor" id="_todo000038"></a>: this import is not necessary for compilation and marked as unused by the IDE  </dd>
-<dt>Member <a class="el" href="../../d4/d04/a05453.html#adabcb9cefdd3fcab94c5471948dbe0b0">VMAP::TileAssembler::convertWorld2</a>  ()</dt>
-<dd><a class="anchor" id="_todo000001"></a>remove extractor hack and uncomment below line:  </dd>
-<dt>Member <a class="el" href="../../da/d16/a12445.html#a9860f6b2c0beb6d730b02c99e6172690">WardenWin::HandleData</a>  (<a class="el" href="../../da/da6/a29725.html">ByteBuffer</a> &amp;buff) override</dt>
-<dd><a class="anchor" id="_todo000153"></a>: test it.  </dd>
-<dt>Member <a class="el" href="../../d2/d37/a30593.html#ae4430cee0de8719128a77abf1d5f97ba">WMOGroup::ConvertToVMAPGroupWmo</a>  (FILE *output, bool preciseVectorData)</dt>
-<dd><a class="anchor" id="_todo000252"></a>: compress to bit field  </dd>
-<dt>Member <a class="el" href="../../df/d5b/a12485.html#a5844e926808161034ab8e94ddcd113ee">World::getAllowMovement</a>  () const override</dt>
-<dd><a class="anchor" id="_todo000154"></a>Actions on m_allowMovement still to be implemented Is movement allowed?  </dd>
-<dt>Member <a class="el" href="../../dc/d04/a08929.html#a9aa1834cd32eface5af820974547ac70">WorldObject::ModSpellCastTime</a>  (<a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellProto, int32 &amp;castTime, <a class="el" href="../../d3/ddf/a11997.html">Spell</a> *spell=nullptr) const</dt>
-<dd><a class="anchor" id="_todo000041"></a>:(MadAgos) Eventually check and delete the bool argument  </dd>
-<dt>Member <a class="el" href="../../dc/d04/a08929.html#acd94bf13bfc0299ac273ad45fabe7f31">WorldObject::SpellHitResult</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *victim, <a class="el" href="../../d3/ddf/a11997.html">Spell</a> const *spell, bool canReflect=false)</dt>
-<dd><a class="anchor" id="_todo000043"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
-<dt>Member <a class="el" href="../../dc/d04/a08929.html#ac52ba551812443de3d254d98eae6e62a">WorldObject::SpellHitResult</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *victim, <a class="el" href="../../da/de0/a12073.html">SpellInfo</a> const *spellInfo, bool canReflect=false)</dt>
-<dd><a class="anchor" id="_todo000042"></a>: client not show miss log for this spells - so need find info for this in dbc and use it!  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#a29a70a4e237e15a2a76ffc5a17d2831c">WorldSession::HandleCalendarGetCalendar</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> &amp;recvData)</dt>
-<dd><a class="anchor" id="_todo000079"></a>: Fix this, how we do know how many and what holidays to send?  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#a71d05311517ad35d39072ea808aae6fd">WorldSession::HandleCastSpellOpcode</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><a class="anchor" id="_todo000086"></a>: Preparation for #23204  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#abb51ac5b8c3910c53d21fb22f7b95557">WorldSession::HandleCharCreateOpcode</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000081"></a>check if cinematic already shown? (already logged in?; cinematic field) </p>
-<p class="enddd"><a class="anchor" id="_todo000080"></a>what to if account already has characters of both races?  </p>
-</dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#a8f639e76bbec1c643a5e2664056abe8e">WorldSession::HandleLogoutRequestOpcode</a>  (<a class="el" href="../../da/d32/a11093.html">WorldPackets::Character::LogoutRequest</a> &amp;logoutRequest)</dt>
-<dd><a class="anchor" id="_todo000082"></a>: Possibly add RBAC permission to log out in combat  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#aed37ffeb8c5b74e5762ed7b0a688951e">WorldSession::HandlePetActionHelper</a>  (<a class="el" href="../../da/dd9/a09273.html">Unit</a> *pet, <a class="el" href="../../d2/dc7/a08945.html">ObjectGuid</a> guid1, uint32 spellid, uint16 flag, <a class="el" href="../../d2/dc7/a08945.html">ObjectGuid</a> guid2)</dt>
-<dd><a class="anchor" id="_todo000083"></a>: Not sure whether the fallthrough was a mistake (forgetting a break) or intended. This should be double-checked.  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#a9203fdb4736a14abc796fcd97d106176">WorldSession::HandlePetitionBuyOpcode</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> &amp;recvData)</dt>
-<dd><a class="anchor" id="_todo000084"></a>: find correct opcode  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#ae89c152111180b1ce0ff736d54a022a8">WorldSession::HandleSpellClick</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> &amp;recvData)</dt>
-<dd><a class="anchor" id="_todo000087"></a>: <a class="el" href="../../da/dd9/a09273.html#ad02c1207bd4ccb5df03df1d4eec80293">Unit::SetCharmedBy</a>: 28782 is not in world but 0 is trying to charm it! -&gt; crash  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#ae378b63bf37b36301ca419a7de311369">WorldSession::HandleUseItemOpcode</a>  (<a class="el" href="../../d8/d83/a11841.html">WorldPacket</a> &amp;recvPacket)</dt>
-<dd><a class="anchor" id="_todo000085"></a>: add targets.read() check  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#a43567aa41487121120cb2e54e529e7c7">WorldSession::ReadAddonsInfo</a>  (<a class="el" href="../../da/da6/a29725.html">ByteBuffer</a> &amp;data)</dt>
-<dd><a class="anchor" id="_todo000100"></a>: Find out when to not use CRC/pubkey, and other possible states.  </dd>
-<dt>Member <a class="el" href="../../dc/d38/a11889.html#a84c0f0ec3e203124fa1c92f0c93999c0">WorldSession::SendAddonsInfo</a>  ()</dt>
-<dd><a class="anchor" id="_todo000101"></a>: Find out the meaning of this.  </dd>
-<dt>Member <a class="el" href="../../df/d23/a11917.html#aedad34b701aa41ce57fd8b5a4a5cb0f7">WorldSocket::ReadDataHandler</a>  ()</dt>
-<dd><a class="anchor" id="_todo000102"></a>: handle this packet in the same way of CMSG_TIME_SYNC_RESP  </dd>
-<dt>Member <a class="el" href="../../d9/d1b/a01583.html#afabbcd46bf6f03c5dca10b117810b710">ZONE_UPDATE_INTERVAL</a>  </dt>
-<dd><a class="anchor" id="_todo000058"></a>: this import is not necessary for compilation and marked as unused by the IDE </dd>
-</dl>
-</div></div><!-- contents -->
-</div><!-- PageDoc -->
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">Pet.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellAuraEffects.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellHistory.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellScriptLoader.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TemporarySummon.h</a>&quot;</code><br />
+</div>
+<p><a href="">Go to the source code of this file.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d78/a26747.html">spell_mage_arcane_blast</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d98/a26751.html">spell_mage_burning_determination</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/df8/a26755.html">spell_mage_molten_armor</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/a26759.html">spell_mage_mirror_image</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d49/a26763.html">spell_mage_burnout</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d96/a26767.html">spell_mage_burnout_trigger</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d5d/a26771.html">spell_mage_pet_scaling</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d25/a26775.html">spell_mage_brain_freeze</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dc2/a26779.html">spell_mage_glyph_of_eternal_water</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d2c/a26783.html">spell_mage_combustion_proc</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/ded/a26787.html">spell_mage_incanters_absorbtion_base_AuraScript</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d32/a26791.html">spell_mage_blast_wave</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/dec/a26795.html">spell_mage_cold_snap</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/de4/a26799.html">spell_mage_fire_frost_ward</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d24/a26803.html">spell_mage_focus_magic</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d60/a26807.html">spell_mage_ice_barrier_aura</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d90/a26811.html">spell_mage_ice_barrier</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df6/a26815.html">spell_mage_ignite</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/def/a26819.html">spell_mage_living_bomb</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dff/a26823.html">spell_mage_mana_shield</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de7/a26827.html">spell_mage_master_of_elements</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d73/a26831.html">spell_mage_polymorph_cast_visual</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/dc6/a26835.html">spell_mage_summon_water_elemental</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/de6/a26839.html">spell_mage_fingers_of_frost</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d00/a26843.html">spell_mage_arcane_potency</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d4c/a26847.html">spell_mage_combustion</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dc9/a26851.html">spell_mage_empowered_fire</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d5b/a26855.html">spell_mage_gen_extra_effects</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d42/a26859.html">spell_mage_glyph_of_ice_block</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de4/a26863.html">spell_mage_glyph_of_icy_veins</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d10/a26867.html">spell_mage_glyph_of_polymorph</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dea/a26871.html">spell_mage_hot_streak</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/db0/a26875.html">spell_mage_imp_blizzard</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d7a/a26879.html">spell_mage_imp_mana_gems</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d3c/a26883.html">spell_mage_missile_barrage</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d87/a26887.html">spell_mage_magic_absorption</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/daf/a26891.html">spell_mage_blazing_speed</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d03/a26895.html">spell_mage_arcane_missiles</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d9c/a26899.html">spell_mage_dragon_breath</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dab/a26903.html">spell_mage_frostfire_bolt</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d81/a26907.html">spell_mage_ice_block</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d60/a26911.html">spell_mage_clearcasting</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d71/a26915.html">spell_mage_missile_barrage_proc</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/a26919.html">spell_mage_deep_freeze_immunity_state</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:ab25cd6fd3bfda5736fd43f449c1b5124"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124">MageSpells</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124a490a27b1ed91b6f3f3a8cd41b5ded635">SPELL_MAGE_CLONE_ME</a> = 45204
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124a73b29ac6b8c782654ff6d4e43542124f">SPELL_MAGE_MASTERS_THREAT_LIST</a> = 58838
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124a0699159f7383b3918ad087631975dbd8">SPELL_PET_HIT_SCALING</a> = 61013
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124a91857de5d74978531a10d32c8fc8058f">SPELL_SUMMON_MIRROR_IMAGE1</a> = 58831
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124ae877fb36424c6d02560270fbaee8f426">SPELL_SUMMON_MIRROR_IMAGE2</a> = 58833
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124ad95b243bb8c22a972eec724b562abb75">SPELL_SUMMON_MIRROR_IMAGE3</a> = 58834
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124adfa0626e20fe30b8c54819861210e763">SPELL_SUMMON_MIRROR_IMAGE_GLYPH</a> = 65047
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124ab2c1a1b83ed3ffcc5955c3d995332247">SPELL_MAGE_MIRROR_IMAGE_FROSTBOLT</a> = 59638
+, <br />
+&#160;&#160;<a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124aada9dd1608267e938a37b92e53b33abd">SPELL_MAGE_MIRROR_IMAGE_FIRE_BLAST</a> = 59637
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8f879d1ddabf7a5890548fe923b0b734">SPELL_MAGE_ARCANE_MISSILES_R1</a> = 5143
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aeb365610a1f64be024535322d600efa9">SPELL_MAGE_BLAZING_SPEED</a> = 31643
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af902c6055a7c4d321d31a8d6030e45b7">SPELL_MAGE_MAGIC_ABSORPTION_MANA</a> = 29442
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6581435e60a8ed6d2ef11fa4ec9de9da">SPELL_MAGE_BURNOUT_TRIGGER</a> = 44450
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a220f2bbe2ba928299f8e9cd759af68fc">SPELL_MAGE_IMPROVED_BLIZZARD_CHILLED</a> = 12486
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a599ac9067a5b4cbe42ea7557e831fc3f">SPELL_MAGE_COMBUSTION</a> = 11129
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac5fecbef5a0690390f99f1b70727566b">SPELL_MAGE_COMBUSTION_PROC</a> = 28682
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a61b3456ff5a5cdb94c57c0be96c56f33">SPELL_MAGE_COLD_SNAP</a> = 11958
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a75e05026759d9b14b7d5cdbf1ce6a234">SPELL_MAGE_FOCUS_MAGIC_PROC</a> = 54648
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a0c5b2cb0579c478b7f36a5aee1a45b6e">SPELL_MAGE_FROST_WARDING_R1</a> = 11189
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af5e1b0ad1e4f78d3b102c8061155459e">SPELL_MAGE_FROST_WARDING_TRIGGERED</a> = 57776
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a422f167d55affa065359ac04e732b816">SPELL_MAGE_INCANTERS_ABSORBTION_R1</a> = 44394
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124acec4a9ecc4023e9709049e07f502ba83">SPELL_MAGE_INCANTERS_ABSORBTION_TRIGGERED</a> = 44413
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a744a819410a70bdedcaa68aeeead2d04">SPELL_MAGE_IGNITE</a> = 12654
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a886a48f0a08f0ae2d45d535ce542dab8">SPELL_MAGE_MASTER_OF_ELEMENTS_ENERGIZE</a> = 29077
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a3194beb3a492322f101edc2bb58cd379">SPELL_MAGE_PERMAFROST_AURA</a> = 68391
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ab185e7b3efc927ff579a848f59a4dec6">SPELL_MAGE_SQUIRREL_FORM</a> = 32813
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a7f4029f76569babf96dae83a4d33f32b">SPELL_MAGE_GIRAFFE_FORM</a> = 32816
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ad5a7db4b9c62c2e4531cc589ea6b050f">SPELL_MAGE_SERPENT_FORM</a> = 32817
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aa36c6d835be3d18c0a9a146f309de5dc">SPELL_MAGE_DRAGONHAWK_FORM</a> = 32818
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a1d25c71ce529713654e90eede8da5dd2">SPELL_MAGE_WORGEN_FORM</a> = 32819
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af6ea5812f5a9177e7bbc22f292e13983">SPELL_MAGE_SHEEP_FORM</a> = 32820
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124adf14fd7122c8f6ab97c65e5ff8b45ba3">SPELL_MAGE_GLYPH_OF_ETERNAL_WATER</a> = 70937
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124abbf4a8698fe7379264db5729ce10440f">SPELL_MAGE_SUMMON_WATER_ELEMENTAL_PERMANENT</a> = 70908
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a031b2cacce733305e8bbba4ec69cc276">SPELL_MAGE_SUMMON_WATER_ELEMENTAL_TEMPORARY</a> = 70907
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac553ca96324337663da102edbf50b474">SPELL_MAGE_GLYPH_OF_BLAST_WAVE</a> = 62126
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8361e4d18a35c3a0b98379c6186a12ad">SPELL_MAGE_FINGERS_OF_FROST</a> = 44543
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a36a7972054109f8e8dac189a18a1c080">SPELL_MAGE_FINGERS_OF_FROST_AURASTATE_AURA</a> = 44544
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a2a2ca945a40ec79572aafcd10c618301">SPELL_MAGE_ARCANE_POTENCY_RANK_1</a> = 57529
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8bd812deba6aa600a0beac911df1cf76">SPELL_MAGE_ARCANE_POTENCY_RANK_2</a> = 57531
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6f6a4f2fd7996e9c293e9eccfad8270b">SPELL_MAGE_EMPOWERED_FIRE_PROC</a> = 67545
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a0bd50a82e2ce0fd7c9ad1b10b6e36f96">SPELL_MAGE_T10_2P_BONUS</a> = 70752
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac26405c482abfe4a0ddc7bfb742617ac">SPELL_MAGE_T10_2P_BONUS_EFFECT</a> = 70753
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a3a5440f423904ec6caa228ceff573164">SPELL_MAGE_T8_4P_BONUS</a> = 64869
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ae7dcf12a2bc77be4e2fc92b623d4df21">SPELL_MAGE_HOT_STREAK_PROC</a> = 48108
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6f1ed3ca8cab6eb4ec6bb38f7d33b560">SPELL_MAGE_CHILLED_R1</a> = 12484
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a882c0556bd30143c62679328758fb233">SPELL_MAGE_CHILLED_R2</a> = 12485
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aa8e771a8342a23774f4fd862f7426204">SPELL_MAGE_CHILLED_R3</a> = 12486
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a1b0d66fd0a5f407d767b20b8a9ab5564">SPELL_MAGE_MANA_SURGE</a> = 37445
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af3bf047796ac4d98c1b829a73aca4786">SPELL_MAGE_FROST_NOVA</a> = 122
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ab772f9a168d7112d3e4cbc4109e024bb">SPELL_MAGE_LIVING_BOMB_R1</a> = 44457
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aea3e790fd819d1693c42451ed75d6648">SPELL_MAGE_MISSILE_BARRAGE_PROC</a> = 44401
+<br />
+ }</td></tr>
+<tr class="separator:ab25cd6fd3bfda5736fd43f449c1b5124"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a926dc2c0d9908e3fd08efcd7595ffb98"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98">MageSpellIcons</a> { <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98a1babcf3c3f4613957891c79dea11a606">MAGE_ICON_MAGIC_ABSORPTION</a> = 459
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98ad0724d86e620e148232a50ee041f349a">MAGE_ICON_CLEARCASTING</a> = 212
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98adfd47aa6c95da3fd27dd00a307308ce2">MAGE_ICON_PRESENCE_OF_MIND</a> = 139
+, <br />
+&#160;&#160;<a class="el" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98aa9b67de1dbc9c90fc19534aedca87967">MAGE_ICON_LIVING_BOMB</a> = 3000
+<br />
+ }</td></tr>
+<tr class="separator:a926dc2c0d9908e3fd08efcd7595ffb98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae65dd3851c1d875d7169727f6decf29a"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dce/a05135.html#ae65dd3851c1d875d7169727f6decf29a">SilvermoonPolymorph</a> { <a class="el" href="../../dd/dce/a05135.html#ae65dd3851c1d875d7169727f6decf29aa4c179df56422b04e0db366c296ebed25">NPC_AUROSALIA</a> = 18744
+ }</td></tr>
+<tr class="separator:ae65dd3851c1d875d7169727f6decf29a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a504d82c8e95f93fa88a54d34e919ed57"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dce/a05135.html#a504d82c8e95f93fa88a54d34e919ed57">AddSC_mage_spell_scripts</a> ()</td></tr>
+<tr class="separator:a504d82c8e95f93fa88a54d34e919ed57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="a926dc2c0d9908e3fd08efcd7595ffb98" name="a926dc2c0d9908e3fd08efcd7595ffb98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a926dc2c0d9908e3fd08efcd7595ffb98">&#9670;&#160;</a></span>MageSpellIcons</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98">MageSpellIcons</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a926dc2c0d9908e3fd08efcd7595ffb98a1babcf3c3f4613957891c79dea11a606" name="a926dc2c0d9908e3fd08efcd7595ffb98a1babcf3c3f4613957891c79dea11a606"></a>MAGE_ICON_MAGIC_ABSORPTION&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a926dc2c0d9908e3fd08efcd7595ffb98ad0724d86e620e148232a50ee041f349a" name="a926dc2c0d9908e3fd08efcd7595ffb98ad0724d86e620e148232a50ee041f349a"></a>MAGE_ICON_CLEARCASTING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a926dc2c0d9908e3fd08efcd7595ffb98adfd47aa6c95da3fd27dd00a307308ce2" name="a926dc2c0d9908e3fd08efcd7595ffb98adfd47aa6c95da3fd27dd00a307308ce2"></a>MAGE_ICON_PRESENCE_OF_MIND&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a926dc2c0d9908e3fd08efcd7595ffb98aa9b67de1dbc9c90fc19534aedca87967" name="a926dc2c0d9908e3fd08efcd7595ffb98aa9b67de1dbc9c90fc19534aedca87967"></a>MAGE_ICON_LIVING_BOMB&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   79</span>{</div>
+<div class="line"><span class="lineno">   80</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98a1babcf3c3f4613957891c79dea11a606">MAGE_ICON_MAGIC_ABSORPTION</a>                   = 459,</div>
+<div class="line"><span class="lineno">   81</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98ad0724d86e620e148232a50ee041f349a">MAGE_ICON_CLEARCASTING</a>                       = 212,</div>
+<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98adfd47aa6c95da3fd27dd00a307308ce2">MAGE_ICON_PRESENCE_OF_MIND</a>                   = 139,</div>
+<div class="line"><span class="lineno">   83</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98aa9b67de1dbc9c90fc19534aedca87967">MAGE_ICON_LIVING_BOMB</a>                        = 3000</div>
+<div class="line"><span class="lineno">   84</span>};</div>
+<div class="ttc" id="aa05135_html_a926dc2c0d9908e3fd08efcd7595ffb98a1babcf3c3f4613957891c79dea11a606"><div class="ttname"><a href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98a1babcf3c3f4613957891c79dea11a606">MAGE_ICON_MAGIC_ABSORPTION</a></div><div class="ttdeci">@ MAGE_ICON_MAGIC_ABSORPTION</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:80</div></div>
+<div class="ttc" id="aa05135_html_a926dc2c0d9908e3fd08efcd7595ffb98aa9b67de1dbc9c90fc19534aedca87967"><div class="ttname"><a href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98aa9b67de1dbc9c90fc19534aedca87967">MAGE_ICON_LIVING_BOMB</a></div><div class="ttdeci">@ MAGE_ICON_LIVING_BOMB</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:83</div></div>
+<div class="ttc" id="aa05135_html_a926dc2c0d9908e3fd08efcd7595ffb98ad0724d86e620e148232a50ee041f349a"><div class="ttname"><a href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98ad0724d86e620e148232a50ee041f349a">MAGE_ICON_CLEARCASTING</a></div><div class="ttdeci">@ MAGE_ICON_CLEARCASTING</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:81</div></div>
+<div class="ttc" id="aa05135_html_a926dc2c0d9908e3fd08efcd7595ffb98adfd47aa6c95da3fd27dd00a307308ce2"><div class="ttname"><a href="../../dd/dce/a05135.html#a926dc2c0d9908e3fd08efcd7595ffb98adfd47aa6c95da3fd27dd00a307308ce2">MAGE_ICON_PRESENCE_OF_MIND</a></div><div class="ttdeci">@ MAGE_ICON_PRESENCE_OF_MIND</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:82</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ab25cd6fd3bfda5736fd43f449c1b5124" name="ab25cd6fd3bfda5736fd43f449c1b5124"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab25cd6fd3bfda5736fd43f449c1b5124">&#9670;&#160;</a></span>MageSpells</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d6/d71/a04598.html#ab25cd6fd3bfda5736fd43f449c1b5124">MageSpells</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a490a27b1ed91b6f3f3a8cd41b5ded635" name="ab25cd6fd3bfda5736fd43f449c1b5124a490a27b1ed91b6f3f3a8cd41b5ded635"></a>SPELL_MAGE_CLONE_ME&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a73b29ac6b8c782654ff6d4e43542124f" name="ab25cd6fd3bfda5736fd43f449c1b5124a73b29ac6b8c782654ff6d4e43542124f"></a>SPELL_MAGE_MASTERS_THREAT_LIST&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a0699159f7383b3918ad087631975dbd8" name="ab25cd6fd3bfda5736fd43f449c1b5124a0699159f7383b3918ad087631975dbd8"></a>SPELL_PET_HIT_SCALING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a91857de5d74978531a10d32c8fc8058f" name="ab25cd6fd3bfda5736fd43f449c1b5124a91857de5d74978531a10d32c8fc8058f"></a>SPELL_SUMMON_MIRROR_IMAGE1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ae877fb36424c6d02560270fbaee8f426" name="ab25cd6fd3bfda5736fd43f449c1b5124ae877fb36424c6d02560270fbaee8f426"></a>SPELL_SUMMON_MIRROR_IMAGE2&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ad95b243bb8c22a972eec724b562abb75" name="ab25cd6fd3bfda5736fd43f449c1b5124ad95b243bb8c22a972eec724b562abb75"></a>SPELL_SUMMON_MIRROR_IMAGE3&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124adfa0626e20fe30b8c54819861210e763" name="ab25cd6fd3bfda5736fd43f449c1b5124adfa0626e20fe30b8c54819861210e763"></a>SPELL_SUMMON_MIRROR_IMAGE_GLYPH&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ab2c1a1b83ed3ffcc5955c3d995332247" name="ab25cd6fd3bfda5736fd43f449c1b5124ab2c1a1b83ed3ffcc5955c3d995332247"></a>SPELL_MAGE_MIRROR_IMAGE_FROSTBOLT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124aada9dd1608267e938a37b92e53b33abd" name="ab25cd6fd3bfda5736fd43f449c1b5124aada9dd1608267e938a37b92e53b33abd"></a>SPELL_MAGE_MIRROR_IMAGE_FIRE_BLAST&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a8f879d1ddabf7a5890548fe923b0b734" name="ab25cd6fd3bfda5736fd43f449c1b5124a8f879d1ddabf7a5890548fe923b0b734"></a>SPELL_MAGE_ARCANE_MISSILES_R1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124aeb365610a1f64be024535322d600efa9" name="ab25cd6fd3bfda5736fd43f449c1b5124aeb365610a1f64be024535322d600efa9"></a>SPELL_MAGE_BLAZING_SPEED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124af902c6055a7c4d321d31a8d6030e45b7" name="ab25cd6fd3bfda5736fd43f449c1b5124af902c6055a7c4d321d31a8d6030e45b7"></a>SPELL_MAGE_MAGIC_ABSORPTION_MANA&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a6581435e60a8ed6d2ef11fa4ec9de9da" name="ab25cd6fd3bfda5736fd43f449c1b5124a6581435e60a8ed6d2ef11fa4ec9de9da"></a>SPELL_MAGE_BURNOUT_TRIGGER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a220f2bbe2ba928299f8e9cd759af68fc" name="ab25cd6fd3bfda5736fd43f449c1b5124a220f2bbe2ba928299f8e9cd759af68fc"></a>SPELL_MAGE_IMPROVED_BLIZZARD_CHILLED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a599ac9067a5b4cbe42ea7557e831fc3f" name="ab25cd6fd3bfda5736fd43f449c1b5124a599ac9067a5b4cbe42ea7557e831fc3f"></a>SPELL_MAGE_COMBUSTION&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ac5fecbef5a0690390f99f1b70727566b" name="ab25cd6fd3bfda5736fd43f449c1b5124ac5fecbef5a0690390f99f1b70727566b"></a>SPELL_MAGE_COMBUSTION_PROC&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a61b3456ff5a5cdb94c57c0be96c56f33" name="ab25cd6fd3bfda5736fd43f449c1b5124a61b3456ff5a5cdb94c57c0be96c56f33"></a>SPELL_MAGE_COLD_SNAP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a75e05026759d9b14b7d5cdbf1ce6a234" name="ab25cd6fd3bfda5736fd43f449c1b5124a75e05026759d9b14b7d5cdbf1ce6a234"></a>SPELL_MAGE_FOCUS_MAGIC_PROC&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a0c5b2cb0579c478b7f36a5aee1a45b6e" name="ab25cd6fd3bfda5736fd43f449c1b5124a0c5b2cb0579c478b7f36a5aee1a45b6e"></a>SPELL_MAGE_FROST_WARDING_R1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124af5e1b0ad1e4f78d3b102c8061155459e" name="ab25cd6fd3bfda5736fd43f449c1b5124af5e1b0ad1e4f78d3b102c8061155459e"></a>SPELL_MAGE_FROST_WARDING_TRIGGERED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a422f167d55affa065359ac04e732b816" name="ab25cd6fd3bfda5736fd43f449c1b5124a422f167d55affa065359ac04e732b816"></a>SPELL_MAGE_INCANTERS_ABSORBTION_R1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124acec4a9ecc4023e9709049e07f502ba83" name="ab25cd6fd3bfda5736fd43f449c1b5124acec4a9ecc4023e9709049e07f502ba83"></a>SPELL_MAGE_INCANTERS_ABSORBTION_TRIGGERED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a744a819410a70bdedcaa68aeeead2d04" name="ab25cd6fd3bfda5736fd43f449c1b5124a744a819410a70bdedcaa68aeeead2d04"></a>SPELL_MAGE_IGNITE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a886a48f0a08f0ae2d45d535ce542dab8" name="ab25cd6fd3bfda5736fd43f449c1b5124a886a48f0a08f0ae2d45d535ce542dab8"></a>SPELL_MAGE_MASTER_OF_ELEMENTS_ENERGIZE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a3194beb3a492322f101edc2bb58cd379" name="ab25cd6fd3bfda5736fd43f449c1b5124a3194beb3a492322f101edc2bb58cd379"></a>SPELL_MAGE_PERMAFROST_AURA&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ab185e7b3efc927ff579a848f59a4dec6" name="ab25cd6fd3bfda5736fd43f449c1b5124ab185e7b3efc927ff579a848f59a4dec6"></a>SPELL_MAGE_SQUIRREL_FORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a7f4029f76569babf96dae83a4d33f32b" name="ab25cd6fd3bfda5736fd43f449c1b5124a7f4029f76569babf96dae83a4d33f32b"></a>SPELL_MAGE_GIRAFFE_FORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ad5a7db4b9c62c2e4531cc589ea6b050f" name="ab25cd6fd3bfda5736fd43f449c1b5124ad5a7db4b9c62c2e4531cc589ea6b050f"></a>SPELL_MAGE_SERPENT_FORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124aa36c6d835be3d18c0a9a146f309de5dc" name="ab25cd6fd3bfda5736fd43f449c1b5124aa36c6d835be3d18c0a9a146f309de5dc"></a>SPELL_MAGE_DRAGONHAWK_FORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a1d25c71ce529713654e90eede8da5dd2" name="ab25cd6fd3bfda5736fd43f449c1b5124a1d25c71ce529713654e90eede8da5dd2"></a>SPELL_MAGE_WORGEN_FORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124af6ea5812f5a9177e7bbc22f292e13983" name="ab25cd6fd3bfda5736fd43f449c1b5124af6ea5812f5a9177e7bbc22f292e13983"></a>SPELL_MAGE_SHEEP_FORM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124adf14fd7122c8f6ab97c65e5ff8b45ba3" name="ab25cd6fd3bfda5736fd43f449c1b5124adf14fd7122c8f6ab97c65e5ff8b45ba3"></a>SPELL_MAGE_GLYPH_OF_ETERNAL_WATER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124abbf4a8698fe7379264db5729ce10440f" name="ab25cd6fd3bfda5736fd43f449c1b5124abbf4a8698fe7379264db5729ce10440f"></a>SPELL_MAGE_SUMMON_WATER_ELEMENTAL_PERMANENT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a031b2cacce733305e8bbba4ec69cc276" name="ab25cd6fd3bfda5736fd43f449c1b5124a031b2cacce733305e8bbba4ec69cc276"></a>SPELL_MAGE_SUMMON_WATER_ELEMENTAL_TEMPORARY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ac553ca96324337663da102edbf50b474" name="ab25cd6fd3bfda5736fd43f449c1b5124ac553ca96324337663da102edbf50b474"></a>SPELL_MAGE_GLYPH_OF_BLAST_WAVE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a8361e4d18a35c3a0b98379c6186a12ad" name="ab25cd6fd3bfda5736fd43f449c1b5124a8361e4d18a35c3a0b98379c6186a12ad"></a>SPELL_MAGE_FINGERS_OF_FROST&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a36a7972054109f8e8dac189a18a1c080" name="ab25cd6fd3bfda5736fd43f449c1b5124a36a7972054109f8e8dac189a18a1c080"></a>SPELL_MAGE_FINGERS_OF_FROST_AURASTATE_AURA&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a2a2ca945a40ec79572aafcd10c618301" name="ab25cd6fd3bfda5736fd43f449c1b5124a2a2ca945a40ec79572aafcd10c618301"></a>SPELL_MAGE_ARCANE_POTENCY_RANK_1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a8bd812deba6aa600a0beac911df1cf76" name="ab25cd6fd3bfda5736fd43f449c1b5124a8bd812deba6aa600a0beac911df1cf76"></a>SPELL_MAGE_ARCANE_POTENCY_RANK_2&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a6f6a4f2fd7996e9c293e9eccfad8270b" name="ab25cd6fd3bfda5736fd43f449c1b5124a6f6a4f2fd7996e9c293e9eccfad8270b"></a>SPELL_MAGE_EMPOWERED_FIRE_PROC&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a0bd50a82e2ce0fd7c9ad1b10b6e36f96" name="ab25cd6fd3bfda5736fd43f449c1b5124a0bd50a82e2ce0fd7c9ad1b10b6e36f96"></a>SPELL_MAGE_T10_2P_BONUS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ac26405c482abfe4a0ddc7bfb742617ac" name="ab25cd6fd3bfda5736fd43f449c1b5124ac26405c482abfe4a0ddc7bfb742617ac"></a>SPELL_MAGE_T10_2P_BONUS_EFFECT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a3a5440f423904ec6caa228ceff573164" name="ab25cd6fd3bfda5736fd43f449c1b5124a3a5440f423904ec6caa228ceff573164"></a>SPELL_MAGE_T8_4P_BONUS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ae7dcf12a2bc77be4e2fc92b623d4df21" name="ab25cd6fd3bfda5736fd43f449c1b5124ae7dcf12a2bc77be4e2fc92b623d4df21"></a>SPELL_MAGE_HOT_STREAK_PROC&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a6f1ed3ca8cab6eb4ec6bb38f7d33b560" name="ab25cd6fd3bfda5736fd43f449c1b5124a6f1ed3ca8cab6eb4ec6bb38f7d33b560"></a>SPELL_MAGE_CHILLED_R1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a882c0556bd30143c62679328758fb233" name="ab25cd6fd3bfda5736fd43f449c1b5124a882c0556bd30143c62679328758fb233"></a>SPELL_MAGE_CHILLED_R2&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124aa8e771a8342a23774f4fd862f7426204" name="ab25cd6fd3bfda5736fd43f449c1b5124aa8e771a8342a23774f4fd862f7426204"></a>SPELL_MAGE_CHILLED_R3&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124a1b0d66fd0a5f407d767b20b8a9ab5564" name="ab25cd6fd3bfda5736fd43f449c1b5124a1b0d66fd0a5f407d767b20b8a9ab5564"></a>SPELL_MAGE_MANA_SURGE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124af3bf047796ac4d98c1b829a73aca4786" name="ab25cd6fd3bfda5736fd43f449c1b5124af3bf047796ac4d98c1b829a73aca4786"></a>SPELL_MAGE_FROST_NOVA&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124ab772f9a168d7112d3e4cbc4109e024bb" name="ab25cd6fd3bfda5736fd43f449c1b5124ab772f9a168d7112d3e4cbc4109e024bb"></a>SPELL_MAGE_LIVING_BOMB_R1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab25cd6fd3bfda5736fd43f449c1b5124aea3e790fd819d1693c42451ed75d6648" name="ab25cd6fd3bfda5736fd43f449c1b5124aea3e790fd819d1693c42451ed75d6648"></a>SPELL_MAGE_MISSILE_BARRAGE_PROC&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>{</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8f879d1ddabf7a5890548fe923b0b734">SPELL_MAGE_ARCANE_MISSILES_R1</a>                = 5143,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aeb365610a1f64be024535322d600efa9">SPELL_MAGE_BLAZING_SPEED</a>                     = 31643,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af902c6055a7c4d321d31a8d6030e45b7">SPELL_MAGE_MAGIC_ABSORPTION_MANA</a>             = 29442,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6581435e60a8ed6d2ef11fa4ec9de9da">SPELL_MAGE_BURNOUT_TRIGGER</a>                   = 44450,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a220f2bbe2ba928299f8e9cd759af68fc">SPELL_MAGE_IMPROVED_BLIZZARD_CHILLED</a>         = 12486,</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a599ac9067a5b4cbe42ea7557e831fc3f">SPELL_MAGE_COMBUSTION</a>                        = 11129,</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac5fecbef5a0690390f99f1b70727566b">SPELL_MAGE_COMBUSTION_PROC</a>                   = 28682,</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a61b3456ff5a5cdb94c57c0be96c56f33">SPELL_MAGE_COLD_SNAP</a>                         = 11958,</div>
+<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a75e05026759d9b14b7d5cdbf1ce6a234">SPELL_MAGE_FOCUS_MAGIC_PROC</a>                  = 54648,</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a0c5b2cb0579c478b7f36a5aee1a45b6e">SPELL_MAGE_FROST_WARDING_R1</a>                  = 11189,</div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af5e1b0ad1e4f78d3b102c8061155459e">SPELL_MAGE_FROST_WARDING_TRIGGERED</a>           = 57776,</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a422f167d55affa065359ac04e732b816">SPELL_MAGE_INCANTERS_ABSORBTION_R1</a>           = 44394,</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124acec4a9ecc4023e9709049e07f502ba83">SPELL_MAGE_INCANTERS_ABSORBTION_TRIGGERED</a>    = 44413,</div>
+<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a744a819410a70bdedcaa68aeeead2d04">SPELL_MAGE_IGNITE</a>                            = 12654,</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a886a48f0a08f0ae2d45d535ce542dab8">SPELL_MAGE_MASTER_OF_ELEMENTS_ENERGIZE</a>       = 29077,</div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a3194beb3a492322f101edc2bb58cd379">SPELL_MAGE_PERMAFROST_AURA</a>                   = 68391,</div>
+<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ab185e7b3efc927ff579a848f59a4dec6">SPELL_MAGE_SQUIRREL_FORM</a>                     = 32813,</div>
+<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a7f4029f76569babf96dae83a4d33f32b">SPELL_MAGE_GIRAFFE_FORM</a>                      = 32816,</div>
+<div class="line"><span class="lineno">   52</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ad5a7db4b9c62c2e4531cc589ea6b050f">SPELL_MAGE_SERPENT_FORM</a>                      = 32817,</div>
+<div class="line"><span class="lineno">   53</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aa36c6d835be3d18c0a9a146f309de5dc">SPELL_MAGE_DRAGONHAWK_FORM</a>                   = 32818,</div>
+<div class="line"><span class="lineno">   54</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a1d25c71ce529713654e90eede8da5dd2">SPELL_MAGE_WORGEN_FORM</a>                       = 32819,</div>
+<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af6ea5812f5a9177e7bbc22f292e13983">SPELL_MAGE_SHEEP_FORM</a>                        = 32820,</div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124adf14fd7122c8f6ab97c65e5ff8b45ba3">SPELL_MAGE_GLYPH_OF_ETERNAL_WATER</a>            = 70937,</div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124abbf4a8698fe7379264db5729ce10440f">SPELL_MAGE_SUMMON_WATER_ELEMENTAL_PERMANENT</a>  = 70908,</div>
+<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a031b2cacce733305e8bbba4ec69cc276">SPELL_MAGE_SUMMON_WATER_ELEMENTAL_TEMPORARY</a>  = 70907,</div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac553ca96324337663da102edbf50b474">SPELL_MAGE_GLYPH_OF_BLAST_WAVE</a>               = 62126,</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8361e4d18a35c3a0b98379c6186a12ad">SPELL_MAGE_FINGERS_OF_FROST</a>                  = 44543,</div>
+<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a36a7972054109f8e8dac189a18a1c080">SPELL_MAGE_FINGERS_OF_FROST_AURASTATE_AURA</a>   = 44544,</div>
+<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a2a2ca945a40ec79572aafcd10c618301">SPELL_MAGE_ARCANE_POTENCY_RANK_1</a>             = 57529,</div>
+<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8bd812deba6aa600a0beac911df1cf76">SPELL_MAGE_ARCANE_POTENCY_RANK_2</a>             = 57531,</div>
+<div class="line"><span class="lineno">   64</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6f6a4f2fd7996e9c293e9eccfad8270b">SPELL_MAGE_EMPOWERED_FIRE_PROC</a>               = 67545,</div>
+<div class="line"><span class="lineno">   65</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a0bd50a82e2ce0fd7c9ad1b10b6e36f96">SPELL_MAGE_T10_2P_BONUS</a>                      = 70752,</div>
+<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac26405c482abfe4a0ddc7bfb742617ac">SPELL_MAGE_T10_2P_BONUS_EFFECT</a>               = 70753,</div>
+<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a3a5440f423904ec6caa228ceff573164">SPELL_MAGE_T8_4P_BONUS</a>                       = 64869,</div>
+<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ae7dcf12a2bc77be4e2fc92b623d4df21">SPELL_MAGE_HOT_STREAK_PROC</a>                   = 48108,</div>
+<div class="line"><span class="lineno">   69</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6f1ed3ca8cab6eb4ec6bb38f7d33b560">SPELL_MAGE_CHILLED_R1</a>                        = 12484,</div>
+<div class="line"><span class="lineno">   70</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a882c0556bd30143c62679328758fb233">SPELL_MAGE_CHILLED_R2</a>                        = 12485,</div>
+<div class="line"><span class="lineno">   71</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aa8e771a8342a23774f4fd862f7426204">SPELL_MAGE_CHILLED_R3</a>                        = 12486,</div>
+<div class="line"><span class="lineno">   72</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a1b0d66fd0a5f407d767b20b8a9ab5564">SPELL_MAGE_MANA_SURGE</a>                        = 37445,</div>
+<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af3bf047796ac4d98c1b829a73aca4786">SPELL_MAGE_FROST_NOVA</a>                        = 122,</div>
+<div class="line"><span class="lineno">   74</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ab772f9a168d7112d3e4cbc4109e024bb">SPELL_MAGE_LIVING_BOMB_R1</a>                    = 44457,</div>
+<div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aea3e790fd819d1693c42451ed75d6648">SPELL_MAGE_MISSILE_BARRAGE_PROC</a>              = 44401</div>
+<div class="line"><span class="lineno">   76</span>};</div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a031b2cacce733305e8bbba4ec69cc276"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a031b2cacce733305e8bbba4ec69cc276">SPELL_MAGE_SUMMON_WATER_ELEMENTAL_TEMPORARY</a></div><div class="ttdeci">@ SPELL_MAGE_SUMMON_WATER_ELEMENTAL_TEMPORARY</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:58</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a0bd50a82e2ce0fd7c9ad1b10b6e36f96"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a0bd50a82e2ce0fd7c9ad1b10b6e36f96">SPELL_MAGE_T10_2P_BONUS</a></div><div class="ttdeci">@ SPELL_MAGE_T10_2P_BONUS</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:65</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a0c5b2cb0579c478b7f36a5aee1a45b6e"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a0c5b2cb0579c478b7f36a5aee1a45b6e">SPELL_MAGE_FROST_WARDING_R1</a></div><div class="ttdeci">@ SPELL_MAGE_FROST_WARDING_R1</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:43</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a1b0d66fd0a5f407d767b20b8a9ab5564"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a1b0d66fd0a5f407d767b20b8a9ab5564">SPELL_MAGE_MANA_SURGE</a></div><div class="ttdeci">@ SPELL_MAGE_MANA_SURGE</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:72</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a1d25c71ce529713654e90eede8da5dd2"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a1d25c71ce529713654e90eede8da5dd2">SPELL_MAGE_WORGEN_FORM</a></div><div class="ttdeci">@ SPELL_MAGE_WORGEN_FORM</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:54</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a220f2bbe2ba928299f8e9cd759af68fc"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a220f2bbe2ba928299f8e9cd759af68fc">SPELL_MAGE_IMPROVED_BLIZZARD_CHILLED</a></div><div class="ttdeci">@ SPELL_MAGE_IMPROVED_BLIZZARD_CHILLED</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:38</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a2a2ca945a40ec79572aafcd10c618301"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a2a2ca945a40ec79572aafcd10c618301">SPELL_MAGE_ARCANE_POTENCY_RANK_1</a></div><div class="ttdeci">@ SPELL_MAGE_ARCANE_POTENCY_RANK_1</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:62</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a3194beb3a492322f101edc2bb58cd379"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a3194beb3a492322f101edc2bb58cd379">SPELL_MAGE_PERMAFROST_AURA</a></div><div class="ttdeci">@ SPELL_MAGE_PERMAFROST_AURA</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:49</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a36a7972054109f8e8dac189a18a1c080"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a36a7972054109f8e8dac189a18a1c080">SPELL_MAGE_FINGERS_OF_FROST_AURASTATE_AURA</a></div><div class="ttdeci">@ SPELL_MAGE_FINGERS_OF_FROST_AURASTATE_AURA</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:61</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a3a5440f423904ec6caa228ceff573164"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a3a5440f423904ec6caa228ceff573164">SPELL_MAGE_T8_4P_BONUS</a></div><div class="ttdeci">@ SPELL_MAGE_T8_4P_BONUS</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:67</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a422f167d55affa065359ac04e732b816"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a422f167d55affa065359ac04e732b816">SPELL_MAGE_INCANTERS_ABSORBTION_R1</a></div><div class="ttdeci">@ SPELL_MAGE_INCANTERS_ABSORBTION_R1</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:45</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a599ac9067a5b4cbe42ea7557e831fc3f"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a599ac9067a5b4cbe42ea7557e831fc3f">SPELL_MAGE_COMBUSTION</a></div><div class="ttdeci">@ SPELL_MAGE_COMBUSTION</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:39</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a61b3456ff5a5cdb94c57c0be96c56f33"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a61b3456ff5a5cdb94c57c0be96c56f33">SPELL_MAGE_COLD_SNAP</a></div><div class="ttdeci">@ SPELL_MAGE_COLD_SNAP</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:41</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a6581435e60a8ed6d2ef11fa4ec9de9da"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6581435e60a8ed6d2ef11fa4ec9de9da">SPELL_MAGE_BURNOUT_TRIGGER</a></div><div class="ttdeci">@ SPELL_MAGE_BURNOUT_TRIGGER</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:37</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a6f1ed3ca8cab6eb4ec6bb38f7d33b560"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6f1ed3ca8cab6eb4ec6bb38f7d33b560">SPELL_MAGE_CHILLED_R1</a></div><div class="ttdeci">@ SPELL_MAGE_CHILLED_R1</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:69</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a6f6a4f2fd7996e9c293e9eccfad8270b"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a6f6a4f2fd7996e9c293e9eccfad8270b">SPELL_MAGE_EMPOWERED_FIRE_PROC</a></div><div class="ttdeci">@ SPELL_MAGE_EMPOWERED_FIRE_PROC</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:64</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a744a819410a70bdedcaa68aeeead2d04"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a744a819410a70bdedcaa68aeeead2d04">SPELL_MAGE_IGNITE</a></div><div class="ttdeci">@ SPELL_MAGE_IGNITE</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:47</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a75e05026759d9b14b7d5cdbf1ce6a234"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a75e05026759d9b14b7d5cdbf1ce6a234">SPELL_MAGE_FOCUS_MAGIC_PROC</a></div><div class="ttdeci">@ SPELL_MAGE_FOCUS_MAGIC_PROC</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:42</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a7f4029f76569babf96dae83a4d33f32b"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a7f4029f76569babf96dae83a4d33f32b">SPELL_MAGE_GIRAFFE_FORM</a></div><div class="ttdeci">@ SPELL_MAGE_GIRAFFE_FORM</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:51</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a8361e4d18a35c3a0b98379c6186a12ad"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8361e4d18a35c3a0b98379c6186a12ad">SPELL_MAGE_FINGERS_OF_FROST</a></div><div class="ttdeci">@ SPELL_MAGE_FINGERS_OF_FROST</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:60</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a882c0556bd30143c62679328758fb233"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a882c0556bd30143c62679328758fb233">SPELL_MAGE_CHILLED_R2</a></div><div class="ttdeci">@ SPELL_MAGE_CHILLED_R2</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:70</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a886a48f0a08f0ae2d45d535ce542dab8"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a886a48f0a08f0ae2d45d535ce542dab8">SPELL_MAGE_MASTER_OF_ELEMENTS_ENERGIZE</a></div><div class="ttdeci">@ SPELL_MAGE_MASTER_OF_ELEMENTS_ENERGIZE</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:48</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a8bd812deba6aa600a0beac911df1cf76"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8bd812deba6aa600a0beac911df1cf76">SPELL_MAGE_ARCANE_POTENCY_RANK_2</a></div><div class="ttdeci">@ SPELL_MAGE_ARCANE_POTENCY_RANK_2</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:63</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124a8f879d1ddabf7a5890548fe923b0b734"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124a8f879d1ddabf7a5890548fe923b0b734">SPELL_MAGE_ARCANE_MISSILES_R1</a></div><div class="ttdeci">@ SPELL_MAGE_ARCANE_MISSILES_R1</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:34</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124aa36c6d835be3d18c0a9a146f309de5dc"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aa36c6d835be3d18c0a9a146f309de5dc">SPELL_MAGE_DRAGONHAWK_FORM</a></div><div class="ttdeci">@ SPELL_MAGE_DRAGONHAWK_FORM</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:53</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124aa8e771a8342a23774f4fd862f7426204"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aa8e771a8342a23774f4fd862f7426204">SPELL_MAGE_CHILLED_R3</a></div><div class="ttdeci">@ SPELL_MAGE_CHILLED_R3</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:71</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ab185e7b3efc927ff579a848f59a4dec6"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ab185e7b3efc927ff579a848f59a4dec6">SPELL_MAGE_SQUIRREL_FORM</a></div><div class="ttdeci">@ SPELL_MAGE_SQUIRREL_FORM</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:50</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ab772f9a168d7112d3e4cbc4109e024bb"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ab772f9a168d7112d3e4cbc4109e024bb">SPELL_MAGE_LIVING_BOMB_R1</a></div><div class="ttdeci">@ SPELL_MAGE_LIVING_BOMB_R1</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:74</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124abbf4a8698fe7379264db5729ce10440f"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124abbf4a8698fe7379264db5729ce10440f">SPELL_MAGE_SUMMON_WATER_ELEMENTAL_PERMANENT</a></div><div class="ttdeci">@ SPELL_MAGE_SUMMON_WATER_ELEMENTAL_PERMANENT</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:57</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ac26405c482abfe4a0ddc7bfb742617ac"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac26405c482abfe4a0ddc7bfb742617ac">SPELL_MAGE_T10_2P_BONUS_EFFECT</a></div><div class="ttdeci">@ SPELL_MAGE_T10_2P_BONUS_EFFECT</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:66</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ac553ca96324337663da102edbf50b474"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac553ca96324337663da102edbf50b474">SPELL_MAGE_GLYPH_OF_BLAST_WAVE</a></div><div class="ttdeci">@ SPELL_MAGE_GLYPH_OF_BLAST_WAVE</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:59</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ac5fecbef5a0690390f99f1b70727566b"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ac5fecbef5a0690390f99f1b70727566b">SPELL_MAGE_COMBUSTION_PROC</a></div><div class="ttdeci">@ SPELL_MAGE_COMBUSTION_PROC</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:40</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124acec4a9ecc4023e9709049e07f502ba83"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124acec4a9ecc4023e9709049e07f502ba83">SPELL_MAGE_INCANTERS_ABSORBTION_TRIGGERED</a></div><div class="ttdeci">@ SPELL_MAGE_INCANTERS_ABSORBTION_TRIGGERED</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:46</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ad5a7db4b9c62c2e4531cc589ea6b050f"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ad5a7db4b9c62c2e4531cc589ea6b050f">SPELL_MAGE_SERPENT_FORM</a></div><div class="ttdeci">@ SPELL_MAGE_SERPENT_FORM</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:52</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124adf14fd7122c8f6ab97c65e5ff8b45ba3"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124adf14fd7122c8f6ab97c65e5ff8b45ba3">SPELL_MAGE_GLYPH_OF_ETERNAL_WATER</a></div><div class="ttdeci">@ SPELL_MAGE_GLYPH_OF_ETERNAL_WATER</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:56</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124ae7dcf12a2bc77be4e2fc92b623d4df21"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124ae7dcf12a2bc77be4e2fc92b623d4df21">SPELL_MAGE_HOT_STREAK_PROC</a></div><div class="ttdeci">@ SPELL_MAGE_HOT_STREAK_PROC</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:68</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124aea3e790fd819d1693c42451ed75d6648"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aea3e790fd819d1693c42451ed75d6648">SPELL_MAGE_MISSILE_BARRAGE_PROC</a></div><div class="ttdeci">@ SPELL_MAGE_MISSILE_BARRAGE_PROC</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:75</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124aeb365610a1f64be024535322d600efa9"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124aeb365610a1f64be024535322d600efa9">SPELL_MAGE_BLAZING_SPEED</a></div><div class="ttdeci">@ SPELL_MAGE_BLAZING_SPEED</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:35</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124af3bf047796ac4d98c1b829a73aca4786"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af3bf047796ac4d98c1b829a73aca4786">SPELL_MAGE_FROST_NOVA</a></div><div class="ttdeci">@ SPELL_MAGE_FROST_NOVA</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:73</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124af5e1b0ad1e4f78d3b102c8061155459e"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af5e1b0ad1e4f78d3b102c8061155459e">SPELL_MAGE_FROST_WARDING_TRIGGERED</a></div><div class="ttdeci">@ SPELL_MAGE_FROST_WARDING_TRIGGERED</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:44</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124af6ea5812f5a9177e7bbc22f292e13983"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af6ea5812f5a9177e7bbc22f292e13983">SPELL_MAGE_SHEEP_FORM</a></div><div class="ttdeci">@ SPELL_MAGE_SHEEP_FORM</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:55</div></div>
+<div class="ttc" id="aa05135_html_ab25cd6fd3bfda5736fd43f449c1b5124af902c6055a7c4d321d31a8d6030e45b7"><div class="ttname"><a href="../../dd/dce/a05135.html#ab25cd6fd3bfda5736fd43f449c1b5124af902c6055a7c4d321d31a8d6030e45b7">SPELL_MAGE_MAGIC_ABSORPTION_MANA</a></div><div class="ttdeci">@ SPELL_MAGE_MAGIC_ABSORPTION_MANA</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:36</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ae65dd3851c1d875d7169727f6decf29a" name="ae65dd3851c1d875d7169727f6decf29a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae65dd3851c1d875d7169727f6decf29a">&#9670;&#160;</a></span>SilvermoonPolymorph</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../dd/dce/a05135.html#ae65dd3851c1d875d7169727f6decf29a">SilvermoonPolymorph</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae65dd3851c1d875d7169727f6decf29aa4c179df56422b04e0db366c296ebed25" name="ae65dd3851c1d875d7169727f6decf29aa4c179df56422b04e0db366c296ebed25"></a>NPC_AUROSALIA&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">  869</span>{</div>
+<div class="line"><span class="lineno">  870</span>    <a class="code hl_enumvalue" href="../../dd/dce/a05135.html#ae65dd3851c1d875d7169727f6decf29aa4c179df56422b04e0db366c296ebed25">NPC_AUROSALIA</a>   = 18744,</div>
+<div class="line"><span class="lineno">  871</span>};</div>
+<div class="ttc" id="aa05135_html_ae65dd3851c1d875d7169727f6decf29aa4c179df56422b04e0db366c296ebed25"><div class="ttname"><a href="../../dd/dce/a05135.html#ae65dd3851c1d875d7169727f6decf29aa4c179df56422b04e0db366c296ebed25">NPC_AUROSALIA</a></div><div class="ttdeci">@ NPC_AUROSALIA</div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:870</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="a504d82c8e95f93fa88a54d34e919ed57" name="a504d82c8e95f93fa88a54d34e919ed57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a504d82c8e95f93fa88a54d34e919ed57">&#9670;&#160;</a></span>AddSC_mage_spell_scripts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AddSC_mage_spell_scripts </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno"> 1623</span>{</div>
+<div class="line"><span class="lineno"> 1624</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d4/d78/a26747.html">spell_mage_arcane_blast</a>);</div>
+<div class="line"><span class="lineno"> 1625</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d9/d03/a26895.html">spell_mage_arcane_missiles</a>);</div>
+<div class="line"><span class="lineno"> 1626</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d0/d00/a26843.html">spell_mage_arcane_potency</a>);</div>
+<div class="line"><span class="lineno"> 1627</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/daf/a26891.html">spell_mage_blazing_speed</a>);</div>
+<div class="line"><span class="lineno"> 1628</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../db/d98/a26751.html">spell_mage_burning_determination</a>);</div>
+<div class="line"><span class="lineno"> 1629</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d3/df8/a26755.html">spell_mage_molten_armor</a>);</div>
+<div class="line"><span class="lineno"> 1630</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d4/d97/a26759.html">spell_mage_mirror_image</a>);</div>
+<div class="line"><span class="lineno"> 1631</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d5/d49/a26763.html">spell_mage_burnout</a>);</div>
+<div class="line"><span class="lineno"> 1632</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dd/d96/a26767.html">spell_mage_burnout_trigger</a>);</div>
+<div class="line"><span class="lineno"> 1633</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d8/d5d/a26771.html">spell_mage_pet_scaling</a>);</div>
+<div class="line"><span class="lineno"> 1634</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../db/d25/a26775.html">spell_mage_brain_freeze</a>);</div>
+<div class="line"><span class="lineno"> 1635</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d8/d4c/a26847.html">spell_mage_combustion</a>);</div>
+<div class="line"><span class="lineno"> 1636</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d2/dc2/a26779.html">spell_mage_glyph_of_eternal_water</a>);</div>
+<div class="line"><span class="lineno"> 1637</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d8/d2c/a26783.html">spell_mage_combustion_proc</a>);</div>
+<div class="line"><span class="lineno"> 1638</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d0/d9c/a26899.html">spell_mage_dragon_breath</a>);</div>
+<div class="line"><span class="lineno"> 1639</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dc/dc9/a26851.html">spell_mage_empowered_fire</a>);</div>
+<div class="line"><span class="lineno"> 1640</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/d5b/a26855.html">spell_mage_gen_extra_effects</a>);</div>
+<div class="line"><span class="lineno"> 1641</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d6/dab/a26903.html">spell_mage_frostfire_bolt</a>);</div>
+<div class="line"><span class="lineno"> 1642</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dd/d42/a26859.html">spell_mage_glyph_of_ice_block</a>);</div>
+<div class="line"><span class="lineno"> 1643</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dd/de4/a26863.html">spell_mage_glyph_of_icy_veins</a>);</div>
+<div class="line"><span class="lineno"> 1644</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../df/d10/a26867.html">spell_mage_glyph_of_polymorph</a>);</div>
+<div class="line"><span class="lineno"> 1645</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../df/dea/a26871.html">spell_mage_hot_streak</a>);</div>
+<div class="line"><span class="lineno"> 1646</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/d90/a26811.html">spell_mage_ice_barrier</a>);</div>
+<div class="line"><span class="lineno"> 1647</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../df/d60/a26807.html">spell_mage_ice_barrier_aura</a>);</div>
+<div class="line"><span class="lineno"> 1648</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/d81/a26907.html">spell_mage_ice_block</a>);</div>
+<div class="line"><span class="lineno"> 1649</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d4/db0/a26875.html">spell_mage_imp_blizzard</a>);</div>
+<div class="line"><span class="lineno"> 1650</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d2/d7a/a26879.html">spell_mage_imp_mana_gems</a>);</div>
+<div class="line"><span class="lineno"> 1651</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d5/d60/a26911.html">spell_mage_clearcasting</a>);</div>
+<div class="line"><span class="lineno"> 1652</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d6/d3c/a26883.html">spell_mage_missile_barrage</a>);</div>
+<div class="line"><span class="lineno"> 1653</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d6/d71/a26915.html">spell_mage_missile_barrage_proc</a>);</div>
+<div class="line"><span class="lineno"> 1654</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d2/d32/a26791.html">spell_mage_blast_wave</a>);</div>
+<div class="line"><span class="lineno"> 1655</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/dec/a26795.html">spell_mage_cold_snap</a>);</div>
+<div class="line"><span class="lineno"> 1656</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d8/de4/a26799.html">spell_mage_fire_frost_ward</a>);</div>
+<div class="line"><span class="lineno"> 1657</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../de/d24/a26803.html">spell_mage_focus_magic</a>);</div>
+<div class="line"><span class="lineno"> 1658</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../da/df6/a26815.html">spell_mage_ignite</a>);</div>
+<div class="line"><span class="lineno"> 1659</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../de/def/a26819.html">spell_mage_living_bomb</a>);</div>
+<div class="line"><span class="lineno"> 1660</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d7/dff/a26823.html">spell_mage_mana_shield</a>);</div>
+<div class="line"><span class="lineno"> 1661</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dc/de7/a26827.html">spell_mage_master_of_elements</a>);</div>
+<div class="line"><span class="lineno"> 1662</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d8/d73/a26831.html">spell_mage_polymorph_cast_visual</a>);</div>
+<div class="line"><span class="lineno"> 1663</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../de/dc6/a26835.html">spell_mage_summon_water_elemental</a>);</div>
+<div class="line"><span class="lineno"> 1664</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../da/de6/a26839.html">spell_mage_fingers_of_frost</a>);</div>
+<div class="line"><span class="lineno"> 1665</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d9/d87/a26887.html">spell_mage_magic_absorption</a>);</div>
+<div class="line"><span class="lineno"> 1666</span>    <a class="code hl_define" href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d9/dbe/a26919.html">spell_mage_deep_freeze_immunity_state</a>);</div>
+<div class="line"><span class="lineno"> 1667</span>}</div>
+<div class="ttc" id="aa01544_html_ae221e5976ab29ba14fec3b073a03670f"><div class="ttname"><a href="../../d6/d83/a01544.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a></div><div class="ttdeci">#define RegisterSpellScript(spell_script)</div><div class="ttdef"><b>Definition:</b> SpellScriptLoader.h:88</div></div>
+<div class="ttc" id="aa26747_html"><div class="ttname"><a href="../../d4/d78/a26747.html">spell_mage_arcane_blast</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:87</div></div>
+<div class="ttc" id="aa26751_html"><div class="ttname"><a href="../../db/d98/a26751.html">spell_mage_burning_determination</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:115</div></div>
+<div class="ttc" id="aa26755_html"><div class="ttname"><a href="../../d3/df8/a26755.html">spell_mage_molten_armor</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:162</div></div>
+<div class="ttc" id="aa26759_html"><div class="ttname"><a href="../../d4/d97/a26759.html">spell_mage_mirror_image</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:190</div></div>
+<div class="ttc" id="aa26763_html"><div class="ttname"><a href="../../d5/d49/a26763.html">spell_mage_burnout</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:211</div></div>
+<div class="ttc" id="aa26767_html"><div class="ttname"><a href="../../dd/d96/a26767.html">spell_mage_burnout_trigger</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:242</div></div>
+<div class="ttc" id="aa26771_html"><div class="ttname"><a href="../../d8/d5d/a26771.html">spell_mage_pet_scaling</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:262</div></div>
+<div class="ttc" id="aa26775_html"><div class="ttname"><a href="../../db/d25/a26775.html">spell_mage_brain_freeze</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:374</div></div>
+<div class="ttc" id="aa26779_html"><div class="ttname"><a href="../../d2/dc2/a26779.html">spell_mage_glyph_of_eternal_water</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:397</div></div>
+<div class="ttc" id="aa26783_html"><div class="ttname"><a href="../../d8/d2c/a26783.html">spell_mage_combustion_proc</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:416</div></div>
+<div class="ttc" id="aa26791_html"><div class="ttname"><a href="../../d2/d32/a26791.html">spell_mage_blast_wave</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:466</div></div>
+<div class="ttc" id="aa26795_html"><div class="ttname"><a href="../../d1/dec/a26795.html">spell_mage_cold_snap</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:488</div></div>
+<div class="ttc" id="aa26799_html"><div class="ttname"><a href="../../d8/de4/a26799.html">spell_mage_fire_frost_ward</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:516</div></div>
+<div class="ttc" id="aa26803_html"><div class="ttname"><a href="../../de/d24/a26803.html">spell_mage_focus_magic</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:575</div></div>
+<div class="ttc" id="aa26807_html"><div class="ttname"><a href="../../df/d60/a26807.html">spell_mage_ice_barrier_aura</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:622</div></div>
+<div class="ttc" id="aa26811_html"><div class="ttname"><a href="../../d1/d90/a26811.html">spell_mage_ice_barrier</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:658</div></div>
+<div class="ttc" id="aa26815_html"><div class="ttname"><a href="../../da/df6/a26815.html">spell_mage_ignite</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:703</div></div>
+<div class="ttc" id="aa26819_html"><div class="ttname"><a href="../../de/def/a26819.html">spell_mage_living_bomb</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:759</div></div>
+<div class="ttc" id="aa26823_html"><div class="ttname"><a href="../../d7/dff/a26823.html">spell_mage_mana_shield</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:788</div></div>
+<div class="ttc" id="aa26827_html"><div class="ttname"><a href="../../dc/de7/a26827.html">spell_mage_master_of_elements</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:815</div></div>
+<div class="ttc" id="aa26831_html"><div class="ttname"><a href="../../d8/d73/a26831.html">spell_mage_polymorph_cast_visual</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:876</div></div>
+<div class="ttc" id="aa26835_html"><div class="ttname"><a href="../../de/dc6/a26835.html">spell_mage_summon_water_elemental</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:915</div></div>
+<div class="ttc" id="aa26839_html"><div class="ttname"><a href="../../da/de6/a26839.html">spell_mage_fingers_of_frost</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:962</div></div>
+<div class="ttc" id="aa26843_html"><div class="ttname"><a href="../../d0/d00/a26843.html">spell_mage_arcane_potency</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:992</div></div>
+<div class="ttc" id="aa26847_html"><div class="ttname"><a href="../../d8/d4c/a26847.html">spell_mage_combustion</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1033</div></div>
+<div class="ttc" id="aa26851_html"><div class="ttname"><a href="../../dc/dc9/a26851.html">spell_mage_empowered_fire</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1069</div></div>
+<div class="ttc" id="aa26855_html"><div class="ttname"><a href="../../d1/d5b/a26855.html">spell_mage_gen_extra_effects</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1107</div></div>
+<div class="ttc" id="aa26859_html"><div class="ttname"><a href="../../dd/d42/a26859.html">spell_mage_glyph_of_ice_block</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1157</div></div>
+<div class="ttc" id="aa26863_html"><div class="ttname"><a href="../../dd/de4/a26863.html">spell_mage_glyph_of_icy_veins</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1201</div></div>
+<div class="ttc" id="aa26867_html"><div class="ttname"><a href="../../df/d10/a26867.html">spell_mage_glyph_of_polymorph</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1222</div></div>
+<div class="ttc" id="aa26871_html"><div class="ttname"><a href="../../df/dea/a26871.html">spell_mage_hot_streak</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1246</div></div>
+<div class="ttc" id="aa26875_html"><div class="ttname"><a href="../../d4/db0/a26875.html">spell_mage_imp_blizzard</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1288</div></div>
+<div class="ttc" id="aa26879_html"><div class="ttname"><a href="../../d2/d7a/a26879.html">spell_mage_imp_mana_gems</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1333</div></div>
+<div class="ttc" id="aa26883_html"><div class="ttname"><a href="../../d6/d3c/a26883.html">spell_mage_missile_barrage</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1355</div></div>
+<div class="ttc" id="aa26887_html"><div class="ttname"><a href="../../d9/d87/a26887.html">spell_mage_magic_absorption</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1381</div></div>
+<div class="ttc" id="aa26891_html"><div class="ttname"><a href="../../d1/daf/a26891.html">spell_mage_blazing_speed</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1411</div></div>
+<div class="ttc" id="aa26895_html"><div class="ttname"><a href="../../d9/d03/a26895.html">spell_mage_arcane_missiles</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1434</div></div>
+<div class="ttc" id="aa26899_html"><div class="ttname"><a href="../../d0/d9c/a26899.html">spell_mage_dragon_breath</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1463</div></div>
+<div class="ttc" id="aa26903_html"><div class="ttname"><a href="../../d6/dab/a26903.html">spell_mage_frostfire_bolt</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1484</div></div>
+<div class="ttc" id="aa26907_html"><div class="ttname"><a href="../../d1/d81/a26907.html">spell_mage_ice_block</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1512</div></div>
+<div class="ttc" id="aa26911_html"><div class="ttname"><a href="../../d5/d60/a26911.html">spell_mage_clearcasting</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1533</div></div>
+<div class="ttc" id="aa26915_html"><div class="ttname"><a href="../../d6/d71/a26915.html">spell_mage_missile_barrage_proc</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1558</div></div>
+<div class="ttc" id="aa26919_html"><div class="ttname"><a href="../../d9/dbe/a26919.html">spell_mage_deep_freeze_immunity_state</a></div><div class="ttdef"><b>Definition:</b> spell_mage.cpp:1605</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00088">RegisterSpellScript</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00035">AddSpellsScripts()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:51 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_a5c81565c813a087452a284baefe3cb6.html">Spells</a></li><li class="navelem"><a class="el" href="../../dd/dce/a05135.html">spell_mage.cpp</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:33:33 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

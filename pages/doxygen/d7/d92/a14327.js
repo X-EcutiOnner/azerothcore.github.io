@@ -1,8 +1,7 @@
 var a14327 =
 [
-    [ "npc_varian_wrynnAI", "da/dba/a14331.html", "da/dba/a14331" ],
-    [ "npc_varian_wrynn", "d7/d92/a14327.html#a1dd8e4664da693f3e4ecdd4581b96c87", null ],
-    [ "GetAI", "d7/d92/a14327.html#aa5aa46f24a128e84ac2a837c012b2e02", null ],
-    [ "OnGossipHello", "d7/d92/a14327.html#a95f6ff3f2a7db807b278d019e187ddec", null ],
-    [ "OnGossipSelect", "d7/d92/a14327.html#a65d02bafebe9c5a45d707f8990d680a3", null ]
+    [ "HandleScriptEffect", "d7/d92/a14327.html#a1cdba27f7311021407307bcd35235fed", null ],
+    [ "PrepareSpellScript", "d7/d92/a14327.html#a9c97b6702a02fe78e1f6e76d8a00c598", null ],
+    [ "Register", "d7/d92/a14327.html#a9794991aa1710ce37112888eeb572796", null ],
+    [ "Validate", "d7/d92/a14327.html#a1e7c77b45c1abf4aee5491f02d75b6d1", null ]
 ];

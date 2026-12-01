@@ -1,17 +1,12 @@
 var a02228 =
 [
-    [ "GuidLinkType", "de/dfd/a02228.html#a7c58fae67eb0c9a1b6f18b403121b2f5", [
-      [ "SPELL_LINK_PLAYER", "de/dfd/a02228.html#a7c58fae67eb0c9a1b6f18b403121b2f5a5d767348c5c4c24512c158282864e028", null ],
-      [ "SPELL_LINK_CREATURE", "de/dfd/a02228.html#a7c58fae67eb0c9a1b6f18b403121b2f5aaed061119fe0e792ab485fd40a360bf8", null ],
-      [ "SPELL_LINK_GAMEOBJECT", "de/dfd/a02228.html#a7c58fae67eb0c9a1b6f18b403121b2f5ad11a1fa40770cd0fbd5f0ef62ee244f7", null ]
-    ] ],
-    [ "SpellLinkType", "de/dfd/a02228.html#a39157073e48b2e925e7227a28d1f09f9", [
-      [ "SPELL_LINK_SPELL", "de/dfd/a02228.html#a39157073e48b2e925e7227a28d1f09f9a2670f404d5b38a26d1bd9e6567f5f2dd", null ],
-      [ "SPELL_LINK_TALENT", "de/dfd/a02228.html#a39157073e48b2e925e7227a28d1f09f9ac802fa91fadd1123dd681fb41e79ba56", null ],
-      [ "SPELL_LINK_ENCHANT", "de/dfd/a02228.html#a39157073e48b2e925e7227a28d1f09f9aea86b74d590ef750d18f0ea02a3a3654", null ],
-      [ "SPELL_LINK_TRADE", "de/dfd/a02228.html#a39157073e48b2e925e7227a28d1f09f9afb3878bf9e3c79264f9b24165df84919", null ],
-      [ "SPELL_LINK_GLYPH", "de/dfd/a02228.html#a39157073e48b2e925e7227a28d1f09f9a4560f8b79d96cfda475bb4ac266a255e", null ]
-    ] ],
-    [ "guidKeys", "de/dfd/a02228.html#ae39447b85bcee503ddb354d2950d638a", null ],
-    [ "spellKeys", "de/dfd/a02228.html#a493fba30c4b66be28baeb971844ea593", null ]
+    [ "Escort_Waypoint", "d4/d21/a06751.html", "d4/d21/a06751" ],
+    [ "npc_escortAI", "d4/db3/a06755.html", "d4/db3/a06755" ],
+    [ "DEFAULT_MAX_PLAYER_DISTANCE", "de/dfd/a02228.html#ad23dc39ce2da634e67360fab90e3b9e2", null ],
+    [ "eEscortState", "de/dfd/a02228.html#af40ca4990501264cb0359ab6d93fb08a", [
+      [ "STATE_ESCORT_NONE", "de/dfd/a02228.html#af40ca4990501264cb0359ab6d93fb08aa7cc35d82589d473e8265c67eccc9ecd5", null ],
+      [ "STATE_ESCORT_ESCORTING", "de/dfd/a02228.html#af40ca4990501264cb0359ab6d93fb08aa276eb485ebaeb34de738a76731763b92", null ],
+      [ "STATE_ESCORT_RETURNING", "de/dfd/a02228.html#af40ca4990501264cb0359ab6d93fb08aaae71d59813ca4d9bb6e84769e1eeec48", null ],
+      [ "STATE_ESCORT_PAUSED", "de/dfd/a02228.html#af40ca4990501264cb0359ab6d93fb08aa243ae0744c8bd5cc0191aaae1e3cb9f6", null ]
+    ] ]
 ];

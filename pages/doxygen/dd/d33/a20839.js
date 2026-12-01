@@ -1,5 +1,7 @@
 var a20839 =
 [
-    [ "achievement_mimiron_set_up_us_the_bomb_13", "dd/d33/a20839.html#a74b0cafbc4be4261c8f8f2af3671cbd9", null ],
-    [ "OnCheck", "dd/d33/a20839.html#ac91196d094f159932ad871ffa9c0f405", null ]
+    [ "FilterTargets", "dd/d33/a20839.html#a4ea7a7ee257a74c7ae1da47b9a75f852", null ],
+    [ "HandleScript", "dd/d33/a20839.html#a3b5fa94cdc2da133ae0cfaab9f949a57", null ],
+    [ "PrepareSpellScript", "dd/d33/a20839.html#a9e29a54a0c4bbc32b5d9fffe6d34a41d", null ],
+    [ "Register", "dd/d33/a20839.html#a53f90eb4dc7cdeab5bee4ab1a21691ac", null ]
 ];

@@ -1,7 +1,11 @@
 var a23279 =
 [
-    [ "HandleScriptEffect", "d2/d3b/a23279.html#a0038e566bc5054e4208fd727fcc266fa", null ],
-    [ "PrepareSpellScript", "d2/d3b/a23279.html#abb661bacf4cec1f2e15f4aeda2ab991e", null ],
-    [ "Register", "d2/d3b/a23279.html#a416b811c2676c598df0ac0e5906a94d3", null ],
-    [ "Validate", "d2/d3b/a23279.html#a11e82a2b40dbbd9949a1dda3bd715679", null ]
+    [ "boss_supremus", "d2/d3b/a23279.html#af1f094534b0e2dec70422839a02327cd", null ],
+    [ "CheckEvadeIfOutOfCombatArea", "d2/d3b/a23279.html#a2654bf5b1d5b6da723d4968219e069a9", null ],
+    [ "FindHatefulStrikeTarget", "d2/d3b/a23279.html#af560466902d0d372662020e1a67b627c", null ],
+    [ "JustEngagedWith", "d2/d3b/a23279.html#a7d3a5e2c183db7639a7c25f309359ed1", null ],
+    [ "JustSummoned", "d2/d3b/a23279.html#a7265a01fa79213ab6d8b82a4c92b7661", null ],
+    [ "Reset", "d2/d3b/a23279.html#a0eaa29849a2571417d4826d238d72e25", null ],
+    [ "SchedulePhase", "d2/d3b/a23279.html#a87e3943d6c645138853aa97644f9df0e", null ],
+    [ "SummonedCreatureDespawn", "d2/d3b/a23279.html#a2ae72bfef577654e676a64eb2e4efa7a", null ]
 ];

@@ -1,15 +1,16 @@
 var a29859 =
 [
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#ad315c9b44cd400050ba5d0ede0a6ed38", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#a70f7f432cdb5248e4d7538e989d45c11", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#ab1469fe474ab6290bfd8d8222392fdb1", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#a72198bd1a85cc6fea8665fb7e0b19ee5", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#aebca824eff5f8d2f7c210abdcdf1ed7d", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#afc487e92b80c573fd5b01400204401da", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#a5e71c6a07e54153dd5081af175031c18", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#af6fccda3c70d3ddb643dcae31d63c205", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#acccf2037a6b3dbccbadedfdcb7d4c95d", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#aff433673cca191db03810f378879eae1", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#a0cbd6994e0de9a0052bdcc8750881eac", null ],
-    [ "MOCK_METHOD", "d7/d4b/a29859.html#a4d624c7be7180f8c85b624e87601d659", null ]
+    [ "AuraApplicationStub", "d7/d4b/a29859.html#afaa194023ae92143078166c9a142a41d", null ],
+    [ "~AuraApplicationStub", "d7/d4b/a29859.html#ada36445f6f090c6652e0567a5333bb53", null ],
+    [ "GetEffectMask", "d7/d4b/a29859.html#ad74cccf28b56c1fe88988df229319dae", null ],
+    [ "GetSlot", "d7/d4b/a29859.html#a30f0ddd6c6bbc974958a33ecee39135e", null ],
+    [ "HasEffect", "d7/d4b/a29859.html#ad4040b722b12e54aa630abfa78cdaabd", null ],
+    [ "IsPositive", "d7/d4b/a29859.html#a1bf6810ab9723ce50ddf46789d2a5045", null ],
+    [ "SetEffect", "d7/d4b/a29859.html#a97383d45b0a015579a0f315474ecfcc5", null ],
+    [ "SetEffectMask", "d7/d4b/a29859.html#a1fab3395f580b30fa7b2257cbcacd26a", null ],
+    [ "SetPositive", "d7/d4b/a29859.html#a653fb81ddfa4c7ad855d9f1fefe172f4", null ],
+    [ "SetSlot", "d7/d4b/a29859.html#a824a2ec07e911fdb02054eff2091f2ea", null ],
+    [ "_effectMask", "d7/d4b/a29859.html#a9027c5f622263c32b6f7bc4a11883ddc", null ],
+    [ "_isPositive", "d7/d4b/a29859.html#afc3220aa9f0403a987ad07cec1c42ced", null ],
+    [ "_slot", "d7/d4b/a29859.html#aa4afd58cae5bcfd203d61a1044d72d57", null ]
 ];

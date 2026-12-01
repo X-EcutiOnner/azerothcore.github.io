@@ -1,10 +1,13 @@
 var a20875 =
 [
-    [ "npc_razorscale_dark_rune_watcher", "db/de1/a20875.html#aff56f4cadfeb72f6a96f8ac86b27a6a1", null ],
-    [ "CanAIAttack", "db/de1/a20875.html#a68ef8f2c7014850c5107cc22deff8658", null ],
-    [ "JustEngagedWith", "db/de1/a20875.html#a303994b6f5e2ae6e4d6f0e44d9eb60a9", null ],
-    [ "Reset", "db/de1/a20875.html#aaab4be32140991366f1a004622bf3b31", null ],
-    [ "UpdateAI", "db/de1/a20875.html#a8d1518f80cc6427d0334770a5aaf130a", null ],
-    [ "_events", "db/de1/a20875.html#a15fa73dea3b9b86a6d1b42f9d1296d6e", null ],
-    [ "_instance", "db/de1/a20875.html#ac08ba6b60827408aeb1b63a48a57fa9e", null ]
+    [ "npc_ulduar_flames_initial", "db/de1/a20875.html#ac0ba4a5631f580b23be30f6d19545a1f", null ],
+    [ "DoAction", "db/de1/a20875.html#ae0b262371dfc00ca168afc9e4d28b133", null ],
+    [ "GetMimironAI", "db/de1/a20875.html#a173f3b895907e518625b62c08831c1ef", null ],
+    [ "RemoveAll", "db/de1/a20875.html#a604fee1e371ffd6efe8f80c6db61318f", null ],
+    [ "RemoveFlame", "db/de1/a20875.html#ad676a542b40b554027fc2ab491fa083d", null ],
+    [ "SpreadFlame", "db/de1/a20875.html#af50c950610f5277a755d1786b596b9d7", null ],
+    [ "UpdateAI", "db/de1/a20875.html#a34c1ffd2bc07c2a736a7d6dc103a8afe", null ],
+    [ "_createTime", "db/de1/a20875.html#aa73a9fa2110bd5abdff9b509e13ce333", null ],
+    [ "_events", "db/de1/a20875.html#a0f99d43d373b61e9c665bd6c0d389afb", null ],
+    [ "_flameList", "db/de1/a20875.html#a50a26001f8bfe87a3a4f1feb544cf521", null ]
 ];

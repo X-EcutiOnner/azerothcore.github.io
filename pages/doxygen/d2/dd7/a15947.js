@@ -1,5 +1,15 @@
 var a15947 =
 [
-    [ "go_ravager_cage", "d2/dd7/a15947.html#a632c767a4ab0075ee40d40e977fe7c18", null ],
-    [ "OnGossipHello", "d2/dd7/a15947.html#a83c9086cefea0d6d11a5de7a781d84db", null ]
+    [ "instance_temple_of_ahnqiraj_InstanceMapScript", "d2/dd7/a15947.html#a454f677dddce956534d6f5a253ed587b", null ],
+    [ "CheckRequiredBosses", "d2/dd7/a15947.html#a003cc712426d33bae421a2973aa9cd39", null ],
+    [ "GetData", "d2/dd7/a15947.html#ad34ee1e43d05826c1b4e80e2df6ac5f6", null ],
+    [ "Initialize", "d2/dd7/a15947.html#a8d46d9aa082d306aa2c9cd8fde3eea1d", null ],
+    [ "OnCreatureCreate", "d2/dd7/a15947.html#affc7045f944251fb27683133f511029f", null ],
+    [ "OnGameObjectCreate", "d2/dd7/a15947.html#a36f22cb12a5d59b377627f7cacbffecb", null ],
+    [ "OnUnitDeath", "d2/dd7/a15947.html#a921a58152e075b9a64bf3c73aabdf1f2", null ],
+    [ "SetBossState", "d2/dd7/a15947.html#abb9fc9c7901d0c830d498f3fbdaebbe6", null ],
+    [ "SetData", "d2/dd7/a15947.html#a25f4e12aad6325e87b31770c1243d746", null ],
+    [ "BugTrioDeathCount", "d2/dd7/a15947.html#aab0191f5b31264f0632a24df0607d05b", null ],
+    [ "CThunGraspGUIDs", "d2/dd7/a15947.html#aea180c0b623e919f56f9210ce15724e8", null ],
+    [ "OuroSpawnerSpawnId", "d2/dd7/a15947.html#a67d95b03f52bae018a548f66dd0a47af", null ]
 ];

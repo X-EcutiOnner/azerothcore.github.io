@@ -1,5 +1,5 @@
 var a10975 =
 [
-    [ "UpdatableScript", "d5/df0/a10975.html#a2d6cf85d1eb98438b5022804296eff11", null ],
-    [ "OnUpdate", "d5/df0/a10975.html#abf328325e08aa0d6adf36e6f70b02328", null ]
+    [ "MovementHandlerScript", "d5/df0/a10975.html#aec794d21148c9ed382d80b6c30a676cd", null ],
+    [ "OnPlayerMove", "d5/df0/a10975.html#ac1604e58c8ecab26ce4159fb43a86a68", null ]
 ];

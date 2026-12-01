@@ -1,7 +1,5 @@
 var a20907 =
 [
-    [ "HandleScript", "df/d1b/a20907.html#ab2cfe77248b3e0e3d04c203635f2f4fa", null ],
-    [ "PrepareSpellScript", "df/d1b/a20907.html#a07041d1278d7c12ca40e341fdf0a0b4e", null ],
-    [ "Register", "df/d1b/a20907.html#af75bed8e253cb372f1bceb0ae1e54e1a", null ],
-    [ "Validate", "df/d1b/a20907.html#aa2d5bae5c41f6975aecc4d951a565e81", null ]
+    [ "achievement_mimiron_set_up_us_the_bomb_13", "df/d1b/a20907.html#a74b0cafbc4be4261c8f8f2af3671cbd9", null ],
+    [ "OnCheck", "df/d1b/a20907.html#ac91196d094f159932ad871ffa9c0f405", null ]
 ];

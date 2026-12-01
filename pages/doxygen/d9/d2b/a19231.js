@@ -1,5 +1,6 @@
 var a19231 =
 [
-    [ "npc_darkfallen_blood_knight", "d9/d2b/a19231.html#ad5b43cff525dc18855a0b51a23fa6fd0", null ],
-    [ "ScheduleSpells", "d9/d2b/a19231.html#ad275e8b9562587a61b8db4440eaf43b3", null ]
+    [ "npc_captain_grondelAI", "de/d6b/a19235.html", "de/d6b/a19235" ],
+    [ "npc_captain_grondel", "d9/d2b/a19231.html#a54a53f8e3cde87405219c815a56d523c", null ],
+    [ "GetAI", "d9/d2b/a19231.html#a2a7725e81294e80701b7742d2605ec00", null ]
 ];

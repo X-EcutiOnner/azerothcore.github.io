@@ -1,7 +1,7 @@
 var a13147 =
 [
-    [ "HandleDummy", "d0/d41/a13147.html#acbf0fa3d73de0cec47928fc0dda0c724", null ],
-    [ "PrepareSpellScript", "d0/d41/a13147.html#a76d395449ed9fb26914aa9ff0488f1be", null ],
-    [ "Register", "d0/d41/a13147.html#a7d094ce258e3dc28cc30d5fb644d5a1e", null ],
-    [ "Validate", "d0/d41/a13147.html#a24447c4367d8e8713ba7d05ea53681ee", null ]
+    [ "HandlePeriodic", "d0/d41/a13147.html#a72e043202c587e6c12d0b36d679cd071", null ],
+    [ "PrepareAuraScript", "d0/d41/a13147.html#a7ca007283e34855ee825ae160653f4a3", null ],
+    [ "Register", "d0/d41/a13147.html#aebad39c65167042be8db3c3a1811a235", null ],
+    [ "Validate", "d0/d41/a13147.html#aaf87c4052fd5408f7e34e2e14500e813", null ]
 ];

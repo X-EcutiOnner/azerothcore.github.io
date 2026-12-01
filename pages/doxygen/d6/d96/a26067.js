@@ -1,6 +1,6 @@
 var a26067 =
 [
-    [ "PrepareSpellScript", "d6/d96/a26067.html#a3a77016a3a8314969ce41cc6483761ec", null ],
-    [ "Register", "d6/d96/a26067.html#ae1fa8b9e4a11c884d10b1f4cc0afd09e", null ],
-    [ "SetDest", "d6/d96/a26067.html#a724217c09faa57ec2e6dad034e8709ed", null ]
+    [ "HandleItemRemove", "d6/d96/a26067.html#a28f8f8e6823bad14900d08ba10cab7e6", null ],
+    [ "PrepareSpellScript", "d6/d96/a26067.html#a8b43e146724a2c8b3c495e886a79d021", null ],
+    [ "Register", "d6/d96/a26067.html#af8b02c31b81dce516ea47d6a1235d683", null ]
 ];

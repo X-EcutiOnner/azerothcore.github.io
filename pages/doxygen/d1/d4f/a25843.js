@@ -1,8 +1,5 @@
 var a25843 =
 [
-    [ "HandlePeriodic", "d1/d4f/a25843.html#acba5d68c19e68361c088e50f9b831bff", null ],
-    [ "HandleUpdatePeriodic", "d1/d4f/a25843.html#af27c6dfccb12f1ba52d170da5d9228f9", null ],
-    [ "PrepareAuraScript", "d1/d4f/a25843.html#a8fa9d7c1f8e95c2e50bd2178f4f58c04", null ],
-    [ "Register", "d1/d4f/a25843.html#a2be03ae04a562b2c908fcdb0c052ca5f", null ],
-    [ "Validate", "d1/d4f/a25843.html#ab467c3b759ac1e276d6a4815d20f5ff0", null ]
+    [ "PrepareSpellScript", "d1/d4f/a25843.html#a5dcaeafcb11c79f7f2171a5a0c47e6f5", null ],
+    [ "Register", "d1/d4f/a25843.html#a0ca6ec06108f964432f1cafc00b96313", null ]
 ];

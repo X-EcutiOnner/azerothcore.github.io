@@ -1,13 +1,14 @@
 var a00227 =
 [
-    [ "GameObjectSummonGroupTest", "d9/d42/a30113.html", "d9/d42/a30113" ],
-    [ "TEST_F", "d9/d01/a00227.html#a853ab9b01e00d9b9106d0802d3ce5c3f", null ],
-    [ "TEST_F", "d9/d01/a00227.html#aae7159cdf8db068232caa791b826eb7a", null ],
-    [ "TEST_F", "d9/d01/a00227.html#ab7d11f87ee9e631646024c59d17e4476", null ],
-    [ "TEST_F", "d9/d01/a00227.html#a67cd5610a4da8f7101009bd9c59bc82e", null ],
-    [ "TEST_F", "d9/d01/a00227.html#acfeec4740011bc0a61ca33d9e41a00d6", null ],
-    [ "TEST_F", "d9/d01/a00227.html#a23d5442e6e9d8a8eb8b81d8c594dcb44", null ],
-    [ "TEST_F", "d9/d01/a00227.html#a6b4d8d5065242a959f3b761c930eb11f", null ],
-    [ "TEST_F", "d9/d01/a00227.html#a0e990a163a2003f6224aa808aeb46965", null ],
-    [ "TEST_F", "d9/d01/a00227.html#a54823c95da2a0c478c7fc82bafb5075e", null ]
+    [ "ExtraAttackChainProcTest", "d0/d32/a30243.html", "d0/d32/a30243" ],
+    [ "TEST_F", "d9/d01/a00227.html#abc49b8d509a71311b8f4ab364e4da973", null ],
+    [ "TEST_F", "d9/d01/a00227.html#a42dbae4a1b1bebe552097cb6d7192996", null ],
+    [ "TEST_F", "d9/d01/a00227.html#a496682ab03245df2e7c1e539fe7a1b3c", null ],
+    [ "TEST_F", "d9/d01/a00227.html#ae45135f1555115aa04a957f7786ef8eb", null ],
+    [ "TEST_F", "d9/d01/a00227.html#a510139ca0dbe6b263f79cdf71e8f3104", null ],
+    [ "TEST_F", "d9/d01/a00227.html#aca644b360370337d76d0d1f955f4bf91", null ],
+    [ "TEST_F", "d9/d01/a00227.html#a9dbad8c1ef4a5f8cd46f58762938ef28", null ],
+    [ "TEST_F", "d9/d01/a00227.html#ae32b028257e04cd926bd3c20a6a63a02", null ],
+    [ "SPELL_HAND_OF_JUSTICE", "d9/d01/a00227.html#a82bc87ae06a613c804e98c7f1584cebd", null ],
+    [ "SPELL_RECKONING", "d9/d01/a00227.html#a3d5a3ceb207bb46f5ccfce1e6c3e3a48", null ]
 ];

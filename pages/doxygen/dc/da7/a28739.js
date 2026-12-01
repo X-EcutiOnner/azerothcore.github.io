@@ -1,8 +1,13 @@
 var a28739 =
 [
-    [ "npc_wormholeAI", "d3/d30/a28743.html", "d3/d30/a28743" ],
-    [ "npc_wormhole", "dc/da7/a28739.html#aeace4cbf665409786b86140709191cb0", null ],
-    [ "GetAI", "dc/da7/a28739.html#af43ec809ce2efe2cd7127029f3c3ec45", null ],
-    [ "OnGossipHello", "dc/da7/a28739.html#a6ae1a84557f8dc0f0631b9cc7e88d78e", null ],
-    [ "OnGossipSelect", "dc/da7/a28739.html#a73e441bf05f8a4ea7f57d767945e2d5d", null ]
+    [ "npc_nelsonAI", "dc/da7/a28739.html#af6aada5c34048ce6bda6d5c1541e0bf3", null ],
+    [ "DoAction", "dc/da7/a28739.html#a13ec2adee9d671f949139dbf94c75cc3", null ],
+    [ "JustEngagedWith", "dc/da7/a28739.html#accb9aeb3b3f3fc2233598b7fef40c3ec", null ],
+    [ "JustSummoned", "dc/da7/a28739.html#a31d622d73a2540e159720d4c8ddc7d00", null ],
+    [ "Reset", "dc/da7/a28739.html#a05fcb98153f0a24f50004f465d8f3c72", null ],
+    [ "SpellHit", "dc/da7/a28739.html#afab81d8a6077c755c186bb619944d78d", null ],
+    [ "SummonedCreatureDies", "dc/da7/a28739.html#ab3753c9b6848c1567ac596a5f6b498a1", null ],
+    [ "UpdateAI", "dc/da7/a28739.html#ac68749942f37de5f9105556fe7b904b7", null ],
+    [ "events", "dc/da7/a28739.html#a25eb289b79de306bbdc0dd099b23a2a0", null ],
+    [ "shouldDespawn", "dc/da7/a28739.html#a09a68f903854fcedd8a4b2ee4c2597e2", null ]
 ];

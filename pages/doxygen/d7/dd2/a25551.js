@@ -1,7 +1,7 @@
 var a25551 =
 [
-    [ "PrepareSpellScript", "d7/dd2/a25551.html#a65d5717a25e371e09c44148c679dd390", null ],
-    [ "Register", "d7/dd2/a25551.html#afb5f3560c022a8ef659d82cf24a46d8a", null ],
-    [ "RemoveInvalidTargets", "d7/dd2/a25551.html#a53262865dfa222de1d020f8c7cbf15fd", null ],
-    [ "Validate", "d7/dd2/a25551.html#a27ee4f0e6d14d15e5da2119c2bc49516", null ]
+    [ "HandleDummy", "d7/dd2/a25551.html#af5d0fc4e596c04c6ca3faf4079f6b602", null ],
+    [ "Load", "d7/dd2/a25551.html#a4098aa621012c5e3623ee905d2d2c8eb", null ],
+    [ "PrepareSpellScript", "d7/dd2/a25551.html#ad9d1823fa4302334419e6f9a01f0a728", null ],
+    [ "Register", "d7/dd2/a25551.html#a4d683270dc086454630475d39f0105e8", null ]
 ];

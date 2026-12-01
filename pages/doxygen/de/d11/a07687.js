@@ -1,9 +1,14 @@
 var a07687 =
 [
-    [ "ArenaScore", "de/d11/a07687.html#a58f1391de4e67750dad211b10704499f", null ],
-    [ "AppendToPacket", "de/d11/a07687.html#a3fe2ab34a9abc4d8c4ff863334cf2c84", null ],
-    [ "BuildObjectivesBlock", "de/d11/a07687.html#ac96461b865fc7a9ba0cdfad6ae3fa96f", null ],
-    [ "ToString", "de/d11/a07687.html#ab04b30f4bfa6b1aa89e08e3195ad3b0b", null ],
-    [ "Arena", "de/d11/a07687.html#a5f488c25aa439166d145713c67e7d085", null ],
-    [ "PvPTeamId", "de/d11/a07687.html#a486ee0e05ac5160f0fb174e2a1e061bb", null ]
+    [ "AutobroadcastsMap", "de/d11/a07687.html#a9064ad588e8a02d9b60974af4da1c7cf", null ],
+    [ "AutobroadcastsWeightMap", "de/d11/a07687.html#a75e5b978794a7010c8d9d3390d8690f9", null ],
+    [ "instance", "de/d11/a07687.html#aead196df7f590d43c89f179ca0bd4a68", null ],
+    [ "LoadAutobroadcasts", "de/d11/a07687.html#a48748969b122aee47d03697b6e9a2ee1", null ],
+    [ "LoadAutobroadcastsLocalized", "de/d11/a07687.html#a105fa2c33da0662785551027430d40c6", null ],
+    [ "SendAutobroadcasts", "de/d11/a07687.html#a225907be4944713af11c312185c8aea7", null ],
+    [ "SendNotificationAnnouncement", "de/d11/a07687.html#ace584bb6b66c8944e1405ec0af686d3a", null ],
+    [ "SendWorldAnnouncement", "de/d11/a07687.html#a8be8fd36f843ffd435989c99ce0f9229", null ],
+    [ "_announceType", "de/d11/a07687.html#a3889edc4001e26519d9df042a8b477fc", null ],
+    [ "_autobroadcasts", "de/d11/a07687.html#a06d42010fea307a03aac0ca4e6886f1d", null ],
+    [ "_autobroadcastsWeights", "de/d11/a07687.html#aadbd8ca926a64be4fbbe832fd633ee88", null ]
 ];

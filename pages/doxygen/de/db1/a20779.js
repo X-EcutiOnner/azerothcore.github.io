@@ -1,7 +1,7 @@
 var a20779 =
 [
-    [ "PrepareSpellScript", "de/db1/a20779.html#afae92a0d4e41fc2fd00b1fd0b6b11a22", null ],
-    [ "PreventSummon", "de/db1/a20779.html#a57fcc7a0e078c344e50863ba1951f244", null ],
-    [ "Register", "de/db1/a20779.html#a3813bf7e198f5f3c146b4639fa83a067", null ],
-    [ "SetDest", "de/db1/a20779.html#a4d49ebdf1dab3b4952e4f4c7c50ca16b", null ]
+    [ "FilterTargetsInitial", "de/db1/a20779.html#a2477349cffb8da02936545ba0bd03d0f", null ],
+    [ "Load", "de/db1/a20779.html#a4606d10a2699e3fb5290cefdc0876505", null ],
+    [ "PrepareSpellScript", "de/db1/a20779.html#aa28f3565bddf70b98c945be7a7a37bad", null ],
+    [ "Register", "de/db1/a20779.html#ae9bbe2d4ce5413f040b8b5f73f985822", null ]
 ];

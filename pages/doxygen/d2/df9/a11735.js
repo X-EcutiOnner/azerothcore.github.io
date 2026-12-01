@@ -1,6 +1,5 @@
 var a11735 =
 [
-    [ "WorldStateInfo", "d2/df9/a11735.html#a64fd2e4da7035ea6c01b8ab0819d2f86", null ],
-    [ "Value", "d2/df9/a11735.html#afe5a0e98713c986a17f431795c488c6c", null ],
-    [ "VariableID", "d2/df9/a11735.html#a627bba237bce23aff74fd2bf7a274657", null ]
+    [ "QuestLogFull", "d2/df9/a11735.html#ac268090c33720d1975c3538acfe0ce7f", null ],
+    [ "Write", "d2/df9/a11735.html#aab5d1b5ceb0e9fffd588d95d92640897", null ]
 ];

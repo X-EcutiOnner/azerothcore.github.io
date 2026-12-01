@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Northrend/FrozenHalls/HallsOfReflection/instance_halls_of_reflection.cpp File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/scripts/Outland/zone_nagrand.cpp File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -109,384 +109,424 @@ $(document).ready(function(){initNavTree('d7/d12/a04298.html','../../'); initRes
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">instance_halls_of_reflection.cpp File Reference</div></div>
+  <div class="headertitle"><div class="title">zone_nagrand.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">InstanceMapScript.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">InstanceScript.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Transport.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">TransportMgr.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">WorldStateDefines.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">halls_of_reflection.h</a>&quot;</code><br />
-<code>#include &lt;algorithm&gt;</code><br />
-<code>#include &lt;cstring&gt;</code><br />
-<code>#include &lt;iterator&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">GameObjectScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ScriptedEscortAI.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dd6/a17501.html">UtherBatteredHiltEvent</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d3d/a24367.html">npc_maghar_captive</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd1/a17505.html">instance_halls_of_reflection</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dbe/a24371.html">npc_maghar_captive::npc_maghar_captiveAI</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d81/a24375.html">npc_creditmarker_visit_with_ancestors</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc7/a24379.html">npc_creditmarker_visit_with_ancestors::npc_creditmarker_visit_with_ancestorsAI</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9b/a24383.html">npc_kurenai_captive</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7e/a24387.html">npc_kurenai_captive::npc_kurenai_captiveAI</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d6b/a24391.html">go_warmaul_prison</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a1a16e7991ba89e67941c59cb0b7224bd"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bd">UtherBatteredHiltSteps</a> { <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda61d0041c79e734ce94484ed5cca73c4f">UTHER_STEP_APPEAR</a> = 1
+<tr class="memitem:ac649bf8486588b328f8f21294adb4691"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691">MagharCaptive</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a29faea8cf997895585774bb65c97b205">SAY_MAG_START</a> = 0
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaa39d98cf0854c87f6d3dfd56e5309eb5">UTHER_STEP_HALT</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691aff816814506c0e82043fe9e276874ec6">SAY_MAG_NO_ESCAPE</a> = 0
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdace79cda9dcbb19d4a4df59398a9823e9">UTHER_STEP_SUMMON_QUEL</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a6e5c0dfc40eb68f851dea6d3b488b247">SAY_MAG_MORE</a> = 1
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda7eeace2b3d49fcbe8ce6c7d29d933acf">UTHER_STEP_MOVE_ASIDE</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a574b0d10ccf84ca4768fd3b39c57cb45">SAY_MAG_MORE_REPLY</a> = 0
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda50709c45a08f78a7bf481c185ced6df1">UTHER_STEP_KNEEL</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a6723c065e3ed755f5efb93d02d35bec2">SAY_MAG_LIGHTNING</a> = 2
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda25b1bbd331c8b43290adc0fca230e962">UTHER_STEP_QUEL_LAND</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a50d672d4f8be24fa62f23e2540f9db57">SAY_MAG_SHOCK</a> = 3
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda5c980adb6f8d7a41eaa9f43a1a2718f1">UTHER_STEP_QUEL_PREPARE</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a7467c2088e602d856074e0039bf6ebae">SAY_MAG_COMPLETE</a> = 4
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda47c05078008f72e3b822ee15d7067eb7">UTHER_STEP_QUEL_ATTACK</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ac0997e72929070d8e30cc0f49cc4539d">SPELL_CHAIN_LIGHTNING</a> = 16006
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdafbf42f7615f4b74d06e6e1fa15fa0647">UTHER_STEP_OUTRO_1</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a13680bcb421d2a16426689737c48ec23">SPELL_EARTHBIND_TOTEM</a> = 15786
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaffe296c2dcb521ef50abbcd2afa44804">UTHER_STEP_OUTRO_2</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a73b0724093ccf1b7960c55c236c1502c">SPELL_FROST_SHOCK</a> = 12548
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaba727ceb6b579ebd12b47a6faa283c8e">UTHER_STEP_OUTRO_3</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ab47ffc8cbbcb587bbe1a3e348c95bee3">SPELL_HEALING_WAVE</a> = 12491
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda310b9488a230d3f3cb9ab4dc64e3c443">UTHER_STEP_OUTRO_4</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a095bbe561ca6af50a827376ce33a4e8b">QUEST_TOTEM_KARDASH_H</a> = 9868
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaf5a0ba1ecd223a2741620844e508240f">UTHER_STEP_HOLY_LIGHT</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a1fc0911b4a3959e89ede86e46a586c10">NPC_MURK_RAIDER</a> = 18203
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaefe7be26aeddc4067763280774e8b1ca">UTHER_STEP_DESPAWN</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ad944339a6462815fbe9e60d05957e345">NPC_MURK_BRUTE</a> = 18211
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a1fb10d1a472423ae56074270a7309ec9">NPC_MURK_SCAVENGER</a> = 18207
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ab5280b4b4033ccf6ca5af78f1efc185e">NPC_MURK_PUTRIFIER</a> = 18202
 <br />
  }</td></tr>
-<tr class="separator:a1a16e7991ba89e67941c59cb0b7224bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1b9eb349d3e134638b0cb7c80843cd6d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6d">WaveResumeSteps</a> { <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6dab9399380257aa1abd8d7397b3c6f760d">WAVE_RESUME_NONE</a>
+<tr class="separator:ac649bf8486588b328f8f21294adb4691"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ebafaa2428c27b956f306522427fc5d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5d">KurenaiCaptive</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daf36e600606009fc75721c58ff3291777">SAY_KUR_START</a> = 0
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6dabbb1294b4c00ba82d3af821dd80d1cf0">WAVE_RESUME_SHOW_BOSSES</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da23c48674cfb86f376ec29a45dfc7bae7">SAY_KUR_NO_ESCAPE</a> = 1
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6da77eb4eb15950eaf68b3a6111c1f17cef">WAVE_RESUME_SHOW_TRASH</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daa43be8740522cf897de5d4034c52d874">SAY_KUR_MORE</a> = 2
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6da0c50efe53bfbd995bb542d96882936d3">WAVE_RESUME_HIDE_ALL</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da415a94ee05b8fad2385a6988ab1c554c">SAY_KUR_MORE_TWO</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da83064d04d456c201f607bea516054183">SAY_KUR_LIGHTNING</a> = 4
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daf550dcd801470acffb15daacb0d1303b">SAY_KUR_SHOCK</a> = 5
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daccc181ea2bfdaf46a258c6df185143cd">SAY_KUR_COMPLETE</a> = 6
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da947d09acef568031d0a63aa3b491c6be">SPELL_KUR_CHAIN_LIGHTNING</a> = 16006
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da9036ad57839bc33a33771f3426f66b00">SPELL_KUR_EARTHBIND_TOTEM</a> = 15786
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da8a33a6376ae25b08e61a6c434797a76c">SPELL_KUR_FROST_SHOCK</a> = 12548
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da3ccb8a60d8d82c84658c9eb76cee2bdb">SPELL_KUR_HEALING_WAVE</a> = 12491
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da01677503ea95582bedb4bd6396f037e1">QUEST_TOTEM_KARDASH_A</a> = 9879
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5dafeb58f1ee686b5fa30edd41591ea25e3">NPC_KUR_MURK_RAIDER</a> = 18203
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da1d5b2ff1254efae5b9ebff19733b070a">NPC_KUR_MURK_BRUTE</a> = 18211
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5dafda581d2af0e7405bfe68fb2156b753d">NPC_KUR_MURK_SCAVENGER</a> = 18207
+, <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daa9ec76c542a3b9a882fd5726109d5a17">NPC_KUR_MURK_PUTRIFIER</a> = 18202
 <br />
  }</td></tr>
-<tr class="separator:a1b9eb349d3e134638b0cb7c80843cd6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad6218cc600fd229da93b86f9ac62cd5d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5d">LichKingOutroSteps</a> { <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daa9341148aea7465442cf27a968f25b32">OUTRO_NONE</a>
+<tr class="separator:a0ebafaa2428c27b956f306522427fc5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05f629c8a0695e51bcc6a217d469c6d6"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6">FindingTheSurvivorsData</a> { <br />
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6a9065a5318b6cfd6783abc721a30c2ce5">QUEST_FINDING_THE_SURVIVORS</a> = 9948
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da4a2ff8ce7b29ef1ba77daf68cd79595f">OUTRO_HARVEST_SOUL</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6adcae59340797ae5aaa36b217e81dbe0f">NPC_MAGHAR_PRISONER</a> = 18428
 , <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daec7478cf4c9122c3e60907818b7759ea">OUTRO_SUMMON_GUNSHIP</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da0a9c94b7cfc38a3f8a018d046a7b0fd4">OUTRO_GUNSHIP_FIRE</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da0d6bbdd5c6f07f845a5a5e03546b7d5c">OUTRO_CAVE_IN</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daa20785ee36c3b0feebe2f43706c47b12">OUTRO_HIDE_LICH_KING</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da2e744a81d04d708d92233b7cf37b17b3">OUTRO_GUNSHIP_MOVE</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da2bfbaffca628109ebc3e3daff2edc763">OUTRO_SUMMON_STAIRS</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da1f5e7da205620c4995187b3052e859ac">OUTRO_BOARD_GUNSHIP</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da95b3ef8dcf00d88a84b215f09487edac">OUTRO_LEADER_FINAL</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da762f9d99a9ae87a2c4fd7cf3012d85ed">OUTRO_QUEST_CREDIT</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daadd3eeb0ccbe0d67f939296c33db5f80">OUTRO_QUEST_GIVER</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da131ed4656c4dad1682ed56596d7d98eb">OUTRO_FINISH</a>
+&#160;&#160;<a class="el" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6a27368277122194007f925387131a1eb9">SAY_FREE</a> = 0
 <br />
  }</td></tr>
-<tr class="separator:ad6218cc600fd229da93b86f9ac62cd5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:a05f629c8a0695e51bcc6a217d469c6d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a0f581d4a1a046db6b8b7729c87457646"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a0f581d4a1a046db6b8b7729c87457646">AddSC_instance_halls_of_reflection</a> ()</td></tr>
-<tr class="separator:a0f581d4a1a046db6b8b7729c87457646"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b4868ea3ab720314139038db0c44257"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a2b4868ea3ab720314139038db0c44257">AddSC_nagrand</a> ()</td></tr>
+<tr class="separator:a2b4868ea3ab720314139038db0c44257"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a412286b689bd324fedd65ddd8dde8afb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d33/a10189.html">ObjectData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a412286b689bd324fedd65ddd8dde8afb">creatureData</a> []</td></tr>
-<tr class="separator:a412286b689bd324fedd65ddd8dde8afb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1461582839e3b7fdbb7397e5d2086e31"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d33/a10189.html">ObjectData</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#a1461582839e3b7fdbb7397e5d2086e31">gameObjectData</a> []</td></tr>
-<tr class="separator:a1461582839e3b7fdbb7397e5d2086e31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae32e4397b99880f7a5c6abf419f311ed"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#ae32e4397b99880f7a5c6abf419f311ed">m_afAmbushA</a> [] = {-1568.805786f, 8533.873047f, 1.958f}</td></tr>
+<tr class="separator:ae32e4397b99880f7a5c6abf419f311ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad37d6fb6fab11f73d99eb4c0d48e9162"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#ad37d6fb6fab11f73d99eb4c0d48e9162">m_afAmbushB</a> [] = {-1491.554321f, 8506.483398f, 1.248f}</td></tr>
+<tr class="separator:ad37d6fb6fab11f73d99eb4c0d48e9162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa062949c44a2a3ecfbcdc3f2bfcac8c1"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#aa062949c44a2a3ecfbcdc3f2bfcac8c1">kurenaiAmbushA</a> [] = {-1520.6f, 8468.4f, -4.1f}</td></tr>
+<tr class="separator:aa062949c44a2a3ecfbcdc3f2bfcac8c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae406cbcbcb2947b1f5ac7604043506b8"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d12/a04298.html#ae406cbcbcb2947b1f5ac7604043506b8">kurenaiAmbushB</a> [] = {-1491.554321f, 8506.483398f, 1.248f}</td></tr>
+<tr class="separator:ae406cbcbcb2947b1f5ac7604043506b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="ad6218cc600fd229da93b86f9ac62cd5d" name="ad6218cc600fd229da93b86f9ac62cd5d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad6218cc600fd229da93b86f9ac62cd5d">&#9670;&#160;</a></span>LichKingOutroSteps</h2>
+<a id="a05f629c8a0695e51bcc6a217d469c6d6" name="a05f629c8a0695e51bcc6a217d469c6d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05f629c8a0695e51bcc6a217d469c6d6">&#9670;&#160;</a></span>FindingTheSurvivorsData</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5d">LichKingOutroSteps</a></td>
+          <td class="memname">enum <a class="el" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6">FindingTheSurvivorsData</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5daa9341148aea7465442cf27a968f25b32" name="ad6218cc600fd229da93b86f9ac62cd5daa9341148aea7465442cf27a968f25b32"></a>OUTRO_NONE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da4a2ff8ce7b29ef1ba77daf68cd79595f" name="ad6218cc600fd229da93b86f9ac62cd5da4a2ff8ce7b29ef1ba77daf68cd79595f"></a>OUTRO_HARVEST_SOUL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5daec7478cf4c9122c3e60907818b7759ea" name="ad6218cc600fd229da93b86f9ac62cd5daec7478cf4c9122c3e60907818b7759ea"></a>OUTRO_SUMMON_GUNSHIP&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da0a9c94b7cfc38a3f8a018d046a7b0fd4" name="ad6218cc600fd229da93b86f9ac62cd5da0a9c94b7cfc38a3f8a018d046a7b0fd4"></a>OUTRO_GUNSHIP_FIRE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da0d6bbdd5c6f07f845a5a5e03546b7d5c" name="ad6218cc600fd229da93b86f9ac62cd5da0d6bbdd5c6f07f845a5a5e03546b7d5c"></a>OUTRO_CAVE_IN&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5daa20785ee36c3b0feebe2f43706c47b12" name="ad6218cc600fd229da93b86f9ac62cd5daa20785ee36c3b0feebe2f43706c47b12"></a>OUTRO_HIDE_LICH_KING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da2e744a81d04d708d92233b7cf37b17b3" name="ad6218cc600fd229da93b86f9ac62cd5da2e744a81d04d708d92233b7cf37b17b3"></a>OUTRO_GUNSHIP_MOVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da2bfbaffca628109ebc3e3daff2edc763" name="ad6218cc600fd229da93b86f9ac62cd5da2bfbaffca628109ebc3e3daff2edc763"></a>OUTRO_SUMMON_STAIRS&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da1f5e7da205620c4995187b3052e859ac" name="ad6218cc600fd229da93b86f9ac62cd5da1f5e7da205620c4995187b3052e859ac"></a>OUTRO_BOARD_GUNSHIP&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da95b3ef8dcf00d88a84b215f09487edac" name="ad6218cc600fd229da93b86f9ac62cd5da95b3ef8dcf00d88a84b215f09487edac"></a>OUTRO_LEADER_FINAL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da762f9d99a9ae87a2c4fd7cf3012d85ed" name="ad6218cc600fd229da93b86f9ac62cd5da762f9d99a9ae87a2c4fd7cf3012d85ed"></a>OUTRO_QUEST_CREDIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5daadd3eeb0ccbe0d67f939296c33db5f80" name="ad6218cc600fd229da93b86f9ac62cd5daadd3eeb0ccbe0d67f939296c33db5f80"></a>OUTRO_QUEST_GIVER&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad6218cc600fd229da93b86f9ac62cd5da131ed4656c4dad1682ed56596d7d98eb" name="ad6218cc600fd229da93b86f9ac62cd5da131ed4656c4dad1682ed56596d7d98eb"></a>OUTRO_FINISH&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a05f629c8a0695e51bcc6a217d469c6d6a9065a5318b6cfd6783abc721a30c2ce5" name="a05f629c8a0695e51bcc6a217d469c6d6a9065a5318b6cfd6783abc721a30c2ce5"></a>QUEST_FINDING_THE_SURVIVORS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a05f629c8a0695e51bcc6a217d469c6d6adcae59340797ae5aaa36b217e81dbe0f" name="a05f629c8a0695e51bcc6a217d469c6d6adcae59340797ae5aaa36b217e81dbe0f"></a>NPC_MAGHAR_PRISONER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a05f629c8a0695e51bcc6a217d469c6d6a27368277122194007f925387131a1eb9" name="a05f629c8a0695e51bcc6a217d469c6d6a27368277122194007f925387131a1eb9"></a>SAY_FREE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   55</span>{</div>
-<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daa9341148aea7465442cf27a968f25b32">OUTRO_NONE</a>,</div>
-<div class="line"><span class="lineno">   57</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da4a2ff8ce7b29ef1ba77daf68cd79595f">OUTRO_HARVEST_SOUL</a>,</div>
-<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daec7478cf4c9122c3e60907818b7759ea">OUTRO_SUMMON_GUNSHIP</a>,</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da0a9c94b7cfc38a3f8a018d046a7b0fd4">OUTRO_GUNSHIP_FIRE</a>,</div>
-<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da0d6bbdd5c6f07f845a5a5e03546b7d5c">OUTRO_CAVE_IN</a>,</div>
-<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daa20785ee36c3b0feebe2f43706c47b12">OUTRO_HIDE_LICH_KING</a>,</div>
-<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da2e744a81d04d708d92233b7cf37b17b3">OUTRO_GUNSHIP_MOVE</a>,</div>
-<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da2bfbaffca628109ebc3e3daff2edc763">OUTRO_SUMMON_STAIRS</a>,</div>
-<div class="line"><span class="lineno">   64</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da1f5e7da205620c4995187b3052e859ac">OUTRO_BOARD_GUNSHIP</a>,</div>
-<div class="line"><span class="lineno">   65</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da95b3ef8dcf00d88a84b215f09487edac">OUTRO_LEADER_FINAL</a>,</div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da762f9d99a9ae87a2c4fd7cf3012d85ed">OUTRO_QUEST_CREDIT</a>,</div>
-<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daadd3eeb0ccbe0d67f939296c33db5f80">OUTRO_QUEST_GIVER</a>,</div>
-<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da131ed4656c4dad1682ed56596d7d98eb">OUTRO_FINISH</a></div>
-<div class="line"><span class="lineno">   69</span>};</div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da0a9c94b7cfc38a3f8a018d046a7b0fd4"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da0a9c94b7cfc38a3f8a018d046a7b0fd4">OUTRO_GUNSHIP_FIRE</a></div><div class="ttdeci">@ OUTRO_GUNSHIP_FIRE</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:59</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da0d6bbdd5c6f07f845a5a5e03546b7d5c"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da0d6bbdd5c6f07f845a5a5e03546b7d5c">OUTRO_CAVE_IN</a></div><div class="ttdeci">@ OUTRO_CAVE_IN</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:60</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da131ed4656c4dad1682ed56596d7d98eb"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da131ed4656c4dad1682ed56596d7d98eb">OUTRO_FINISH</a></div><div class="ttdeci">@ OUTRO_FINISH</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:68</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da1f5e7da205620c4995187b3052e859ac"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da1f5e7da205620c4995187b3052e859ac">OUTRO_BOARD_GUNSHIP</a></div><div class="ttdeci">@ OUTRO_BOARD_GUNSHIP</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:64</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da2bfbaffca628109ebc3e3daff2edc763"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da2bfbaffca628109ebc3e3daff2edc763">OUTRO_SUMMON_STAIRS</a></div><div class="ttdeci">@ OUTRO_SUMMON_STAIRS</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:63</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da2e744a81d04d708d92233b7cf37b17b3"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da2e744a81d04d708d92233b7cf37b17b3">OUTRO_GUNSHIP_MOVE</a></div><div class="ttdeci">@ OUTRO_GUNSHIP_MOVE</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:62</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da4a2ff8ce7b29ef1ba77daf68cd79595f"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da4a2ff8ce7b29ef1ba77daf68cd79595f">OUTRO_HARVEST_SOUL</a></div><div class="ttdeci">@ OUTRO_HARVEST_SOUL</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:57</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da762f9d99a9ae87a2c4fd7cf3012d85ed"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da762f9d99a9ae87a2c4fd7cf3012d85ed">OUTRO_QUEST_CREDIT</a></div><div class="ttdeci">@ OUTRO_QUEST_CREDIT</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:66</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5da95b3ef8dcf00d88a84b215f09487edac"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5da95b3ef8dcf00d88a84b215f09487edac">OUTRO_LEADER_FINAL</a></div><div class="ttdeci">@ OUTRO_LEADER_FINAL</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:65</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5daa20785ee36c3b0feebe2f43706c47b12"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daa20785ee36c3b0feebe2f43706c47b12">OUTRO_HIDE_LICH_KING</a></div><div class="ttdeci">@ OUTRO_HIDE_LICH_KING</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:61</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5daa9341148aea7465442cf27a968f25b32"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daa9341148aea7465442cf27a968f25b32">OUTRO_NONE</a></div><div class="ttdeci">@ OUTRO_NONE</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:56</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5daadd3eeb0ccbe0d67f939296c33db5f80"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daadd3eeb0ccbe0d67f939296c33db5f80">OUTRO_QUEST_GIVER</a></div><div class="ttdeci">@ OUTRO_QUEST_GIVER</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:67</div></div>
-<div class="ttc" id="aa04298_html_ad6218cc600fd229da93b86f9ac62cd5daec7478cf4c9122c3e60907818b7759ea"><div class="ttname"><a href="../../d7/d12/a04298.html#ad6218cc600fd229da93b86f9ac62cd5daec7478cf4c9122c3e60907818b7759ea">OUTRO_SUMMON_GUNSHIP</a></div><div class="ttdeci">@ OUTRO_SUMMON_GUNSHIP</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:58</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  447</span>{</div>
+<div class="line"><span class="lineno">  448</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6a9065a5318b6cfd6783abc721a30c2ce5">QUEST_FINDING_THE_SURVIVORS</a>                     = 9948,</div>
+<div class="line"><span class="lineno">  449</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6adcae59340797ae5aaa36b217e81dbe0f">NPC_MAGHAR_PRISONER</a>                             = 18428,</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6a27368277122194007f925387131a1eb9">SAY_FREE</a>                                        = 0,</div>
+<div class="line"><span class="lineno">  452</span>};</div>
+<div class="ttc" id="aa04298_html_a05f629c8a0695e51bcc6a217d469c6d6a27368277122194007f925387131a1eb9"><div class="ttname"><a href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6a27368277122194007f925387131a1eb9">SAY_FREE</a></div><div class="ttdeci">@ SAY_FREE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:451</div></div>
+<div class="ttc" id="aa04298_html_a05f629c8a0695e51bcc6a217d469c6d6a9065a5318b6cfd6783abc721a30c2ce5"><div class="ttname"><a href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6a9065a5318b6cfd6783abc721a30c2ce5">QUEST_FINDING_THE_SURVIVORS</a></div><div class="ttdeci">@ QUEST_FINDING_THE_SURVIVORS</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:448</div></div>
+<div class="ttc" id="aa04298_html_a05f629c8a0695e51bcc6a217d469c6d6adcae59340797ae5aaa36b217e81dbe0f"><div class="ttname"><a href="../../d7/d12/a04298.html#a05f629c8a0695e51bcc6a217d469c6d6adcae59340797ae5aaa36b217e81dbe0f">NPC_MAGHAR_PRISONER</a></div><div class="ttdeci">@ NPC_MAGHAR_PRISONER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:449</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a1a16e7991ba89e67941c59cb0b7224bd" name="a1a16e7991ba89e67941c59cb0b7224bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1a16e7991ba89e67941c59cb0b7224bd">&#9670;&#160;</a></span>UtherBatteredHiltSteps</h2>
+<a id="a0ebafaa2428c27b956f306522427fc5d" name="a0ebafaa2428c27b956f306522427fc5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ebafaa2428c27b956f306522427fc5d">&#9670;&#160;</a></span>KurenaiCaptive</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bd">UtherBatteredHiltSteps</a></td>
+          <td class="memname">enum <a class="el" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5d">KurenaiCaptive</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda61d0041c79e734ce94484ed5cca73c4f" name="a1a16e7991ba89e67941c59cb0b7224bda61d0041c79e734ce94484ed5cca73c4f"></a>UTHER_STEP_APPEAR&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdaa39d98cf0854c87f6d3dfd56e5309eb5" name="a1a16e7991ba89e67941c59cb0b7224bdaa39d98cf0854c87f6d3dfd56e5309eb5"></a>UTHER_STEP_HALT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdace79cda9dcbb19d4a4df59398a9823e9" name="a1a16e7991ba89e67941c59cb0b7224bdace79cda9dcbb19d4a4df59398a9823e9"></a>UTHER_STEP_SUMMON_QUEL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda7eeace2b3d49fcbe8ce6c7d29d933acf" name="a1a16e7991ba89e67941c59cb0b7224bda7eeace2b3d49fcbe8ce6c7d29d933acf"></a>UTHER_STEP_MOVE_ASIDE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda50709c45a08f78a7bf481c185ced6df1" name="a1a16e7991ba89e67941c59cb0b7224bda50709c45a08f78a7bf481c185ced6df1"></a>UTHER_STEP_KNEEL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda25b1bbd331c8b43290adc0fca230e962" name="a1a16e7991ba89e67941c59cb0b7224bda25b1bbd331c8b43290adc0fca230e962"></a>UTHER_STEP_QUEL_LAND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda5c980adb6f8d7a41eaa9f43a1a2718f1" name="a1a16e7991ba89e67941c59cb0b7224bda5c980adb6f8d7a41eaa9f43a1a2718f1"></a>UTHER_STEP_QUEL_PREPARE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda47c05078008f72e3b822ee15d7067eb7" name="a1a16e7991ba89e67941c59cb0b7224bda47c05078008f72e3b822ee15d7067eb7"></a>UTHER_STEP_QUEL_ATTACK&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdafbf42f7615f4b74d06e6e1fa15fa0647" name="a1a16e7991ba89e67941c59cb0b7224bdafbf42f7615f4b74d06e6e1fa15fa0647"></a>UTHER_STEP_OUTRO_1&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdaffe296c2dcb521ef50abbcd2afa44804" name="a1a16e7991ba89e67941c59cb0b7224bdaffe296c2dcb521ef50abbcd2afa44804"></a>UTHER_STEP_OUTRO_2&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdaba727ceb6b579ebd12b47a6faa283c8e" name="a1a16e7991ba89e67941c59cb0b7224bdaba727ceb6b579ebd12b47a6faa283c8e"></a>UTHER_STEP_OUTRO_3&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bda310b9488a230d3f3cb9ab4dc64e3c443" name="a1a16e7991ba89e67941c59cb0b7224bda310b9488a230d3f3cb9ab4dc64e3c443"></a>UTHER_STEP_OUTRO_4&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdaf5a0ba1ecd223a2741620844e508240f" name="a1a16e7991ba89e67941c59cb0b7224bdaf5a0ba1ecd223a2741620844e508240f"></a>UTHER_STEP_HOLY_LIGHT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1a16e7991ba89e67941c59cb0b7224bdaefe7be26aeddc4067763280774e8b1ca" name="a1a16e7991ba89e67941c59cb0b7224bdaefe7be26aeddc4067763280774e8b1ca"></a>UTHER_STEP_DESPAWN&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5daf36e600606009fc75721c58ff3291777" name="a0ebafaa2428c27b956f306522427fc5daf36e600606009fc75721c58ff3291777"></a>SAY_KUR_START&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da23c48674cfb86f376ec29a45dfc7bae7" name="a0ebafaa2428c27b956f306522427fc5da23c48674cfb86f376ec29a45dfc7bae7"></a>SAY_KUR_NO_ESCAPE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5daa43be8740522cf897de5d4034c52d874" name="a0ebafaa2428c27b956f306522427fc5daa43be8740522cf897de5d4034c52d874"></a>SAY_KUR_MORE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da415a94ee05b8fad2385a6988ab1c554c" name="a0ebafaa2428c27b956f306522427fc5da415a94ee05b8fad2385a6988ab1c554c"></a>SAY_KUR_MORE_TWO&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da83064d04d456c201f607bea516054183" name="a0ebafaa2428c27b956f306522427fc5da83064d04d456c201f607bea516054183"></a>SAY_KUR_LIGHTNING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5daf550dcd801470acffb15daacb0d1303b" name="a0ebafaa2428c27b956f306522427fc5daf550dcd801470acffb15daacb0d1303b"></a>SAY_KUR_SHOCK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5daccc181ea2bfdaf46a258c6df185143cd" name="a0ebafaa2428c27b956f306522427fc5daccc181ea2bfdaf46a258c6df185143cd"></a>SAY_KUR_COMPLETE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da947d09acef568031d0a63aa3b491c6be" name="a0ebafaa2428c27b956f306522427fc5da947d09acef568031d0a63aa3b491c6be"></a>SPELL_KUR_CHAIN_LIGHTNING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da9036ad57839bc33a33771f3426f66b00" name="a0ebafaa2428c27b956f306522427fc5da9036ad57839bc33a33771f3426f66b00"></a>SPELL_KUR_EARTHBIND_TOTEM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da8a33a6376ae25b08e61a6c434797a76c" name="a0ebafaa2428c27b956f306522427fc5da8a33a6376ae25b08e61a6c434797a76c"></a>SPELL_KUR_FROST_SHOCK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da3ccb8a60d8d82c84658c9eb76cee2bdb" name="a0ebafaa2428c27b956f306522427fc5da3ccb8a60d8d82c84658c9eb76cee2bdb"></a>SPELL_KUR_HEALING_WAVE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da01677503ea95582bedb4bd6396f037e1" name="a0ebafaa2428c27b956f306522427fc5da01677503ea95582bedb4bd6396f037e1"></a>QUEST_TOTEM_KARDASH_A&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5dafeb58f1ee686b5fa30edd41591ea25e3" name="a0ebafaa2428c27b956f306522427fc5dafeb58f1ee686b5fa30edd41591ea25e3"></a>NPC_KUR_MURK_RAIDER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5da1d5b2ff1254efae5b9ebff19733b070a" name="a0ebafaa2428c27b956f306522427fc5da1d5b2ff1254efae5b9ebff19733b070a"></a>NPC_KUR_MURK_BRUTE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5dafda581d2af0e7405bfe68fb2156b753d" name="a0ebafaa2428c27b956f306522427fc5dafda581d2af0e7405bfe68fb2156b753d"></a>NPC_KUR_MURK_SCAVENGER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a0ebafaa2428c27b956f306522427fc5daa9ec76c542a3b9a882fd5726109d5a17" name="a0ebafaa2428c27b956f306522427fc5daa9ec76c542a3b9a882fd5726109d5a17"></a>NPC_KUR_MURK_PUTRIFIER&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   29</span>{</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda61d0041c79e734ce94484ed5cca73c4f">UTHER_STEP_APPEAR</a> = 1,</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaa39d98cf0854c87f6d3dfd56e5309eb5">UTHER_STEP_HALT</a>,</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdace79cda9dcbb19d4a4df59398a9823e9">UTHER_STEP_SUMMON_QUEL</a>,</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda7eeace2b3d49fcbe8ce6c7d29d933acf">UTHER_STEP_MOVE_ASIDE</a>,</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda50709c45a08f78a7bf481c185ced6df1">UTHER_STEP_KNEEL</a>,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda25b1bbd331c8b43290adc0fca230e962">UTHER_STEP_QUEL_LAND</a>,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda5c980adb6f8d7a41eaa9f43a1a2718f1">UTHER_STEP_QUEL_PREPARE</a>,</div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda47c05078008f72e3b822ee15d7067eb7">UTHER_STEP_QUEL_ATTACK</a>,</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdafbf42f7615f4b74d06e6e1fa15fa0647">UTHER_STEP_OUTRO_1</a>,</div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaffe296c2dcb521ef50abbcd2afa44804">UTHER_STEP_OUTRO_2</a>,</div>
-<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaba727ceb6b579ebd12b47a6faa283c8e">UTHER_STEP_OUTRO_3</a>,</div>
-<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda310b9488a230d3f3cb9ab4dc64e3c443">UTHER_STEP_OUTRO_4</a>,</div>
-<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaf5a0ba1ecd223a2741620844e508240f">UTHER_STEP_HOLY_LIGHT</a>,</div>
-<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaefe7be26aeddc4067763280774e8b1ca">UTHER_STEP_DESPAWN</a></div>
-<div class="line"><span class="lineno">   44</span>};</div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda25b1bbd331c8b43290adc0fca230e962"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda25b1bbd331c8b43290adc0fca230e962">UTHER_STEP_QUEL_LAND</a></div><div class="ttdeci">@ UTHER_STEP_QUEL_LAND</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:35</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda310b9488a230d3f3cb9ab4dc64e3c443"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda310b9488a230d3f3cb9ab4dc64e3c443">UTHER_STEP_OUTRO_4</a></div><div class="ttdeci">@ UTHER_STEP_OUTRO_4</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:41</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda47c05078008f72e3b822ee15d7067eb7"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda47c05078008f72e3b822ee15d7067eb7">UTHER_STEP_QUEL_ATTACK</a></div><div class="ttdeci">@ UTHER_STEP_QUEL_ATTACK</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:37</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda50709c45a08f78a7bf481c185ced6df1"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda50709c45a08f78a7bf481c185ced6df1">UTHER_STEP_KNEEL</a></div><div class="ttdeci">@ UTHER_STEP_KNEEL</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:34</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda5c980adb6f8d7a41eaa9f43a1a2718f1"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda5c980adb6f8d7a41eaa9f43a1a2718f1">UTHER_STEP_QUEL_PREPARE</a></div><div class="ttdeci">@ UTHER_STEP_QUEL_PREPARE</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:36</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda61d0041c79e734ce94484ed5cca73c4f"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda61d0041c79e734ce94484ed5cca73c4f">UTHER_STEP_APPEAR</a></div><div class="ttdeci">@ UTHER_STEP_APPEAR</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:30</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bda7eeace2b3d49fcbe8ce6c7d29d933acf"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bda7eeace2b3d49fcbe8ce6c7d29d933acf">UTHER_STEP_MOVE_ASIDE</a></div><div class="ttdeci">@ UTHER_STEP_MOVE_ASIDE</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:33</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdaa39d98cf0854c87f6d3dfd56e5309eb5"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaa39d98cf0854c87f6d3dfd56e5309eb5">UTHER_STEP_HALT</a></div><div class="ttdeci">@ UTHER_STEP_HALT</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:31</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdaba727ceb6b579ebd12b47a6faa283c8e"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaba727ceb6b579ebd12b47a6faa283c8e">UTHER_STEP_OUTRO_3</a></div><div class="ttdeci">@ UTHER_STEP_OUTRO_3</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:40</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdace79cda9dcbb19d4a4df59398a9823e9"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdace79cda9dcbb19d4a4df59398a9823e9">UTHER_STEP_SUMMON_QUEL</a></div><div class="ttdeci">@ UTHER_STEP_SUMMON_QUEL</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:32</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdaefe7be26aeddc4067763280774e8b1ca"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaefe7be26aeddc4067763280774e8b1ca">UTHER_STEP_DESPAWN</a></div><div class="ttdeci">@ UTHER_STEP_DESPAWN</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:43</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdaf5a0ba1ecd223a2741620844e508240f"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaf5a0ba1ecd223a2741620844e508240f">UTHER_STEP_HOLY_LIGHT</a></div><div class="ttdeci">@ UTHER_STEP_HOLY_LIGHT</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:42</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdafbf42f7615f4b74d06e6e1fa15fa0647"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdafbf42f7615f4b74d06e6e1fa15fa0647">UTHER_STEP_OUTRO_1</a></div><div class="ttdeci">@ UTHER_STEP_OUTRO_1</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:38</div></div>
-<div class="ttc" id="aa04298_html_a1a16e7991ba89e67941c59cb0b7224bdaffe296c2dcb521ef50abbcd2afa44804"><div class="ttname"><a href="../../d7/d12/a04298.html#a1a16e7991ba89e67941c59cb0b7224bdaffe296c2dcb521ef50abbcd2afa44804">UTHER_STEP_OUTRO_2</a></div><div class="ttdeci">@ UTHER_STEP_OUTRO_2</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:39</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  257</span>{</div>
+<div class="line"><span class="lineno">  258</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daf36e600606009fc75721c58ff3291777">SAY_KUR_START</a>                   = 0,</div>
+<div class="line"><span class="lineno">  259</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da23c48674cfb86f376ec29a45dfc7bae7">SAY_KUR_NO_ESCAPE</a>               = 1,</div>
+<div class="line"><span class="lineno">  260</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daa43be8740522cf897de5d4034c52d874">SAY_KUR_MORE</a>                    = 2,</div>
+<div class="line"><span class="lineno">  261</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da415a94ee05b8fad2385a6988ab1c554c">SAY_KUR_MORE_TWO</a>                = 3,</div>
+<div class="line"><span class="lineno">  262</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da83064d04d456c201f607bea516054183">SAY_KUR_LIGHTNING</a>               = 4,</div>
+<div class="line"><span class="lineno">  263</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daf550dcd801470acffb15daacb0d1303b">SAY_KUR_SHOCK</a>                   = 5,</div>
+<div class="line"><span class="lineno">  264</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daccc181ea2bfdaf46a258c6df185143cd">SAY_KUR_COMPLETE</a>                = 6,</div>
+<div class="line"><span class="lineno">  265</span> </div>
+<div class="line"><span class="lineno">  266</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da947d09acef568031d0a63aa3b491c6be">SPELL_KUR_CHAIN_LIGHTNING</a>       = 16006,</div>
+<div class="line"><span class="lineno">  267</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da9036ad57839bc33a33771f3426f66b00">SPELL_KUR_EARTHBIND_TOTEM</a>       = 15786,</div>
+<div class="line"><span class="lineno">  268</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da8a33a6376ae25b08e61a6c434797a76c">SPELL_KUR_FROST_SHOCK</a>           = 12548,</div>
+<div class="line"><span class="lineno">  269</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da3ccb8a60d8d82c84658c9eb76cee2bdb">SPELL_KUR_HEALING_WAVE</a>          = 12491,</div>
+<div class="line"><span class="lineno">  270</span> </div>
+<div class="line"><span class="lineno">  271</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da01677503ea95582bedb4bd6396f037e1">QUEST_TOTEM_KARDASH_A</a>           = 9879,</div>
+<div class="line"><span class="lineno">  272</span> </div>
+<div class="line"><span class="lineno">  273</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5dafeb58f1ee686b5fa30edd41591ea25e3">NPC_KUR_MURK_RAIDER</a>             = 18203,</div>
+<div class="line"><span class="lineno">  274</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da1d5b2ff1254efae5b9ebff19733b070a">NPC_KUR_MURK_BRUTE</a>              = 18211,</div>
+<div class="line"><span class="lineno">  275</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5dafda581d2af0e7405bfe68fb2156b753d">NPC_KUR_MURK_SCAVENGER</a>          = 18207,</div>
+<div class="line"><span class="lineno">  276</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daa9ec76c542a3b9a882fd5726109d5a17">NPC_KUR_MURK_PUTRIFIER</a>          = 18202,</div>
+<div class="line"><span class="lineno">  277</span>};</div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da01677503ea95582bedb4bd6396f037e1"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da01677503ea95582bedb4bd6396f037e1">QUEST_TOTEM_KARDASH_A</a></div><div class="ttdeci">@ QUEST_TOTEM_KARDASH_A</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:271</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da1d5b2ff1254efae5b9ebff19733b070a"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da1d5b2ff1254efae5b9ebff19733b070a">NPC_KUR_MURK_BRUTE</a></div><div class="ttdeci">@ NPC_KUR_MURK_BRUTE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:274</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da23c48674cfb86f376ec29a45dfc7bae7"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da23c48674cfb86f376ec29a45dfc7bae7">SAY_KUR_NO_ESCAPE</a></div><div class="ttdeci">@ SAY_KUR_NO_ESCAPE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:259</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da3ccb8a60d8d82c84658c9eb76cee2bdb"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da3ccb8a60d8d82c84658c9eb76cee2bdb">SPELL_KUR_HEALING_WAVE</a></div><div class="ttdeci">@ SPELL_KUR_HEALING_WAVE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:269</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da415a94ee05b8fad2385a6988ab1c554c"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da415a94ee05b8fad2385a6988ab1c554c">SAY_KUR_MORE_TWO</a></div><div class="ttdeci">@ SAY_KUR_MORE_TWO</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:261</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da83064d04d456c201f607bea516054183"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da83064d04d456c201f607bea516054183">SAY_KUR_LIGHTNING</a></div><div class="ttdeci">@ SAY_KUR_LIGHTNING</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:262</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da8a33a6376ae25b08e61a6c434797a76c"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da8a33a6376ae25b08e61a6c434797a76c">SPELL_KUR_FROST_SHOCK</a></div><div class="ttdeci">@ SPELL_KUR_FROST_SHOCK</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:268</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da9036ad57839bc33a33771f3426f66b00"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da9036ad57839bc33a33771f3426f66b00">SPELL_KUR_EARTHBIND_TOTEM</a></div><div class="ttdeci">@ SPELL_KUR_EARTHBIND_TOTEM</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:267</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5da947d09acef568031d0a63aa3b491c6be"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5da947d09acef568031d0a63aa3b491c6be">SPELL_KUR_CHAIN_LIGHTNING</a></div><div class="ttdeci">@ SPELL_KUR_CHAIN_LIGHTNING</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:266</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5daa43be8740522cf897de5d4034c52d874"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daa43be8740522cf897de5d4034c52d874">SAY_KUR_MORE</a></div><div class="ttdeci">@ SAY_KUR_MORE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:260</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5daa9ec76c542a3b9a882fd5726109d5a17"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daa9ec76c542a3b9a882fd5726109d5a17">NPC_KUR_MURK_PUTRIFIER</a></div><div class="ttdeci">@ NPC_KUR_MURK_PUTRIFIER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:276</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5daccc181ea2bfdaf46a258c6df185143cd"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daccc181ea2bfdaf46a258c6df185143cd">SAY_KUR_COMPLETE</a></div><div class="ttdeci">@ SAY_KUR_COMPLETE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:264</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5daf36e600606009fc75721c58ff3291777"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daf36e600606009fc75721c58ff3291777">SAY_KUR_START</a></div><div class="ttdeci">@ SAY_KUR_START</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:258</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5daf550dcd801470acffb15daacb0d1303b"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5daf550dcd801470acffb15daacb0d1303b">SAY_KUR_SHOCK</a></div><div class="ttdeci">@ SAY_KUR_SHOCK</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:263</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5dafda581d2af0e7405bfe68fb2156b753d"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5dafda581d2af0e7405bfe68fb2156b753d">NPC_KUR_MURK_SCAVENGER</a></div><div class="ttdeci">@ NPC_KUR_MURK_SCAVENGER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:275</div></div>
+<div class="ttc" id="aa04298_html_a0ebafaa2428c27b956f306522427fc5dafeb58f1ee686b5fa30edd41591ea25e3"><div class="ttname"><a href="../../d7/d12/a04298.html#a0ebafaa2428c27b956f306522427fc5dafeb58f1ee686b5fa30edd41591ea25e3">NPC_KUR_MURK_RAIDER</a></div><div class="ttdeci">@ NPC_KUR_MURK_RAIDER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:273</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a1b9eb349d3e134638b0cb7c80843cd6d" name="a1b9eb349d3e134638b0cb7c80843cd6d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1b9eb349d3e134638b0cb7c80843cd6d">&#9670;&#160;</a></span>WaveResumeSteps</h2>
+<a id="ac649bf8486588b328f8f21294adb4691" name="ac649bf8486588b328f8f21294adb4691"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac649bf8486588b328f8f21294adb4691">&#9670;&#160;</a></span>MagharCaptive</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6d">WaveResumeSteps</a></td>
+          <td class="memname">enum <a class="el" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691">MagharCaptive</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a1b9eb349d3e134638b0cb7c80843cd6dab9399380257aa1abd8d7397b3c6f760d" name="a1b9eb349d3e134638b0cb7c80843cd6dab9399380257aa1abd8d7397b3c6f760d"></a>WAVE_RESUME_NONE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1b9eb349d3e134638b0cb7c80843cd6dabbb1294b4c00ba82d3af821dd80d1cf0" name="a1b9eb349d3e134638b0cb7c80843cd6dabbb1294b4c00ba82d3af821dd80d1cf0"></a>WAVE_RESUME_SHOW_BOSSES&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1b9eb349d3e134638b0cb7c80843cd6da77eb4eb15950eaf68b3a6111c1f17cef" name="a1b9eb349d3e134638b0cb7c80843cd6da77eb4eb15950eaf68b3a6111c1f17cef"></a>WAVE_RESUME_SHOW_TRASH&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a1b9eb349d3e134638b0cb7c80843cd6da0c50efe53bfbd995bb542d96882936d3" name="a1b9eb349d3e134638b0cb7c80843cd6da0c50efe53bfbd995bb542d96882936d3"></a>WAVE_RESUME_HIDE_ALL&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a29faea8cf997895585774bb65c97b205" name="ac649bf8486588b328f8f21294adb4691a29faea8cf997895585774bb65c97b205"></a>SAY_MAG_START&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691aff816814506c0e82043fe9e276874ec6" name="ac649bf8486588b328f8f21294adb4691aff816814506c0e82043fe9e276874ec6"></a>SAY_MAG_NO_ESCAPE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a6e5c0dfc40eb68f851dea6d3b488b247" name="ac649bf8486588b328f8f21294adb4691a6e5c0dfc40eb68f851dea6d3b488b247"></a>SAY_MAG_MORE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a574b0d10ccf84ca4768fd3b39c57cb45" name="ac649bf8486588b328f8f21294adb4691a574b0d10ccf84ca4768fd3b39c57cb45"></a>SAY_MAG_MORE_REPLY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a6723c065e3ed755f5efb93d02d35bec2" name="ac649bf8486588b328f8f21294adb4691a6723c065e3ed755f5efb93d02d35bec2"></a>SAY_MAG_LIGHTNING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a50d672d4f8be24fa62f23e2540f9db57" name="ac649bf8486588b328f8f21294adb4691a50d672d4f8be24fa62f23e2540f9db57"></a>SAY_MAG_SHOCK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a7467c2088e602d856074e0039bf6ebae" name="ac649bf8486588b328f8f21294adb4691a7467c2088e602d856074e0039bf6ebae"></a>SAY_MAG_COMPLETE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691ac0997e72929070d8e30cc0f49cc4539d" name="ac649bf8486588b328f8f21294adb4691ac0997e72929070d8e30cc0f49cc4539d"></a>SPELL_CHAIN_LIGHTNING&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a13680bcb421d2a16426689737c48ec23" name="ac649bf8486588b328f8f21294adb4691a13680bcb421d2a16426689737c48ec23"></a>SPELL_EARTHBIND_TOTEM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a73b0724093ccf1b7960c55c236c1502c" name="ac649bf8486588b328f8f21294adb4691a73b0724093ccf1b7960c55c236c1502c"></a>SPELL_FROST_SHOCK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691ab47ffc8cbbcb587bbe1a3e348c95bee3" name="ac649bf8486588b328f8f21294adb4691ab47ffc8cbbcb587bbe1a3e348c95bee3"></a>SPELL_HEALING_WAVE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a095bbe561ca6af50a827376ce33a4e8b" name="ac649bf8486588b328f8f21294adb4691a095bbe561ca6af50a827376ce33a4e8b"></a>QUEST_TOTEM_KARDASH_H&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a1fc0911b4a3959e89ede86e46a586c10" name="ac649bf8486588b328f8f21294adb4691a1fc0911b4a3959e89ede86e46a586c10"></a>NPC_MURK_RAIDER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691ad944339a6462815fbe9e60d05957e345" name="ac649bf8486588b328f8f21294adb4691ad944339a6462815fbe9e60d05957e345"></a>NPC_MURK_BRUTE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691a1fb10d1a472423ae56074270a7309ec9" name="ac649bf8486588b328f8f21294adb4691a1fb10d1a472423ae56074270a7309ec9"></a>NPC_MURK_SCAVENGER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac649bf8486588b328f8f21294adb4691ab5280b4b4033ccf6ca5af78f1efc185e" name="ac649bf8486588b328f8f21294adb4691ab5280b4b4033ccf6ca5af78f1efc185e"></a>NPC_MURK_PUTRIFIER&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>{</div>
-<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6dab9399380257aa1abd8d7397b3c6f760d">WAVE_RESUME_NONE</a>,</div>
-<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6dabbb1294b4c00ba82d3af821dd80d1cf0">WAVE_RESUME_SHOW_BOSSES</a>,</div>
-<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6da77eb4eb15950eaf68b3a6111c1f17cef">WAVE_RESUME_SHOW_TRASH</a>,</div>
-<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6da0c50efe53bfbd995bb542d96882936d3">WAVE_RESUME_HIDE_ALL</a></div>
-<div class="line"><span class="lineno">   52</span>};</div>
-<div class="ttc" id="aa04298_html_a1b9eb349d3e134638b0cb7c80843cd6da0c50efe53bfbd995bb542d96882936d3"><div class="ttname"><a href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6da0c50efe53bfbd995bb542d96882936d3">WAVE_RESUME_HIDE_ALL</a></div><div class="ttdeci">@ WAVE_RESUME_HIDE_ALL</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:51</div></div>
-<div class="ttc" id="aa04298_html_a1b9eb349d3e134638b0cb7c80843cd6da77eb4eb15950eaf68b3a6111c1f17cef"><div class="ttname"><a href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6da77eb4eb15950eaf68b3a6111c1f17cef">WAVE_RESUME_SHOW_TRASH</a></div><div class="ttdeci">@ WAVE_RESUME_SHOW_TRASH</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:50</div></div>
-<div class="ttc" id="aa04298_html_a1b9eb349d3e134638b0cb7c80843cd6dab9399380257aa1abd8d7397b3c6f760d"><div class="ttname"><a href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6dab9399380257aa1abd8d7397b3c6f760d">WAVE_RESUME_NONE</a></div><div class="ttdeci">@ WAVE_RESUME_NONE</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:48</div></div>
-<div class="ttc" id="aa04298_html_a1b9eb349d3e134638b0cb7c80843cd6dabbb1294b4c00ba82d3af821dd80d1cf0"><div class="ttname"><a href="../../d7/d12/a04298.html#a1b9eb349d3e134638b0cb7c80843cd6dabbb1294b4c00ba82d3af821dd80d1cf0">WAVE_RESUME_SHOW_BOSSES</a></div><div class="ttdeci">@ WAVE_RESUME_SHOW_BOSSES</div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:49</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>{</div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a29faea8cf997895585774bb65c97b205">SAY_MAG_START</a>               = 0,</div>
+<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691aff816814506c0e82043fe9e276874ec6">SAY_MAG_NO_ESCAPE</a>           = 0,</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a6e5c0dfc40eb68f851dea6d3b488b247">SAY_MAG_MORE</a>                = 1,</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a574b0d10ccf84ca4768fd3b39c57cb45">SAY_MAG_MORE_REPLY</a>          = 0,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a6723c065e3ed755f5efb93d02d35bec2">SAY_MAG_LIGHTNING</a>           = 2,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a50d672d4f8be24fa62f23e2540f9db57">SAY_MAG_SHOCK</a>               = 3,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a7467c2088e602d856074e0039bf6ebae">SAY_MAG_COMPLETE</a>            = 4,</div>
+<div class="line"><span class="lineno">   38</span> </div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ac0997e72929070d8e30cc0f49cc4539d">SPELL_CHAIN_LIGHTNING</a>       = 16006,</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a13680bcb421d2a16426689737c48ec23">SPELL_EARTHBIND_TOTEM</a>       = 15786,</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a73b0724093ccf1b7960c55c236c1502c">SPELL_FROST_SHOCK</a>           = 12548,</div>
+<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ab47ffc8cbbcb587bbe1a3e348c95bee3">SPELL_HEALING_WAVE</a>          = 12491,</div>
+<div class="line"><span class="lineno">   43</span> </div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a095bbe561ca6af50a827376ce33a4e8b">QUEST_TOTEM_KARDASH_H</a>       = 9868,</div>
+<div class="line"><span class="lineno">   45</span> </div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a1fc0911b4a3959e89ede86e46a586c10">NPC_MURK_RAIDER</a>             = 18203,</div>
+<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ad944339a6462815fbe9e60d05957e345">NPC_MURK_BRUTE</a>              = 18211,</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a1fb10d1a472423ae56074270a7309ec9">NPC_MURK_SCAVENGER</a>          = 18207,</div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ab5280b4b4033ccf6ca5af78f1efc185e">NPC_MURK_PUTRIFIER</a>          = 18202</div>
+<div class="line"><span class="lineno">   50</span>};</div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a095bbe561ca6af50a827376ce33a4e8b"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a095bbe561ca6af50a827376ce33a4e8b">QUEST_TOTEM_KARDASH_H</a></div><div class="ttdeci">@ QUEST_TOTEM_KARDASH_H</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:44</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a13680bcb421d2a16426689737c48ec23"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a13680bcb421d2a16426689737c48ec23">SPELL_EARTHBIND_TOTEM</a></div><div class="ttdeci">@ SPELL_EARTHBIND_TOTEM</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:40</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a1fb10d1a472423ae56074270a7309ec9"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a1fb10d1a472423ae56074270a7309ec9">NPC_MURK_SCAVENGER</a></div><div class="ttdeci">@ NPC_MURK_SCAVENGER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:48</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a1fc0911b4a3959e89ede86e46a586c10"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a1fc0911b4a3959e89ede86e46a586c10">NPC_MURK_RAIDER</a></div><div class="ttdeci">@ NPC_MURK_RAIDER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:46</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a29faea8cf997895585774bb65c97b205"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a29faea8cf997895585774bb65c97b205">SAY_MAG_START</a></div><div class="ttdeci">@ SAY_MAG_START</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:31</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a50d672d4f8be24fa62f23e2540f9db57"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a50d672d4f8be24fa62f23e2540f9db57">SAY_MAG_SHOCK</a></div><div class="ttdeci">@ SAY_MAG_SHOCK</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:36</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a574b0d10ccf84ca4768fd3b39c57cb45"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a574b0d10ccf84ca4768fd3b39c57cb45">SAY_MAG_MORE_REPLY</a></div><div class="ttdeci">@ SAY_MAG_MORE_REPLY</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:34</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a6723c065e3ed755f5efb93d02d35bec2"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a6723c065e3ed755f5efb93d02d35bec2">SAY_MAG_LIGHTNING</a></div><div class="ttdeci">@ SAY_MAG_LIGHTNING</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:35</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a6e5c0dfc40eb68f851dea6d3b488b247"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a6e5c0dfc40eb68f851dea6d3b488b247">SAY_MAG_MORE</a></div><div class="ttdeci">@ SAY_MAG_MORE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:33</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a73b0724093ccf1b7960c55c236c1502c"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a73b0724093ccf1b7960c55c236c1502c">SPELL_FROST_SHOCK</a></div><div class="ttdeci">@ SPELL_FROST_SHOCK</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:41</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691a7467c2088e602d856074e0039bf6ebae"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691a7467c2088e602d856074e0039bf6ebae">SAY_MAG_COMPLETE</a></div><div class="ttdeci">@ SAY_MAG_COMPLETE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:37</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691ab47ffc8cbbcb587bbe1a3e348c95bee3"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ab47ffc8cbbcb587bbe1a3e348c95bee3">SPELL_HEALING_WAVE</a></div><div class="ttdeci">@ SPELL_HEALING_WAVE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:42</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691ab5280b4b4033ccf6ca5af78f1efc185e"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ab5280b4b4033ccf6ca5af78f1efc185e">NPC_MURK_PUTRIFIER</a></div><div class="ttdeci">@ NPC_MURK_PUTRIFIER</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:49</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691ac0997e72929070d8e30cc0f49cc4539d"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ac0997e72929070d8e30cc0f49cc4539d">SPELL_CHAIN_LIGHTNING</a></div><div class="ttdeci">@ SPELL_CHAIN_LIGHTNING</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:39</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691ad944339a6462815fbe9e60d05957e345"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691ad944339a6462815fbe9e60d05957e345">NPC_MURK_BRUTE</a></div><div class="ttdeci">@ NPC_MURK_BRUTE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:47</div></div>
+<div class="ttc" id="aa04298_html_ac649bf8486588b328f8f21294adb4691aff816814506c0e82043fe9e276874ec6"><div class="ttname"><a href="../../d7/d12/a04298.html#ac649bf8486588b328f8f21294adb4691aff816814506c0e82043fe9e276874ec6">SAY_MAG_NO_ESCAPE</a></div><div class="ttdeci">@ SAY_MAG_NO_ESCAPE</div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:32</div></div>
 </div><!-- fragment -->
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="a0f581d4a1a046db6b8b7729c87457646" name="a0f581d4a1a046db6b8b7729c87457646"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f581d4a1a046db6b8b7729c87457646">&#9670;&#160;</a></span>AddSC_instance_halls_of_reflection()</h2>
+<a id="a2b4868ea3ab720314139038db0c44257" name="a2b4868ea3ab720314139038db0c44257"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b4868ea3ab720314139038db0c44257">&#9670;&#160;</a></span>AddSC_nagrand()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void AddSC_instance_halls_of_reflection </td>
+          <td class="memname">void AddSC_nagrand </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1215</span>{</div>
-<div class="line"><span class="lineno"> 1216</span>    <a class="code hl_define" href="../../d8/d98/a02009.html#a78044a95772db069981b463451a60613">RegisterInstanceScript</a>(<a class="code hl_class" href="../../d3/dd1/a17505.html">instance_halls_of_reflection</a>, <a class="code hl_enumvalue" href="../../df/de4/a02651.html#a6d57376a08b6ff3944dd9a5930a492cba5b1fc91fb789f1e8de923abde3a8e3ad">MAP_HALLS_OF_REFLECTION</a>);</div>
-<div class="line"><span class="lineno"> 1217</span>}</div>
-<div class="ttc" id="aa02009_html_a78044a95772db069981b463451a60613"><div class="ttname"><a href="../../d8/d98/a02009.html#a78044a95772db069981b463451a60613">RegisterInstanceScript</a></div><div class="ttdeci">#define RegisterInstanceScript(script_name, mapId)</div><div class="ttdef"><b>Definition:</b> InstanceMapScript.h:45</div></div>
-<div class="ttc" id="aa02651_html_a6d57376a08b6ff3944dd9a5930a492cba5b1fc91fb789f1e8de923abde3a8e3ad"><div class="ttname"><a href="../../df/de4/a02651.html#a6d57376a08b6ff3944dd9a5930a492cba5b1fc91fb789f1e8de923abde3a8e3ad">MAP_HALLS_OF_REFLECTION</a></div><div class="ttdeci">@ MAP_HALLS_OF_REFLECTION</div><div class="ttdef"><b>Definition:</b> AreaDefines.h:274</div></div>
-<div class="ttc" id="aa17505_html"><div class="ttname"><a href="../../d3/dd1/a17505.html">instance_halls_of_reflection</a></div><div class="ttdef"><b>Definition:</b> instance_halls_of_reflection.cpp:201</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  479</span>{</div>
+<div class="line"><span class="lineno">  480</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d0/d3d/a24367.html">npc_maghar_captive</a>();</div>
+<div class="line"><span class="lineno">  481</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../d3/d81/a24375.html">npc_creditmarker_visit_with_ancestors</a>();</div>
+<div class="line"><span class="lineno">  482</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../dd/d9b/a24383.html">npc_kurenai_captive</a>();</div>
+<div class="line"><span class="lineno">  483</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../dd/d6b/a24391.html">go_warmaul_prison</a>();</div>
+<div class="line"><span class="lineno">  484</span>}</div>
+<div class="ttc" id="aa24367_html"><div class="ttname"><a href="../../d0/d3d/a24367.html">npc_maghar_captive</a></div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:56</div></div>
+<div class="ttc" id="aa24375_html"><div class="ttname"><a href="../../d3/d81/a24375.html">npc_creditmarker_visit_with_ancestors</a></div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:214</div></div>
+<div class="ttc" id="aa24383_html"><div class="ttname"><a href="../../dd/d9b/a24383.html">npc_kurenai_captive</a></div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:283</div></div>
+<div class="ttc" id="aa24391_html"><div class="ttname"><a href="../../dd/d6b/a24391.html">go_warmaul_prison</a></div><div class="ttdef"><b>Definition:</b> zone_nagrand.cpp:455</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00274">MAP_HALLS_OF_REFLECTION</a>, and <a class="el" href="../../#l00045">RegisterInstanceScript</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="../../#l00182">AddNorthrendScripts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00122">AddOutlandScripts()</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Variable Documentation</h2>
-<a id="a412286b689bd324fedd65ddd8dde8afb" name="a412286b689bd324fedd65ddd8dde8afb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a412286b689bd324fedd65ddd8dde8afb">&#9670;&#160;</a></span>creatureData</h2>
+<a id="aa062949c44a2a3ecfbcdc3f2bfcac8c1" name="aa062949c44a2a3ecfbcdc3f2bfcac8c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa062949c44a2a3ecfbcdc3f2bfcac8c1">&#9670;&#160;</a></span>kurenaiAmbushA</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../dc/d33/a10189.html">ObjectData</a> const creatureData[]</td>
+          <td class="memname">float kurenaiAmbushA[] = {-1520.6f, 8468.4f, -4.1f}</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">=</div>
-<div class="line">{</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08ab836982141b048abbf9ee55bffb5807a">NPC_FALRIC</a>,                      <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63ab35e94d3f1c375ac318099e383e21d21">DATA_FALRIC</a>                      },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08af5a0440a5ae1174779baf4cd1fc5d28d">NPC_MARWYN</a>,                      <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab96ba8bed84beb930d0d88de6d091cd">DATA_MARWYN</a>                      },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../de/d35/a04325.html#a25a619e6b66096a4f05d048e4a96df08ad7b5f6d9b213f87c99f931b456390560">NPC_SYLVANAS_PART1</a>,              <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a2eb45d8e4a0a50dbcd24cafd79784792">DATA_SYLVANAS_PART1</a>              },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a1f9749ce092b04a7e81b0417a83dbbd9">NPC_DARK_RANGER_LORALEN</a>,         <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63ad8cddefe21079990b7cac1ad9872a465">DATA_DARK_RANGER_LORALEN</a>         },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d7/d66/a03134.html#a25a619e6b66096a4f05d048e4a96df08a3ecdbeb9c3ad1c0b48df2bdf1bc6a006">NPC_UTHER</a>,                       <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a517dcdefb038cf99abb413fce6f1cba6">DATA_UTHER</a>                       },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a2da6ef4d69e5bd387625b986b8039850">NPC_LICH_KING_EVENT</a>,             <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a5bbef16a9bb03d63e72496abfb8ecbae">DATA_LICH_KING_EVENT</a>             },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08af6e1a4ae1c8e89ac56000034b92e2624">NPC_FROSTSWORN_GENERAL</a>,          <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a2434bd858b0ee01e0097bd60fa936f41">DATA_FROSTSWORN_GENERAL</a>          },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a6192ce5c7f05b93952861ccc2aa47c3d">NPC_LICH_KING_BOSS</a>,              <a class="code hl_enumvalue" href="../../d6/df1/a04535.html#a0949059500641bc3e2571d93231518e0a7d1be3a006196888b236f5ba5e2f19dd">DATA_LICH_KING</a>                   },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../de/d35/a04325.html#a25a619e6b66096a4f05d048e4a96df08a8693f2333bc4b39058e7977b4b765147">NPC_SYLVANAS_PART2</a>,              <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a6f848e82ff1493d72a982f733503fa55">DATA_SYLVANAS_PART2</a>              },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a58aa6348137fad9a6844b7985d762a88">NPC_ALTAR_BUNNY</a>,                 <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a7128b117efe88df627ad872fba2b3f9e">DATA_ALTAR_BUNNY</a>                 },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a209992f40cdaed7ac1002b4cdf42eded">NPC_HIGH_CAPTAIN_JUSTIN_BARLETT</a>, <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab3c78f00d008a5edf0af59d016103bd">DATA_SHIP_CAPTAIN</a>                },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a4eb9519977379a55a0fce7d1d96af797">NPC_SKY_REAVER_KORM_BLACKSKAR</a>,   <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab3c78f00d008a5edf0af59d016103bd">DATA_SHIP_CAPTAIN</a>                },</div>
-<div class="line">    { 0,                               0                                }</div>
-<div class="line">}</div>
-<div class="ttc" id="aa03134_html_a25a619e6b66096a4f05d048e4a96df08a3ecdbeb9c3ad1c0b48df2bdf1bc6a006"><div class="ttname"><a href="../../d7/d66/a03134.html#a25a619e6b66096a4f05d048e4a96df08a3ecdbeb9c3ad1c0b48df2bdf1bc6a006">NPC_UTHER</a></div><div class="ttdeci">@ NPC_UTHER</div><div class="ttdef"><b>Definition:</b> culling_of_stratholme.h:75</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08a1f9749ce092b04a7e81b0417a83dbbd9"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a1f9749ce092b04a7e81b0417a83dbbd9">NPC_DARK_RANGER_LORALEN</a></div><div class="ttdeci">@ NPC_DARK_RANGER_LORALEN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:85</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08a209992f40cdaed7ac1002b4cdf42eded"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a209992f40cdaed7ac1002b4cdf42eded">NPC_HIGH_CAPTAIN_JUSTIN_BARLETT</a></div><div class="ttdeci">@ NPC_HIGH_CAPTAIN_JUSTIN_BARLETT</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:100</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08a2da6ef4d69e5bd387625b986b8039850"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a2da6ef4d69e5bd387625b986b8039850">NPC_LICH_KING_EVENT</a></div><div class="ttdeci">@ NPC_LICH_KING_EVENT</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:76</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08a4eb9519977379a55a0fce7d1d96af797"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a4eb9519977379a55a0fce7d1d96af797">NPC_SKY_REAVER_KORM_BLACKSKAR</a></div><div class="ttdeci">@ NPC_SKY_REAVER_KORM_BLACKSKAR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:101</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08a58aa6348137fad9a6844b7985d762a88"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a58aa6348137fad9a6844b7985d762a88">NPC_ALTAR_BUNNY</a></div><div class="ttdeci">@ NPC_ALTAR_BUNNY</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:102</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08a6192ce5c7f05b93952861ccc2aa47c3d"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08a6192ce5c7f05b93952861ccc2aa47c3d">NPC_LICH_KING_BOSS</a></div><div class="ttdeci">@ NPC_LICH_KING_BOSS</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:77</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08ab836982141b048abbf9ee55bffb5807a"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08ab836982141b048abbf9ee55bffb5807a">NPC_FALRIC</a></div><div class="ttdeci">@ NPC_FALRIC</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:74</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08af5a0440a5ae1174779baf4cd1fc5d28d"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08af5a0440a5ae1174779baf4cd1fc5d28d">NPC_MARWYN</a></div><div class="ttdeci">@ NPC_MARWYN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:75</div></div>
-<div class="ttc" id="aa04307_html_a25a619e6b66096a4f05d048e4a96df08af6e1a4ae1c8e89ac56000034b92e2624"><div class="ttname"><a href="../../d9/d4e/a04307.html#a25a619e6b66096a4f05d048e4a96df08af6e1a4ae1c8e89ac56000034b92e2624">NPC_FROSTSWORN_GENERAL</a></div><div class="ttdeci">@ NPC_FROSTSWORN_GENERAL</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:96</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a2434bd858b0ee01e0097bd60fa936f41"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a2434bd858b0ee01e0097bd60fa936f41">DATA_FROSTSWORN_GENERAL</a></div><div class="ttdeci">@ DATA_FROSTSWORN_GENERAL</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:38</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a2eb45d8e4a0a50dbcd24cafd79784792"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a2eb45d8e4a0a50dbcd24cafd79784792">DATA_SYLVANAS_PART1</a></div><div class="ttdeci">@ DATA_SYLVANAS_PART1</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:53</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a517dcdefb038cf99abb413fce6f1cba6"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a517dcdefb038cf99abb413fce6f1cba6">DATA_UTHER</a></div><div class="ttdeci">@ DATA_UTHER</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:55</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a5bbef16a9bb03d63e72496abfb8ecbae"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a5bbef16a9bb03d63e72496abfb8ecbae">DATA_LICH_KING_EVENT</a></div><div class="ttdeci">@ DATA_LICH_KING_EVENT</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:56</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a6f848e82ff1493d72a982f733503fa55"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a6f848e82ff1493d72a982f733503fa55">DATA_SYLVANAS_PART2</a></div><div class="ttdeci">@ DATA_SYLVANAS_PART2</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:57</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a7128b117efe88df627ad872fba2b3f9e"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a7128b117efe88df627ad872fba2b3f9e">DATA_ALTAR_BUNNY</a></div><div class="ttdeci">@ DATA_ALTAR_BUNNY</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:58</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63aab3c78f00d008a5edf0af59d016103bd"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab3c78f00d008a5edf0af59d016103bd">DATA_SHIP_CAPTAIN</a></div><div class="ttdeci">@ DATA_SHIP_CAPTAIN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:43</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63aab96ba8bed84beb930d0d88de6d091cd"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab96ba8bed84beb930d0d88de6d091cd">DATA_MARWYN</a></div><div class="ttdeci">@ DATA_MARWYN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:32</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63ab35e94d3f1c375ac318099e383e21d21"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63ab35e94d3f1c375ac318099e383e21d21">DATA_FALRIC</a></div><div class="ttdeci">@ DATA_FALRIC</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:31</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63ad8cddefe21079990b7cac1ad9872a465"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63ad8cddefe21079990b7cac1ad9872a465">DATA_DARK_RANGER_LORALEN</a></div><div class="ttdeci">@ DATA_DARK_RANGER_LORALEN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:54</div></div>
-<div class="ttc" id="aa04325_html_a25a619e6b66096a4f05d048e4a96df08a8693f2333bc4b39058e7977b4b765147"><div class="ttname"><a href="../../de/d35/a04325.html#a25a619e6b66096a4f05d048e4a96df08a8693f2333bc4b39058e7977b4b765147">NPC_SYLVANAS_PART2</a></div><div class="ttdeci">@ NPC_SYLVANAS_PART2</div><div class="ttdef"><b>Definition:</b> forge_of_souls.h:47</div></div>
-<div class="ttc" id="aa04325_html_a25a619e6b66096a4f05d048e4a96df08ad7b5f6d9b213f87c99f931b456390560"><div class="ttname"><a href="../../de/d35/a04325.html#a25a619e6b66096a4f05d048e4a96df08ad7b5f6d9b213f87c99f931b456390560">NPC_SYLVANAS_PART1</a></div><div class="ttdeci">@ NPC_SYLVANAS_PART1</div><div class="ttdef"><b>Definition:</b> forge_of_souls.h:46</div></div>
-<div class="ttc" id="aa04535_html_a0949059500641bc3e2571d93231518e0a7d1be3a006196888b236f5ba5e2f19dd"><div class="ttname"><a href="../../d6/df1/a04535.html#a0949059500641bc3e2571d93231518e0a7d1be3a006196888b236f5ba5e2f19dd">DATA_LICH_KING</a></div><div class="ttdeci">@ DATA_LICH_KING</div><div class="ttdef"><b>Definition:</b> trial_of_the_crusader.h:71</div></div>
-</div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00203">instance_halls_of_reflection::instance_halls_of_reflection()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00308">npc_kurenai_captive::npc_kurenai_captiveAI::SetGUID()</a>.</p>
 
 </div>
 </div>
-<a id="a1461582839e3b7fdbb7397e5d2086e31" name="a1461582839e3b7fdbb7397e5d2086e31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1461582839e3b7fdbb7397e5d2086e31">&#9670;&#160;</a></span>gameObjectData</h2>
+<a id="ae406cbcbcb2947b1f5ac7604043506b8" name="ae406cbcbcb2947b1f5ac7604043506b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae406cbcbcb2947b1f5ac7604043506b8">&#9670;&#160;</a></span>kurenaiAmbushB</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../dc/d33/a10189.html">ObjectData</a> const gameObjectData[]</td>
+          <td class="memname">float kurenaiAmbushB[] = {-1491.554321f, 8506.483398f, 1.248f}</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">=</div>
-<div class="line">{</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da5efbb3b471967803074801b3cf27780b">GO_FROSTMOURNE</a>,        <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aba24a18336ae1ec744d27f3034605899">DATA_FROSTMOURNE</a>        },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da84ed1ce610a2260b7892a436781f8966">GO_FROSTMOURNE_ALTAR</a>,  <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a2ea931313dd8201d1bc94abd37307a82">DATA_FROSTMOURNE_ALTAR</a>  },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da2f4baa51588549d50554525c74095fb1">GO_FRONT_DOOR</a>,         <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a8a68f1a18218e5d03370e092934741a1">DATA_FRONT_DOOR</a>         },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3dacbc75d8790f6231d2e7b607b2bc7cf83">GO_ARTHAS_DOOR</a>,        <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a71bba8e71607294e9d5459e2742cd227">DATA_ARTHAS_DOOR</a>        },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da070e32910aeb1dce992735c6771809df">GO_CAVE_IN</a>,            <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab8a61a9d0b4497b31123290461e52c5">DATA_CAVE_IN</a>            },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da77913f882a9f3a401a7634b02c577a68">GO_DOOR_BEFORE_THRONE</a>, <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63abebffe529644edc8fb1061791067b8f1">DATA_DOOR_BEFORE_THRONE</a> },</div>
-<div class="line">    { <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3daf2579f4494eb6281c52b732caf160a87">GO_DOOR_AFTER_THRONE</a>,  <a class="code hl_enumvalue" href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a0aebb36ba7fd941156dadbc9a60bd1fb">DATA_DOOR_AFTER_THRONE</a>  },</div>
-<div class="line">    { 0,                     0                       }</div>
-<div class="line">}</div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3da070e32910aeb1dce992735c6771809df"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da070e32910aeb1dce992735c6771809df">GO_CAVE_IN</a></div><div class="ttdeci">@ GO_CAVE_IN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:113</div></div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3da2f4baa51588549d50554525c74095fb1"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da2f4baa51588549d50554525c74095fb1">GO_FRONT_DOOR</a></div><div class="ttdeci">@ GO_FRONT_DOOR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:111</div></div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3da5efbb3b471967803074801b3cf27780b"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da5efbb3b471967803074801b3cf27780b">GO_FROSTMOURNE</a></div><div class="ttdeci">@ GO_FROSTMOURNE</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:109</div></div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3da77913f882a9f3a401a7634b02c577a68"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da77913f882a9f3a401a7634b02c577a68">GO_DOOR_BEFORE_THRONE</a></div><div class="ttdeci">@ GO_DOOR_BEFORE_THRONE</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:114</div></div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3da84ed1ce610a2260b7892a436781f8966"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3da84ed1ce610a2260b7892a436781f8966">GO_FROSTMOURNE_ALTAR</a></div><div class="ttdeci">@ GO_FROSTMOURNE_ALTAR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:110</div></div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3dacbc75d8790f6231d2e7b607b2bc7cf83"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3dacbc75d8790f6231d2e7b607b2bc7cf83">GO_ARTHAS_DOOR</a></div><div class="ttdeci">@ GO_ARTHAS_DOOR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:112</div></div>
-<div class="ttc" id="aa04307_html_a11b4fe9f4efc221e06a058a1b6650e3daf2579f4494eb6281c52b732caf160a87"><div class="ttname"><a href="../../d9/d4e/a04307.html#a11b4fe9f4efc221e06a058a1b6650e3daf2579f4494eb6281c52b732caf160a87">GO_DOOR_AFTER_THRONE</a></div><div class="ttdeci">@ GO_DOOR_AFTER_THRONE</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:115</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a0aebb36ba7fd941156dadbc9a60bd1fb"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a0aebb36ba7fd941156dadbc9a60bd1fb">DATA_DOOR_AFTER_THRONE</a></div><div class="ttdeci">@ DATA_DOOR_AFTER_THRONE</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:69</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a2ea931313dd8201d1bc94abd37307a82"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a2ea931313dd8201d1bc94abd37307a82">DATA_FROSTMOURNE_ALTAR</a></div><div class="ttdeci">@ DATA_FROSTMOURNE_ALTAR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:64</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a71bba8e71607294e9d5459e2742cd227"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a71bba8e71607294e9d5459e2742cd227">DATA_ARTHAS_DOOR</a></div><div class="ttdeci">@ DATA_ARTHAS_DOOR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:66</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63a8a68f1a18218e5d03370e092934741a1"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63a8a68f1a18218e5d03370e092934741a1">DATA_FRONT_DOOR</a></div><div class="ttdeci">@ DATA_FRONT_DOOR</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:65</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63aab8a61a9d0b4497b31123290461e52c5"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aab8a61a9d0b4497b31123290461e52c5">DATA_CAVE_IN</a></div><div class="ttdeci">@ DATA_CAVE_IN</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:67</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63aba24a18336ae1ec744d27f3034605899"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63aba24a18336ae1ec744d27f3034605899">DATA_FROSTMOURNE</a></div><div class="ttdeci">@ DATA_FROSTMOURNE</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:63</div></div>
-<div class="ttc" id="aa04307_html_af5baa506e65b4caa6be6d1c6661dfe63abebffe529644edc8fb1061791067b8f1"><div class="ttname"><a href="../../d9/d4e/a04307.html#af5baa506e65b4caa6be6d1c6661dfe63abebffe529644edc8fb1061791067b8f1">DATA_DOOR_BEFORE_THRONE</a></div><div class="ttdeci">@ DATA_DOOR_BEFORE_THRONE</div><div class="ttdef"><b>Definition:</b> halls_of_reflection.h:68</div></div>
-</div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00203">instance_halls_of_reflection::instance_halls_of_reflection()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00345">npc_kurenai_captive::npc_kurenai_captiveAI::WaypointReached()</a>.</p>
+
+</div>
+</div>
+<a id="ae32e4397b99880f7a5c6abf419f311ed" name="ae32e4397b99880f7a5c6abf419f311ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae32e4397b99880f7a5c6abf419f311ed">&#9670;&#160;</a></span>m_afAmbushA</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float m_afAmbushA[] = {-1568.805786f, 8533.873047f, 1.958f}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00060">npc_maghar_captive::OnQuestAccept()</a>.</p>
+
+</div>
+</div>
+<a id="ad37d6fb6fab11f73d99eb4c0d48e9162" name="ad37d6fb6fab11f73d99eb4c0d48e9162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad37d6fb6fab11f73d99eb4c0d48e9162">&#9670;&#160;</a></span>m_afAmbushB</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float m_afAmbushB[] = {-1491.554321f, 8506.483398f, 1.248f}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="../../#l00118">npc_maghar_captive::npc_maghar_captiveAI::WaypointReached()</a>.</p>
 
 </div>
 </div>
@@ -495,8 +535,8 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_b9fdea5361312dcaf0b39717af8c62fd.html">FrozenHalls</a></li><li class="navelem"><a class="el" href="../../dir_9c007a21945c267a2c2f47a9c36aeced.html">HallsOfReflection</a></li><li class="navelem"><a class="el" href="../../d7/d12/a04298.html">instance_halls_of_reflection.cpp</a></li>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_aa56e8ce1c3e0d32a59f1a16b86dbc72.html">Outland</a></li><li class="navelem"><a class="el" href="../../d7/d12/a04298.html">zone_nagrand.cpp</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:33:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

@@ -1,6 +1,6 @@
 var a23331 =
 [
-    [ "OnPeriodic", "d4/d6a/a23331.html#a4d3d6350a06b6c7382792670c04e38e1", null ],
-    [ "PrepareAuraScript", "d4/d6a/a23331.html#ac9231c238adf7e733d55bc6098daddc0", null ],
-    [ "Register", "d4/d6a/a23331.html#aa6aa32b3adc89ac405f071fa9b804778", null ]
+    [ "PrepareSpellScript", "d4/d6a/a23331.html#a7e03b63174511ed4c3e78c99b781f8f2", null ],
+    [ "Register", "d4/d6a/a23331.html#aaed4b5d67dbd06cb0a1adc91aa873247", null ],
+    [ "RemoveSpines", "d4/d6a/a23331.html#a076b056328ba6181a6ec907f21258f9d", null ]
 ];

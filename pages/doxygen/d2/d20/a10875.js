@@ -1,12 +1,12 @@
 var a10875 =
 [
-    [ "ItemScript", "d2/d20/a10875.html#afed37ed2bb8b2fda6e40b3a3469ef966", null ],
-    [ "IsDatabaseBound", "d2/d20/a10875.html#ae0ae6754a17b88deaf3648b74a58bb9d", null ],
-    [ "OnCastItemCombatSpell", "d2/d20/a10875.html#a08a73378706fdfb0cee5e6214060ad1b", null ],
-    [ "OnExpire", "d2/d20/a10875.html#a2ac915f9f966df87a963a328363deb77", null ],
-    [ "OnGossipSelect", "d2/d20/a10875.html#a78b540902816ee3b3f9a6b108aa155ab", null ],
-    [ "OnGossipSelectCode", "d2/d20/a10875.html#a0832c990b3efbb6310014937f4425996", null ],
-    [ "OnQuestAccept", "d2/d20/a10875.html#a87ab2f706bbb4e71921852d1ae6d78c7", null ],
-    [ "OnRemove", "d2/d20/a10875.html#a1c8d706593fce54b1e4627493c38a6d3", null ],
-    [ "OnUse", "d2/d20/a10875.html#a0e45d02f07def65de2eb94735189e7f5", null ]
+    [ "BattlefieldScript", "d2/d20/a10875.html#a8b975d588e1b44aecebcbbb1b547d02c", null ],
+    [ "IsDatabaseBound", "d2/d20/a10875.html#a3d02622460b0fcc0ae0d5d559fe5f436", null ],
+    [ "OnBattlefieldBeforeInvitePlayerToWar", "d2/d20/a10875.html#ac0c199050fba1f6e991783bd2d2efdc2", null ],
+    [ "OnBattlefieldPlayerEnterZone", "d2/d20/a10875.html#adf7c217eadc6106b1ce3c353a411edf8", null ],
+    [ "OnBattlefieldPlayerJoinWar", "d2/d20/a10875.html#a2f2a9de94a8e8f60d04e956b4479cf16", null ],
+    [ "OnBattlefieldPlayerKill", "d2/d20/a10875.html#a835001d04260cafe35021108e2ede851", null ],
+    [ "OnBattlefieldPlayerLeaveWar", "d2/d20/a10875.html#a3e88ff9ad3772d558ab72123127a550e", null ],
+    [ "OnBattlefieldPlayerLeaveZone", "d2/d20/a10875.html#a3b274755aaded2d99bcf5e12a2f2de4c", null ],
+    [ "OnBattlefieldWarEnd", "d2/d20/a10875.html#ab4ed21627320723b18a09dbc4c7f6baa", null ]
 ];

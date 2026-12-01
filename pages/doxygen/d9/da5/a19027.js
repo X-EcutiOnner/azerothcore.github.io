@@ -1,11 +1,9 @@
 var a19027 =
 [
-    [ "npc_valithria_cloudAI", "d9/da5/a19027.html#a5b550d0154f302cecc509fbd868a53bb", null ],
-    [ "AttackStart", "d9/da5/a19027.html#a5835d5ba19e1480016e585c1e49489c9", null ],
-    [ "EnterEvadeMode", "d9/da5/a19027.html#a346fd998d41451d7d1e605afdb13b65c", null ],
-    [ "MoveInLineOfSight", "d9/da5/a19027.html#a8d4c8d082f12b96b2b77447d0b942c2c", null ],
-    [ "Reset", "d9/da5/a19027.html#abca34d7285ef23c062006df8f8ae6d53", null ],
-    [ "UpdateAI", "d9/da5/a19027.html#a6908f5731915bf7d15bb4921c960aa30", null ],
-    [ "_events", "d9/da5/a19027.html#afc5c9299d7f1f73c087a19dcfb19e096", null ],
-    [ "_instance", "d9/da5/a19027.html#a20cc2bba9d1005cc93b55dfba8bfbcf3", null ]
+    [ "DelayedCastEvent", "d9/da5/a19027.html#a96b86f3f1ee23d6f25ec3c13f9a03235", null ],
+    [ "Execute", "d9/da5/a19027.html#ae2925429b3049e44d2afd2e8b990af71", null ],
+    [ "_despawnTime", "d9/da5/a19027.html#afcaeafb72df77c36b5496588c219fac4", null ],
+    [ "_originalCaster", "d9/da5/a19027.html#adb07c24a947d59d2ef1f61b8ab18d328", null ],
+    [ "_spellId", "d9/da5/a19027.html#abe28a6749101233302634ed226a289e8", null ],
+    [ "_trigger", "d9/da5/a19027.html#a85471a151a3165cc906f3a41103c3f5d", null ]
 ];

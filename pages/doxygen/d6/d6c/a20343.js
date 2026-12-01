@@ -1,9 +1,8 @@
 var a20343 =
 [
-    [ "npc_freya_ward_summon", "d6/d6c/a20343.html#ad88b954bbbb68988915ec165ccb0a3dd", null ],
-    [ "CanAIAttack", "d6/d6c/a20343.html#a6b91ab899f11e3d6f9907b73476fa61f", null ],
-    [ "IsSummonedBy", "d6/d6c/a20343.html#ab6c7cab698470dafd14a0ed2ddd94eca", null ],
-    [ "JustEngagedWith", "d6/d6c/a20343.html#a52ca4242be249900f94d918dbc4df6c3", null ],
-    [ "Reset", "d6/d6c/a20343.html#ae2e600ad8cae543bdb4b7f7b9c4c626a", null ],
-    [ "UpdateAI", "d6/d6c/a20343.html#a175d2ca7a28ab998860fdce324c48c7e", null ]
+    [ "OnPeriodic", "d6/d6c/a20343.html#a56d101b26b220994aeb035e5fbc1f26e", null ],
+    [ "OnRemove", "d6/d6c/a20343.html#ac6d961793ddb6423540da9d97e016b82", null ],
+    [ "PrepareAuraScript", "d6/d6c/a20343.html#a9384a764bf9c48d12e7f62af99897ce4", null ],
+    [ "Register", "d6/d6c/a20343.html#a69f5474dacdf220ffebe18bd5cf8a32f", null ],
+    [ "Validate", "d6/d6c/a20343.html#a11d985c5e17c8b3cb34096000fda66ac", null ]
 ];

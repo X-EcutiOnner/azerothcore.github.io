@@ -1,7 +1,7 @@
 var a14271 =
 [
-    [ "HandleHit", "d3/d56/a14271.html#aa06c722fbd75f11fa3ba43c77e68f15f", null ],
-    [ "Load", "d3/d56/a14271.html#affe2cd261752db89b1b418eb18a3370c", null ],
-    [ "PrepareSpellScript", "d3/d56/a14271.html#a90a11fb3309325c93e7c052e172a0d0b", null ],
-    [ "Register", "d3/d56/a14271.html#aaadaf49a3757e78d69ffc32768945d16", null ]
+    [ "npc_deathstalker_erlandAI", "dd/d9a/a14275.html", "dd/d9a/a14275" ],
+    [ "npc_deathstalker_erland", "d3/d56/a14271.html#ad49faf068e982f245f0d1e21f0700c40", null ],
+    [ "GetAI", "d3/d56/a14271.html#ab59235f212ddb985056cb8e32719b723", null ],
+    [ "OnQuestAccept", "d3/d56/a14271.html#a81b20bc8c7249a59d69ba63ab32a5f06", null ]
 ];

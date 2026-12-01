@@ -1,29 +1,25 @@
 var a02609 =
 [
-    [ "HashMapHolder< T >", "d3/db8/a09373.html", "d3/db8/a09373" ],
-    [ "AddObject", "df/d40/a02609.html#a0726eba7e71a7c6d4f6f90b4dfb410f8", null ],
-    [ "AddObject", "df/d40/a02609.html#a2f3be0f1bc71493623f991ad879c8be4", null ],
-    [ "FindConnectedPlayer", "df/d40/a02609.html#a354f7e7aaf4b12d6ad8fe8ef6291eaa0", null ],
-    [ "FindPlayer", "df/d40/a02609.html#a9ede56180a13f102ad195136eadb97ee", null ],
-    [ "FindPlayerByLowGUID", "df/d40/a02609.html#a106c85352229fc2c097d9e021b4ce297", null ],
-    [ "FindPlayerByName", "df/d40/a02609.html#af5cb6806842c9689cf1d5f43ffdc4b0a", null ],
-    [ "GetCorpse", "df/d40/a02609.html#ad7a6a08850b890d65a5e38a77ef92502", null ],
-    [ "GetCreature", "df/d40/a02609.html#a8d1cda6b98832b29fcb437c654fd8ae9", null ],
-    [ "GetCreatureOrPetOrVehicle", "df/d40/a02609.html#ae98f0c5bc69acfddbb05d43599b07195", null ],
-    [ "GetDynamicObject", "df/d40/a02609.html#aad91cd58924cc8a34170b5a5c34ebe77", null ],
-    [ "GetGameObject", "df/d40/a02609.html#a351a9637e0759a657f3e8fbe3ad0f19f", null ],
-    [ "GetObjectByTypeMask", "df/d40/a02609.html#a1de63315bb66841e4273ec610b884939", null ],
-    [ "GetPet", "df/d40/a02609.html#ace68e06f8fc640d94eca642f91b4598e", null ],
-    [ "GetPlayer", "df/d40/a02609.html#a86236181ddfead8560067378e385f244", null ],
-    [ "GetPlayer", "df/d40/a02609.html#a46ef20a69ae5c8540a899fe8cdaa999e", null ],
-    [ "GetPlayers", "df/d40/a02609.html#a868ecab21b3e6e3ac68beed32f4ea793", null ],
-    [ "GetSpawnedCreatureByDBGUID", "df/d40/a02609.html#a4cebdea9476a004a8a1bd57c40d1f3ae", null ],
-    [ "GetSpawnedGameObjectByDBGUID", "df/d40/a02609.html#a6639665d2704cbd06727004567caac15", null ],
-    [ "GetTransport", "df/d40/a02609.html#a4ba6a4a32822e288697d9afd5e67fca7", null ],
-    [ "GetUnit", "df/d40/a02609.html#a1cb1e2f3906c3bd150a0d18377253d16", null ],
-    [ "GetWorldObject", "df/d40/a02609.html#a970c7277a8e1bb7b65f78fdee825b2cc", null ],
-    [ "RemoveObject", "df/d40/a02609.html#a43f4538cfa587672688705f6f7a60edc", null ],
-    [ "RemoveObject", "df/d40/a02609.html#ad72db398e2ff25a82a93e89fb67c56ff", null ],
-    [ "SaveAllPlayers", "df/d40/a02609.html#a0fba0222d2e46026727c6e898a7f35bc", null ],
-    [ "UpdatePlayerNameMapReference", "df/d40/a02609.html#a8a088e6967b9972662d788beffba14d4", null ]
+    [ "SpawnGroupTemplateData", "de/d6e/a10463.html", "de/d6e/a10463" ],
+    [ "SpawnData", "da/db4/a10467.html", "da/db4/a10467" ],
+    [ "SpawnGroupFlags", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567", [
+      [ "SPAWNGROUP_FLAG_NONE", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567a8e60132edd361c998c88ad58f487ff01", null ],
+      [ "SPAWNGROUP_FLAG_SYSTEM", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567ac7f000051c11e8e64e44d8e559df0769", null ],
+      [ "SPAWNGROUP_FLAG_COMPATIBILITY_MODE", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567a425a0006a686cbb29860ce5ada6e6dc7", null ],
+      [ "SPAWNGROUP_FLAG_MANUAL_SPAWN", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567a417fbb81820d8e43c7975f6e101f64da", null ],
+      [ "SPAWNGROUP_FLAG_DYNAMIC_SPAWN_RATE", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567a08739c177a3fc0d8fefdd0952cbdb81f", null ],
+      [ "SPAWNGROUP_FLAG_ESCORTQUESTNPC", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567aed165c7835a95c52ad8dd1f9b56719c1", null ],
+      [ "SPAWNGROUP_FLAG_ALL", "df/d40/a02609.html#a4d92d9f9c1ddb3ba951f249d8c3a9567a0d4be6bc9136b5fa19e8ba1146bfe5e6", null ]
+    ] ],
+    [ "SpawnObjectType", "df/d40/a02609.html#aca6d138cc8cbaa4fbb8366f26ecc6178", [
+      [ "SPAWN_TYPE_CREATURE", "df/d40/a02609.html#aca6d138cc8cbaa4fbb8366f26ecc6178a9c8e9a64f5a962ba5e1c699347c9a095", null ],
+      [ "SPAWN_TYPE_GAMEOBJECT", "df/d40/a02609.html#aca6d138cc8cbaa4fbb8366f26ecc6178a4986d513041762627e4ec53cb8ed2fa6", null ],
+      [ "SPAWN_TYPE_MAX", "df/d40/a02609.html#aca6d138cc8cbaa4fbb8366f26ecc6178a7fac2ccc2b6c53a62bd265c85b74278f", null ]
+    ] ],
+    [ "SpawnObjectTypeMask", "df/d40/a02609.html#a8d96153354cfa6d243ff15afdd439ab1", [
+      [ "SPAWN_TYPEMASK_CREATURE", "df/d40/a02609.html#a8d96153354cfa6d243ff15afdd439ab1a871f80356238edfc1535510a303f4ee2", null ],
+      [ "SPAWN_TYPEMASK_GAMEOBJECT", "df/d40/a02609.html#a8d96153354cfa6d243ff15afdd439ab1adfa26ca9fc2b3160505b0766be0da326", null ],
+      [ "SPAWN_TYPEMASK_ALL", "df/d40/a02609.html#a8d96153354cfa6d243ff15afdd439ab1ae97f493d106f1ed915209a294b4f4108", null ]
+    ] ],
+    [ "SPAWNGROUP_MAP_UNSET", "df/d40/a02609.html#a9041bb5e3b05220cb101faac61b48fd7", null ]
 ];

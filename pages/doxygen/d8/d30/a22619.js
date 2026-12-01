@@ -1,5 +1,7 @@
 var a22619 =
 [
-    [ "achievement_wg_didnt_stand_a_chance", "d8/d30/a22619.html#afb397c74f00d1f5c59a24ef74b0cd1cd", null ],
-    [ "OnCheck", "d8/d30/a22619.html#ae575bae454689e05c161e8480a13fa18", null ]
+    [ "HandleDummy", "d8/d30/a22619.html#acdf98990ad575fec751a541cac3bcffa", null ],
+    [ "PrepareSpellScript", "d8/d30/a22619.html#a2b9c56df8d6b2d5dcf0ebf952f7a16fd", null ],
+    [ "Register", "d8/d30/a22619.html#ac628b5ddf18bae3b18b2512f1a92149f", null ],
+    [ "Validate", "d8/d30/a22619.html#a3f7a01fcf8ef7cb151e29406b2b682a9", null ]
 ];

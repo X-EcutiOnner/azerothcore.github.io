@@ -1,8 +1,6 @@
 var a17955 =
 [
-    [ "npc_muradin_bronzebeard_iccAI", "dd/d6c/a17959.html", "dd/d6c/a17959" ],
-    [ "npc_muradin_bronzebeard_icc", "db/dc1/a17955.html#a7e4cecb0f4cabf024794045ed20e3563", null ],
-    [ "GetAI", "db/dc1/a17955.html#ab2b6a0bb1b8626e5a4064b9412234f4b", null ],
-    [ "OnGossipHello", "db/dc1/a17955.html#a7fb9838521dbae6ac0a8bb4ac1e07c37", null ],
-    [ "OnGossipSelect", "db/dc1/a17955.html#a46c4893be723a848d985ff55e28d55a2", null ]
+    [ "FilterTargets", "db/dc1/a17955.html#a7abb4397b5fcf956bf31fa4dc9960ece", null ],
+    [ "PrepareSpellScript", "db/dc1/a17955.html#a8e9d81b34e05506569f4b910c1958de3", null ],
+    [ "Register", "db/dc1/a17955.html#aa80980c3f68abcb0fac7a41172f70012", null ]
 ];

@@ -1,8 +1,6 @@
 var a16611 =
 [
-    [ "RestoreFight", "d1/df8/a16611.html#a0149cccce8c3120b1e988e9a7c96f75c", null ],
-    [ "RestoreFight", "d1/df8/a16611.html#a0149cccce8c3120b1e988e9a7c96f75c", null ],
-    [ "Execute", "d1/df8/a16611.html#a019eb3c08dc8c3b97fc27b989ec8ab77", null ],
-    [ "Execute", "d1/df8/a16611.html#a019eb3c08dc8c3b97fc27b989ec8ab77", null ],
-    [ "_owner", "d1/df8/a16611.html#ae35c9b4547fcd7e8ea0f4b6ee4c637a0", null ]
+    [ "npc_anub_ar_crusher_necromancer", "d1/df8/a16611.html#a469d30b357551c4ce77f040bea79e951", null ],
+    [ "DoEngagedWith", "d1/df8/a16611.html#ab83cd9a16b191547f9307b80d8c697f6", null ],
+    [ "DoEvent", "d1/df8/a16611.html#a67889b3a207ab26b7895e2f7996359b1", null ]
 ];

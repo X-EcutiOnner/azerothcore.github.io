@@ -1,7 +1,6 @@
 var a16559 =
 [
-    [ "HandleScriptEffect", "df/d68/a16559.html#a6f21f546303327f2d32f1dbc03dc21d9", null ],
-    [ "PrepareSpellScript", "df/d68/a16559.html#a392c40d469c3c1e816d5dc364fde824c", null ],
-    [ "Register", "df/d68/a16559.html#aa59c26b25ca0f440de36e450adf050a5", null ],
-    [ "Validate", "df/d68/a16559.html#a370f83112d901f9565734b11d12858f4", null ]
+    [ "PrepareSpellScript", "df/d68/a16559.html#a74a2601e2c160bb4a9b18d421775e6b3", null ],
+    [ "Register", "df/d68/a16559.html#a17a07973a3c043683fc4fe0d1fc45156", null ],
+    [ "SetDest", "df/d68/a16559.html#a3751a14d6e36140ee368d8ded6df03ee", null ]
 ];

@@ -1,5 +1,4 @@
 var a00971 =
 [
-    [ "ArenaScore", "dc/d48/a07721.html", "dc/d48/a07721" ],
-    [ "ArenaTeamScore", "de/d5b/a07725.html", "de/d5b/a07725" ]
+    [ "GetDebugPermissionString", "d0/d3c/a00971.html#ad45fe4229235a57fc4952a69ede78410", null ]
 ];

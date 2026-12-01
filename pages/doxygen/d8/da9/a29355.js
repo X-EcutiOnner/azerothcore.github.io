@@ -1,4 +1,7 @@
 var a29355 =
 [
-    [ "base", "d8/da9/a29355.html#aecccbaadaaf541b2bbdb85d8ea08d0bd", null ]
+    [ "bit_index", "d8/da9/a29355.html#a1e5cb3fc001169a204507a084435a211", null ],
+    [ "ID", "d8/da9/a29355.html#a63fe7a87e019780d20e86e48efb02eac", null ],
+    [ "nameFemale", "d8/da9/a29355.html#ad0380caf2526715faaddc9330062d90a", null ],
+    [ "nameMale", "d8/da9/a29355.html#a74a767731c96d3d815ddde5a06f68599", null ]
 ];

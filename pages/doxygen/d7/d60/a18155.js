@@ -1,8 +1,6 @@
 var a18155 =
 [
-    [ "HandlePeriodic", "d7/d60/a18155.html#a5ff571c616b69bb50c736622feb9ed96", null ],
-    [ "HandleRemove", "d7/d60/a18155.html#a624887bb5e6d8b72d6c0591661d6ba38", null ],
-    [ "PrepareAuraScript", "d7/d60/a18155.html#a1b140274e283dd95e28fcb773e30f965", null ],
-    [ "Register", "d7/d60/a18155.html#abcce83ef6ecbe539a3d8eaef83fb2d33", null ],
-    [ "Validate", "d7/d60/a18155.html#a94c644e730c51c8edb6a74d68d6228a8", null ]
+    [ "npc_igb_ship_crewAI", "df/db6/a18159.html", "df/db6/a18159" ],
+    [ "npc_igb_ship_crew", "d7/d60/a18155.html#a5f4380aba94766a6a75b97026998b881", null ],
+    [ "GetAI", "d7/d60/a18155.html#a48955817e21a01a726b50685b467c229", null ]
 ];

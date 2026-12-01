@@ -1,7 +1,7 @@
 var a13043 =
 [
-    [ "HandlePeriodic", "d8/d3d/a13043.html#a72e043202c587e6c12d0b36d679cd071", null ],
-    [ "PrepareAuraScript", "d8/d3d/a13043.html#a7ca007283e34855ee825ae160653f4a3", null ],
-    [ "Register", "d8/d3d/a13043.html#aebad39c65167042be8db3c3a1811a235", null ],
-    [ "Validate", "d8/d3d/a13043.html#aaf87c4052fd5408f7e34e2e14500e813", null ]
+    [ "boss_urok_doomhowl", "d8/d3d/a13043.html#af1ee215f3d8d6471587ef184bdb0d47c", null ],
+    [ "InitializeAI", "d8/d3d/a13043.html#acb14f233eff038e0cc2ef0b44cac5357", null ],
+    [ "JustEngagedWith", "d8/d3d/a13043.html#a99ff79eceb18dc3df8b39c2dd702a0a6", null ],
+    [ "UpdateAI", "d8/d3d/a13043.html#aff302dd58a2f0ef8d801b0b6813d3233", null ]
 ];

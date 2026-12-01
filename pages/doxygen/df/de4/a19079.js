@@ -1,8 +1,6 @@
 var a19079 =
 [
-    [ "DecayPeriodicTimer", "df/de4/a19079.html#a314ac33692cc352c490ec3d87177d67a", null ],
-    [ "Load", "df/de4/a19079.html#af5a498253c4c382df3b2462a30448a64", null ],
-    [ "PrepareAuraScript", "df/de4/a19079.html#ac5d4ee199b49e04499997355ac054554", null ],
-    [ "Register", "df/de4/a19079.html#a1b59480ce384f09cecd47872b39cf3c5", null ],
-    [ "_decayRate", "df/de4/a19079.html#a20c696ff06f9b48451d9eac43ccf5416", null ]
+    [ "npc_valithria_cloudAI", "d9/dd6/a19083.html", "d9/dd6/a19083" ],
+    [ "npc_valithria_cloud", "df/de4/a19079.html#a11d1bdc4c6e8210e2d0706f33d369dde", null ],
+    [ "GetAI", "df/de4/a19079.html#afeff905cec1245dbac6fa59673aef015", null ]
 ];

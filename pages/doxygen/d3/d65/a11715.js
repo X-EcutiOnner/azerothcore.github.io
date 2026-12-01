@@ -1,6 +1,6 @@
 var a11715 =
 [
-    [ "QuestConfirmAcceptClient", "d3/d65/a11715.html#ac45767c9cf0e197e185a8936598fc9ea", null ],
-    [ "Read", "d3/d65/a11715.html#a483980152418879fd1a55db2fa4bf68a", null ],
-    [ "QuestId", "d3/d65/a11715.html#a25b4b779fdf9e642b2fe13faf03d50b1", null ]
+    [ "NameQuery", "d3/d65/a11715.html#a7dc5a2dceb475303db4b4ab0c0a6d23c", null ],
+    [ "Read", "d3/d65/a11715.html#ae4a16ebe5372214d3aec65b056a9426e", null ],
+    [ "Guid", "d3/d65/a11715.html#a52528a68f1c86196e7428f196f93d12b", null ]
 ];

@@ -1,4 +1,7 @@
 var a01838 =
 [
-    [ "WardenPayloadMgr", "d6/d02/a12437.html", "d6/d02/a12437" ]
+    [ "canCreateExtraItems", "db/d09/a01838.html#a49687e255d65fa15dac5e6a428c5739d", null ],
+    [ "CanCreatePerfectItem", "db/d09/a01838.html#a818c557864790091814604b6d2175e52", null ],
+    [ "LoadSkillExtraItemTable", "db/d09/a01838.html#a3244d04018405bafe21acc8bc96cc743", null ],
+    [ "LoadSkillPerfectItemTable", "db/d09/a01838.html#a121df170a82be5ab5b05999a6be27b69", null ]
 ];

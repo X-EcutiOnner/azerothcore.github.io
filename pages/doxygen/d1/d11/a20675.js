@@ -1,7 +1,6 @@
 var a20675 =
 [
-    [ "HandleScript", "d1/d11/a20675.html#a760bb60198017605111d02af98c827b1", null ],
-    [ "PrepareSpellScript", "d1/d11/a20675.html#a6128956f1037b62fff2e6f10ec22d956", null ],
-    [ "Register", "d1/d11/a20675.html#ae445c98f5543df2f45b77b6cd54d58e7", null ],
-    [ "Validate", "d1/d11/a20675.html#a3bb460d50928bd1b57566dd6a50fa5cd", null ]
+    [ "FilterTargets", "d1/d11/a20675.html#a16c036791c9dc94490d0504d6e530bad", null ],
+    [ "PrepareSpellScript", "d1/d11/a20675.html#a0c1a162a3dfb2b508f9efaebe478ca74", null ],
+    [ "Register", "d1/d11/a20675.html#a061c3091e981f09d20016c4f523f3c17", null ]
 ];

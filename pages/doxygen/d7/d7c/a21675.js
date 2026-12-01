@@ -1,7 +1,18 @@
 var a21675 =
 [
-    [ "npc_azure_spellbreaker", "d7/d7c/a21675.html#ae884adc9619d3458d81a2029bd490893", null ],
-    [ "Reset", "d7/d7c/a21675.html#a32e4674bac67f1a259c68c32ef0d1358", null ],
-    [ "UpdateAI", "d7/d7c/a21675.html#a938a93a71490bb42158e2215d125509f", null ],
-    [ "_events", "d7/d7c/a21675.html#a9f526cff54cb949cc68046e7816c3c89", null ]
+    [ "boss_ichoron", "d7/d7c/a21675.html#abdcfe5b89cb1e2413de309a316e472f8", null ],
+    [ "DoAction", "d7/d7c/a21675.html#abe3d4e3f3c435f7cbe5b5b00c5dbb190", null ],
+    [ "DoExplodeCompleted", "d7/d7c/a21675.html#ae56fae748297a02404b984277a1dd25f", null ],
+    [ "EnterEvadeMode", "d7/d7c/a21675.html#a635d040533afa80e293ba9dbc141152a", null ],
+    [ "IchoronDoCastToAllHostilePlayers", "d7/d7c/a21675.html#aadcf249665816ada6c2efa7f30f743f0", null ],
+    [ "JustDied", "d7/d7c/a21675.html#ac85c574360da81216074b32dc9d40f74", null ],
+    [ "JustEngagedWith", "d7/d7c/a21675.html#ae5353b8cf2d14b169c6d65064d81d0e4", null ],
+    [ "JustSummoned", "d7/d7c/a21675.html#a45f9889887270ea51af6dcb1379408a9", null ],
+    [ "KilledUnit", "d7/d7c/a21675.html#a2bf779fb863f09654d51fdb37af6ed47", null ],
+    [ "MoveInLineOfSight", "d7/d7c/a21675.html#a4e323050c78bd1b95f691d0edc4fea3f", null ],
+    [ "Reset", "d7/d7c/a21675.html#aa3ea79b6cb639d659868e9ddd0e97df1", null ],
+    [ "SummonedCreatureDespawn", "d7/d7c/a21675.html#aaabedddd146e71e51db11772c635f8a2", null ],
+    [ "UpdateAI", "d7/d7c/a21675.html#a7f1902ff2071f4f1a6232d6970a0b6b0", null ],
+    [ "_isExploded", "d7/d7c/a21675.html#a23180ff62429fd94a08627f40ce5cbde", null ],
+    [ "_isFrenzy", "d7/d7c/a21675.html#a02f51f706c2183708ae29a990379e25a", null ]
 ];

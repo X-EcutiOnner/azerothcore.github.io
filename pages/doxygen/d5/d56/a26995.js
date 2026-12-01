@@ -1,10 +1,7 @@
 var a26995 =
 [
-    [ "spell_pal_improved_aura", "d5/d56/a26995.html#a4bc4b78ce3aab5ba4b5e6a009910cf7c", null ],
-    [ "HandleEffectApply", "d5/d56/a26995.html#a441952100c103ccdf84c58827669faac", null ],
-    [ "HandleEffectRemove", "d5/d56/a26995.html#aad7c1d2b5722523e119ff7dbe27ceb30", null ],
-    [ "PrepareAuraScript", "d5/d56/a26995.html#a4b35f298000b2a6cc530644018d4d7e4", null ],
-    [ "Register", "d5/d56/a26995.html#a148b20ba206ba69d2dcd84abbf7d17af", null ],
-    [ "Validate", "d5/d56/a26995.html#aa5450660ba559f31a815f4f2a4452fbc", null ],
-    [ "_spellId", "d5/d56/a26995.html#a9b7b9b73a0e6cacc917aedebdf789901", null ]
+    [ "HandleScriptEffect", "d5/d56/a26995.html#a6c1ac025fa93caa08737387a18003612", null ],
+    [ "PrepareSpellScript", "d5/d56/a26995.html#acb5ad05212399b06ed9bb64bb9203069", null ],
+    [ "Register", "d5/d56/a26995.html#afbf989d514c308f466ecfd9957d2d177", null ],
+    [ "Validate", "d5/d56/a26995.html#a2f48b1903edef1a5bb8beeddc8879aa4", null ]
 ];

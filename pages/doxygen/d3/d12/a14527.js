@@ -1,9 +1,6 @@
 var a14527 =
 [
-    [ "npc_amanishi_scout", "d3/d12/a14527.html#a74bed56c21c184e661f62c30ce6d9140", null ],
-    [ "JustEngagedWith", "d3/d12/a14527.html#a5969fadd871094e993c4d3fe0b08054c", null ],
-    [ "Reset", "d3/d12/a14527.html#ac527a3a656888f7ac3d13636a0de7aad", null ],
-    [ "ScheduleCombat", "d3/d12/a14527.html#acb736dc42c5f9afbd92c97bfa8293606", null ],
-    [ "UpdateAI", "d3/d12/a14527.html#a3740a4fde31e1e81edb34dde61403acc", null ],
-    [ "_drumGUID", "d3/d12/a14527.html#afd9a1a57c413d5857331ac90665cc1e0", null ]
+    [ "cooldown", "d3/d12/a14527.html#aaf4772a0ac55280355e61d8c50198b3f", null ],
+    [ "spell", "d3/d12/a14527.html#a00ee3238030686e1cc66562f7cefb27a", null ],
+    [ "target", "d3/d12/a14527.html#a16e54dbd059baac1b6e7229621339d83", null ]
 ];

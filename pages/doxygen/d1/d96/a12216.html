@@ -104,28 +104,32 @@ $(document).ready(function(){initNavTree('db/d93/a12219.html','../../'); initRes
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">AsyncTask&lt; T &gt; Member List</div></div>
+  <div class="headertitle"><div class="title">SpellScript::EffectHandler Member List</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>This is the complete list of members for <a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a>, including all inherited members.</p>
+<p>This is the complete list of members for <a class="el" href="../../db/d93/a12219.html">SpellScript::EffectHandler</a>, including all inherited members.</p>
 <table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a835a7b06185916adfb632d27ef73c9ce">asyncFunc</a></td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a2addfa1b63edc880ca54fc46e0a6d94b">AsyncFunction</a> typedef</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a81e22f584cc7d48594751038ac113ab2">asyncTask</a></td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#ad6f8ee54d3e1b0736e34362cd30f1365">AsyncTask</a>(AsyncFunction asyncFunc, CallbackFunction callbackFunc)</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a9eb4e4b1eddea03bc0197758d34f9325">callbackFunc</a></td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#ab2d6148aad6c533ac787ebef69250357">CallbackFunction</a> typedef</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a1cdc60ddffaa431d19c992c0e389b85d">ExecuteAsync</a>()</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#aecfe1b8d9ab2be59f564939dde44cfb9">InvokeIfReady</a>()</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#af4b96cd278382c34dbaaa3782df8371b">isReady</a></td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a553b3c1b778f9dadea8b764f210b8d8c">~AsyncTask</a>()</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">AsyncTask&lt; T &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a7696d64688fa8b10cd58220fdd5fa5ba">Call</a>(SpellScript *spellScript, SpellEffIndex effIndex)</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">SpellScript::EffectHandler</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d6/d12/a12199.html#a729d7f07669dedec50f009a87b8f32a4">Check</a>(SpellInfo const *spellInfo, uint8 effIndex)</td><td class="entry"><a class="el" href="../../d6/d12/a12199.html">_SpellScript::EffectNameCheck</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a8eeff14be65159b6f9a88b04abe14e8b">CheckEffect</a>(SpellInfo const *spellInfo, uint8 effIndex) override</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">SpellScript::EffectHandler</a></td><td class="entry"><span class="mlabel">virtual</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#aebdff9758b3ec51a75220be43b0d7b44">EffectHandler</a>(SpellEffectFnType _pEffectHandlerScript, uint8 _effIndex, uint16 _effName)</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">SpellScript::EffectHandler</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#a4a197e061d918dfba2bc486f3393b00d">EffectHook</a>(uint8 _effIndex)</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d6/d12/a12199.html#aa82307388bdda7864bb085a349b63f29">EffectNameCheck</a>(uint16 _effName)</td><td class="entry"><a class="el" href="../../d6/d12/a12199.html">_SpellScript::EffectNameCheck</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#ab5eb48ef7ac903938f92db0e856e0295">effIndex</a></td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"><span class="mlabel">protected</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#ab818ed274cfd66ecc565b8535b751517">EffIndexToString</a>()</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d6/d12/a12199.html#a905224fb028ea0eab350773b7230f871">effName</a></td><td class="entry"><a class="el" href="../../d6/d12/a12199.html">_SpellScript::EffectNameCheck</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#a31faa86590e22f5ab3ca518f4df02840">GetAffectedEffectsMask</a>(SpellInfo const *spellInfo)</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#a697041ffa562bb6fff792beb159c7af2">IsEffectAffected</a>(SpellInfo const *spellInfo, uint8 effIndex)</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a88fbf00b2e35c462423ddeff55ac3dee">pEffectHandlerScript</a></td><td class="entry"><a class="el" href="../../db/d93/a12219.html">SpellScript::EffectHandler</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="../../db/d93/a12219.html#a5b583dc87f0146f06c9a38a5db92f4fb">ToString</a>()</td><td class="entry"><a class="el" href="../../db/d93/a12219.html">SpellScript::EffectHandler</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="../../d1/d1b/a12195.html#aa234f63b530764d12064acbe3f5c9299">~EffectHook</a>()</td><td class="entry"><a class="el" href="../../d1/d1b/a12195.html">_SpellScript::EffectHook</a></td><td class="entry"><span class="mlabel">inline</span><span class="mlabel">virtual</span></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Oct 13 2026 02:15:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:34:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

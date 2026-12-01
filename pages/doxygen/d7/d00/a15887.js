@@ -1,8 +1,13 @@
 var a15887 =
 [
-    [ "npc_obsidian_nullifier", "d7/d00/a15887.html#a9dbb6d681e348057564750fcd7e8050a", null ],
-    [ "JustEngagedWith", "d7/d00/a15887.html#ad3e30a214a9bcb6ea13d3a78716b5cb1", null ],
-    [ "Reset", "d7/d00/a15887.html#a9897eab3b71dd0a6a2ea598951b095cd", null ],
-    [ "UpdateAI", "d7/d00/a15887.html#a37cf1d335dd3735b262e82828c4f904a", null ],
-    [ "_targetGUIDs", "d7/d00/a15887.html#aaf125742bf9d17ec0b605b78dee39c7c", null ]
+    [ "boss_sartura", "d7/d00/a15887.html#a7faaf16a1a56badd1e65a3364d425f02", null ],
+    [ "DamageTaken", "d7/d00/a15887.html#a9a404743ac8491a9efc7091259706e0f", null ],
+    [ "InitializeAI", "d7/d00/a15887.html#ae86d0a6b0cd591b3bb18333195109c22", null ],
+    [ "JustDied", "d7/d00/a15887.html#aceff44022b8d53da41ecfcb1e2317e01", null ],
+    [ "JustEngagedWith", "d7/d00/a15887.html#ab1c024908117e8460eb89c062d3825dc", null ],
+    [ "KilledUnit", "d7/d00/a15887.html#a516a75910e872718a519c2a5c9805770", null ],
+    [ "Reset", "d7/d00/a15887.html#ab3514ad48f622f65d67063723601f8de", null ],
+    [ "UpdateAI", "d7/d00/a15887.html#af3d093dab3f5191d5da2df36ca9c4a11", null ],
+    [ "berserked", "d7/d00/a15887.html#a8ad40cee9667500cb0e9533256d216c6", null ],
+    [ "enraged", "d7/d00/a15887.html#af916ff3f6468b1e48d5b1944442594e5", null ]
 ];

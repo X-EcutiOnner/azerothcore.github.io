@@ -1,37 +1,60 @@
 var a01811 =
 [
-    [ "GlobalCooldown", "d5/d4f/a09201.html", "d5/d4f/a09201" ],
-    [ "GlobalCooldownMgr", "dc/d08/a09205.html", "dc/d08/a09205" ],
-    [ "UnitActionBarEntry", "dd/da6/a09209.html", "dd/da6/a09209" ],
-    [ "CharmInfo", "dd/dbc/a09213.html", "dd/dbc/a09213" ],
-    [ "MAKE_UNIT_ACTION_BUTTON", "d2/d31/a01811.html#aa4580ef0cb84c2cc5983e75cb92e3ed1", null ],
-    [ "MAX_SPELL_CHARM", "d2/d31/a01811.html#a05307279d313f131c83ace9bf30d5722", null ],
-    [ "MAX_SPELL_CONTROL_BAR", "d2/d31/a01811.html#af3f4a89bfde2856dbf998cc7d89f8c51", null ],
-    [ "MAX_SPELL_POSSESS", "d2/d31/a01811.html#a19b65e7e2b9f40fcfa66e74212d561c9", null ],
-    [ "MAX_SPELL_VEHICLE", "d2/d31/a01811.html#a6b632c5f71fb4538f4477a66a9ac63f4", null ],
-    [ "MAX_UNIT_ACTION_BAR_INDEX", "d2/d31/a01811.html#a155b8633f243004497699c184b903901", null ],
-    [ "UNIT_ACTION_BUTTON_ACTION", "d2/d31/a01811.html#a374f41406d42023d52c29bb269ccb2b3", null ],
-    [ "UNIT_ACTION_BUTTON_TYPE", "d2/d31/a01811.html#ab00914d5fa4caf6cad7209786ffaf17c", null ],
-    [ "CharmSpellInfo", "d2/d31/a01811.html#a127d601b79cebafada7224b7b4e0c4a2", null ],
-    [ "GlobalCooldownList", "d2/d31/a01811.html#a2f37b877a5fc8dc31f4543660a5b1af9", null ],
-    [ "ActionBarIndex", "d2/d31/a01811.html#a5656c6dd354cdc76da16094dd6f96724", [
-      [ "ACTION_BAR_INDEX_START", "d2/d31/a01811.html#a5656c6dd354cdc76da16094dd6f96724ac963f447654b9785c3236c79ea310b09", null ],
-      [ "ACTION_BAR_INDEX_PET_SPELL_START", "d2/d31/a01811.html#a5656c6dd354cdc76da16094dd6f96724a1b9025dc7f8331f6ca9fd0cfce1b0ae9", null ],
-      [ "ACTION_BAR_INDEX_PET_SPELL_END", "d2/d31/a01811.html#a5656c6dd354cdc76da16094dd6f96724a56eab700626db82e8012fc8daac5cee9", null ],
-      [ "ACTION_BAR_INDEX_END", "d2/d31/a01811.html#a5656c6dd354cdc76da16094dd6f96724a64eaabebc81e8d02513089d4d5591264", null ]
+    [ "ObjectGuidTraits< high >", "da/dff/a08975.html", "da/dff/a08975" ],
+    [ "PackedGuidReader", "de/d58/a08979.html", "de/d58/a08979" ],
+    [ "ObjectGuid", "d4/d51/a08983.html", "d4/d51/a08983" ],
+    [ "PackedGuid", "dd/df9/a08987.html", "dd/df9/a08987" ],
+    [ "ObjectGuidGeneratorBase", "d1/d54/a08991.html", "d1/d54/a08991" ],
+    [ "ObjectGuidGenerator< high >", "da/d31/a08995.html", "da/d31/a08995" ],
+    [ "std::hash< ObjectGuid >", "df/dba/a08999.html", "df/dba/a08999" ],
+    [ "GUID_TRAIT_GLOBAL", "d2/d31/a01811.html#a4d3dbad84884c4977ba2be1ac82cc142", null ],
+    [ "GUID_TRAIT_MAP_SPECIFIC", "d2/d31/a01811.html#acdd3815893762a2491365b8fd25c7283", null ],
+    [ "NUM_CLIENT_OBJECT_TYPES", "d2/d31/a01811.html#ae616985e1e68f294e055e2bced156ada", null ],
+    [ "PACKED_GUID_MIN_BUFFER_SIZE", "d2/d31/a01811.html#ac7c846a04172e6d96c6096780b5d05b0", null ],
+    [ "GuidDeque", "d2/d31/a01811.html#a393d9824dfb17afe3b82652e89eccc68", null ],
+    [ "GuidList", "d2/d31/a01811.html#a5951d383f157ff0ed6d23ecef2213a4b", null ],
+    [ "GuidSet", "d2/d31/a01811.html#a62874da4f73709809fa3c7609d3e30af", null ],
+    [ "GuidUnorderedSet", "d2/d31/a01811.html#a407d39fdbc20e1e06960539245ee6a25", null ],
+    [ "GuidVector", "d2/d31/a01811.html#a173958393e55b3150391dfb3a6d387ed", null ],
+    [ "HighGuid", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750", [
+      [ "Item", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a7d74f3b92b19da5e606d737d339a9679", null ],
+      [ "Container", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a0e7278cda02a9c0446dcc75a4df34eb2", null ],
+      [ "Player", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a636da1d35e805b00eae0fcd8333f9234", null ],
+      [ "GameObject", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a3d164a4fbbdd103bddb596268f741bae", null ],
+      [ "Transport", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750af5f0c488ed56cf789d19a13ffba8abe3", null ],
+      [ "Unit", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a19c562a36aeb455d09534f93b4f5236f", null ],
+      [ "Pet", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a7c986af4cf8f6e55a1f846dc498ce91d", null ],
+      [ "Vehicle", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750ad6af9c1eaff2a89ebd3f8d0c542be12b", null ],
+      [ "DynamicObject", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a8e9e2acf3f592fab793f32c92fbf7bee", null ],
+      [ "Corpse", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a417799dc63b3ebb2852970ae4b5c0f4a", null ],
+      [ "Mo_Transport", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a50c0392a66a27a037ab10f870aa9b57a", null ],
+      [ "Instance", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750ad9a17c1c9e8ef6866e4dbeef41c741b2", null ],
+      [ "Group", "d2/d31/a01811.html#abe8666ac87665ba963053cdd2b014750a03937134cedab9078be39a77ee3a48a0", null ]
     ] ],
-    [ "ActiveStates", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46da", [
-      [ "ACT_PASSIVE", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b", null ],
-      [ "ACT_DISABLED", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46daadeaf81cdbd16fe7cfbb9afd2ae17cc17", null ],
-      [ "ACT_ENABLED", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952", null ],
-      [ "ACT_COMMAND", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8", null ],
-      [ "ACT_REACTION", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d", null ],
-      [ "ACT_DECIDE", "d2/d31/a01811.html#aaec28a439b9086a5fd69bd5358bb46daa24d8db1d523431e423ef8354296ed162", null ]
+    [ "TypeID", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2", [
+      [ "TYPEID_OBJECT", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2a1f0252b8069f8868dfedfdb4fe45e30f", null ],
+      [ "TYPEID_ITEM", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2ab2bcf0ba3fcc0090223bf840eda90b28", null ],
+      [ "TYPEID_CONTAINER", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2afebf490e56b6f11276b1523008afa107", null ],
+      [ "TYPEID_UNIT", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2a93dfa528ffc48db4993fb7ac62696db9", null ],
+      [ "TYPEID_PLAYER", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2aca37d750899c40a5743285ccda2bba9c", null ],
+      [ "TYPEID_GAMEOBJECT", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2a91b74ac7ebfe7909332a6eec5054c60d", null ],
+      [ "TYPEID_DYNAMICOBJECT", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2a86e2d54e816ea646c9cda372df01dc68", null ],
+      [ "TYPEID_CORPSE", "d2/d31/a01811.html#a183c40b2ba67065929d70b3987da4cc2ab20e64ae3f5f5a5ecffa53fee57d7d2f", null ]
     ] ],
-    [ "CharmType", "d2/d31/a01811.html#a8a31720d588fad9fce4a74dabc39df8b", [
-      [ "CHARM_TYPE_CHARM", "d2/d31/a01811.html#a8a31720d588fad9fce4a74dabc39df8ba1a1eeed651d163cde9401370f9684249", null ],
-      [ "CHARM_TYPE_POSSESS", "d2/d31/a01811.html#a8a31720d588fad9fce4a74dabc39df8ba2a5727b1c99073b12be5d2e5413cc9eb", null ],
-      [ "CHARM_TYPE_VEHICLE", "d2/d31/a01811.html#a8a31720d588fad9fce4a74dabc39df8ba5db5c00596b83fd1ed870c3fea737fa6", null ],
-      [ "CHARM_TYPE_CONVERT", "d2/d31/a01811.html#a8a31720d588fad9fce4a74dabc39df8ba3086533ebf4fa00b6546f53176b512db", null ]
-    ] ]
+    [ "TypeMask", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1", [
+      [ "TYPEMASK_OBJECT", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a15c6345df35def281fc22632f52bc6a2", null ],
+      [ "TYPEMASK_ITEM", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a213c6f64ff343595c13d0e808b75297d", null ],
+      [ "TYPEMASK_CONTAINER", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a8898075ddeb644fdaa32c88c818958dd", null ],
+      [ "TYPEMASK_UNIT", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a611a6f19a7f885d824ea5be71ffca2de", null ],
+      [ "TYPEMASK_PLAYER", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1ac68cdbc5c42fc63c5df6b7b0dd69a739", null ],
+      [ "TYPEMASK_GAMEOBJECT", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1ab64731f0031a7f58c1a56cbf45d6f2f4", null ],
+      [ "TYPEMASK_DYNAMICOBJECT", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a3a699b841ec20fb9c6d7b99e9bf88108", null ],
+      [ "TYPEMASK_CORPSE", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a94570a20b0854337a5f22641c81a5be9", null ],
+      [ "TYPEMASK_SEER", "d2/d31/a01811.html#acfe503ba26d8a881f16958aaafd431e1a5db3f5013b522d453811f6a1e70d9e96", null ]
+    ] ],
+    [ "operator<<", "d2/d31/a01811.html#a039758f4b57c94c411a4c3882334ada8", null ],
+    [ "operator<<", "d2/d31/a01811.html#a94ab551ce00fd82dea1532d47ad908bc", null ],
+    [ "operator>>", "d2/d31/a01811.html#a30aef535f2839648f0ae4648c746d3e2", null ],
+    [ "operator>>", "d2/d31/a01811.html#a95f3a6eef334b9fcdcaca879532c25d4", null ],
+    [ "DEFAULT_NON_CROSSREALM_REALM_ID", "d2/d31/a01811.html#a22e4df27ab300736f6c42ab0e28112a3", null ]
 ];

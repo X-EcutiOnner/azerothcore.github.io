@@ -1,6 +1,6 @@
 var a18039 =
 [
-    [ "npc_stinky_iccAI", "d6/d23/a18043.html", "d6/d23/a18043" ],
-    [ "npc_stinky_icc", "dc/d05/a18039.html#a8f6a3687d4b330f532a0d892dbf429a0", null ],
-    [ "GetAI", "dc/d05/a18039.html#aaf6b7b1a7469d1e353617f63f11f7781", null ]
+    [ "PrepareAuraScript", "dc/d05/a18039.html#abbcd0a9a63908a875bcdbc66fb5e1218", null ],
+    [ "RecalculateHook", "dc/d05/a18039.html#a829e96cabbb565922f7183adb3edf13c", null ],
+    [ "Register", "dc/d05/a18039.html#a7ded7cbe8c5cbffd6798bbb66d8a5d1a", null ]
 ];

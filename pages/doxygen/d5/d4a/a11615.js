@@ -1,6 +1,8 @@
 var a11615 =
 [
-    [ "PetLearnedSpell", "d5/d4a/a11615.html#a5d105cca08515b9550998f2c86b13a1a", null ],
-    [ "Write", "d5/d4a/a11615.html#a6fd7d4bc907b0bb78c438e6a9159dc69", null ],
-    [ "SpellID", "d5/d4a/a11615.html#a6ab11b614f13d518a2a007adfbe00ab7", null ]
+    [ "TrainerBuyFailed", "d5/d4a/a11615.html#a01e7709ea4fe86de57f61ba8ffc5ba6d", null ],
+    [ "Write", "d5/d4a/a11615.html#a75c3bff5da4699fc412793caef1b75af", null ],
+    [ "SpellID", "d5/d4a/a11615.html#a807873fb60cfa1bafa78f3f479fef75b", null ],
+    [ "TrainerFailedReason", "d5/d4a/a11615.html#a746ff497fba16adb16bbb647dff385df", null ],
+    [ "TrainerGUID", "d5/d4a/a11615.html#ac8d286ad6add18b92dd7e2111a4ec28c", null ]
 ];

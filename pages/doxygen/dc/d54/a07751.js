@@ -1,10 +1,12 @@
 var a07751 =
 [
-    [ "BattlegroundChatBuilder", "dc/d54/a07751.html#ad5ae3b91e81f816ca49f9358222c8b06", null ],
-    [ "do_helper", "dc/d54/a07751.html#aaeb91b7fa2efe1dd36802851e204c9c8", null ],
-    [ "operator()", "dc/d54/a07751.html#ab84296c320b09a387de6e6e6a2326b83", null ],
-    [ "_args", "dc/d54/a07751.html#a32a72bf1110179cc58dcf2df914c7389", null ],
-    [ "_msgtype", "dc/d54/a07751.html#ae73b69d72ddee4e05bb8b634a91e13b7", null ],
-    [ "_source", "dc/d54/a07751.html#aaed8a84ac72a01824d7d7fc2ea17c9af", null ],
-    [ "_textId", "dc/d54/a07751.html#a218d6cc2e99a6170b1a548fc1531e2e7", null ]
+    [ "WGWorkshop", "dc/d54/a07751.html#a2d2d7b24ec77275f24efa54d31e98bbb", null ],
+    [ "GiveControlTo", "dc/d54/a07751.html#a6b69312f4ffa562b0e8fdcf5da3568d3", null ],
+    [ "IsCapturable", "dc/d54/a07751.html#a269e23cf24ca2fd133830dafbb8d02c0", null ],
+    [ "Save", "dc/d54/a07751.html#adede1c780178f20dc8339320a021e4b6", null ],
+    [ "UpdateGraveyardAndWorkshop", "dc/d54/a07751.html#a2ff11801fb50cd3a463c44fafbddaed4", null ],
+    [ "bf", "dc/d54/a07751.html#ae2b7e050289ad5922ddcd73c6da9f5a5", null ],
+    [ "state", "dc/d54/a07751.html#a279d47c85843e884edef1f82b9654cd8", null ],
+    [ "teamControl", "dc/d54/a07751.html#a196c8d0094a34c18835840e046fd39ef", null ],
+    [ "workshopId", "dc/d54/a07751.html#a42d7337c67e4f19886b0ec86f0e60596", null ]
 ];

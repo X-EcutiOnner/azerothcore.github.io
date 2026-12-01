@@ -1,7 +1,5 @@
 var a11135 =
 [
-    [ "Flags", "df/dd5/a11135.html#a46bfcae3e4788d6ea4e6ee71b8a16edd", null ],
-    [ "TabFlags", "df/dd5/a11135.html#af9c7b68d1bd48da88f65fa40a01ccc72", null ],
-    [ "TabWithdrawItemLimit", "df/dd5/a11135.html#af16392abbddf27a8b21fd21d998501e6", null ],
-    [ "WithdrawGoldLimit", "df/dd5/a11135.html#a3dc50115a24b686d3a2fa9e28a7042af", null ]
+    [ "LogoutComplete", "df/dd5/a11135.html#a94f3ea0cd30d1eb44733c1c5aef05ec7", null ],
+    [ "Write", "df/dd5/a11135.html#a0d958bc07b674ed3339833351fec7d3a", null ]
 ];

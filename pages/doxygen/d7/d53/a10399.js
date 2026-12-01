@@ -1,12 +1,7 @@
 var a10399 =
 [
-    [ "TransportTemplate", "d7/d53/a10399.html#aef4781a37808827e3ceaffc782c3af1e", null ],
-    [ "~TransportTemplate", "d7/d53/a10399.html#afc385d824c171d13a184bc0a16121110", null ],
-    [ "accelDist", "d7/d53/a10399.html#a558f3611434dbe13239834fa2f2ec6b4", null ],
-    [ "accelTime", "d7/d53/a10399.html#aea9903b7c5643061dc9f401e78d3dfd3", null ],
-    [ "entry", "d7/d53/a10399.html#a7b6837ef812eadb353c00cfeb2426e99", null ],
-    [ "inInstance", "d7/d53/a10399.html#a971c84762c229b01cab656945f0c16de", null ],
-    [ "keyFrames", "d7/d53/a10399.html#ac714531f226ca06c3586cf3f6cc06808", null ],
-    [ "mapsUsed", "d7/d53/a10399.html#a93899b0648871ed8ca32dfe8394347c1", null ],
-    [ "pathTime", "d7/d53/a10399.html#a9d6a612652af64e8b4dd5cbb81ed0d71", null ]
+    [ "operator<", "d7/d53/a10399.html#adb62060523d8d5b11f16f3202a157f26", null ],
+    [ "respawnTime", "d7/d53/a10399.html#aaed69c7c6f9f78ecb365e233f1ff6dab", null ],
+    [ "spawnId", "d7/d53/a10399.html#a6faeab5132f3e539848ebe29cee5a5a4", null ],
+    [ "type", "d7/d53/a10399.html#a1400b212e0889c54047225ba57e95c94", null ]
 ];

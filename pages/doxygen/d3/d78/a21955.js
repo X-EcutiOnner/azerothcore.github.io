@@ -1,6 +1,6 @@
 var a21955 =
 [
-    [ "HandleSendEvent", "d3/d78/a21955.html#a8b8276833404f3f69c3b7f97d95b6982", null ],
-    [ "PrepareSpellScript", "d3/d78/a21955.html#aa632d381ac415feaf226f55fc2cd8520", null ],
-    [ "Register", "d3/d78/a21955.html#a72673f5054cf269cc8da511441f7bd66", null ]
+    [ "npc_conversing_with_the_depths_triggerAI", "d1/d67/a21959.html", "d1/d67/a21959" ],
+    [ "npc_conversing_with_the_depths_trigger", "d3/d78/a21955.html#a55ba213da86650d44ea1493b26fdb7f2", null ],
+    [ "GetAI", "d3/d78/a21955.html#a61c337bfe1efb3589cf0df91d9082236", null ]
 ];

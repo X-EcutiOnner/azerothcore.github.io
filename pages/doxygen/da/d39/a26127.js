@@ -1,10 +1,6 @@
 var a26127 =
 [
-    [ "spell_item_defibrillate", "da/d39/a26127.html#ab64fdd36fc646ca0bcb2010380199ede", null ],
-    [ "HandleScript", "da/d39/a26127.html#a7abbc5b8e5c5231d5c6809c45b815b69", null ],
-    [ "PrepareSpellScript", "da/d39/a26127.html#a6a7ad6c9bb9bee3b093bd06b1b259468", null ],
-    [ "Register", "da/d39/a26127.html#ad2faa26a2874f68e8e419e59cafbf10b", null ],
-    [ "Validate", "da/d39/a26127.html#ad871a6bef7ba074f32abe1bf062dffe1", null ],
-    [ "_chance", "da/d39/a26127.html#a680092f30ebc6b322e5d01a1100b308c", null ],
-    [ "_failSpell", "da/d39/a26127.html#a4cb3e7f0b0b85c57f27fe2f3ab70647b", null ]
+    [ "CheckProc", "da/d39/a26127.html#a8158e7338b29b072f0c851771d0e8eee", null ],
+    [ "PrepareAuraScript", "da/d39/a26127.html#a44a18144e276e7bdc80c5a19f1d442e2", null ],
+    [ "Register", "da/d39/a26127.html#ae24336f87db322e546bd858bc50f2351", null ]
 ];

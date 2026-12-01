@@ -1,6 +1,7 @@
 var a20071 =
 [
-    [ "CalculateDamage", "dc/da6/a20071.html#ae38f8cfb44de2798d7a284c942617678", null ],
-    [ "PrepareSpellScript", "dc/da6/a20071.html#a043955d56e0ae4c54d70e8fe6e417dd1", null ],
-    [ "Register", "dc/da6/a20071.html#ab4b32d2db39c8d9079a83c89d63ccd93", null ]
+    [ "HandleProc", "dc/da6/a20071.html#adb7714eca4c317ab76db0ecbc813669e", null ],
+    [ "PrepareAuraScript", "dc/da6/a20071.html#a70f2c5c4656abb4798ad39b015fc2a9a", null ],
+    [ "Register", "dc/da6/a20071.html#a445ce7331c36e507aa24466ff9a67781", null ],
+    [ "Validate", "dc/da6/a20071.html#ad0e44f34d7bd1671ef7dcc2165abaa66", null ]
 ];

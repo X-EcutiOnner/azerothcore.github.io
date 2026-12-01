@@ -1,8 +1,14 @@
 var a00224 =
 [
-    [ "anonymous_namespace{WardenCheckExpectedResultHookTest.cpp}::TestWardenSessionScript", "de/d7d/a30305.html", "de/d7d/a30305" ],
-    [ "anonymous_namespace{WardenCheckExpectedResultHookTest.cpp}::WardenCheckExpectedResultHookTest", "d0/d5f/a30309.html", "d0/d5f/a30309" ],
-    [ "TEST_F", "d5/ddf/a00224.html#ab8cfbd19cbf34fe1d5d8b783a68875ee", null ],
-    [ "TEST_F", "d5/ddf/a00224.html#a775e9317e9fcbe3ca8a6e1ddaf96ae11", null ],
-    [ "TEST_F", "d5/ddf/a00224.html#a29233a786e02e4b189a94cfde6f5a976", null ]
+    [ "SpellProcTargetResolutionTest", "d3/dda/a30359.html", null ],
+    [ "ResolveProcTriggerTarget", "d5/ddf/a00224.html#ae0ceced3da7b46834d403b94be7bd498", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#a94bb580a1521b12b0dc26d91b4d9e3ca", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#adc4f7536f5fbc531ee25c5e2e8aa823c", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#a6349a6956dcb722f54714e939b3ccb12", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#a8d1c35ebc225b6f64d08e5748e6adbfe", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#ac01a72b5a8b9e24ce8306b05cca87dbb", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#adc3e9713f51dc9d0659472c769da1073", null ],
+    [ "TEST_F", "d5/ddf/a00224.html#a65154972e92d7ebcbd52504ba1d20322", null ],
+    [ "FAKE_ENEMY", "d5/ddf/a00224.html#a44641e393e88c869080a70e5d49c017c", null ],
+    [ "FAKE_ROGUE", "d5/ddf/a00224.html#aa56828182e47a5c051cfcc0318167b79", null ]
 ];

@@ -1,13 +1,6 @@
 var a17407 =
 [
-    [ "instance_forge_of_souls_InstanceScript", "d1/d76/a17407.html#ae39e116a01c17592037e12185a03201a", null ],
-    [ "CheckAchievementCriteriaMeet", "d1/d76/a17407.html#a534c7f97e7425160f9a2b1e555d0aa29", null ],
-    [ "HandleOutro", "d1/d76/a17407.html#aadf4a99e89f354901ff63c600725b07f", null ],
-    [ "OnCreatureCreate", "d1/d76/a17407.html#a7570ef3ca74178fec80c5018cbecf42a", null ],
-    [ "OnPlayerEnter", "d1/d76/a17407.html#aac223f0ae25071d3323052c52c887636", null ],
-    [ "SetBossState", "d1/d76/a17407.html#a76241f1358b8e6c7660f76c98e1556e7", null ],
-    [ "GuardFirstGUID", "d1/d76/a17407.html#ae2e33eee94f285b9d4c2c747dec52714", null ],
-    [ "GuardSecondGUID", "d1/d76/a17407.html#a68c2495f80ac2b53c8f46c857472709c", null ],
-    [ "LeaderFirstGUID", "d1/d76/a17407.html#acaa05485af70315b1d091e5c9bbb7217", null ],
-    [ "LeaderSecondGUID", "d1/d76/a17407.html#a165f784f54e178b51ac899aff6f12747", null ]
+    [ "PrepareSpellScript", "d1/d76/a17407.html#a5ed268ac2642b2df3c5eb1dc93a675fc", null ],
+    [ "RecalculateDamage", "d1/d76/a17407.html#a3fae6ceaa67716004c664dd40a4679ed", null ],
+    [ "Register", "d1/d76/a17407.html#a1a740e697fc84f5f035f2ec251872009", null ]
 ];

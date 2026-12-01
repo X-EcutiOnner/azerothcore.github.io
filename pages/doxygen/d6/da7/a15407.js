@@ -1,25 +1,10 @@
 var a15407 =
 [
-    [ "instance_culling_of_stratholme_InstanceMapScript", "d6/da7/a15407.html#ab14fa9416d0971ed84d659cad15f7065", null ],
-    [ "ChromieWhisper", "d6/da7/a15407.html#ae97d05afd1cb4b8d665ad3361a517781", null ],
-    [ "FillInitialWorldStates", "d6/da7/a15407.html#aa3433b8a185c31d8c00ae1ffab10baa2", null ],
-    [ "GetData", "d6/da7/a15407.html#aaea6ab9b71d52377ddebd7b54b354c1e", null ],
-    [ "GetGuidData", "d6/da7/a15407.html#adc795bd78af72bd6bda8546a756a94e0", null ],
-    [ "Load", "d6/da7/a15407.html#a0afe8e410efd30a5a95660b277b0d52b", null ],
-    [ "OnCreatureCreate", "d6/da7/a15407.html#a160e3b02d40abecbc16533972433fe9b", null ],
-    [ "OnGameObjectCreate", "d6/da7/a15407.html#a6fe2831227ec9f43882cf19849689a45", null ],
-    [ "OnPlayerEnter", "d6/da7/a15407.html#a09088000395dbd2b1255c02b4867898d", null ],
-    [ "Reposition", "d6/da7/a15407.html#a32218976e637b9499bcbd8f1e4d9c8c8", null ],
-    [ "SetData", "d6/da7/a15407.html#a02fc56dddc6b300f06c7cc5f8fb3ded7", null ],
-    [ "Update", "d6/da7/a15407.html#a9e90b4dd34a8a81b499b1402fbbaf218", null ],
-    [ "UpdateEventState", "d6/da7/a15407.html#aff8e5df41dd304df32a6ad3ac185b672", null ],
-    [ "_arthasGUID", "d6/da7/a15407.html#a1047f207de079d1cad0fc6976ab2d3f9", null ],
-    [ "_crateCount", "d6/da7/a15407.html#a7cdab6cdc847b4b3c434ee42ff458dae", null ],
-    [ "_exitGateGUID", "d6/da7/a15407.html#ab671339f99ddc498950ef868042fd4a4", null ],
-    [ "_guardianTimer", "d6/da7/a15407.html#aaf1409ef7e2c3ef43d0704f586a75312", null ],
-    [ "_infiniteGUID", "d6/da7/a15407.html#a96d30d5f0dabb385f36e4b0a0762a16a", null ],
-    [ "_loadTimer", "d6/da7/a15407.html#a87002a39776087346791b9026c6e2e07", null ],
-    [ "_respawnAndReposition", "d6/da7/a15407.html#af768b50e85b799d35844b173d94e578d", null ],
-    [ "_shkafGateGUID", "d6/da7/a15407.html#a4a7fd8572c70c16853cf7cd410197e52", null ],
-    [ "_showCrateTimer", "d6/da7/a15407.html#ae6948cd547db988418c5d98f435ef2b8", null ]
+    [ "npc_hyjal_gargoyle", "d6/da7/a15407.html#a35b17d008d96116b2e3cf09cceacd6fb", null ],
+    [ "AttackStart", "d6/da7/a15407.html#a0301be4d3e34f1248708fdcd3f0d5ea8", null ],
+    [ "DoAction", "d6/da7/a15407.html#ae213c71426f438dd2b27699d7de23664", null ],
+    [ "JustEngagedWith", "d6/da7/a15407.html#ae10a90c817a7df8d0d6ed18c9cdf6387", null ],
+    [ "PathEndReached", "d6/da7/a15407.html#a9ae52d3f7176045ef28713f3e1a16153", null ],
+    [ "Reset", "d6/da7/a15407.html#af314bb183bde44680eeb136d2a08c142", null ],
+    [ "UpdateAI", "d6/da7/a15407.html#ac1ca0648b08430a8bcbf99980222b684", null ]
 ];

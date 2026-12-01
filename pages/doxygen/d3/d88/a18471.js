@@ -1,6 +1,9 @@
 var a18471 =
 [
-    [ "ExtraEffect", "d3/d88/a18471.html#a10dfb36a835589208482e1c8833d8f46", null ],
-    [ "PrepareSpellScript", "d3/d88/a18471.html#a972ff2bdc7d3660820e05326600be6f6", null ],
-    [ "Register", "d3/d88/a18471.html#ae337e67a220b72b44878d02be33e3888", null ]
+    [ "CheckProc", "d3/d88/a18471.html#a1e80f3dcae020f3101c4338785744d8e", null ],
+    [ "HandleExtraEffect", "d3/d88/a18471.html#a8fbfac8e62d2534daf40194f7fe31945", null ],
+    [ "HandleProc", "d3/d88/a18471.html#a934cd14224650754f068810270fa11f2", null ],
+    [ "PrepareAuraScript", "d3/d88/a18471.html#a45e83b3bfa344391bb87c8088ae1c6a7", null ],
+    [ "Register", "d3/d88/a18471.html#a5ec23a02a4e617e6db8cf17d2bd36aff", null ],
+    [ "Validate", "d3/d88/a18471.html#a2e7253cfc18b66d663457c2fb7ab3302", null ]
 ];

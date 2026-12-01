@@ -1,8 +1,7 @@
 var a23243 =
 [
-    [ "CalcPeriodic", "db/dc2/a23243.html#aad87c25b9b3255a4871bec39d9787299", null ],
-    [ "PrepareAuraScript", "db/dc2/a23243.html#a7494c41e41ffc55811c57208f80c7eb6", null ],
-    [ "Register", "db/dc2/a23243.html#acce25abc58a29dfe5a5287a8b00242ae", null ],
-    [ "Update", "db/dc2/a23243.html#a4e2a5a2d666419ccbb0ca71670332b8c", null ],
-    [ "Validate", "db/dc2/a23243.html#ae4f7bfb1cd95666acada217173876352", null ]
+    [ "CalculateAmount", "db/dc2/a23243.html#adad1c8a513ce8a1badbd40c291363de1", null ],
+    [ "PrepareAuraScript", "db/dc2/a23243.html#ac1a896ac1a751c8bdaee186dffd8c251", null ],
+    [ "Register", "db/dc2/a23243.html#ae839fd19933a6fa9e55ce37e0633073e", null ],
+    [ "Update", "db/dc2/a23243.html#aeb5a347ccac3c5ce6faef7641b5fca1c", null ]
 ];

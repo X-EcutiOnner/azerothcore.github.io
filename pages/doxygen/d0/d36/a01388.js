@@ -1,4 +1,4 @@
 var a01388 =
 [
-    [ "EscortMovementGenerator< T >", "d2/d73/a10525.html", "d2/d73/a10525" ]
+    [ "ScriptRegistry< AuctionHouseScript >", "d0/d36/a01388.html#ac2271f3a8c4323137893dfd21d8d0003", null ]
 ];

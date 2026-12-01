@@ -1,10 +1,8 @@
 var a06203 =
 [
-    [ "PreparedStatementTask", "d4/d7a/a06203.html#a332f6ddad1ee338da3fa4bd2461a9c29", null ],
-    [ "~PreparedStatementTask", "d4/d7a/a06203.html#a4ca96ab46d5015b2c673164652146886", null ],
-    [ "Execute", "d4/d7a/a06203.html#ad4058410f5eba4f0f935696d38ba85ab", null ],
-    [ "GetFuture", "d4/d7a/a06203.html#a07031e5cff28553e33d98140847b9e0d", null ],
-    [ "m_has_result", "d4/d7a/a06203.html#a7c2841b7638c42caa4e8c1116110f8a3", null ],
-    [ "m_result", "d4/d7a/a06203.html#a841a7aefd9ea58a76cead1da65a786b2", null ],
-    [ "m_stmt", "d4/d7a/a06203.html#aba9082a717729915a4e4d640220a49d2", null ]
+    [ "DatabaseWorkerPoolAdapter", "d4/d7a/a06203.html#afaf15e7b5a8305b7766452f68b0e5763", null ],
+    [ "DirectExecute", "d4/d7a/a06203.html#a001df1f9dead46304cad902e1e7689d1", null ],
+    [ "GetConnectionInfo", "d4/d7a/a06203.html#ab823ad038f84c114cb85764320a3f546", null ],
+    [ "Query", "d4/d7a/a06203.html#abe05d7ef60e96d2a054c430af6913c3f", null ],
+    [ "_pool", "d4/d7a/a06203.html#acffa90573e6f9d4889d62f4c9d57b28b", null ]
 ];

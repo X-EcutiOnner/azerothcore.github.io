@@ -1,9 +1,7 @@
 var a14099 =
 [
-    [ "npc_partygoer", "d9/d72/a14099.html#af053caedfd1fa8173b875f521d279418", null ],
-    [ "Initialize", "d9/d72/a14099.html#a9012ff95e5cead3c02f9eeb30f29a9f6", null ],
-    [ "Reset", "d9/d72/a14099.html#ad1936099ec5696a2a593e5041b0360c6", null ],
-    [ "UpdateAI", "d9/d72/a14099.html#a423df8a3de7d23221ea4d62a0c65fefc", null ],
-    [ "_events", "d9/d72/a14099.html#ad5095ee005ecb89ca54b0663d41e20ac", null ],
-    [ "_facing", "d9/d72/a14099.html#a9e934091894987ec091b03090bf733e5", null ]
+    [ "instance_sunwell_plateau_InstanceMapScript", "d9/d72/a14099.html#aae99b35ff990fd7486d5b70693b6729a", null ],
+    [ "Load", "d9/d72/a14099.html#a5398f0aa153f7c4eaea390e33c400b02", null ],
+    [ "OnGameObjectCreate", "d9/d72/a14099.html#ac096e052addf63e3c79fa8cbe4fb5a92", null ],
+    [ "OnPlayerEnter", "d9/d72/a14099.html#ab45827eaa92aea4746378b3c11fda219", null ]
 ];

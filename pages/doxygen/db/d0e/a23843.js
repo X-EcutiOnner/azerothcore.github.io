@@ -1,15 +1,20 @@
 var a23843 =
 [
-    [ "npc_shattered_hand_scout", "db/d0e/a23843.html#a51a57eaaad75817a9b5a81210e01ed51", null ],
-    [ "DamageTaken", "db/d0e/a23843.html#ad37c34ae2dee082f1b4eed90bc4a3618", null ],
-    [ "FireArrows", "db/d0e/a23843.html#aa3043011d7d9e7b7c5826b9afc7581d1", null ],
-    [ "GetPorung", "db/d0e/a23843.html#a575b12c40aeccd6d0cdd63f71a3b93d6", null ],
-    [ "MoveInLineOfSight", "db/d0e/a23843.html#a2ddb6fd6aa6221768ff71257f4bdd81b", null ],
-    [ "MovementInform", "db/d0e/a23843.html#a6f6198c2faf68823b1d4c8237044784b", null ],
-    [ "Reset", "db/d0e/a23843.html#a1fcf0da2cc4a0554f04b3624b68de598", null ],
-    [ "SetData", "db/d0e/a23843.html#a9416dd89c4728538971abc5975c7080f", null ],
-    [ "UpdateAI", "db/d0e/a23843.html#a91c2c7eca064d6eaafe5ecaeca4344b4", null ],
-    [ "_firstZealots", "db/d0e/a23843.html#a2b5fd63b01e4ecb96b006e3870b37609", null ],
-    [ "_scheduler", "db/d0e/a23843.html#a376f6eab11f8399493d5d33b5c4ea35a", null ],
-    [ "_zealotGUIDs", "db/d0e/a23843.html#a26381a05bb007fdb4b7da97a19a878da", null ]
+    [ "instance_blood_furnace_InstanceMapScript", "db/d0e/a23843.html#adb0173cb42642836f7734d8b0fb3e98f", null ],
+    [ "ActivateCell", "db/d0e/a23843.html#abd718216778850455c758d79a5866958", null ],
+    [ "ActivatePrisoners", "db/d0e/a23843.html#a18488afb78747a35ce7e3b4b9a2468b5", null ],
+    [ "GetGuidData", "db/d0e/a23843.html#af7f6acc97bf16f4d31236dcbb2d94007", null ],
+    [ "Initialize", "db/d0e/a23843.html#a3441a24486ec686d42b7320e6f105139", null ],
+    [ "OnCreatureCreate", "db/d0e/a23843.html#ac58da5acec155e596791464c48f29773", null ],
+    [ "OnGameObjectCreate", "db/d0e/a23843.html#a3894ce1d0dff79cee2ff0df51d19e1ea", null ],
+    [ "OnUnitDeath", "db/d0e/a23843.html#a78b07bfe30c7f329046ff572f783c4b9", null ],
+    [ "PrisonerDied", "db/d0e/a23843.html#a16315f7921b1960c7720f855cdddee96", null ],
+    [ "ResetPrisoner", "db/d0e/a23843.html#a57f58c502b5fb2064307adb8c4976979", null ],
+    [ "ResetPrisoners", "db/d0e/a23843.html#ac46b0ed98e69ac0d5b8582bb21a81dc8", null ],
+    [ "ResetPrisons", "db/d0e/a23843.html#a728bbc185bb91cf024f8ff3bd878a10e", null ],
+    [ "SetBossState", "db/d0e/a23843.html#aad428e00762795d8f817d6cfa25505fe", null ],
+    [ "StorePrisoner", "db/d0e/a23843.html#ade72b3e7a2129b8a4f722990aef5ac5f", null ],
+    [ "_prisonerCounter", "db/d0e/a23843.html#a50c371edc425191f610a0e8a6b44d2ab", null ],
+    [ "_prisonersCell", "db/d0e/a23843.html#a3492a327f4c0d637fd5701f3997c1887", null ],
+    [ "_prisonGUIDs", "db/d0e/a23843.html#a9a737e495b638ec65fbd306c6aa0267c", null ]
 ];

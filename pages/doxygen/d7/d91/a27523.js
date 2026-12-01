@@ -1,6 +1,8 @@
 var a27523 =
 [
-    [ "CheckCast", "d7/d91/a27523.html#a97f479cccecc6f37c75b47122b47e333", null ],
-    [ "PrepareSpellScript", "d7/d91/a27523.html#a7033ad7dbdab5eec532ea6f860f97427", null ],
-    [ "Register", "d7/d91/a27523.html#a4c8f84e1a2cc89064ec5963321fecce7", null ]
+    [ "HandleScript", "d7/d91/a27523.html#a1e096b2b2f5a285e660f64fb133f4f8b", null ],
+    [ "Load", "d7/d91/a27523.html#ad4e3fecb64bbb0f5c63b90d445c0b9f3", null ],
+    [ "PrepareSpellScript", "d7/d91/a27523.html#a5c4b2a46dfd6bdc2d14ee02f673628c1", null ],
+    [ "Register", "d7/d91/a27523.html#aa823af94e3366ae799ebaf03e52411dd", null ],
+    [ "Validate", "d7/d91/a27523.html#ad6985954002f88436a2681e758f41fb2", null ]
 ];

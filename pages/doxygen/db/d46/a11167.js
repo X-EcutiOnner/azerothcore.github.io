@@ -1,8 +1,7 @@
 var a11167 =
 [
-    [ "GuildEvent", "db/d46/a11167.html#a78be16122c01d4c68d67e050ede92006", null ],
-    [ "Write", "db/d46/a11167.html#a4ae1c0daaec964981ad982b97c1b0408", null ],
-    [ "Guid", "db/d46/a11167.html#a35bcac3da7db22a22b4e8dba21ae1d0a", null ],
-    [ "Params", "db/d46/a11167.html#a8f0faa70581ca04c26f87ebcd25cee80", null ],
-    [ "Type", "db/d46/a11167.html#a961ae90991fa23bfc94a054dba357392", null ]
+    [ "ChatServerMessage", "db/d46/a11167.html#aa649857ceeba6b2f9e060f7d502cdb7a", null ],
+    [ "Write", "db/d46/a11167.html#af8bad4d39693290674bda2e2ad8685bf", null ],
+    [ "MessageID", "db/d46/a11167.html#afde854fc17313d214fa0f0cdc48ca9a9", null ],
+    [ "StringParam", "db/d46/a11167.html#ac39a08d84c8f5934d0fe26e91809e60a", null ]
 ];

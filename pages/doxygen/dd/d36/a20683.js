@@ -1,8 +1,6 @@
 var a20683 =
 [
-    [ "CheckProc", "dd/d36/a20683.html#ad609f81da8229b5f8c219b3dce4e7602", null ],
-    [ "HandleProc", "dd/d36/a20683.html#aa3fae300f8738edeb5d68de2608462ab", null ],
-    [ "PrepareAuraScript", "dd/d36/a20683.html#a21c070876fa64fa8d65db71c90c73747", null ],
-    [ "Register", "dd/d36/a20683.html#a3aa412142b1809933cc9c2616f9b4ce5", null ],
-    [ "Validate", "dd/d36/a20683.html#a930130b75796d42866e0459832e7841b", null ]
+    [ "FilterTargets", "dd/d36/a20683.html#af15fc44e9bd5251aa70aaaa6657e0c29", null ],
+    [ "PrepareSpellScript", "dd/d36/a20683.html#ae0ebd4c2ac0f91da5b2574ee7dac31ec", null ],
+    [ "Register", "dd/d36/a20683.html#af6704b0789566b2b385ac573eaa50f06", null ]
 ];

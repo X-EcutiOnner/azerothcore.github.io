@@ -1,6 +1,6 @@
 var a24467 =
 [
-    [ "PrepareSpellScript", "d4/d9b/a24467.html#aba1979c98f7d0e162cb7aee36c57f568", null ],
-    [ "Register", "d4/d9b/a24467.html#a07f75e1ad374118ab0195dd1a17376ed", null ],
-    [ "SetDest", "d4/d9b/a24467.html#a23afed27143ca0b8e4cdc477d47ab6e0", null ]
+    [ "npc_mature_netherwing_drakeAI", "d0/daf/a24471.html", "d0/daf/a24471" ],
+    [ "npc_mature_netherwing_drake", "d4/d9b/a24467.html#a3369bd143ff9e46a4ad4c44b6d8c0ec5", null ],
+    [ "GetAI", "d4/d9b/a24467.html#ac5a1dad24920396156f22ab02bfab84b", null ]
 ];

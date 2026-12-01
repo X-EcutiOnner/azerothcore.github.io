@@ -1,12 +1,10 @@
 var a29391 =
 [
-    [ "CalendarFilterType", "de/dff/a29391.html#a082b59a0ead8223e590cbb371f3ad122", null ],
-    [ "CalendarFlags", "de/dff/a29391.html#a6f9cf483200ac982bab7a66ff8bef33d", null ],
-    [ "Date", "de/dff/a29391.html#ac5b08b086ef0668508ea9da48642e95b", null ],
-    [ "Duration", "de/dff/a29391.html#a10cae1b1fbb91930209a714c545b129b", null ],
-    [ "Id", "de/dff/a29391.html#a1119824959b87fb312209a998a5869b1", null ],
-    [ "Looping", "de/dff/a29391.html#afa2d93998650f88e62bfa76807961274", null ],
-    [ "Priority", "de/dff/a29391.html#a6d82bc7a66d227f61c3be2260a3d03f5", null ],
-    [ "Region", "de/dff/a29391.html#a96a8e5ceae0f4b0d8cc6cf3aa59802a0", null ],
-    [ "TextureFilename", "de/dff/a29391.html#a2209ecbb78f1f467491506cc97df57e4", null ]
+    [ "HasFlag", "de/dff/a29391.html#abe23ca5437589a38ea57bc93a6197911", null ],
+    [ "CollisionHeight", "de/dff/a29391.html#afd7385ab3dd949ebe230e0a01cec7158", null ],
+    [ "CollisionWidth", "de/dff/a29391.html#ab79497759cf169348b8922301fc43b2f", null ],
+    [ "Flags", "de/dff/a29391.html#a3bb96e232124771e78f8b5db53405106", null ],
+    [ "Id", "de/dff/a29391.html#aa19fec147703c7542be260c8ec5a0446", null ],
+    [ "MountHeight", "de/dff/a29391.html#a5300334ce02dd5a3b9ea6796eddb7ced", null ],
+    [ "Scale", "de/dff/a29391.html#a08d8be1d2dbc9eb67e1f631650ea74da", null ]
 ];

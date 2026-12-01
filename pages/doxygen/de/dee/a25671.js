@@ -1,8 +1,7 @@
 var a25671 =
 [
-    [ "OnApply", "de/dee/a25671.html#acf25199409ab6f991db15a784749aaf1", null ],
-    [ "OnRemove", "de/dee/a25671.html#a700513c27a2ae22581bbc61c8c4b523a", null ],
-    [ "PrepareAuraScript", "de/dee/a25671.html#ae6f93ab542d8f05a95745d7b10d1856a", null ],
-    [ "Register", "de/dee/a25671.html#a9332cb72f66e83f648b4ed02c8c074eb", null ],
-    [ "Validate", "de/dee/a25671.html#a09017d12ecf0ae0c3091cea17640782c", null ]
+    [ "CalculateAmount", "de/dee/a25671.html#a074a7de6cd4d930c1f23f6398c738bad", null ],
+    [ "Load", "de/dee/a25671.html#a777803a61286e0eba31246d4771630df", null ],
+    [ "PrepareAuraScript", "de/dee/a25671.html#ab76bc3927d3ce31ae061fe8577ca25f0", null ],
+    [ "Register", "de/dee/a25671.html#a335e1629b98bfacf6e4e565b94d4991e", null ]
 ];

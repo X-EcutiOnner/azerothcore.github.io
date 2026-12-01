@@ -1,8 +1,5 @@
 var a14707 =
 [
-    [ "npc_spawn_of_marli", "dc/dfd/a14707.html#a1dcd5066de108203903f5767c4b375ea", null ],
-    [ "JustEngagedWith", "dc/dfd/a14707.html#a1b8afff5d90df02d16b81785026b2ff0", null ],
-    [ "Reset", "dc/dfd/a14707.html#a79ef192d41af75e0dad0494776c75189", null ],
-    [ "UpdateAI", "dc/dfd/a14707.html#a1c456e7deb43d2e4dd1abc6f702c3f75", null ],
-    [ "_scheduler", "dc/dfd/a14707.html#ae9d30ec62ff25a454824ff4334ad2d99", null ]
+    [ "at_zulgurub_edge_of_madness_speech", "dc/dfd/a14707.html#a7d4007716e3ed634ac7e3d3dba26e6f7", null ],
+    [ "_OnTrigger", "dc/dfd/a14707.html#ab04b77d7521296cd271f763274d09841", null ]
 ];

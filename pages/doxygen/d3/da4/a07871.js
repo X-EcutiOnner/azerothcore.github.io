@@ -1,9 +1,12 @@
 var a07871 =
 [
-    [ "entry", "d3/da4/a07871.html#a2238cabe763a588a5572611e0aefe6ba", null ],
-    [ "o", "d3/da4/a07871.html#a0ebd9ea966eb66cf80b8f3c003db60c0", null ],
-    [ "type", "d3/da4/a07871.html#a561ac93f5c1bcc26dacbd0212b602eac", null ],
-    [ "x", "d3/da4/a07871.html#a616d422b4e8c99ec3285a87f553d4091", null ],
-    [ "y", "d3/da4/a07871.html#a34de8c83a7bc8b33ac0cabdfb1bd3459", null ],
-    [ "z", "d3/da4/a07871.html#a78cff0661e6d9440574306ec01389d42", null ]
+    [ "BGQueueRemoveEvent", "d3/da4/a07871.html#ab751b728f64b2928eefb21f756539d81", null ],
+    [ "~BGQueueRemoveEvent", "d3/da4/a07871.html#aab9ea24041888975439aafb246c571c3", null ],
+    [ "Abort", "d3/da4/a07871.html#a7d1dc829e56398ad421cb53dd51e952e", null ],
+    [ "Execute", "d3/da4/a07871.html#a42482ff784da4b23b568888a74a0b531", null ],
+    [ "m_BgInstanceGUID", "d3/da4/a07871.html#a4732918e6d7c42dd068f5cb147a188fc", null ],
+    [ "m_BgQueueTypeId", "d3/da4/a07871.html#ac059a823ae49bd0250eec15845bf153b", null ],
+    [ "m_BgTypeId", "d3/da4/a07871.html#a8bc484087ef76d627d5ae912bc5de22c", null ],
+    [ "m_PlayerGuid", "d3/da4/a07871.html#a9a1e2c09896b4d7521954d810e7193cc", null ],
+    [ "m_RemoveTime", "d3/da4/a07871.html#a0c40a46749bff9caaf1a462d7bef701e", null ]
 ];

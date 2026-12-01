@@ -1,7 +1,7 @@
 var a27463 =
 [
-    [ "CalcPeriodic", "df/dc1/a27463.html#af787d0c8738284e757f808e7d138bdc6", null ],
-    [ "PrepareAuraScript", "df/dc1/a27463.html#a383db196133bbecee06fe443fdb1bc24", null ],
-    [ "Register", "df/dc1/a27463.html#a1c617b5b26805b0feb468c55337f9d4c", null ],
-    [ "Update", "df/dc1/a27463.html#af3f4a7b82e099313d609df7f85f02d00", null ]
+    [ "HandleScriptEffect", "df/dc1/a27463.html#ae7bfcdf3306fe4c8532649ff7e892c57", null ],
+    [ "PrepareSpellScript", "df/dc1/a27463.html#ad2bfab00a973366af32388e40b9d2566", null ],
+    [ "Register", "df/dc1/a27463.html#acbf74d85d9d8ce8e9ce0546c90cb7efa", null ],
+    [ "Validate", "df/dc1/a27463.html#a487fa0e6b5f2682349b22737ceeae50c", null ]
 ];

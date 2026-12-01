@@ -1,6 +1,6 @@
 var a27883 =
 [
-    [ "FilterTargets", "d6/d5e/a27883.html#a2bcc808d5869442e4c2e78be2d2a16af", null ],
-    [ "PrepareSpellScript", "d6/d5e/a27883.html#a51d7035477ba4e3994ef3161edc4cc69", null ],
-    [ "Register", "d6/d5e/a27883.html#adcc2ed25659208d0eeaec6d9673df3c6", null ]
+    [ "PeriodicTick", "d6/d5e/a27883.html#a8765e8f662c4279669c955108ff356e3", null ],
+    [ "PrepareAuraScript", "d6/d5e/a27883.html#a15f077618950e4526ffcee9ee172d89f", null ],
+    [ "Register", "d6/d5e/a27883.html#aeeca3a2be368025147702c4aa8c518ce", null ]
 ];

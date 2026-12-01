@@ -1,8 +1,5 @@
 var a19263 =
 [
-    [ "OnApply", "dc/d9c/a19263.html#addeb4f3b2a06666b36f4dee1874b6e8d", null ],
-    [ "OnRemove", "dc/d9c/a19263.html#ae4ecf698d999969aceca3c307b44d9bd", null ],
-    [ "PrepareAuraScript", "dc/d9c/a19263.html#a74a552ea94c56fd22b8fea792617a537", null ],
-    [ "Register", "dc/d9c/a19263.html#a90041bb6ad83973a894638630642dd62", null ],
-    [ "Validate", "dc/d9c/a19263.html#a051c1544da173e50ae6642b1b14c923e", null ]
+    [ "npc_alchemist_adrianna", "dc/d9c/a19263.html#a310d375bc73c51e407580b063a6543fa", null ],
+    [ "OnGossipHello", "dc/d9c/a19263.html#a02ec6a66037d72e30bbe821ceee38691", null ]
 ];

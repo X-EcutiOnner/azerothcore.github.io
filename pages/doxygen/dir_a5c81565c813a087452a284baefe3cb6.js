@@ -1,17 +1,17 @@
 var dir_a5c81565c813a087452a284baefe3cb6 =
 [
-    [ "spell_dk.cpp", "d6/deb/a02915.html", "d6/deb/a02915" ],
-    [ "spell_druid.cpp", "d7/d68/a02885.html", "d7/d68/a02885" ],
-    [ "spell_generic.cpp", "d3/d5d/a02900.html", "d3/d5d/a02900" ],
-    [ "spell_hunter.cpp", "d9/dc5/a02924.html", "d9/dc5/a02924" ],
-    [ "spell_item.cpp", "d9/d6c/a02903.html", "d9/d6c/a02903" ],
-    [ "spell_mage.cpp", "dc/d86/a02909.html", "dc/d86/a02909" ],
-    [ "spell_paladin.cpp", "dd/d3f/a02912.html", "dd/d3f/a02912" ],
-    [ "spell_priest.cpp", "d2/d4c/a02897.html", "d2/d4c/a02897" ],
-    [ "spell_quest.cpp", "d4/db9/a02918.html", "d4/db9/a02918" ],
-    [ "spell_rogue.cpp", "dc/d38/a02894.html", "dc/d38/a02894" ],
-    [ "spell_shaman.cpp", "d6/d1d/a02906.html", "d6/d1d/a02906" ],
-    [ "spell_warlock.cpp", "df/d27/a02921.html", "df/d27/a02921" ],
-    [ "spell_warrior.cpp", "dc/d5e/a02891.html", "dc/d5e/a02891" ],
-    [ "spells_script_loader.cpp", "d4/d04/a02888.html", "d4/d04/a02888" ]
+    [ "spell_dk.cpp", "dd/dfc/a05141.html", "dd/dfc/a05141" ],
+    [ "spell_druid.cpp", "dc/de6/a05126.html", "dc/de6/a05126" ],
+    [ "spell_generic.cpp", "dd/d15/a05117.html", "dd/d15/a05117" ],
+    [ "spell_hunter.cpp", "d4/d85/a05138.html", "d4/d85/a05138" ],
+    [ "spell_item.cpp", "d2/d38/a05147.html", "d2/d38/a05147" ],
+    [ "spell_mage.cpp", "dd/dce/a05135.html", "dd/dce/a05135" ],
+    [ "spell_paladin.cpp", "d5/df0/a05129.html", "d5/df0/a05129" ],
+    [ "spell_priest.cpp", "d0/d9d/a05123.html", "d0/d9d/a05123" ],
+    [ "spell_quest.cpp", "d0/d7d/a05120.html", "d0/d7d/a05120" ],
+    [ "spell_rogue.cpp", "d0/d88/a05153.html", "d0/d88/a05153" ],
+    [ "spell_shaman.cpp", "dc/ddb/a05144.html", "dc/ddb/a05144" ],
+    [ "spell_warlock.cpp", "d7/d13/a05156.html", "d7/d13/a05156" ],
+    [ "spell_warrior.cpp", "d9/d4c/a05132.html", "d9/d4c/a05132" ],
+    [ "spells_script_loader.cpp", "dd/d48/a05150.html", "dd/d48/a05150" ]
 ];

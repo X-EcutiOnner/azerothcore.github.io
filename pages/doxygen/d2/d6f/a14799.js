@@ -1,9 +1,6 @@
 var a14799 =
 [
-    [ "HandleEffectPeriodic", "d2/d6f/a14799.html#a798c8ddfc71e703bfe1e3c1f2d926cef", null ],
-    [ "HandleEffectRemove", "d2/d6f/a14799.html#a96ed7366e568b70e82d622586740aa56", null ],
-    [ "Load", "d2/d6f/a14799.html#a85cbc44e586330e2adfc0656a428bd7b", null ],
-    [ "PrepareAuraScript", "d2/d6f/a14799.html#abd1f851112a50b79e815cdd894275bab", null ],
-    [ "Register", "d2/d6f/a14799.html#aa3cd85aed063017c4737e7660fa81f37", null ],
-    [ "questTick", "d2/d6f/a14799.html#ae2980e5f4934ce2ba5b755b7d45fab82", null ]
+    [ "LaunchHit", "d2/d6f/a14799.html#a10bb54a1a0cd992e9e944870684f3a21", null ],
+    [ "PrepareSpellScript", "d2/d6f/a14799.html#a95e85ecfcc5b72c250a0bc184b1d32a7", null ],
+    [ "Register", "d2/d6f/a14799.html#a19c6111ea0c3506ddc2d8459c192f04f", null ]
 ];

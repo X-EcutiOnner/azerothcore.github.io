@@ -1,10 +1,7 @@
 var a21603 =
 [
-    [ "npc_erekem_guard", "d5/d1a/a21603.html#a4c3ea7c84fbc1c2b3239c0bcf9e734d5", null ],
-    [ "JustEngagedWith", "d5/d1a/a21603.html#a05c81c2b1ec3bb48ae3003f8d825ffc0", null ],
-    [ "MoveInLineOfSight", "d5/d1a/a21603.html#a31ea4b54a0adae7e3fee31d38af87c3e", null ],
-    [ "Reset", "d5/d1a/a21603.html#aacdc16855938d9f133b751f91b5e9402", null ],
-    [ "UpdateAI", "d5/d1a/a21603.html#ae57b5c4e61d9e9475c66b68797a51f09", null ],
-    [ "_events", "d5/d1a/a21603.html#a13829cd26d18c42213be1f6640a2b979", null ],
-    [ "_instance", "d5/d1a/a21603.html#af890899c6d5e0b67fa5b0336c5a31dfc", null ]
+    [ "HandlePeriodicDummy", "d5/d1a/a21603.html#a295f37cddccc696d450a0c4380d43c29", null ],
+    [ "PrepareAuraScript", "d5/d1a/a21603.html#a9453aa189ba53de3d89bbab183927cfc", null ],
+    [ "Register", "d5/d1a/a21603.html#a1ca87e8523c020a9e4e0970c68957c14", null ],
+    [ "Validate", "d5/d1a/a21603.html#a475480c072aaccde7b00cf28aedff3ec", null ]
 ];

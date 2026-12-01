@@ -1,9 +1,6 @@
 var a14947 =
 [
-    [ "entries", "db/d9d/a14947.html#a8c55bbd253d6bea01e83c0aa7380dee5", null ],
-    [ "entries", "db/d9d/a14947.html#a953850b267eb6f599bb49d82080bdf64", null ],
-    [ "revelerId", "db/d9d/a14947.html#a9e4069ef00c8b4e31d8af06f34e12ad5", null ],
-    [ "schedule", "db/d9d/a14947.html#abf912f0df4468a233292020c71d70f78", null ],
-    [ "size", "db/d9d/a14947.html#ae6a3fa59e1eb384255c247abadc962d5", null ],
-    [ "spawns", "db/d9d/a14947.html#a09a3d07fa1b5ce5026b6191d43e8682c", null ]
+    [ "npc_direbrew_antagonist", "db/d9d/a14947.html#a30fed4e6888d98af576dea8e13c510d3", null ],
+    [ "DoAction", "db/d9d/a14947.html#a924891e5d4e3f30d78186bedf76cf7d1", null ],
+    [ "JustEngagedWith", "db/d9d/a14947.html#aaf54b03d66d726901c289ff28d362787", null ]
 ];

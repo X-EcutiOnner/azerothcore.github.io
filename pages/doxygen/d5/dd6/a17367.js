@@ -1,6 +1,12 @@
 var a17367 =
 [
-    [ "FilterTargets", "d5/dd6/a17367.html#a36879a2920f43562bb0ff89c76d758e4", null ],
-    [ "PrepareSpellScript", "d5/dd6/a17367.html#afeb95c5fe970ebc147d509981b026e98", null ],
-    [ "Register", "d5/dd6/a17367.html#a800bd9ffab41ccf860844a129ec3b03c", null ]
+    [ "boss_trollgoreAI", "d5/dd6/a17367.html#a958deb54a8460cc2dc61958bd9acb338", null ],
+    [ "CheckInRoom", "d5/dd6/a17367.html#a6428a1c4fc7d3da4e016ed17ea3684df", null ],
+    [ "JustDied", "d5/dd6/a17367.html#a32a309084b6b7c4b4e5db10d9c8a95bd", null ],
+    [ "JustEngagedWith", "d5/dd6/a17367.html#a25414dc1b13aa1372e397c5cb11afdaa", null ],
+    [ "JustSummoned", "d5/dd6/a17367.html#abd2199877e0e1465a7e5783b80ad2a44", null ],
+    [ "KilledUnit", "d5/dd6/a17367.html#aa65d03d8879c6177753b8316c1343ad4", null ],
+    [ "Reset", "d5/dd6/a17367.html#a4fe22aebe6e814196ac1914d158a62de", null ],
+    [ "UpdateAI", "d5/dd6/a17367.html#a3fa3247442edb81136647f7fdf5834cf", null ],
+    [ "events2", "d5/dd6/a17367.html#a94e8c9616ac332f33f2b976c074092af", null ]
 ];

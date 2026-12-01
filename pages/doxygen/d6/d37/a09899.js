@@ -1,10 +1,8 @@
 var a09899 =
 [
-    [ "AnyPlayerInObjectRangeCheck", "d6/d37/a09899.html#ae636bd72045687920ec1d460508bc74b", null ],
-    [ "operator()", "d6/d37/a09899.html#ac1eda8f85259230fb382a3b6e58b6798", null ],
-    [ "operator()", "d6/d37/a09899.html#a70c477213c8b271d3402857edd87ef8b", null ],
-    [ "_disallowGM", "d6/d37/a09899.html#a9c43efd575de2edfdaa0b84def91c727", null ],
-    [ "_obj", "d6/d37/a09899.html#a07a346225f675433792d2298673acd1f", null ],
-    [ "_range", "d6/d37/a09899.html#ae372500b3a21cb65a11045dcc6f094a8", null ],
-    [ "_reqAlive", "d6/d37/a09899.html#af1e397c5033711e65d9ac5b35311e893", null ]
+    [ "FriendlyMissingBuffInRange", "d6/d37/a09899.html#a628fe94ce054a868977ef2a981bc5d6c", null ],
+    [ "operator()", "d6/d37/a09899.html#a6dce8a1248ebb4f3e57cd12a3d94b7b9", null ],
+    [ "i_obj", "d6/d37/a09899.html#aba43edf48b2b0184b52143707c3531f4", null ],
+    [ "i_range", "d6/d37/a09899.html#a54ba98f393a8bdf710f6bd65abee526c", null ],
+    [ "i_spell", "d6/d37/a09899.html#a7f34521e8789a1e1dabb867ed82ff438", null ]
 ];

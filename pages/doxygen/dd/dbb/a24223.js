@@ -1,6 +1,6 @@
 var a24223 =
 [
-    [ "npc_wounded_blood_elfAI", "de/d90/a24227.html", "de/d90/a24227" ],
-    [ "npc_wounded_blood_elf", "dd/dbb/a24223.html#a40e79d1412f5f399869a4d2c6fbb4260", null ],
-    [ "GetAI", "dd/dbb/a24223.html#a39d4bd877bdf6596c65e3cb834f124aa", null ]
+    [ "HandleAfterRemove", "dd/dbb/a24223.html#ac9756a8f206c114ff6443331ca266184", null ],
+    [ "PrepareAuraScript", "dd/dbb/a24223.html#a2f67291e6e4291c9d01cdbcbe04a7db7", null ],
+    [ "Register", "dd/dbb/a24223.html#ac36d76ad8a5ecb2e437dcb8f1248386d", null ]
 ];

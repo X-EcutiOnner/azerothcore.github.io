@@ -1,5 +1,7 @@
 var a29867 =
 [
-    [ "SetUp", "d9/d19/a29867.html#a93dbc1c1155d8e324f9020a62fffdee0", null ],
-    [ "permission", "d9/d19/a29867.html#ab69437451437743e0e5078ea2123846b", null ]
+    [ "MockAuraStub", "d9/d19/a29867.html#a9f0561eabca5230f8fe27384e0deb6b8", null ],
+    [ "MOCK_METHOD", "d9/d19/a29867.html#a727233484b563f548c9f0e2d8a78b9a6", null ],
+    [ "MOCK_METHOD", "d9/d19/a29867.html#a9581f1887abbe708bc4e2da24e1996b5", null ],
+    [ "MOCK_METHOD", "d9/d19/a29867.html#abe2d675e124d5cb9115e8f726b1c7d8b", null ]
 ];

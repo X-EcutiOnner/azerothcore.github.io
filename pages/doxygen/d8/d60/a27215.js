@@ -1,6 +1,7 @@
 var a27215 =
 [
-    [ "HandleDummy", "d8/d60/a27215.html#a42f48b9d7d657da75c8a4f5b6468011e", null ],
-    [ "PrepareSpellScript", "d8/d60/a27215.html#a5efc666af2cb73c376706c20e41ace68", null ],
-    [ "Register", "d8/d60/a27215.html#a46e61697212a43532e148ccb12a7d8e5", null ]
+    [ "HandleApplyEffect", "d8/d60/a27215.html#af95120b26a165196e0310956c245f36f", null ],
+    [ "HandleRemoveEffect", "d8/d60/a27215.html#a59e7d23c969b03aa75ef1da3bf42f6e9", null ],
+    [ "PrepareAuraScript", "d8/d60/a27215.html#ae19e002407db1466f0655db3d14fe0d7", null ],
+    [ "Register", "d8/d60/a27215.html#ae776a5e913fcf1553b7e2a00374a1ee6", null ]
 ];

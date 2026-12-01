@@ -1,10 +1,6 @@
 var a15015 =
 [
-    [ "boss_headless_horseman_pumpkin", "d8/d2a/a15015.html#a62191ae523401ac57a947db96a245f7a", null ],
-    [ "AttackStart", "d8/d2a/a15015.html#a2d7cb1bc5f25f87b1452d6c1267958c4", null ],
-    [ "MoveInLineOfSight", "d8/d2a/a15015.html#a212f9803f66d297cd276ef842247776a", null ],
-    [ "Reset", "d8/d2a/a15015.html#a9d5f6922a52146b61168f1c50b378294", null ],
-    [ "SpellHit", "d8/d2a/a15015.html#a401db237c45efde3a30cdca6cb4f95c0", null ],
-    [ "UpdateAI", "d8/d2a/a15015.html#aca53b8839bce5e180ba8583490d694c3", null ],
-    [ "timer", "d8/d2a/a15015.html#a1f236cdfeec366f0d830e0fceafa6d25", null ]
+    [ "npc_cw_area_triggerAI", "d9/d72/a15019.html", "d9/d72/a15019" ],
+    [ "npc_cw_area_trigger", "d8/d2a/a15015.html#a11af64ac4ab078566bf8f68a36781939", null ],
+    [ "GetAI", "d8/d2a/a15015.html#a66c55b2984bab71be89ad7b6b96e3784", null ]
 ];

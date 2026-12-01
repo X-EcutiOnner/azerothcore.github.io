@@ -1,7 +1,5 @@
 var a09671 =
 [
-    [ "CreatureRelocationNotifier", "d6/db0/a09671.html#aa144cd2c5b69351afd312084c0e97f0d", null ],
-    [ "Visit", "d6/db0/a09671.html#aa69e9bd551895ca3497d1bfbe5fa79ba", null ],
-    [ "Visit", "d6/db0/a09671.html#a8b346c55d80a8ed92afa2e1f591f5807", null ],
-    [ "i_creature", "d6/db0/a09671.html#a3116f6245816ba8fb9edb5995faa9927", null ]
+    [ "asChar", "d6/db0/a09671.html#a3c1546425a9287498d23753f51e27de2", null ],
+    [ "asUInt", "d6/db0/a09671.html#a87b4e38a5c10dba382bd0761b70c2234", null ]
 ];

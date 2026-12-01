@@ -1,6 +1,6 @@
 var a26147 =
 [
-    [ "FilterTargets", "dd/d2c/a26147.html#abe299fbad07f800e90b1614ec661c185", null ],
-    [ "PrepareSpellScript", "dd/d2c/a26147.html#a53bae2b6575436705adff74caf9225b7", null ],
-    [ "Register", "dd/d2c/a26147.html#a35fd5a1c8ab2400940da2d9f8f3ce9c2", null ]
+    [ "HandleDummy", "dd/d2c/a26147.html#ad086618ff3caadcf5126e12a1359503f", null ],
+    [ "PrepareSpellScript", "dd/d2c/a26147.html#a4b3a79a9ba01226038a1da886f6a2f7c", null ],
+    [ "Register", "dd/d2c/a26147.html#a214526ddc986ee829daf9090678e3a7b", null ]
 ];

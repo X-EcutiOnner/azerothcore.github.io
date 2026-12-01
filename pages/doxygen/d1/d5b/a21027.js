@@ -1,7 +1,11 @@
 var a21027 =
 [
-    [ "OnRemove", "d1/d5b/a21027.html#ae99b372d0894e0c7aafc44f2a3cfac4f", null ],
-    [ "PrepareAuraScript", "d1/d5b/a21027.html#ae99f88a63656d0b48ca4b85548cc736b", null ],
-    [ "Register", "d1/d5b/a21027.html#a27c5665b64c50df5d9c67d5136ab7567", null ],
-    [ "Validate", "d1/d5b/a21027.html#a3d351d7e9ac022ea1bd912843fe66891", null ]
+    [ "boss_thorim_runic_colossus", "d1/d5b/a21027.html#a3beda3351911803a0c0ea719256c4514", null ],
+    [ "JustDied", "d1/d5b/a21027.html#a9682ccf2c6109888385fd621ecac16a4", null ],
+    [ "JustEngagedWith", "d1/d5b/a21027.html#ad18388379fc026c1bf707eee8fae9826", null ],
+    [ "Reset", "d1/d5b/a21027.html#a5a6d3e8c1e756fe9a982c6be215a0577", null ],
+    [ "SpellHit", "d1/d5b/a21027.html#a9787e064886ddee55bc2434c6d4f1927", null ],
+    [ "UpdateAI", "d1/d5b/a21027.html#a470b0571db91075603504d91fb13721c", null ],
+    [ "_checkTarget", "d1/d5b/a21027.html#a16c4b7194f1db8710732b35189823efe", null ],
+    [ "events", "d1/d5b/a21027.html#a859e1d83f4002c8017d5d8f8fdf34a1e", null ]
 ];

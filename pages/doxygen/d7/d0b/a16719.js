@@ -1,10 +1,7 @@
 var a16719 =
 [
-    [ "spell_halion_marks_aura", "d7/d0b/a16719.html#a3351eb9a4b497e1d92bd0021c0fa01f8", null ],
-    [ "BeforeDispel", "d7/d0b/a16719.html#a48fb48567091c8fd9d365ea3ff8730cc", null ],
-    [ "OnRemove", "d7/d0b/a16719.html#a1c9fefecd33db13e06f267c41e6b0375", null ],
-    [ "PrepareAuraScript", "d7/d0b/a16719.html#acd5285ea5c378b31526440d263c54770", null ],
-    [ "Register", "d7/d0b/a16719.html#ac84d4ab83e56314ff15ee363cafd2feb", null ],
-    [ "_removeSpellId", "d7/d0b/a16719.html#aeef9d928c6a8739337251e144558b169", null ],
-    [ "_summonSpellId", "d7/d0b/a16719.html#a01e8677e4f55dbb55cca1bf16dec48b2", null ]
+    [ "npc_baltharus_the_warborn_cloneAI", "d7/d0b/a16719.html#aed531e61508d4d404827f47c6348a5e6", null ],
+    [ "JustEngagedWith", "d7/d0b/a16719.html#ad906b7602a34abcfaede92cba6f0a6d7", null ],
+    [ "UpdateAI", "d7/d0b/a16719.html#ab0c1cf041146a3e16a33986e3e824a2d", null ],
+    [ "_events", "d7/d0b/a16719.html#a6e2819f73f0fccd02b7188f0e6f1ffa9", null ]
 ];

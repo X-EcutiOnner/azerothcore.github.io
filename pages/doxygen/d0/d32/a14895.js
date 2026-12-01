@@ -1,11 +1,10 @@
 var a14895 =
 [
-    [ "npc_the_biggest_tree", "d0/d32/a14895.html#a7366f46c4864fa0f1372c920b94c6e97", null ],
-    [ "MoveInLineOfSight", "d0/d32/a14895.html#a572c0b146d461b6a8504163452570954", null ],
-    [ "Reset", "d0/d32/a14895.html#a3fd4c5e522e8945925124426a8ff870b", null ],
-    [ "UpdateAI", "d0/d32/a14895.html#a3d1b33ab7cd28de5438f53a00657170a", null ],
-    [ "orphanGUID", "d0/d32/a14895.html#a36c170fb178a19256fd41fb2cbbb7830", null ],
-    [ "phase", "d0/d32/a14895.html#a7101fe10b15ce1779d3d131e597ef636", null ],
-    [ "playerGUID", "d0/d32/a14895.html#ab39af61d9ab7d9f7210f96b65971654d", null ],
-    [ "timer", "d0/d32/a14895.html#a7525783692c3bc9642f534296b71a5f5", null ]
+    [ "npc_brewfest_super_brew_trigger", "d0/d32/a14895.html#a3d2189978683150b1c431fa0fd637358", null ],
+    [ "AttackStart", "d0/d32/a14895.html#a9ca158a2317a599cd4af64dad6ef04cc", null ],
+    [ "JustEngagedWith", "d0/d32/a14895.html#a61be52cb8ba0cc10285820ad5324816e", null ],
+    [ "MoveInLineOfSight", "d0/d32/a14895.html#aedd26ea4a274df9eb27f9f4a22670f1e", null ],
+    [ "Reset", "d0/d32/a14895.html#a5abf05543247a4f1209fe2a5bebb5d64", null ],
+    [ "UpdateAI", "d0/d32/a14895.html#a46db84e1eab29e7f4bf99d377962ad12", null ],
+    [ "timer", "d0/d32/a14895.html#a2ebb06175e3142cca156e57e8386fe02", null ]
 ];

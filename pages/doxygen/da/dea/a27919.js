@@ -1,7 +1,7 @@
 var a27919 =
 [
-    [ "HandleDispel", "da/dea/a27919.html#aaf6920cb0fec741f3cff1d3f6e6d2c0f", null ],
-    [ "PrepareAuraScript", "da/dea/a27919.html#ace0ce4b85311893e1e6df403a6387cd9", null ],
-    [ "Register", "da/dea/a27919.html#a2c67e4327fdd034978d4822311632980", null ],
-    [ "Validate", "da/dea/a27919.html#ad8b5c381904c359ed608c808d5bbd9bd", null ]
+    [ "HandleProc", "da/dea/a27919.html#a4ea5706e6f0caa7a9c93b779bb71349f", null ],
+    [ "PrepareAuraScript", "da/dea/a27919.html#af83570899be1f91a1273cc5f46792b57", null ],
+    [ "Register", "da/dea/a27919.html#a1406e9a52a4e24a71fd26192abc64c73", null ],
+    [ "Validate", "da/dea/a27919.html#ab6528e1c69cbf7fdb8bb7e792908d02a", null ]
 ];

@@ -1,9 +1,6 @@
 var a19623 =
 [
-    [ "boss_grobbulus_poison_cloudAI", "d7/d78/a19623.html#ac26671336eec2d84b56a3552d50f8e0a", null ],
-    [ "KilledUnit", "d7/d78/a19623.html#a9c6ce4ace426f2e7aba5a7bf9430bbe3", null ],
-    [ "Reset", "d7/d78/a19623.html#a1715ab3f3f25b56517f6ded84acdbd9f", null ],
-    [ "UpdateAI", "d7/d78/a19623.html#af1b8dafb0aa47ba22b3601d8bf639c22", null ],
-    [ "auraVisualTimer", "d7/d78/a19623.html#a74aea4294c26414d3b60983d14d36e31", null ],
-    [ "sizeTimer", "d7/d78/a19623.html#a73f775b30ad36a595e0d8532067ba042", null ]
+    [ "boss_gluthAI", "df/d98/a19627.html", "df/d98/a19627" ],
+    [ "boss_gluth", "d7/d78/a19623.html#a3ff6e361cd6799f41d00fa75784c4f76", null ],
+    [ "GetAI", "d7/d78/a19623.html#a3b19c938aaecc897d6552715064be7f8", null ]
 ];

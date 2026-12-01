@@ -1,6 +1,7 @@
 var a22027 =
 [
-    [ "npc_commander_eligor_dawnbringerAI", "da/d0f/a22031.html", "da/d0f/a22031" ],
-    [ "npc_commander_eligor_dawnbringer", "d2/d13/a22027.html#a71d919af98464d6d63f948507f3ff08c", null ],
-    [ "GetAI", "d2/d13/a22027.html#a759b9b1aeb8cce983fe8b6d2f3d9c33d", null ]
+    [ "HandleApplyEffect", "d2/d13/a22027.html#aab7bd30368c51a6a209f6cad5a93ba79", null ],
+    [ "HandleRemoveEffect", "d2/d13/a22027.html#a243933fec9ccd650303ea5badbea725b", null ],
+    [ "PrepareAuraScript", "d2/d13/a22027.html#ac0e1fc0694dd51e245340d3658592447", null ],
+    [ "Register", "d2/d13/a22027.html#a0f6e6c6892d56a6fceb927f68c734bde", null ]
 ];

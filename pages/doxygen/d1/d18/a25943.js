@@ -1,8 +1,7 @@
 var a25943 =
 [
-    [ "CheckProc", "d1/d18/a25943.html#adbd524ef767a8b5cde13a5358969e344", null ],
-    [ "HandleProc", "d1/d18/a25943.html#ab208e39ea63158688a6a028696b9adc5", null ],
-    [ "PrepareAuraScript", "d1/d18/a25943.html#ad078ad76f0d0f88b9d52c88127d1aae7", null ],
-    [ "Register", "d1/d18/a25943.html#a834868e504beece0ce5e1e1745f96f63", null ],
-    [ "Validate", "d1/d18/a25943.html#a779b560a877ac0e731fe50c25af3d4d9", null ]
+    [ "HandleScriptEffect", "d1/d18/a25943.html#ae3c2900d98c2fd51ff0888ea5d1072c4", null ],
+    [ "PrepareSpellScript", "d1/d18/a25943.html#a29ac1789b8023ef3339a7b40ee9c31ab", null ],
+    [ "Register", "d1/d18/a25943.html#a321098d2325bfb9cea674d1137348350", null ],
+    [ "Validate", "d1/d18/a25943.html#aa16a67bf42f51b838d22dcbe4b5b6f7b", null ]
 ];

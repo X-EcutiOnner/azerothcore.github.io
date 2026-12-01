@@ -1,6 +1,7 @@
 var a23247 =
 [
-    [ "HandleEffectRemove", "dc/d8e/a23247.html#a99f96034b5976615c38e13e5e55c61b6", null ],
-    [ "PrepareAuraScript", "dc/d8e/a23247.html#a0515a72abd37df13606876021659b995", null ],
-    [ "Register", "dc/d8e/a23247.html#ad7c8338ae3f3e6680405652c3e5f7f06", null ]
+    [ "HandleEffectRemove", "dc/d8e/a23247.html#a6adc572bb13dde9b83a44a1c27833019", null ],
+    [ "PrepareAuraScript", "dc/d8e/a23247.html#a877c26735531508d1806273117f3e8bc", null ],
+    [ "Register", "dc/d8e/a23247.html#a1b3e9eb2f6979ac2f17ac47eb38c8bb5", null ],
+    [ "Validate", "dc/d8e/a23247.html#a8c45ba806d865f7b9d56950013bdd81c", null ]
 ];

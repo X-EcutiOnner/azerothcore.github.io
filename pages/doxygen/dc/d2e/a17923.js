@@ -1,9 +1,6 @@
 var a17923 =
 [
-    [ "CheckTarget", "dc/d2e/a17923.html#a43fc6a16aca217ef043fa34a58391357", null ],
-    [ "HandlePresence", "dc/d2e/a17923.html#a52ea6041c5fe004c1e996a974cc59d5d", null ],
-    [ "OnCast", "dc/d2e/a17923.html#a96cec6f1b51a2c0c03f89447c5306b5a", null ],
-    [ "PrepareSpellScript", "dc/d2e/a17923.html#abe559b32aa82f19abb0a6d664b75c748", null ],
-    [ "Register", "dc/d2e/a17923.html#ad8c7a9935e85c06f837e694ebcaffba1", null ],
-    [ "Validate", "dc/d2e/a17923.html#a2301414a88dcbf4bdc8a486ec4be994e", null ]
+    [ "OnAbsorb", "dc/d2e/a17923.html#aa6582457cd0502ca263433d04b40b64f", null ],
+    [ "PrepareAuraScript", "dc/d2e/a17923.html#a0b6916dd3f6172e59edf477f203c85b1", null ],
+    [ "Register", "dc/d2e/a17923.html#a945ec4037120992e8a2986e7fd2e2c96", null ]
 ];

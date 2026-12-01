@@ -1,6 +1,8 @@
 var a24691 =
 [
-    [ "CheckProc", "d4/df1/a24691.html#afec3e119cb5ef12632b603225ccb5b8d", null ],
-    [ "PrepareAuraScript", "d4/df1/a24691.html#a2f42e70482f71a4c275f70897b90ed72", null ],
-    [ "Register", "d4/df1/a24691.html#a048f59b6b0d52232e3a953f173324fc2", null ]
+    [ "npc_pet_gen_wind_rider_cub", "d4/df1/a24691.html#a17e1f3155b9a9864459e48d1cd11c6a6", null ],
+    [ "UpdateAI", "d4/df1/a24691.html#a534d122522d553e106e6c7729d6c55db", null ],
+    [ "checkTimer", "d4/df1/a24691.html#a39fcfc5f5d9a630180713512db778b32", null ],
+    [ "checkTimer2", "d4/df1/a24691.html#aabeaf7a9b5b77df540e1111950860e98", null ],
+    [ "isFlying", "d4/df1/a24691.html#a57124f8172bd15a5e6c708edff41dc2f", null ]
 ];

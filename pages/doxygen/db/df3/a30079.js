@@ -1,7 +1,6 @@
 var a30079 =
 [
-    [ "SetUp", "db/df3/a30079.html#a63d060f7643fc3d35eb4f0fd082f1af4", null ],
-    [ "TearDown", "db/df3/a30079.html#a685e2dbb620ab792ed3e952cf2b5dab8", null ],
-    [ "_originalWorld", "db/df3/a30079.html#aec7f3f7af8f936fb2419cee4be837eb7", null ],
-    [ "_worldMock", "db/df3/a30079.html#a2d10e74ba4f778b395a48eb68a586711", null ]
+    [ "SetUp", "db/df3/a30079.html#a60fc4f7f53b77970978550bc56069471", null ],
+    [ "TearDown", "db/df3/a30079.html#a8a288d56ca736bae3783789840c37d0e", null ],
+    [ "rbacData", "db/df3/a30079.html#acb1cc06942d4460d964fd507d5d33464", null ]
 ];

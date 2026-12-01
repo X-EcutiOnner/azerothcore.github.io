@@ -1,7 +1,10 @@
 var a21799 =
 [
-    [ "HandleProc", "dd/dc8/a21799.html#aeb5b70614b266bac0792906bf89a5b97", null ],
-    [ "PrepareAuraScript", "dd/dc8/a21799.html#aa523e91e5aadb09b66ef2c74e3cbce9f", null ],
-    [ "Register", "dd/dc8/a21799.html#a163e0099271f21362deeb1ba1f169f3f", null ],
-    [ "Validate", "dd/dc8/a21799.html#abdb889e4c6d19f756c143d7b36f82257", null ]
+    [ "npc_lurgglbrAI", "dd/dc8/a21799.html#a9239b85c65f9b405335d432f355637d5", null ],
+    [ "Reset", "dd/dc8/a21799.html#a13b8bd8e7d85c93b0ee88c6e9f6d09ca", null ],
+    [ "UpdateAI", "dd/dc8/a21799.html#aee019df9abe7ca3bf36a6de2321bedec", null ],
+    [ "WaypointReached", "dd/dc8/a21799.html#a09ac2f2f21eefedd0052f727546bafb5", null ],
+    [ "WaypointReached", "dd/dc8/a21799.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "IntroPhase", "dd/dc8/a21799.html#a57e2c42cccf91765365e0b046446637a", null ],
+    [ "IntroTimer", "dd/dc8/a21799.html#ada9762806ae0132e37197e6fb1279866", null ]
 ];

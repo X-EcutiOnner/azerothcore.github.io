@@ -1,10 +1,10 @@
 var a25531 =
 [
-    [ "spell_gen_summon_elemental", "df/dd4/a25531.html#ae2dece3ac20afe16430e741fab909fa1", null ],
-    [ "AfterApply", "df/dd4/a25531.html#a97fbc7e3f60b6aae5d9783bbd9a2415d", null ],
-    [ "AfterRemove", "df/dd4/a25531.html#aeec3688e66a7e9f0207b219e9dcdb265", null ],
-    [ "PrepareAuraScript", "df/dd4/a25531.html#a3ad6e5615bb080abae4e18673cd40b6d", null ],
-    [ "Register", "df/dd4/a25531.html#ac364e1a3c4b5a1cfd35d8dcec0a42345", null ],
-    [ "Validate", "df/dd4/a25531.html#ac2284d4f192fe402ebcf6ad75e777c2a", null ],
-    [ "_spellId", "df/dd4/a25531.html#a6ac27b65f909a8c832cf3d301c8db0ce", null ]
+    [ "Load", "df/dd4/a25531.html#a6ae104e97dc9c0aa50e115fe1f17e161", null ],
+    [ "OnPeriodic", "df/dd4/a25531.html#ab1dc8acb8072f70625375480742fee5e", null ],
+    [ "PrepareAuraScript", "df/dd4/a25531.html#a2e81d03893b23aa8dc9c615683206f75", null ],
+    [ "Register", "df/dd4/a25531.html#ac2f2c8359487ad8c619e9faf8535b927", null ],
+    [ "Validate", "df/dd4/a25531.html#a0c88acf48d0ea7dd7ac3ac85aa3a126d", null ],
+    [ "_applyTimes", "df/dd4/a25531.html#a1bf9f3a1eb52bb64df59b381c412552f", null ],
+    [ "stackAmount", "df/dd4/a25531.html#ac8d762bdb40366c93602497e9aaa42eb", null ]
 ];

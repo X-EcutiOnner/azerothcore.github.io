@@ -1,6 +1,6 @@
 var a21543 =
 [
-    [ "boss_koralonAI", "db/dbc/a21547.html", "db/dbc/a21547" ],
-    [ "boss_koralon", "da/d26/a21543.html#a43b9fb1224abeba44080fb02062451b0", null ],
-    [ "GetAI", "da/d26/a21543.html#a7afd462b2c43ee088c09fcb7ddcb141d", null ]
+    [ "npc_ritual_channelerAI", "db/dbc/a21547.html", "db/dbc/a21547" ],
+    [ "npc_ritual_channeler", "da/d26/a21543.html#adab372002549b009e3f937ec67e49f3f", null ],
+    [ "GetAI", "da/d26/a21543.html#aa416545438d701cbfc2567ba5ae536c8", null ]
 ];

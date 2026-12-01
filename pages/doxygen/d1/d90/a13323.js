@@ -1,6 +1,6 @@
 var a13323 =
 [
-    [ "FilterTargets", "d1/d90/a13323.html#adae7a812a222a60f9c89cac4ea327011", null ],
-    [ "PrepareSpellScript", "d1/d90/a13323.html#a9576a48a3aa761c103f72586cd93970c", null ],
-    [ "Register", "d1/d90/a13323.html#aaadad68c322eac268ea7a45f9c369c59", null ]
+    [ "boss_mr_smiteAI", "d1/d7c/a13327.html", "d1/d7c/a13327" ],
+    [ "boss_mr_smite", "d1/d90/a13323.html#a011d41112ef7376b71d2959f806be262", null ],
+    [ "GetAI", "d1/d90/a13323.html#a619ca0aede1eb33f992328048319c4f0", null ]
 ];

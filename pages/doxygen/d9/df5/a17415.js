@@ -1,12 +1,7 @@
 var a17415 =
 [
-    [ "boss_marwyn", "d9/df5/a17415.html#ad0d7ef02952d4f4a2c8ce1f5099e4bdd", null ],
-    [ "DoAction", "d9/df5/a17415.html#a7bd848b407d33942f05b48b6284506bb", null ],
-    [ "EnterEvadeMode", "d9/df5/a17415.html#a93849e995d62ba5a220e08157d8758fa", null ],
-    [ "JustDied", "d9/df5/a17415.html#a89fd620d0e74675d671cb69cc917d024", null ],
-    [ "JustEngagedWith", "d9/df5/a17415.html#a038ed3e1a8c9f3f3bc7f7eca584ad5cd", null ],
-    [ "KilledUnit", "d9/df5/a17415.html#aad4dd7a1fb79c704c7e59581f938d2e9", null ],
-    [ "Reset", "d9/df5/a17415.html#a0e25c5d894b7e20c6a1781410847c1fa", null ],
-    [ "UpdateAI", "d9/df5/a17415.html#ae8d1b8908983af8bff1f13641472817f", null ],
-    [ "_startingFight", "d9/df5/a17415.html#aee335b57c5249ecd4ce843e0f1694e80", null ]
+    [ "HandlePeriodicTick", "d9/df5/a17415.html#abe9cc0a87d84504ee029cc565dd97ef5", null ],
+    [ "PrepareAuraScript", "d9/df5/a17415.html#a93e894c642101160dd51f30952c82d24", null ],
+    [ "Register", "d9/df5/a17415.html#a49172ede0f888e391b9b4a835475220a", null ],
+    [ "Validate", "d9/df5/a17415.html#a3b9998ef5ee0931afbe5b04430da10a0", null ]
 ];

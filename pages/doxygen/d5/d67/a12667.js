@@ -1,8 +1,8 @@
 var a12667 =
 [
-    [ "RBACCommandData", "d5/d67/a12667.html#a05b9fb0ce4d459f4f4bf6fab258b0737", null ],
-    [ "RBACCommandData", "d5/d67/a12667.html#ae871dc19c052c205378810f91534caf6", null ],
-    [ "~RBACCommandData", "d5/d67/a12667.html#adf59e804b6cc4779da75f07f8e904f43", null ],
-    [ "needDelete", "d5/d67/a12667.html#a97e567ffef62804e327d909ad4c2a385", null ],
-    [ "rbac", "d5/d67/a12667.html#ac681f852bea86d3bd1e290c93cf5e285", null ]
+    [ "honor_commandscript", "d5/d67/a12667.html#a7c1a6c172b970d1a35a4014d783dc783", null ],
+    [ "GetCommands", "d5/d67/a12667.html#a29a0068f9dd1e9b3f0adf80bddaadbbc", null ],
+    [ "HandleHonorAddCommand", "d5/d67/a12667.html#a03caa77b436e3d513e1325badf05df33", null ],
+    [ "HandleHonorAddKillCommand", "d5/d67/a12667.html#aec79f459796d821a032477827e16308a", null ],
+    [ "HandleHonorUpdateCommand", "d5/d67/a12667.html#a11831a3ea577f3f1e06fea3d0dbc0147", null ]
 ];

@@ -1,10 +1,6 @@
 var a25811 =
 [
-    [ "CheckProc", "dc/da4/a25811.html#a8a7a0ac560eecc3777087622fb3f3951", null ],
-    [ "HandleProc", "dc/da4/a25811.html#a90eee01f380f97f033c82d7c6ec48d00", null ],
-    [ "OnApply", "dc/da4/a25811.html#a93818ec97cfd47da1dee454bb0a9318c", null ],
-    [ "OnRemove", "dc/da4/a25811.html#a5e978d4d46f42ba5098eaecd9473fccb", null ],
-    [ "PrepareAuraScript", "dc/da4/a25811.html#a73ae8e378b906a420955fd33d02ba6b7", null ],
-    [ "Register", "dc/da4/a25811.html#a7070f64c9c47c8c1bc26e49b2b60a110", null ],
-    [ "Validate", "dc/da4/a25811.html#a91c5a0e10c308332e18dc40033049996", null ]
+    [ "HandleScript", "dc/da4/a25811.html#a5a30dc1dad5b51af02043bd85c486a68", null ],
+    [ "PrepareSpellScript", "dc/da4/a25811.html#a16c358062cee300e4c54f046a6c1accf", null ],
+    [ "Register", "dc/da4/a25811.html#a1f53f1345c418f82c6d140cf6cf80b3c", null ]
 ];

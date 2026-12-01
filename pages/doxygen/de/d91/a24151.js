@@ -1,6 +1,6 @@
 var a24151 =
 [
-    [ "npc_deaths_fel_cannonAI", "de/d91/a24151.html#a29d298bd85c78e2fbf0a4019aa7fbce7", null ],
-    [ "Reset", "de/d91/a24151.html#a4096d75a98dc8a1c95920710fb48d6ff", null ],
-    [ "UpdateAI", "de/d91/a24151.html#a942a8b1153b4ae6fde3b474cc909daad", null ]
+    [ "HandleScriptEffect", "de/d91/a24151.html#acfe80e22e6c78dba50155f7f20c0678b", null ],
+    [ "PrepareSpellScript", "de/d91/a24151.html#a17cb5f874343bd40c6aafaf9d627b047", null ],
+    [ "Register", "de/d91/a24151.html#a4bb5cfd2cc8503b3a840fc68624a33c1", null ]
 ];

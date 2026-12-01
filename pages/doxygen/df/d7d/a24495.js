@@ -1,6 +1,7 @@
 var a24495 =
 [
-    [ "npc_unkor_the_ruthlessAI", "d2/d0d/a24499.html", "d2/d0d/a24499" ],
-    [ "npc_unkor_the_ruthless", "df/d7d/a24495.html#a4eb173932f39c5503d1db91d55f3a5b7", null ],
-    [ "GetAI", "df/d7d/a24495.html#a552a19b9a48e90f3b093e2b9e16ec867", null ]
+    [ "o", "df/d7d/a24495.html#a3785e9b55ea3a7140086ce1f86232109", null ],
+    [ "x", "df/d7d/a24495.html#ac81cc1119b7ac8ac70ee635f2e3d4bb7", null ],
+    [ "y", "df/d7d/a24495.html#a10fbad67977d8dd3911eb629c1797684", null ],
+    [ "z", "df/d7d/a24495.html#a69fc2438e52f6c0de3af13900ff38166", null ]
 ];

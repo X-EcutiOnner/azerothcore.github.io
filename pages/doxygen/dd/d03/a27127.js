@@ -1,7 +1,7 @@
 var a27127 =
 [
-    [ "CheckProc", "dd/d03/a27127.html#adc34c24521c893499c72bc0fe8a946eb", null ],
-    [ "PrepareAuraScript", "dd/d03/a27127.html#a1e7cf41ceb818d7d234c1b998e7280be", null ],
-    [ "Register", "dd/d03/a27127.html#a60a2902196abf3239fe6b8f7defcd609", null ],
-    [ "Validate", "dd/d03/a27127.html#a13e108f88a07f0b46291cdc718022437", null ]
+    [ "CheckAreaTarget", "dd/d03/a27127.html#a3c2dc43efc37be1b34cba266a478f46e", null ],
+    [ "PrepareAuraScript", "dd/d03/a27127.html#a88c7c19e87106e1bbf6cc5a24a3bc2e4", null ],
+    [ "Register", "dd/d03/a27127.html#a9cbc5794b1ed54fe9313cd161ec5b19f", null ],
+    [ "Validate", "dd/d03/a27127.html#ab18a951259cc74b0ba8319f757e38eca", null ]
 ];

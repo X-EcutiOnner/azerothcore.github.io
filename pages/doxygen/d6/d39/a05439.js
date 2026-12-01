@@ -1,12 +1,11 @@
 var a05439 =
 [
-    [ "ModelInstance", "d6/d39/a05439.html#a7a4efa321915b77801e9fc87924df572", null ],
-    [ "ModelInstance", "d6/d39/a05439.html#a0f2a5f321c1e54cbe8b3686c3e6801d4", null ],
-    [ "GetLiquidLevel", "d6/d39/a05439.html#a7d938e37825b61d9206c0e98d1352b5f", null ],
-    [ "GetLocationInfo", "d6/d39/a05439.html#a182d5cff23de7e6392fa10e2d353fcae", null ],
-    [ "getWorldModel", "d6/d39/a05439.html#a464922875649215b0b60aafc1ff70c3c", null ],
-    [ "intersectRay", "d6/d39/a05439.html#aac45a2d4becd7cac072da2f85b346eee", null ],
-    [ "iInvRot", "d6/d39/a05439.html#a9ac1d8dbfc566a2b5e508cae92ef4019", null ],
-    [ "iInvScale", "d6/d39/a05439.html#adc23d9c9a79ac7cfdb1f90b96485b089", null ],
-    [ "iModel", "d6/d39/a05439.html#a1826bd594e558180a18d1c3cf188c801", null ]
+    [ "MmapTileHeader", "d6/d39/a05439.html#a0165f9a4caee4e4759ea261dfbac08a7", null ],
+    [ "dtVersion", "d6/d39/a05439.html#a34d3ed8c617139653176454d7fa7934e", null ],
+    [ "mmapMagic", "d6/d39/a05439.html#ace0ec88460c97f1438de2d0e6a9d7774", null ],
+    [ "mmapVersion", "d6/d39/a05439.html#a5cc3cd873419fe8aeb479d3187584410", null ],
+    [ "padding", "d6/d39/a05439.html#a6ca977b85a993eb6721e3bfe9fd3abfd", null ],
+    [ "recastConfig", "d6/d39/a05439.html#a6552d0370a83567a4d01b4c20adff8cc", null ],
+    [ "size", "d6/d39/a05439.html#a69f3284a4a56b1108792ba56c250bf97", null ],
+    [ "usesLiquids", "d6/d39/a05439.html#aeb4e622161a4bb42cff42d37542f0254", null ]
 ];

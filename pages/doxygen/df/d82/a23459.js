@@ -1,7 +1,6 @@
 var a23459 =
 [
-    [ "HandleEffectRemove", "df/d82/a23459.html#abfd43cd8e9df873e6c0867779bad13c1", null ],
-    [ "HandlePeriodic", "df/d82/a23459.html#a5137e24394fa14129c44d92c79eef117", null ],
-    [ "PrepareAuraScript", "df/d82/a23459.html#ac1f10b9e9d9883c25e28ae313242d41e", null ],
-    [ "Register", "df/d82/a23459.html#a69108d90f7c3fa95adfc29c14bd8c9fe", null ]
+    [ "HandleEffectRemove", "df/d82/a23459.html#adfbbb75ace34ab5c0fec35e6aa88505a", null ],
+    [ "PrepareAuraScript", "df/d82/a23459.html#a94b91d27b9a218b5fdce91d6a6e72f62", null ],
+    [ "Register", "df/d82/a23459.html#a2b7fb2d6d0f92a970a45e0b9c409408d", null ]
 ];

@@ -1,6 +1,5 @@
 var a13915 =
 [
-    [ "FilterTargets", "d1/d06/a13915.html#aa6c8db9ae3ffd14e0841c98633115a9b", null ],
-    [ "PrepareSpellScript", "d1/d06/a13915.html#a502f57c8567bc7ed15035d89ea26f4a6", null ],
-    [ "Register", "d1/d06/a13915.html#aa3f50e9c6d430d3a1bc83c382c08b189", null ]
+    [ "at_sunwell_eredar_twins", "d1/d06/a13915.html#afc183c384bc87321186b20e0ac168c1f", null ],
+    [ "_OnTrigger", "d1/d06/a13915.html#aa862756c9905e2cb10d60c70b47919aa", null ]
 ];

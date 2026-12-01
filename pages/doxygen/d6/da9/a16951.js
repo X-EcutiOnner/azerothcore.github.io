@@ -1,6 +1,26 @@
 var a16951 =
 [
-    [ "npc_nerubian_burrowerAI", "df/d80/a16955.html", "df/d80/a16955" ],
-    [ "npc_nerubian_burrower", "d6/da9/a16951.html#a02c3eb1ed867738c705af8bf38a1aae5", null ],
-    [ "GetAI", "d6/da9/a16951.html#a145ebac6f95f9190429b9bfa37e23312", null ]
+    [ "boss_grand_champion", "d6/da9/a16951.html#a5d4e1dcadd3d52d60db11bd9fd962cfc", null ],
+    [ "AddCreatureAddonAuras", "d6/da9/a16951.html#a94775848a54818fe9743b9653af44a58", null ],
+    [ "DamageTaken", "d6/da9/a16951.html#adf4d7f5c765b006ea8875129d628bcbc", null ],
+    [ "DoAction", "d6/da9/a16951.html#ab790e388b6fe23dec1d4e0e4d1143bad", null ],
+    [ "EnterEvadeMode", "d6/da9/a16951.html#a51ff0889848c02cbdc00748da2c847ba", null ],
+    [ "JustEngagedWith", "d6/da9/a16951.html#a1e7fa7d4291f70a228fc1be490b4751c", null ],
+    [ "MoveInLineOfSight", "d6/da9/a16951.html#a5001c61945d44bfc068cb37a43180018", null ],
+    [ "MovementInform", "d6/da9/a16951.html#a55f5e12fba06f387a0fc2d5a201e9468", null ],
+    [ "Reset", "d6/da9/a16951.html#a04709c355af514f3747c80acf827ea5a", null ],
+    [ "ScheduleChampionAbilities", "d6/da9/a16951.html#a54c6ecaa0003462101e3f7776ca543c4", null ],
+    [ "ScheduleFindNewMount", "d6/da9/a16951.html#af75acb287ca7eb89bcd2e8a6a14768ff", null ],
+    [ "ScheduleMountAbilities", "d6/da9/a16951.html#ab6265ea6a4f01b84dbd52ac72dcb8559", null ],
+    [ "SetData", "d6/da9/a16951.html#a1b6eb0e4bc8c26f3e5cae62e63e49bcc", null ],
+    [ "SpellHit", "d6/da9/a16951.html#a19ccfa16127c877b26fd200c918a1d05", null ],
+    [ "UpdateAI", "d6/da9/a16951.html#a19c98f36fb66495267a9721b3ea82849", null ],
+    [ "WaypointReached", "d6/da9/a16951.html#a7678a2338191309c345a1d6ffa7e65cf", null ],
+    [ "WaypointReached", "d6/da9/a16951.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "_bossOrder", "d6/da9/a16951.html#a7170c1a2a315da02f82d683cf5648dd5", null ],
+    [ "_instance", "d6/da9/a16951.html#a42949470c0f375db31f0c6e9edbc3cf7", null ],
+    [ "_isWarrior", "d6/da9/a16951.html#a75afcd2e366e9f73d249641e4ed6a1ff", null ],
+    [ "_mountPhase", "d6/da9/a16951.html#a1efc3394c30e86011dbbf0c3f45dd73a", null ],
+    [ "_newMountGUID", "d6/da9/a16951.html#a9f5ee43ba20b782ac60220c3de6e9301", null ],
+    [ "_unitTargetGUID", "d6/da9/a16951.html#abce49703c02d748aba2ad6f1dcfe0852", null ]
 ];

@@ -1,6 +1,7 @@
 var a26859 =
 [
-    [ "HandleEffectCalcSpellMod", "dd/d42/a26859.html#a81395c735b9546632af71319067b575b", null ],
-    [ "PrepareAuraScript", "dd/d42/a26859.html#ad5a716f0644b1707aa6d179d564ceb80", null ],
-    [ "Register", "dd/d42/a26859.html#ae49a0ec525819981595c12839133a35b", null ]
+    [ "HandleProc", "dd/d42/a26859.html#a43ab86331d22e82a95371c86cb8c2dc9", null ],
+    [ "PrepareAuraScript", "dd/d42/a26859.html#aac7469b398a46e038e7168f5ff94e8ff", null ],
+    [ "Register", "dd/d42/a26859.html#a70bcd72b90cfd3230cd8c012fabb5512", null ],
+    [ "Validate", "dd/d42/a26859.html#aff4a1b7a5b90a618cdd658dc17d49857", null ]
 ];

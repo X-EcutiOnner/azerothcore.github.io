@@ -1,6 +1,7 @@
 var a27411 =
 [
-    [ "ModDest", "d6/d50/a27411.html#ab03387aec0a02a6b3bac1014443554b6", null ],
-    [ "PrepareSpellScript", "d6/d50/a27411.html#a53f7da301759fb18686bc73281c4a321", null ],
-    [ "Register", "d6/d50/a27411.html#a266198fbc6203517f9845ef6212ddf13", null ]
+    [ "HandleDummy", "d6/d50/a27411.html#aa9b579a8a7a23b94d9a2c8c7f932ff78", null ],
+    [ "PrepareSpellScript", "d6/d50/a27411.html#ae1dfa086c89a4180d42d231064d88602", null ],
+    [ "Register", "d6/d50/a27411.html#a256c152beadbfce6bf245779295b8758", null ],
+    [ "Validate", "d6/d50/a27411.html#acb4144be3326bcaae9c559d8e7b9d7ec", null ]
 ];

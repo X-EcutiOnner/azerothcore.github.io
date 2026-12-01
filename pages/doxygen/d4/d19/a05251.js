@@ -1,11 +1,23 @@
 var a05251 =
 [
-    [ "OmenOfClarityGlyphLockTest", "d5/dd9/a30121.html", "d5/dd9/a30121" ],
-    [ "TestOocPlayerScript", "d9/d57/a30117.html", "d9/d57/a30117" ],
-    [ "TEST_F", "d4/d19/a05251.html#aad251365da79c581dfd771c07e08a849", null ],
-    [ "TEST_F", "d4/d19/a05251.html#a4722da81a67d7591147f462b57ebd1e5", null ],
-    [ "TEST_F", "d4/d19/a05251.html#a4dbab8c4aad98a9d7a180aa0900d811e", null ],
-    [ "TEST_F", "d4/d19/a05251.html#aa1f3de6a8cef69842c080eca3d39fd62", null ],
-    [ "OOC_LOCKED_SLOT_BIT", "d4/d19/a05251.html#a8c8ee271438dfdfb1361e57c07c7b890", null ],
-    [ "s_testOocEnabled", "d4/d19/a05251.html#a0fd5f656624a7c48c5e042c0f1572004", null ]
+    [ "AutoEquipItem", "d9/d63/a11455.html", "d9/d63/a11455" ],
+    [ "AutoEquipItemSlot", "d9/d11/a11447.html", "d9/d11/a11447" ],
+    [ "AutoStoreBagItem", "d9/dc3/a11487.html", "d9/dc3/a11487" ],
+    [ "BuybackItem", "d2/d52/a11471.html", "d2/d52/a11471" ],
+    [ "BuyItem", "de/d86/a11479.html", "de/d86/a11479" ],
+    [ "BuyItemInSlot", "df/dab/a11475.html", "df/dab/a11475" ],
+    [ "CancelTempEnchantment", "d7/d23/a11507.html", "d7/d23/a11507" ],
+    [ "DestroyItem", "de/d80/a11459.html", "de/d80/a11459" ],
+    [ "EnchantmentLog", "da/d64/a11491.html", "da/d64/a11491" ],
+    [ "ItemEnchantTimeUpdate", "dd/dd9/a11495.html", "dd/dd9/a11495" ],
+    [ "ItemRefund", "db/df7/a11515.html", "db/df7/a11515" ],
+    [ "ItemRefundInfo", "dd/d61/a11511.html", "dd/d61/a11511" ],
+    [ "ListInventory", "d5/d07/a11483.html", "d5/d07/a11483" ],
+    [ "ReadItem", "d1/d27/a11463.html", "d1/d27/a11463" ],
+    [ "SellItem", "d5/d79/a11467.html", "d5/d79/a11467" ],
+    [ "SocketGems", "d2/d12/a11503.html", "d2/d12/a11503" ],
+    [ "SplitItem", "df/dee/a11439.html", "df/dee/a11439" ],
+    [ "SwapInventoryItem", "d5/d80/a11443.html", "d5/d80/a11443" ],
+    [ "SwapItem", "dd/da7/a11451.html", "dd/da7/a11451" ],
+    [ "WrapItem", "d9/d06/a11499.html", "d9/d06/a11499" ]
 ];

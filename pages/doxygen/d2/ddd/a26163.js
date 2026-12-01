@@ -1,8 +1,6 @@
 var a26163 =
 [
-    [ "HandleDummy", "d2/ddd/a26163.html#ad303a5c1bbbab3766bd5e9ab753b2a01", null ],
-    [ "Load", "d2/ddd/a26163.html#a054d9083b24183f4427fc0cb4985ba62", null ],
-    [ "PrepareSpellScript", "d2/ddd/a26163.html#aa4904ed55b5e216e0af5e32508372d4e", null ],
-    [ "Register", "d2/ddd/a26163.html#a5679f34290f90dbcaf15f09eca0fb20f", null ],
-    [ "Validate", "d2/ddd/a26163.html#a0a01f5e290b91e58b4b0f8ba443eb7bf", null ]
+    [ "OnRemove", "d2/ddd/a26163.html#adcdc87bcfb9aee5eaa227ba66ad5f010", null ],
+    [ "PrepareAuraScript", "d2/ddd/a26163.html#a9b3985c6f2b1b88ab86ec38c8508fc16", null ],
+    [ "Register", "d2/ddd/a26163.html#a0bc1dae33d0a780623f4551b1dfb1fbf", null ]
 ];

@@ -1,6 +1,7 @@
 var a23387 =
 [
-    [ "HandleDummy", "d1/d9d/a23387.html#a3347413822ce083085bcf1418fbdbae2", null ],
-    [ "PrepareSpellScript", "d1/d9d/a23387.html#ad7b15a8c5cf3e2d38a1ce54afb24b3e5", null ],
-    [ "Register", "d1/d9d/a23387.html#af0c8bf6a5076a4171a9d70f6872a21d5", null ]
+    [ "HandleScriptEffect", "d1/d9d/a23387.html#a0038e566bc5054e4208fd727fcc266fa", null ],
+    [ "PrepareSpellScript", "d1/d9d/a23387.html#abb661bacf4cec1f2e15f4aeda2ab991e", null ],
+    [ "Register", "d1/d9d/a23387.html#a416b811c2676c598df0ac0e5906a94d3", null ],
+    [ "Validate", "d1/d9d/a23387.html#a11e82a2b40dbbd9949a1dda3bd715679", null ]
 ];

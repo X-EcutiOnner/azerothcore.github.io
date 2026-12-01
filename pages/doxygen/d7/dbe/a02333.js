@@ -1,15 +1,12 @@
 var a02333 =
 [
-    [ "PoolTemplateData", "d6/da1/a10725.html", "d6/da1/a10725" ],
-    [ "PoolObject", "d4/d94/a10729.html", "d4/d94/a10729" ],
-    [ "Pool", "de/d4d/a10733.html", null ],
-    [ "SpawnedPoolData", "d8/d5d/a10737.html", "d8/d5d/a10737" ],
-    [ "PoolGroup< T >", "d4/d37/a10741.html", "d4/d37/a10741" ],
-    [ "PoolMgr", "dd/df3/a10745.html", "dd/df3/a10745" ],
-    [ "sPoolMgr", "d7/dbe/a02333.html#a9189dd9c6265b9e6d57104dd61a5fe85", null ],
-    [ "PooledQuestRelation", "d7/dbe/a02333.html#ace9e74e256f166b08f2834044ecfba43", null ],
-    [ "PooledQuestRelationBounds", "d7/dbe/a02333.html#adabd05f382474650e093706cf4ea4e35", null ],
-    [ "PooledQuestRelationBoundsNC", "d7/dbe/a02333.html#a54dd98ebecf13a92dd29f7d3789d5b56", null ],
-    [ "SpawnedPoolObjects", "d7/dbe/a02333.html#a0b66933f1176095f2b61e54ba580a7af", null ],
-    [ "SpawnedPoolPools", "d7/dbe/a02333.html#a1f65e6bff563b294e5348c2e77919275", null ]
+    [ "AddonInfo", "d8/dd8/a06575.html", "d8/dd8/a06575" ],
+    [ "SavedAddon", "de/d5f/a06579.html", "de/d5f/a06579" ],
+    [ "BannedAddon", "da/d07/a06583.html", "da/d07/a06583" ],
+    [ "STANDARD_ADDON_CRC", "d7/dbe/a02333.html#a084249e215f787f3163d5d06ad2d256f", null ],
+    [ "BannedAddonList", "d7/dbe/a02333.html#a2ea3deb6be3c64b7b58ed27ccf60c779", null ],
+    [ "GetAddonInfo", "d7/dbe/a02333.html#a6edf9a462d4afcaff40e69da1e75cca5", null ],
+    [ "GetBannedAddons", "d7/dbe/a02333.html#ad7d0938e7463238a86e8c811e1a58800", null ],
+    [ "LoadFromDB", "d7/dbe/a02333.html#aaa12f5b754e6b664dbfb2428478bee03", null ],
+    [ "SaveAddon", "d7/dbe/a02333.html#a85021021149b7eb4d78cbe81e43d3d45", null ]
 ];

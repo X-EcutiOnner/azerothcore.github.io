@@ -1,6 +1,8 @@
 var a18939 =
 [
-    [ "npc_lk_spirit_bombAI", "d8/d01/a18943.html", "d8/d01/a18943" ],
-    [ "npc_lk_spirit_bomb", "d1/de6/a18939.html#acc08d41aa1761c450de782e92307ad7c", null ],
-    [ "GetAI", "d1/de6/a18939.html#ade74c00beb2da69dafb0ae93d771c430", null ]
+    [ "Load", "d1/de6/a18939.html#aabd997d6db5fd38b1fdd97d90b1347e9", null ],
+    [ "OnRemove", "d1/de6/a18939.html#a43b23e5c53cca872a26737d790f2893d", null ],
+    [ "PrepareAuraScript", "d1/de6/a18939.html#ae51bcb37894240c6fd064cd329698a55", null ],
+    [ "Register", "d1/de6/a18939.html#ad6247c7f8abf41cd6190d5252ed6834e", null ],
+    [ "Validate", "d1/de6/a18939.html#a45696018a8810cf1f11fbddcd853d1f4", null ]
 ];

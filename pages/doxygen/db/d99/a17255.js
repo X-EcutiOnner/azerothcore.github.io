@@ -1,10 +1,6 @@
 var a17255 =
 [
-    [ "boss_dredAI", "db/d99/a17255.html#a4ad04fe31990a37fd6d3a23329350248", null ],
-    [ "GetData", "db/d99/a17255.html#a7a93506d77eaf40c6f7be9e433f211e1", null ],
-    [ "JustEngagedWith", "db/d99/a17255.html#ae6e1181dcdea763460ca72148abfcb3f", null ],
-    [ "Reset", "db/d99/a17255.html#a5fe153ab58b1feedce5afa6b10a0d3de", null ],
-    [ "ScheduleTasks", "db/d99/a17255.html#aaea229cebd3d82b01c4577e58a06de2d", null ],
-    [ "SetData", "db/d99/a17255.html#a884f48aabc26b054dcd303a91cb88301", null ],
-    [ "_raptorCount", "db/d99/a17255.html#a95aa63c18d7e1f2dec2491ac4649a378", null ]
+    [ "boss_fjolaAI", "d3/d26/a17259.html", "d3/d26/a17259" ],
+    [ "boss_fjola", "db/d99/a17255.html#a44baccf91ab8c8bc5d5a9d0aa8ef943f", null ],
+    [ "GetAI", "db/d99/a17255.html#a96d9ea0716199758b60ad933ade28de4", null ]
 ];

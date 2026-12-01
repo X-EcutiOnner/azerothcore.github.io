@@ -1,10 +1,7 @@
 var a27511 =
 [
-    [ "HandleProc", "d6/d1e/a27511.html#af7ed59bccd5a9db04e37753e813377b6", null ],
-    [ "OnRemove", "d6/d1e/a27511.html#a7dbe609ad8ced19cfa2b5625ed2a3923", null ],
-    [ "PrepareAuraScript", "d6/d1e/a27511.html#a2280ebe1a928d0962c7f67e22405db18", null ],
-    [ "Register", "d6/d1e/a27511.html#a1e53dfab9d98846d404ea7f57555c941", null ],
-    [ "SetRedirectTarget", "d6/d1e/a27511.html#a6ed3efbadf6936d9c2f81ab1b97595ab", null ],
-    [ "Validate", "d6/d1e/a27511.html#ad371bd41e4653c0a8b729321dbc830a1", null ],
-    [ "_redirectTarget", "d6/d1e/a27511.html#a9baf177530d3096f06e8f37220cfb0fa", null ]
+    [ "HandleEffectPeriodic", "d6/d1e/a27511.html#a2fab66e86d3c0207183db72ecbb6fc6c", null ],
+    [ "PrepareAuraScript", "d6/d1e/a27511.html#ae0e3b459c71933c25da8136cdcddf200", null ],
+    [ "Register", "d6/d1e/a27511.html#ac924ebbc893476cabab5f05120d0cd8d", null ],
+    [ "Validate", "d6/d1e/a27511.html#ada327cf500aec62fdf34f9d8a4ccd6e2", null ]
 ];

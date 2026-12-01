@@ -1,8 +1,6 @@
 var a27715 =
 [
-    [ "CheckProc", "d2/d18/a27715.html#a9fedf04ae5a49ad2f2b0c9f34f5813f6", null ],
-    [ "HandleProc", "d2/d18/a27715.html#ad41f37b773e528385151f8059974b821", null ],
-    [ "PrepareAuraScript", "d2/d18/a27715.html#acd65db816c8562108272e6849481f0ca", null ],
-    [ "Register", "d2/d18/a27715.html#a56d85b502b6660ab4ecccc92dd799720", null ],
-    [ "Validate", "d2/d18/a27715.html#aa722dde17ef9142578d50b19b8c4c8e5", null ]
+    [ "HandleAfterCast", "d2/d18/a27715.html#aacd4954973c8157ca65958b9ec08155b", null ],
+    [ "PrepareSpellScript", "d2/d18/a27715.html#a45629d348275833930bc5180e9a347f9", null ],
+    [ "Register", "d2/d18/a27715.html#a9c43529cea77a4be86048616ebc64b2c", null ]
 ];

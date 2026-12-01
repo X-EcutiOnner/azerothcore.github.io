@@ -1,7 +1,5 @@
 var a28311 =
 [
-    [ "FilterTargets", "d9/d45/a28311.html#a5ee420ce696d23d836ff6e9e1def6405", null ],
-    [ "HandleEffect", "d9/d45/a28311.html#a064fdac9158e35f290b51ecf9bf537b1", null ],
-    [ "PrepareSpellScript", "d9/d45/a28311.html#a53b5772c87574beb5b295c26fe983b76", null ],
-    [ "Register", "d9/d45/a28311.html#a5e93d0d708d2304d9166c47ad285ada5", null ]
+    [ "achievement_sa_defense_of_the_ancients", "d9/d45/a28311.html#a678cffdece32710a42a92db0c092f3a5", null ],
+    [ "OnCheck", "d9/d45/a28311.html#af23e346f9b022f490b84c8081f847a2f", null ]
 ];

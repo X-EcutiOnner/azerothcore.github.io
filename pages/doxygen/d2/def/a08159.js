@@ -1,5 +1,4 @@
 var a08159 =
 [
-    [ "value_type", "d2/def/a08159.html#ab102122dc913801a43be2fc6e4d5b2b4", null ],
-    [ "TryConsume", "d2/def/a08159.html#a4916376e89113eea20071f4f584c6a75", null ]
+    [ "TryConsume", "d2/def/a08159.html#a295b0e3d45942de473b4f4872b594ebe", null ]
 ];

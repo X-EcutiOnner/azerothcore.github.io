@@ -1,5 +1,4 @@
 var a08187 =
 [
-    [ "IsColorValid", "d5/dfa/a08187.html#ab291dc8bdb852a8386c2a3d1bd18cfad", null ],
-    [ "IsTextValid", "d5/dfa/a08187.html#ab9c8e4926f593058bf247f33b6089bc3", null ]
+    [ "type", "d5/dfa/a08187.html#aac128f2d5d1c3b1eb5bdd3c76a2a65e9", null ]
 ];

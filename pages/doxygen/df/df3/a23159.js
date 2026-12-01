@@ -1,7 +1,6 @@
 var a23159 =
 [
-    [ "npc_ashtongue_channeler", "df/df3/a23159.html#af7217d00f87e56e5cdb411fcad161b51", null ],
-    [ "Reset", "df/df3/a23159.html#ab935559c19b18f9c94dd36c85be5b3b2", null ],
-    [ "UpdateAI", "df/df3/a23159.html#af855dfa521404c4e6127a9bf12a75604", null ],
-    [ "scheduler", "df/df3/a23159.html#a4f58bbd2c44f7a3f9835fd55408ffaf4", null ]
+    [ "HandleScriptEffect", "df/df3/a23159.html#aeafb2893534c8e188bbb519b6c7a0113", null ],
+    [ "PrepareSpellScript", "df/df3/a23159.html#a6caaa93244719d7fc8c3f28280a3c1c5", null ],
+    [ "Register", "df/df3/a23159.html#a99e2243ca4372eab1a742f8979d61334", null ]
 ];

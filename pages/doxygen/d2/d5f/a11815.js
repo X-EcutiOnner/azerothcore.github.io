@@ -1,7 +1,6 @@
 var a11815 =
 [
-    [ "MapSessionFilter", "d2/d5f/a11815.html#ad11a700c36f8f45640402e96edc74b49", null ],
-    [ "~MapSessionFilter", "d2/d5f/a11815.html#a82960e741c8f64d24a764a915f14e2b8", null ],
-    [ "Process", "d2/d5f/a11815.html#a54483596fe2a5a0d30fab9a13506b375", null ],
-    [ "ProcessUnsafe", "d2/d5f/a11815.html#a8e3a7dd5affb24305435aea2c57718fa", null ]
+    [ "WorldStateInfo", "d2/d5f/a11815.html#a64fd2e4da7035ea6c01b8ab0819d2f86", null ],
+    [ "Value", "d2/d5f/a11815.html#afe5a0e98713c986a17f431795c488c6c", null ],
+    [ "VariableID", "d2/d5f/a11815.html#a627bba237bce23aff74fd2bf7a274657", null ]
 ];

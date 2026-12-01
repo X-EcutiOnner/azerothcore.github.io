@@ -1,9 +1,14 @@
 var a09771 =
 [
-    [ "PlayerDistWorker", "d8/d88/a09771.html#a53c207607485724ba7c3aa5e9fd02b51", null ],
-    [ "Visit", "d8/d88/a09771.html#a6cb5d9bdf26bc96a24e5660ca3b3758b", null ],
-    [ "Visit", "d8/d88/a09771.html#a2658f12f90953f1057a9377b21824879", null ],
-    [ "i_dist", "d8/d88/a09771.html#aad16511b6a9aaa3eb561f636475ffe97", null ],
-    [ "i_do", "d8/d88/a09771.html#a0e1738a71d7feda9f607ee964ff1fff2", null ],
-    [ "i_searcher", "d8/d88/a09771.html#a3a3bf9b1a4bd06c54c99ceb7ba39941f", null ]
+    [ "WorldObjectSearcher", "d8/d88/a09771.html#a4c8b6202710f1539e55eb8d30031ce62", null ],
+    [ "Visit", "d8/d88/a09771.html#ace0642ee6949a06f9b94e350b49e64c1", null ],
+    [ "Visit", "d8/d88/a09771.html#ac484deeb43ead6b9ea73182da97ff3ba", null ],
+    [ "Visit", "d8/d88/a09771.html#a28a30052c55b2ffad85e8d2f4f008ff3", null ],
+    [ "Visit", "d8/d88/a09771.html#a42fce9834443194e090e022f3f7618b0", null ],
+    [ "Visit", "d8/d88/a09771.html#aae2b654236e3a85d9ba0b5ce48d5c315", null ],
+    [ "Visit", "d8/d88/a09771.html#aa2742bc25a4773a487e9e8ff760644ea", null ],
+    [ "i_check", "d8/d88/a09771.html#aa8af931f3d562aa1c31e774347db2e24", null ],
+    [ "i_mapTypeMask", "d8/d88/a09771.html#a2910a3c0a932f2d3ea7d10d4541cbb39", null ],
+    [ "i_object", "d8/d88/a09771.html#a8f705e476d2a32ca90d589d9b58b2c8d", null ],
+    [ "i_phaseMask", "d8/d88/a09771.html#a5688db61fc9d297252987830eadb0ee5", null ]
 ];

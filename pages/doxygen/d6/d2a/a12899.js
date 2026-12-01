@@ -1,11 +1,8 @@
 var a12899 =
 [
-    [ "npc_blackhand_incarcerator", "d6/d2a/a12899.html#af44831badd703bf8c5275c749fd61d2a", null ],
-    [ "DamageTaken", "d6/d2a/a12899.html#af28b787db83769685d90cf7950d8f825", null ],
-    [ "JustEngagedWith", "d6/d2a/a12899.html#a9f4ab7c404a71da418c81b37dd14a7da", null ],
-    [ "Reset", "d6/d2a/a12899.html#a89befac34c050f9229961782156c7adf", null ],
-    [ "SetData", "d6/d2a/a12899.html#a9716a5bcc7101e9a39280ab7afd26540", null ],
-    [ "UpdateAI", "d6/d2a/a12899.html#a83bad94665e11bcb55498bad5fb055a9", null ],
-    [ "_events", "d6/d2a/a12899.html#a2c980622c898df77f3ed46cae1224c2f", null ],
-    [ "_fleedForAssistance", "d6/d2a/a12899.html#abb52cd563252e5d00e256faf6e3cd3d3", null ]
+    [ "npc_burning_spirit", "d6/d2a/a12899.html#acb0a685ea9aaddd23580ebeb4a0f1e45", null ],
+    [ "EnterEvadeMode", "d6/d2a/a12899.html#a162d280d1fc53de0655c99efce81c539", null ],
+    [ "IsSummonedBy", "d6/d2a/a12899.html#a3ef47ad5f1697f3a890469412e43c452", null ],
+    [ "MovementInform", "d6/d2a/a12899.html#a4c001de653aa8b096552247f5cbf1573", null ],
+    [ "_flamelasherGUID", "d6/d2a/a12899.html#aea694b777b8437b5909bd668279837b1", null ]
 ];

@@ -1,7 +1,10 @@
 var a21803 =
 [
-    [ "HandleEffectHit", "d1/dbe/a21803.html#a8d7dd2411c3b786e682260eb30862602", null ],
-    [ "PrepareSpellScript", "d1/dbe/a21803.html#a49b6d005013e480f8161779119bc9b2d", null ],
-    [ "Register", "d1/dbe/a21803.html#a017ae25fead98a5c18cdb83128085ddd", null ],
-    [ "Validate", "d1/dbe/a21803.html#a9e1dbc7714a35bcc7ec26286419517c2", null ]
+    [ "npc_jenny", "d1/dbe/a21803.html#ab845ba4551900a03c5a995d348a1be55", null ],
+    [ "DamageTaken", "d1/dbe/a21803.html#a8700091c82bfff473f3d5563deb69e0b", null ],
+    [ "Initialize", "d1/dbe/a21803.html#aab8c540ebb90ebbaef961b1feb3013a3", null ],
+    [ "MoveInLineOfSight", "d1/dbe/a21803.html#acd0939cee3ecb9d961d09815d9c50f71", null ],
+    [ "UpdateFollowerAI", "d1/dbe/a21803.html#afbd142855602bcf7a8cd8e4cc4760cf0", null ],
+    [ "_events", "d1/dbe/a21803.html#aa98caf8b706551470c943b4b722a85ae", null ],
+    [ "_fezzix", "d1/dbe/a21803.html#ac2115c122c2eac2d5a36d1795d1e6bf0", null ]
 ];

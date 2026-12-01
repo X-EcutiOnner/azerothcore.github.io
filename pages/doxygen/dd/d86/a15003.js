@@ -1,8 +1,11 @@
 var a15003 =
 [
-    [ "npc_hallows_end_train_fire", "dd/d86/a15003.html#a0aacc53a7410590e8d1f05aa8d3e37ba", null ],
-    [ "Reset", "dd/d86/a15003.html#afdda52e0adce23f56fa9d1357469a17d", null ],
-    [ "SpellHit", "dd/d86/a15003.html#a5767b2a5a2ca1813812cf078b0dd1189", null ],
-    [ "UpdateAI", "dd/d86/a15003.html#a686a565e1743c31166d8d57f67a0adce", null ],
-    [ "timer", "dd/d86/a15003.html#a7fa7d23a587ab632d1b9a2b803f83cd4", null ]
+    [ "npc_the_etymidian", "dd/d86/a15003.html#af491016ac89b67947650a5ca9c379875", null ],
+    [ "MoveInLineOfSight", "dd/d86/a15003.html#adde2d86e30442eb1b47219e934e24407", null ],
+    [ "Reset", "dd/d86/a15003.html#a714edf3ba5f7a6d59242c991764effc5", null ],
+    [ "UpdateAI", "dd/d86/a15003.html#a1f3cfddae43e443c5cd4a8a0f9f87a89", null ],
+    [ "orphanGUID", "dd/d86/a15003.html#a9ba2c34b08d0fe61e18037b02f352d08", null ],
+    [ "phase", "dd/d86/a15003.html#a7086e9a8a8a7287cf90688270e9933a7", null ],
+    [ "playerGUID", "dd/d86/a15003.html#a7371e361c018360315e20086b0b99079", null ],
+    [ "timer", "dd/d86/a15003.html#a8508a2c89eeeee2d235e1178ca77e895", null ]
 ];

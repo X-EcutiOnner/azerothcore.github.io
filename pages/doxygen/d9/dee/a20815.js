@@ -1,9 +1,22 @@
 var a20815 =
 [
-    [ "npc_ulduar_emergency_fire_bot", "d9/dee/a20815.html#ae6e7e18bae098db633de891ab52ca0d3", null ],
-    [ "AttackStart", "d9/dee/a20815.html#ab319353cab89d6f1bcb9be7f8e273600", null ],
-    [ "MoveInLineOfSight", "d9/dee/a20815.html#a1d217847b4aa4d199bc7060820b2d0fb", null ],
-    [ "MovementInform", "d9/dee/a20815.html#a6f7306e3da54511ddbef772044f76950", null ],
-    [ "UpdateAI", "d9/dee/a20815.html#a653df31873aca5acb86020cc1e14f4a0", null ],
-    [ "_events", "d9/dee/a20815.html#a99f051bd7a1136375103005f0615c4f2", null ]
+    [ "npc_ulduar_leviathan_mkii", "d9/dee/a20815.html#a90485942ab092db2f28b165f761eb495", null ],
+    [ "AttackStart", "d9/dee/a20815.html#a35ab8ffefb3717fa26c554e8d48ff2ac", null ],
+    [ "DamageTaken", "d9/dee/a20815.html#ac2443db8d15b5ee3597fefdc6389f114", null ],
+    [ "EnterEvadeMode", "d9/dee/a20815.html#a47ceec21f91030a1810392ecc0adafd2", null ],
+    [ "GetS3", "d9/dee/a20815.html#aba4be715815acca2ace025002750277e", null ],
+    [ "JustSummoned", "d9/dee/a20815.html#ab6a514f6bddd77cce81e117a3fa18036", null ],
+    [ "KilledUnit", "d9/dee/a20815.html#a8f40ca6bd9515e6d645e6140f21adb06", null ],
+    [ "MoveInLineOfSight", "d9/dee/a20815.html#abb2cbb6e0999fbd0eacba4c414458b8a", null ],
+    [ "PassengerBoarded", "d9/dee/a20815.html#a2ea5689299a108e729bde24de63e71aa", null ],
+    [ "Reset", "d9/dee/a20815.html#afaa3072c296341693ef4803330a13929", null ],
+    [ "SetData", "d9/dee/a20815.html#a83a6d7d5c94c4cf8b76474ef8f3b0608", null ],
+    [ "SpellHit", "d9/dee/a20815.html#a790900963d9e073f4f8e4a0546721f52", null ],
+    [ "SummonedCreatureDespawn", "d9/dee/a20815.html#a21bc59eafdd3459ce419bacb224a4895", null ],
+    [ "UpdateAI", "d9/dee/a20815.html#a79b9146be412e5862b47cd34073a2fd7", null ],
+    [ "_events", "d9/dee/a20815.html#a8569f601aa9a6963d41d00e30f041727", null ],
+    [ "_isEvading", "d9/dee/a20815.html#a61fed1e77c98422cda155255dc7730d7", null ],
+    [ "_phase", "d9/dee/a20815.html#aadcf5849e2a2098e8183aebbc3c16c91", null ],
+    [ "_summons", "d9/dee/a20815.html#af1f619b4b408fb3610f1216005d20088", null ],
+    [ "instance", "d9/dee/a20815.html#a1756b869c05920f3b9d64931c036fdb7", null ]
 ];

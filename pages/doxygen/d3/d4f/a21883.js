@@ -1,7 +1,8 @@
 var a21883 =
 [
-    [ "npc_cosmetic_toy_plane", "d3/d4f/a21883.html#a71b7df4d5f78768d9e47f41ba78b93d2", null ],
-    [ "Reset", "d3/d4f/a21883.html#aa66f2e16ce6c4e5dd7399b48bd5bc203", null ],
-    [ "UpdateAI", "d3/d4f/a21883.html#a41d62b314510fbd6637d8eddbea16f96", null ],
-    [ "_movementArray", "d3/d4f/a21883.html#a5a85278bc14a0e3158dc3fa8abcc8392", null ]
+    [ "npc_dusk", "d3/d4f/a21883.html#ab142eb266e64af625a8a38d3234ded72", null ],
+    [ "MovementInform", "d3/d4f/a21883.html#a49cade56e631668c946edb6753172c87", null ],
+    [ "PassengerBoarded", "d3/d4f/a21883.html#aaff19f52995db17f4dab953e2e928c68", null ],
+    [ "WaypointReached", "d3/d4f/a21883.html#ac8f70426313aa6834285905e94f1d0d9", null ],
+    [ "_ejected", "d3/d4f/a21883.html#a4f749f98c178a32b211bbd38b9447607", null ]
 ];

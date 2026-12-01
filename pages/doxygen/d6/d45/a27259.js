@@ -1,7 +1,7 @@
 var a27259 =
 [
-    [ "HandleEffectPeriodic", "d6/d45/a27259.html#a9347200565cb858cf0cc9cdb897fe1dc", null ],
-    [ "PrepareAuraScript", "d6/d45/a27259.html#a5fc89b09fb226d0d9315081d64f4103e", null ],
-    [ "Register", "d6/d45/a27259.html#ac3741617faacf83a707f1359aab1886e", null ],
-    [ "Validate", "d6/d45/a27259.html#a9378252b6711cc0bec3e63efce026495", null ]
+    [ "HandleProc", "d6/d45/a27259.html#a512ec25fe649e42930d64effa4f7868b", null ],
+    [ "PrepareAuraScript", "d6/d45/a27259.html#ac1c7dcf63d7c67ec5fad424531519b58", null ],
+    [ "Register", "d6/d45/a27259.html#a6118148ac0e641a6c3e4490c2cdd86c0", null ],
+    [ "Validate", "d6/d45/a27259.html#a22dea9fb57d89b1d4813722968b5429f", null ]
 ];

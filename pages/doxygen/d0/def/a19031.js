@@ -1,6 +1,7 @@
 var a19031 =
 [
-    [ "npc_blazing_skeletonAI", "dc/d02/a19035.html", "dc/d02/a19035" ],
-    [ "npc_blazing_skeleton", "d0/def/a19031.html#a158720704479946048472ffe0beec492", null ],
-    [ "GetAI", "d0/def/a19031.html#af29ea4620ebafaa4d47ec9f37758af77", null ]
+    [ "AuraRemoveEvent", "d0/def/a19031.html#a094b9437c7cadb465738daf5684c9725", null ],
+    [ "Execute", "d0/def/a19031.html#a14ac906a0fcff86f61983c570b0bd6ad", null ],
+    [ "_spellId", "d0/def/a19031.html#a6fad41839e07e9545859be7c3afcfc36", null ],
+    [ "_trigger", "d0/def/a19031.html#aad8c27befc102dae6823d5d74fed50b4", null ]
 ];

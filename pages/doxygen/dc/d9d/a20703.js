@@ -1,7 +1,6 @@
 var a20703 =
 [
-    [ "FilterTargetsInitial", "dc/d9d/a20703.html#a5632307d9a1a89d530a63e71c8abad1c", null ],
-    [ "Load", "dc/d9d/a20703.html#a5467818535c6c7239e185d7c6c3bbd27", null ],
-    [ "PrepareSpellScript", "dc/d9d/a20703.html#a4d1e588557fa3fa432d4015fda930877", null ],
-    [ "Register", "dc/d9d/a20703.html#a0428375ddb89907e7f1728757d55d052", null ]
+    [ "HandleAfterEffectApply", "dc/d9d/a20703.html#af655bb31dc24a3cede08ca371f784913", null ],
+    [ "PrepareAuraScript", "dc/d9d/a20703.html#a1824853d0b369deac0745fabe2df657c", null ],
+    [ "Register", "dc/d9d/a20703.html#a33e7c6cab2c99789661e6bb2d6b9a593", null ]
 ];

@@ -1,9 +1,7 @@
 var a19895 =
 [
-    [ "HandleApply", "d1/d9c/a19895.html#a29679ed64fc288dc0e85beed2971d4be", null ],
-    [ "HandleRemove", "d1/d9c/a19895.html#a1f1c3e0ea24174605a7be8fa02e30518", null ],
-    [ "Load", "d1/d9c/a19895.html#a0b5d70a7a9bf27696295ccbbffd2a8b9", null ],
-    [ "PrepareAuraScript", "d1/d9c/a19895.html#a2804f25643e59f3922291abcb055b641", null ],
-    [ "Register", "d1/d9c/a19895.html#a711b5744770d0c9fb5aacb550f2384fa", null ],
-    [ "Validate", "d1/d9c/a19895.html#aa239a693db5fa38ac260a37b25e0e6d9", null ]
+    [ "npc_alexstrasza", "d1/d9c/a19895.html#a38c68ff4e0ba73218ff18c8bf95c8d4c", null ],
+    [ "AttackStart", "d1/d9c/a19895.html#ab47f439968b7e9358158eae3e31f4e29", null ],
+    [ "MoveInLineOfSight", "d1/d9c/a19895.html#acadf7b1ff63e266fd1f6eeaf533f9514", null ],
+    [ "UpdateAI", "d1/d9c/a19895.html#aec1c93eee408ecefbceec22be4b90dba", null ]
 ];

@@ -1,6 +1,7 @@
 var a16471 =
 [
-    [ "HandlePeriodic", "d0/dcd/a16471.html#ad22b433005b2678bde3516a01eaaaa60", null ],
-    [ "PrepareAuraScript", "d0/dcd/a16471.html#a3711004edaef7242d9cae1f23f9b7467", null ],
-    [ "Register", "d0/dcd/a16471.html#ad570e51a3d2dd5d3cc4b91aebeefd9ef", null ]
+    [ "go_troll_cageAI", "d0/dcd/a16471.html#ae742afdb7a37d64bb852b7ecd076d007", null ],
+    [ "GossipHello", "d0/dcd/a16471.html#a5c91cb491021b15ba70cc8ef5f07d037", null ],
+    [ "initBlyCrewMember", "d0/dcd/a16471.html#a6bfb77ec97367d8704885acfef801b74", null ],
+    [ "instance", "d0/dcd/a16471.html#ad5d736dd6cbe7a23d03f21004cae530d", null ]
 ];

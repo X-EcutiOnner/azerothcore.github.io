@@ -1,6 +1,7 @@
 var a13607 =
 [
-    [ "boss_kirtonos_the_heraldAI", "dc/d22/a13611.html", "dc/d22/a13611" ],
-    [ "boss_kirtonos_the_herald", "d0/d4d/a13607.html#a0e81153a0da7910cda4c9b6d32544318", null ],
-    [ "GetAI", "d0/d4d/a13607.html#aa5e0fe2386aae52fd53ff309282db652", null ]
+    [ "HandleDummy", "d0/d4d/a13607.html#ac2889b1744117f8c0bffcce04952d7c2", null ],
+    [ "PrepareSpellScript", "d0/d4d/a13607.html#a5738144c85424e11f33aada38273e24e", null ],
+    [ "Register", "d0/d4d/a13607.html#a206a4d40e082246193ba36c9080cdac1", null ],
+    [ "Validate", "d0/d4d/a13607.html#a0718461731d563d2c948848f60101d49", null ]
 ];

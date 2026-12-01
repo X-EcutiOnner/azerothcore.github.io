@@ -1,6 +1,6 @@
 var a19735 =
 [
-    [ "boss_sapphironAI", "d3/d67/a19739.html", "d3/d67/a19739" ],
-    [ "boss_sapphiron", "d8/db2/a19735.html#a87a70204dd727f92d035ad98e2ab9010", null ],
-    [ "GetAI", "d8/db2/a19735.html#a31209287faa721bef341388ae4383b6c", null ]
+    [ "WebTargetSelector", "d8/db2/a19735.html#a2f19cffab18fd6f2f5a1d296aa1db47d", null ],
+    [ "operator()", "d8/db2/a19735.html#a289821eaae114ba384a9ee9b8c19325f", null ],
+    [ "_maexxna", "d8/db2/a19735.html#ad21c9ac380f7b97aacc06f08f1c45974", null ]
 ];

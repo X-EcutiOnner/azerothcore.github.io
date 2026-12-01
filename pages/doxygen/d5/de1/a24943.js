@@ -1,9 +1,6 @@
 var a24943 =
 [
-    [ "HandleApply", "d5/de1/a24943.html#a1a612d0b35ed6e67042b4d038f8927ca", null ],
-    [ "HandleRemove", "d5/de1/a24943.html#a54b5ffcf247f7385b50b401bc82f43ce", null ],
-    [ "PrepareAuraScript", "d5/de1/a24943.html#af2b8e669737cd4282beb6a5035f496fc", null ],
-    [ "RecalculateBaseArmor", "d5/de1/a24943.html#a693720558c7b2b22c41a49a402522014", null ],
-    [ "Register", "d5/de1/a24943.html#aff9bc58342383afe5a08be696cddedf6", null ],
-    [ "Validate", "d5/de1/a24943.html#ad712e1e05d94372defdfa4fe67e65716", null ]
+    [ "CalculateAmount", "d5/de1/a24943.html#ada4514ba7769ebceeed1e0ab1c3a33e8", null ],
+    [ "PrepareAuraScript", "d5/de1/a24943.html#a1faa084b17776e826242293e2aaef2f4", null ],
+    [ "Register", "d5/de1/a24943.html#a94b21c91954385201d4bad6aff2205fc", null ]
 ];

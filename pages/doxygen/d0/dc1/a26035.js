@@ -1,6 +1,7 @@
 var a26035 =
 [
-    [ "HandleDummy", "d0/dc1/a26035.html#a7b56d07d46647a2790553d40e75da79d", null ],
-    [ "PrepareSpellScript", "d0/dc1/a26035.html#aad36c108f4531c19ba552064ba0d3248", null ],
-    [ "Register", "d0/dc1/a26035.html#a754fcf618f53b4b17c2bcae4740e561f", null ]
+    [ "HandlePeriodic", "d0/dc1/a26035.html#a990b88f97dbbcd68d0df8989414d08bc", null ],
+    [ "PrepareAuraScript", "d0/dc1/a26035.html#a4c8214e2fc72ceacc5822bfdec6e8380", null ],
+    [ "Register", "d0/dc1/a26035.html#ab2da1b1433184a0dd4c6dd93b798890c", null ],
+    [ "Validate", "d0/dc1/a26035.html#a55720e74edaf5eedf074738846ba6dd8", null ]
 ];

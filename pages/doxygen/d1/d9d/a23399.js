@@ -1,6 +1,11 @@
 var a23399 =
 [
-    [ "OnPeriodic", "d1/d9d/a23399.html#adfd5a3a6d9c16cd6acdb1f24e7874f20", null ],
-    [ "PrepareAuraScript", "d1/d9d/a23399.html#a8444053fa146a4163ea905634be78dfc", null ],
-    [ "Register", "d1/d9d/a23399.html#aad8868dc3d00fd3ea648abe7b536970d", null ]
+    [ "boss_doomlordkazzakAI", "d1/d9d/a23399.html#a86a942b48bf1146fb3ab445dc386cab9", null ],
+    [ "JustDied", "d1/d9d/a23399.html#a33d0bc150c3c2701f4c0c4d8f39fce29", null ],
+    [ "JustEngagedWith", "d1/d9d/a23399.html#a8086a5f8f6edd94525b9aedd083b7b00", null ],
+    [ "JustRespawned", "d1/d9d/a23399.html#a174912c149657f4d88446f4ac0631598", null ],
+    [ "KilledUnit", "d1/d9d/a23399.html#adb91f475b0e8cb73821860c3c5cc226b", null ],
+    [ "Reset", "d1/d9d/a23399.html#a51b19c8e7c5f85c41b3168165bb8b40b", null ],
+    [ "UpdateAI", "d1/d9d/a23399.html#a28a0a8345fcd5411491409854acef729", null ],
+    [ "_inBerserk", "d1/d9d/a23399.html#a996d17128aca96c00c8416957ebc24d0", null ]
 ];

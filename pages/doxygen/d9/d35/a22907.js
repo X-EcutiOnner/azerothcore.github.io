@@ -1,11 +1,6 @@
 var a22907 =
 [
-    [ "boss_gurtogg_bloodboil", "d9/d35/a22907.html#af6abec4e4db5ce939e4c9593656d16fb", null ],
-    [ "CanAIAttack", "d9/d35/a22907.html#a60e6439bab689eb88a18612b6b46c713", null ],
-    [ "CheckEvadeIfOutOfCombatArea", "d9/d35/a22907.html#a42db4d9fab6edfc392e1886c7d2770cb", null ],
-    [ "JustDied", "d9/d35/a22907.html#a10456695efc6ea0b8eace24b94c37cc3", null ],
-    [ "JustEngagedWith", "d9/d35/a22907.html#a0847173efbae252c2fbbaf1be17097cb", null ],
-    [ "JustSummoned", "d9/d35/a22907.html#ae718666a1da0e93cb0965c42c40b51df", null ],
-    [ "KilledUnit", "d9/d35/a22907.html#ab2b8131fc06f0ff6dd9e3ac7799e72db", null ],
-    [ "Reset", "d9/d35/a22907.html#add25677d422b8bddcb753465451f0584", null ]
+    [ "instance_auchenai_crypts_InstanceMapScript", "d5/d7c/a22911.html", "d5/d7c/a22911" ],
+    [ "instance_auchenai_crypts", "d9/d35/a22907.html#a8b16924167c54a9d8120bac67bc10fed", null ],
+    [ "GetInstanceScript", "d9/d35/a22907.html#a99e47df95fde07d4a6e7687634805b93", null ]
 ];

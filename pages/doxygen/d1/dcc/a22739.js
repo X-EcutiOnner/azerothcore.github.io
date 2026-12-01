@@ -1,14 +1,14 @@
 var a22739 =
 [
-    [ "OutdoorPvPNA", "d1/dcc/a22739.html#acbdae42245c71e4274296649d8d08e9e", null ],
-    [ "FillInitialWorldStates", "d1/dcc/a22739.html#a49ac785929dd16bf0735b32b787763e9", null ],
-    [ "GetCapturePoint", "d1/dcc/a22739.html#a7bab429e723c0ac1eb2f8cd3501f13be", null ],
-    [ "HandleKill", "d1/dcc/a22739.html#ab55683b771104878c69239314a9782f4", null ],
-    [ "HandleKillImpl", "d1/dcc/a22739.html#a2ede6e7dc54424d9729a094557b14792", null ],
-    [ "HandlePlayerEnterZone", "d1/dcc/a22739.html#a312c5f2aaa35a9f83740c1bdd9772b9e", null ],
-    [ "HandlePlayerLeaveZone", "d1/dcc/a22739.html#ae7dd540746946513cd7bf8e29296c068", null ],
-    [ "SendRemoveWorldStates", "d1/dcc/a22739.html#ae9a93ddac1ca439f0f269d7ac7597593", null ],
-    [ "SetupOutdoorPvP", "d1/dcc/a22739.html#a09369a62ec5584dd6ce5eddf7b2bb80f", null ],
-    [ "Update", "d1/dcc/a22739.html#a4074a96974fe1b5e6d9149c8eee36e71", null ],
-    [ "m_obj", "d1/dcc/a22739.html#a7538d64bb494644eae3cc7db03dd631f", null ]
+    [ "npc_finklesteinAI", "d1/dcc/a22739.html#a075481689af110f8c20cd5ca13258ba3", null ],
+    [ "ClearPlayerOnTask", "d1/dcc/a22739.html#ad6ec9c020ba2f8eae9250a89fbe9490d", null ],
+    [ "GetTaskAura", "d1/dcc/a22739.html#ae3a1b7fbdd9aba64e8f853f53d9c261c", null ],
+    [ "GetTaskCounter", "d1/dcc/a22739.html#a240e8f556176b9571bd08407276402be", null ],
+    [ "GetTaskItemEntry", "d1/dcc/a22739.html#a08a3005db6d192663a835b9ee192352b", null ],
+    [ "GetTaskItemName", "d1/dcc/a22739.html#ae02bbd8282d928b21b54058816f7a90c", null ],
+    [ "IsPlayerOnTask", "d1/dcc/a22739.html#ad815f0d79ab73d95e9fbf3a659aea2ce", null ],
+    [ "RightClickCauldron", "d1/dcc/a22739.html#a71fea2fdf5079fbc1d8baa72e7e4ae82", null ],
+    [ "SelectRandomCode", "d1/dcc/a22739.html#a16c9ddf6f2f858f4147a0188e0df7250", null ],
+    [ "StartNextTask", "d1/dcc/a22739.html#a89c5c3a90fad1719bc4d2e2cb611e8c7", null ],
+    [ "questList", "d1/dcc/a22739.html#a5c3a3237579721b94dd433841b83bb02", null ]
 ];

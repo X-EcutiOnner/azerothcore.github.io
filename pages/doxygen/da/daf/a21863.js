@@ -1,9 +1,6 @@
 var a21863 =
 [
-    [ "npc_minigob_manabonk", "da/daf/a21863.html#aade5e005b68b25ede4e653629390ceb9", null ],
-    [ "Reset", "da/daf/a21863.html#a18b3fcf1e2ada8f0178a0efd2e206a8e", null ],
-    [ "SelectTargetInDalaran", "da/daf/a21863.html#a74a14a6e1839d7b8cc81712d57666ec5", null ],
-    [ "SendMailToPlayer", "da/daf/a21863.html#a1973b7885c9fce15aab9843722bf112e", null ],
-    [ "UpdateAI", "da/daf/a21863.html#abca8214a8c13d9d9c5c03f659fef53a9", null ],
-    [ "playerGUID", "da/daf/a21863.html#ac8dccd333691f717fdbffe22126330d5", null ]
+    [ "PrepareSpellScript", "da/daf/a21863.html#a072a5228690b929af3b65d771bf5f485", null ],
+    [ "Register", "da/daf/a21863.html#a87235eb9494edd94221f0380e815aa6b", null ],
+    [ "SetDest", "da/daf/a21863.html#abe2c48bf2d276871f3e4146d1358ea4c", null ]
 ];

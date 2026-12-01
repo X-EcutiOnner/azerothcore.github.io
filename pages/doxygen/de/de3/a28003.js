@@ -1,6 +1,6 @@
 var a28003 =
 [
-    [ "HandleOnHit", "de/de3/a28003.html#a94893e6dd048f0028540e5ce15ed7b1d", null ],
-    [ "PrepareSpellScript", "de/de3/a28003.html#a999b019665dec9b0690a1019be428072", null ],
-    [ "Register", "de/de3/a28003.html#ab21c47d1918a9e29ebe7b041421deaf7", null ]
+    [ "HandleDummy", "de/de3/a28003.html#a2560417162a1c17cb067cdfeb2fc909d", null ],
+    [ "PrepareSpellScript", "de/de3/a28003.html#a1f9aa7ffef96365ad7c0c4ccd4a2814c", null ],
+    [ "Register", "de/de3/a28003.html#a27aece218c848064ae387491f9176099", null ]
 ];

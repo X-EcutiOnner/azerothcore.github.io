@@ -1,9 +1,10 @@
 var a15603 =
 [
-    [ "spell_gen_ayamiss_swarmer_loop", "d6/d2b/a15603.html#ad910e172ef6866f102fa3407f676169a", null ],
-    [ "HandleScript", "d6/d2b/a15603.html#acd0dffad436cb414deb546b192957783", null ],
-    [ "Load", "d6/d2b/a15603.html#aa2b338da6aa545e588be3d3a72b1a747", null ],
-    [ "PrepareSpellScript", "d6/d2b/a15603.html#aa64e3d5a98804e2a05d3af1fdc5b2d30", null ],
-    [ "Register", "d6/d2b/a15603.html#ae1b7f1ab58bcdc526ff05b9b66b9c9f8", null ],
-    [ "_pathId", "d6/d2b/a15603.html#ad179773bdfe73f7926d41d30726f0ac9", null ]
+    [ "CurrId", "d6/d2b/a15603.html#a13ab14a7f8ef49fcbfa72b3c383c902a", null ],
+    [ "DestId", "d6/d2b/a15603.html#ab29acec583ffa5055ff17c7216cab1b7", null ],
+    [ "O", "d6/d2b/a15603.html#a291850314eca39626b811cdf82eadaca", null ],
+    [ "SpellId", "d6/d2b/a15603.html#a98b5a11c4f105696d444222113de4607", null ],
+    [ "X", "d6/d2b/a15603.html#a90b233e77c593720f434d78cae72458e", null ],
+    [ "Y", "d6/d2b/a15603.html#a03176c6113b5fb3c873dc57e06c27d79", null ],
+    [ "Z", "d6/d2b/a15603.html#a921c5e8c4b44edb9466cb59e94ac5441", null ]
 ];

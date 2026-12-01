@@ -1,5 +1,6 @@
 var a16643 =
 [
-    [ "at_baltharus_plateau", "d6/dd9/a16643.html#ac7acc8816b298446ac9bb8d6b82f27b6", null ],
-    [ "OnTrigger", "d6/dd9/a16643.html#aea08e30eb57d5d84b78b8891c4a45afb", null ]
+    [ "instance_azjol_nerub_InstanceScript", "d1/dfa/a16647.html", "d1/dfa/a16647" ],
+    [ "instance_azjol_nerub", "d6/dd9/a16643.html#a61476a0d15136d2bdb3a65eca72963da", null ],
+    [ "GetInstanceScript", "d6/dd9/a16643.html#a8bb8477669c6369afe508a400bd4d489", null ]
 ];

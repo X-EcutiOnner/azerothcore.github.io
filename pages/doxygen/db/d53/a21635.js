@@ -1,11 +1,13 @@
 var a21635 =
 [
-    [ "npc_vh_void_sentry", "db/d53/a21635.html#adeb66953fb7540aab5190b825ff98ec8", null ],
-    [ "DoAction", "db/d53/a21635.html#a37ed72c221f23cd653694c10d536eec4", null ],
-    [ "JustDied", "db/d53/a21635.html#aabf96934586d38d6f958c1571c0b3b56", null ],
-    [ "SummonedCreatureDespawn", "db/d53/a21635.html#aa0ac1eb51911672653ec6fd48d2ef316", null ],
-    [ "UpdateAI", "db/d53/a21635.html#a417af2ca21310ca105d7561e3ab21272", null ],
-    [ "_events", "db/d53/a21635.html#a30899a2d4d8a82b26251911dc3b48008", null ],
-    [ "_instance", "db/d53/a21635.html#a80dc77a2deaf0f922f3f096f40b253e1", null ],
-    [ "_summonedGuid", "db/d53/a21635.html#a223e85ca87d89c51d0bc02e00d591aec", null ]
+    [ "boss_toravonAI", "db/d53/a21635.html#a98474fcfbc56c7850ae054b7489eaa4f", null ],
+    [ "AttackStart", "db/d53/a21635.html#ac4e2ed28ba7863630cd54c8f6c11455f", null ],
+    [ "JustDied", "db/d53/a21635.html#ad501bb34a0014be0abc965aae5383e21", null ],
+    [ "JustEngagedWith", "db/d53/a21635.html#af6a6cfd1ec54546c2e70ea60f871b564", null ],
+    [ "JustSummoned", "db/d53/a21635.html#a431dafbcc3a6581d771e810a85a92a0b", null ],
+    [ "Reset", "db/d53/a21635.html#a4af8eb8863e7ee1559bc156b7f28e8d8", null ],
+    [ "UpdateAI", "db/d53/a21635.html#a97c16b1689cfdb7fa680381964cb272a", null ],
+    [ "events", "db/d53/a21635.html#ae2a3b691f1580275228204ea8ccaf846", null ],
+    [ "pInstance", "db/d53/a21635.html#a912bcccd309ccd1f043c5aae633e78fe", null ],
+    [ "summons", "db/d53/a21635.html#a56ca98fa12190d6d9d459bc5e569ae04", null ]
 ];

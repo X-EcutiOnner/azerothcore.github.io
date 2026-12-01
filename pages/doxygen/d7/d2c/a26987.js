@@ -1,7 +1,7 @@
 var a26987 =
 [
-    [ "HandleProc", "d7/d2c/a26987.html#af48dfc934a6be37e95c469d07691e91f", null ],
-    [ "PrepareAuraScript", "d7/d2c/a26987.html#a93147abc7cda5307a06be3d876b82eea", null ],
-    [ "Register", "d7/d2c/a26987.html#a9f4ea3a1d84491a235f55c54ad2af2d6", null ],
-    [ "Validate", "d7/d2c/a26987.html#a5c19c37e6d0271d0d38fffa945f6c707", null ]
+    [ "OnProc", "d7/d2c/a26987.html#a304fd48cc79d3e7371212632d276b2ff", null ],
+    [ "PrepareAuraScript", "d7/d2c/a26987.html#a239f9448d36bee4cfb46d95bf20c0148", null ],
+    [ "Register", "d7/d2c/a26987.html#a28be437c5f3e8bca0f54be97cb5c5a1f", null ],
+    [ "Validate", "d7/d2c/a26987.html#adc217147d7c150d66dad4d3e922cff96", null ]
 ];

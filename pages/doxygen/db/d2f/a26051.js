@@ -1,6 +1,7 @@
 var a26051 =
 [
-    [ "PrepareSpellScript", "db/d2f/a26051.html#a72e57e8a4bdb9a4fcd73e3519b6025ea", null ],
-    [ "Register", "db/d2f/a26051.html#aac4d3c8ecde3652c65c05abad5c8eaeb", null ],
-    [ "SelectTarget", "db/d2f/a26051.html#a3153b6c6814922cd7220e19b06f2a602", null ]
+    [ "HandleProc", "db/d2f/a26051.html#a675a17a574539f2da85a5401afc18fec", null ],
+    [ "PrepareAuraScript", "db/d2f/a26051.html#a9e5ea1da302356a41b4eff338956ab93", null ],
+    [ "Register", "db/d2f/a26051.html#a2bade504b1ab2c2869ecaf8873864d19", null ],
+    [ "Validate", "db/d2f/a26051.html#aec327c219229ae9d59cb491eef2d95d3", null ]
 ];

@@ -1,13 +1,8 @@
 var a12219 =
 [
-    [ "AsyncFunction", "db/d93/a12219.html#a2addfa1b63edc880ca54fc46e0a6d94b", null ],
-    [ "CallbackFunction", "db/d93/a12219.html#ab2d6148aad6c533ac787ebef69250357", null ],
-    [ "AsyncTask", "db/d93/a12219.html#ad6f8ee54d3e1b0736e34362cd30f1365", null ],
-    [ "~AsyncTask", "db/d93/a12219.html#a553b3c1b778f9dadea8b764f210b8d8c", null ],
-    [ "ExecuteAsync", "db/d93/a12219.html#a1cdc60ddffaa431d19c992c0e389b85d", null ],
-    [ "InvokeIfReady", "db/d93/a12219.html#aecfe1b8d9ab2be59f564939dde44cfb9", null ],
-    [ "asyncFunc", "db/d93/a12219.html#a835a7b06185916adfb632d27ef73c9ce", null ],
-    [ "asyncTask", "db/d93/a12219.html#a81e22f584cc7d48594751038ac113ab2", null ],
-    [ "callbackFunc", "db/d93/a12219.html#a9eb4e4b1eddea03bc0197758d34f9325", null ],
-    [ "isReady", "db/d93/a12219.html#af4b96cd278382c34dbaaa3782df8371b", null ]
+    [ "EffectHandler", "db/d93/a12219.html#aebdff9758b3ec51a75220be43b0d7b44", null ],
+    [ "Call", "db/d93/a12219.html#a7696d64688fa8b10cd58220fdd5fa5ba", null ],
+    [ "CheckEffect", "db/d93/a12219.html#a8eeff14be65159b6f9a88b04abe14e8b", null ],
+    [ "ToString", "db/d93/a12219.html#a5b583dc87f0146f06c9a38a5db92f4fb", null ],
+    [ "pEffectHandlerScript", "db/d93/a12219.html#a88fbf00b2e35c462423ddeff55ac3dee", null ]
 ];

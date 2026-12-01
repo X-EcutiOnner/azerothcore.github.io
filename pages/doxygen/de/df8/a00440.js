@@ -1,12 +1,7 @@
 var a00440 =
 [
-    [ "VMAP::VMapMgr2", "d8/d58/a05389.html", "d8/d58/a05389" ],
-    [ "FILENAMEBUFFER_SIZE", "de/df8/a00440.html#aebe91d3f560a4221b135ef03b21a485f", null ],
-    [ "MAP_FILENAME_EXTENSION2", "de/df8/a00440.html#aad39c14e5fae9fd5141df154332ae6fd", null ],
-    [ "DisableTypes", "de/df8/a00440.html#ae6fa86a61cff3bac928739b18ffb8c1b", [
-      [ "VMAP_DISABLE_AREAFLAG", "de/df8/a00440.html#ae6fa86a61cff3bac928739b18ffb8c1ba4fc4dc95e6df57c161e146d8da4b4a19", null ],
-      [ "VMAP_DISABLE_HEIGHT", "de/df8/a00440.html#ae6fa86a61cff3bac928739b18ffb8c1ba2f9e18e9b167ecc25202f607e29af926", null ],
-      [ "VMAP_DISABLE_LOS", "de/df8/a00440.html#ae6fa86a61cff3bac928739b18ffb8c1ba26f8933b26a6ce62d8bddafde8ebb108", null ],
-      [ "VMAP_DISABLE_LIQUIDSTATUS", "de/df8/a00440.html#ae6fa86a61cff3bac928739b18ffb8c1ba191004652b9fbcccb26c14ce81a94cec", null ]
-    ] ]
+    [ "GameobjectModelData", "db/d0d/a05495.html", "db/d0d/a05495" ],
+    [ "ModelList", "de/df8/a00440.html#a2f908ce58f8fea2d0606bfe603d719d1", null ],
+    [ "LoadGameObjectModelList", "de/df8/a00440.html#a5a80774080fc05f90c7d92213fda6788", null ],
+    [ "model_list", "de/df8/a00440.html#aa0a0fd13eaa3eba090a3085d41303f12", null ]
 ];

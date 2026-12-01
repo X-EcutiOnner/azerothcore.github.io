@@ -1,6 +1,7 @@
 var a16851 =
 [
-    [ "boss_black_knightAI", "da/d70/a16855.html", "da/d70/a16855" ],
-    [ "boss_black_knight", "d8/dc2/a16851.html#af55a307f282a68bc83e45c6de647ebf4", null ],
-    [ "GetAI", "d8/dc2/a16851.html#a3f7ac72f69cebdab0a13c61c0b9b2ed2", null ]
+    [ "HandleDummy", "d8/dc2/a16851.html#a96b430cb0546fb599da22cd675660187", null ],
+    [ "PrepareSpellScript", "d8/dc2/a16851.html#ad0330cb78a330f05c18f33375f231fbc", null ],
+    [ "Register", "d8/dc2/a16851.html#a70a36683a235dec6044a8a32f20c606c", null ],
+    [ "Validate", "d8/dc2/a16851.html#affa7ccf869e98eacd3a153cc645d704e", null ]
 ];

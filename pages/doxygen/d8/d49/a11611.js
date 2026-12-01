@@ -1,8 +1,7 @@
 var a11611 =
 [
-    [ "PetSpellAutocast", "d8/d49/a11611.html#ab858647d14031a2a6109d1e923402d08", null ],
-    [ "Read", "d8/d49/a11611.html#a5c94e7acc04efbb2a50695ed4fdf7036", null ],
-    [ "AutocastEnabled", "d8/d49/a11611.html#a3c04543dcd5382682654b3860b84c6a3", null ],
-    [ "PetGUID", "d8/d49/a11611.html#aeed828abebf683078ee61204c91e28c9", null ],
-    [ "SpellID", "d8/d49/a11611.html#a9afcd8b8bbd2e2fd07bc59219b1a80da", null ]
+    [ "TrainerBuySpell", "d8/d49/a11611.html#a8afb92fb908d5efd54bcb78269069d39", null ],
+    [ "Read", "d8/d49/a11611.html#aa916b9d01157f5f8e98efbcacb3bb5a2", null ],
+    [ "SpellID", "d8/d49/a11611.html#ae342c806c8faabae54260a26659d49ea", null ],
+    [ "TrainerGUID", "d8/d49/a11611.html#aca1d9dc89b96415a5065a67f7083423c", null ]
 ];

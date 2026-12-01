@@ -1,8 +1,13 @@
 var a29931 =
 [
-    [ "SetUp", "de/d2c/a29931.html#a72263bcd7a57c9dde376a55d491c16be", null ],
-    [ "TearDown", "de/d2c/a29931.html#a0212d5e3ace33a35adce8dfc782babf9", null ],
-    [ "PERM_A", "de/d2c/a29931.html#af731a3059dc701385facc03041a6c9b5", null ],
-    [ "PERM_B", "de/d2c/a29931.html#aaa3046adc81ef5afaf83d914638a46d4", null ],
-    [ "PERM_C", "de/d2c/a29931.html#a9a9e678ca868669ec99f8e2fc0348372", null ]
+    [ "AuraConfig", "d5/de4/a29935.html", "d5/de4/a29935" ],
+    [ "ProcRecord", "dc/da2/a29939.html", "dc/da2/a29939" ],
+    [ "ProcChainGuardSimulator", "de/d2c/a29931.html#ad729e5f44922b9b6c44c9a4d732818e7", null ],
+    [ "CanProc", "de/d2c/a29931.html#a267703c4a51bf3e8020e3298c85b74b3", null ],
+    [ "GetProcDeep", "de/d2c/a29931.html#afe8e4320a882c474f883347860ad4d47", null ],
+    [ "GetRecords", "de/d2c/a29931.html#ae21baa9f43fb78e30dedfc6608684e9e", null ],
+    [ "SetCantProc", "de/d2c/a29931.html#ab479d1a30e547ce04775abe397cfea14", null ],
+    [ "SimulateTriggerAurasProc", "de/d2c/a29931.html#ab0a0af1461f0f94a87273f468bc5454d", null ],
+    [ "_procDeep", "de/d2c/a29931.html#a5fd0de564b32520971082df9620d40b4", null ],
+    [ "_records", "de/d2c/a29931.html#abdecfb4d1da86f5a5d4cd7c92c228617", null ]
 ];

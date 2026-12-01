@@ -1,4 +1,4 @@
 var a02039 =
 [
-    [ "ScriptRegistry< AllSpellScript >", "d4/d9b/a02039.html#a6fb50c7d667ae3d14a6d307b0862e957", null ]
+    [ "InstanceHasScript", "d4/d9b/a02039.html#aad76768c8aee9ce3ac24657437adb0de", null ]
 ];

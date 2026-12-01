@@ -1,8 +1,10 @@
 var a14255 =
 [
-    [ "HandleDummy", "da/d3f/a14255.html#a3533f1e0daea7bf0e0e2a5830380159a", null ],
-    [ "HandleScript", "da/d3f/a14255.html#a528ce741ebde0fb6b796431da800e439", null ],
-    [ "PrepareSpellScript", "da/d3f/a14255.html#aa64f2238cdf8bf733c7e99db5d076c81", null ],
-    [ "Register", "da/d3f/a14255.html#a8dea4b47777324b88c7e022f11741b25", null ],
-    [ "Validate", "da/d3f/a14255.html#a6f49345b2beea56b4eaad390a6062118", null ]
+    [ "npc_grand_magister_rommathAI", "da/d3f/a14255.html#a5e9404dd8bf4b513e05daac53c076314", null ],
+    [ "DoAction", "da/d3f/a14255.html#a138bc8cd6f1312d83fefdf5499a479b7", null ],
+    [ "MoveInLineOfSight", "da/d3f/a14255.html#ad35b64b37915484b133bcd185a832011", null ],
+    [ "UpdateAI", "da/d3f/a14255.html#ac687bd20f0ae66b21ce52c21561af417", null ],
+    [ "announced", "da/d3f/a14255.html#a4c9107ef5d4a85d7487ff4cf7bf6464a", null ],
+    [ "events", "da/d3f/a14255.html#a4c1b6616bc88a9ad5074670843315bc6", null ],
+    [ "playerGUID", "da/d3f/a14255.html#ad0ac0647feb998e837a44b0a688694e9", null ]
 ];

@@ -1,14 +1,10 @@
 var a12699 =
 [
-    [ "tele_commandscript", "df/d41/a12699.html#a13d522c3480c5b82071d5f77bd41f942", null ],
-    [ "DoNameTeleport", "df/d41/a12699.html#aeab9bf62f33fd1d55055ba2ae7925f82", null ],
-    [ "GetCommands", "df/d41/a12699.html#a296b26e39d5d575ebe68728ff1b49f68", null ],
-    [ "HandleTeleAddCommand", "df/d41/a12699.html#a8d429a38c01a19f8c89c87937ef24248", null ],
-    [ "HandleTeleCommand", "df/d41/a12699.html#ac7d7dbb28f3a908fa5116ffb9ca6f7fa", null ],
-    [ "HandleTeleDelCommand", "df/d41/a12699.html#ad3d85b0057797de2aceeb620cf62efc0", null ],
-    [ "HandleTeleGroupCommand", "df/d41/a12699.html#af83e529b482654851a7a1ee77beb107e", null ],
-    [ "HandleTeleNameCommand", "df/d41/a12699.html#a70fcde1c7c5a9e5297035862adca55c4", null ],
-    [ "HandleTeleNameNpcIdCommand", "df/d41/a12699.html#a52852b7f3d7a6bbf68164e6918b9a141", null ],
-    [ "HandleTeleNameNpcNameCommand", "df/d41/a12699.html#a2f68bad0f1af5d40fcefb8c394472b65", null ],
-    [ "HandleTeleNameNpcSpawnIdCommand", "df/d41/a12699.html#a7a45fa39afa6bae2359a68b11a504bc5", null ]
+    [ "mail_commandscript", "df/d41/a12699.html#a213bedb9d8fd8cb3c4b5928b2c193c58", null ],
+    [ "GetCommands", "df/d41/a12699.html#a931c5f4d66e598886984458a4a7fd3b0", null ],
+    [ "GetItemListString", "df/d41/a12699.html#a6d5fc2ef156b3d6be01b3b62f9efb2c9", null ],
+    [ "GetMailStationeryString", "df/d41/a12699.html#af016c0c682c94250cdb26eea3377ec6e", null ],
+    [ "GetMailTypeString", "df/d41/a12699.html#aeadf09762c52e71d4b6ef2b248e21077", null ],
+    [ "HandleMailListCommand", "df/d41/a12699.html#aea68c55c26314abf0bb4040ad6de8e1b", null ],
+    [ "HandleMailReturnCommand", "df/d41/a12699.html#acbdb7a0ea15ed5202866355d4839948c", null ]
 ];

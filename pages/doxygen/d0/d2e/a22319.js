@@ -1,6 +1,6 @@
 var a22319 =
 [
-    [ "npc_tournament_training_dummyAI", "db/dda/a22323.html", "db/dda/a22323" ],
-    [ "npc_tournament_training_dummy", "d0/d2e/a22319.html#ab5308cfddfef00da9692dddd21ce4a14", null ],
-    [ "GetAI", "d0/d2e/a22319.html#a31257c155c3a49c69771156800cf6340", null ]
+    [ "npc_lord_areteAI", "db/dda/a22323.html", "db/dda/a22323" ],
+    [ "npc_lord_arete", "d0/d2e/a22319.html#a929e3f3346bf4dbaee127463eaf4ffcc", null ],
+    [ "GetAI", "d0/d2e/a22319.html#a212d003e9acb5f141197b5c4d10163a4", null ]
 ];

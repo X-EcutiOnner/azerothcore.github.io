@@ -1,6 +1,9 @@
 var a21187 =
 [
-    [ "FilterTargets", "d3/dc2/a21187.html#a7efa78a7991b7ca859c7d622f973265d", null ],
-    [ "PrepareSpellScript", "d3/dc2/a21187.html#a67da98b94fe491afa06b7a0cfa92982a", null ],
-    [ "Register", "d3/dc2/a21187.html#a4d2c901a32f526673e968aa5b7ca9117", null ]
+    [ "boss_yoggsaron_corruptor_tentacle", "d3/dc2/a21187.html#afc092be8079630b1214c98b8896a22c3", null ],
+    [ "DoAction", "d3/dc2/a21187.html#adf9489b954cc83a26263ffffe4ef2dd5", null ],
+    [ "JustEngagedWith", "d3/dc2/a21187.html#a9f4f2791d8a65303332fead986dfb377", null ],
+    [ "Reset", "d3/dc2/a21187.html#aaa49aab0068c520a6039b7ea9c19aa20", null ],
+    [ "SelectCorruptionTarget", "d3/dc2/a21187.html#a8b868941372af612e269e013594a5c14", null ],
+    [ "UpdateAI", "d3/dc2/a21187.html#a14ae968505923f98ee6b29f608b11fa4", null ]
 ];

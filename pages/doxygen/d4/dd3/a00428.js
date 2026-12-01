@@ -1,8 +1,7 @@
 var a00428 =
 [
-    [ "ModelIgnoreFlags", "d4/dd3/a00428.html#a6996c44f3ac72cd9dc04515186d2da28", [
-      [ "Nothing", "d4/dd3/a00428.html#a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5", null ],
-      [ "M2", "d4/dd3/a00428.html#a6996c44f3ac72cd9dc04515186d2da28a9d8322530b67e2366e5b1ba67081ded9", null ]
-    ] ],
-    [ "operator&", "d4/dd3/a00428.html#a3c25bdb4d30c345cd6760935e2c456f4", null ]
+    [ "VMAP::GroupLocationInfo", "dc/d83/a05451.html", "dc/d83/a05451" ],
+    [ "VMAP::LocationInfo", "d3/dd4/a05455.html", "d3/dd4/a05455" ],
+    [ "VMAP::StaticMapTree", "db/d24/a05459.html", "db/d24/a05459" ],
+    [ "VMAP::AreaInfo", "da/d34/a05463.html", "da/d34/a05463" ]
 ];

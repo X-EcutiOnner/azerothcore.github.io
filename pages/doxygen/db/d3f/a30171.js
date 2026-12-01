@@ -1,5 +1,5 @@
 var a30171 =
 [
-    [ "SetUp", "db/d3f/a30171.html#a3619a9661686511df0868c65b9099c9f", null ],
-    [ "_allEntries", "db/d3f/a30171.html#a6f2997373f401c494a4a4fb1677b82af", null ]
+    [ "CreateControlledPlayer", "db/d3f/a30171.html#a0dd9e598bdfd8f7254253bbc755d65be", null ],
+    [ "ExpectRevokeReplayedAfter", "db/d3f/a30171.html#a0dfdedc2608f04e0bbddbb8f682f76f1", null ]
 ];

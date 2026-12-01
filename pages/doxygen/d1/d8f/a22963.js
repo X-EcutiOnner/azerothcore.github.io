@@ -1,7 +1,5 @@
 var a22963 =
 [
-    [ "HandleDummy", "d1/d8f/a22963.html#af5ac581f7d471300fba2c23548037eea", null ],
-    [ "PrepareSpellScript", "d1/d8f/a22963.html#adda61c05b544b52d98af5b7a76d4f808", null ],
-    [ "Register", "d1/d8f/a22963.html#a270a64dffdce230d97515f116ec49706", null ],
-    [ "Validate", "d1/d8f/a22963.html#a7cf3637ea33ad30913723b4fd33e5546", null ]
+    [ "instance_sethekk_halls_InstanceMapScript", "d1/d8f/a22963.html#a037ee225b626b64436570680ae4e9ea0", null ],
+    [ "ProcessEvent", "d1/d8f/a22963.html#aba05b0edb57e6c42bd45593a51598365", null ]
 ];

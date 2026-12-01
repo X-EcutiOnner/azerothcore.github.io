@@ -1,6 +1,8 @@
 var a23883 =
 [
-    [ "npc_millhouse_manastormAI", "d7/d08/a23887.html", "d7/d08/a23887" ],
-    [ "npc_millhouse_manastorm", "da/d5a/a23883.html#aebc8efc48d207ad7f1105fa636b9c104", null ],
-    [ "GetAI", "da/d5a/a23883.html#ac4516785f7daf544718fc201197ba977", null ]
+    [ "instance_hellfire_ramparts_InstanceMapScript", "da/d5a/a23883.html#aebc047b45cb4560a38df89db75f8efab", null ],
+    [ "Initialize", "da/d5a/a23883.html#a115a36ec26e15e23be4d78250d86d814", null ],
+    [ "OnGameObjectCreate", "da/d5a/a23883.html#a0639fcd867616d1f04aacde44020bb30", null ],
+    [ "SetBossState", "da/d5a/a23883.html#a7a38526ca7b9a7c7c04231f8f8efd2f7", null ],
+    [ "felIronChestGUID", "da/d5a/a23883.html#a7cfcac5dbe4562268679ddceaf8ec8ea", null ]
 ];

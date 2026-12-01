@@ -1,11 +1,11 @@
 var a24427 =
 [
-    [ "npc_shadowmoon_tuber_nodeAI", "d1/d1c/a24427.html#af24a8d5ead256d158c86379e032aa889", null ],
-    [ "Reset", "d1/d1c/a24427.html#a9bcbd0b0b6b12058a8356ce274b6a597", null ],
-    [ "SetData", "d1/d1c/a24427.html#aca6ad097bd7b8e5f1a0cde6bdebb23ad", null ],
-    [ "SpellHit", "d1/d1c/a24427.html#a14523a24042d23efbafc7924f394dd04", null ],
-    [ "UpdateAI", "d1/d1c/a24427.html#ae5cd38aa2a9cc1727141298323639660", null ],
-    [ "resetTimer", "d1/d1c/a24427.html#a0d2649de651279fa6bbe3ae2f18571bb", null ],
-    [ "tapped", "d1/d1c/a24427.html#af6412de701f14a7eb325e1aaf33f28cc", null ],
-    [ "tuberGUID", "d1/d1c/a24427.html#a2deaa1aeed26b862e93055d90c9139d6", null ]
+    [ "npc_maxx_a_million_escortAI", "d1/d1c/a24427.html#ab827933527ed7b4a04b162034876ced8", null ],
+    [ "JustDied", "d1/d1c/a24427.html#a2106ab4d32d0f221f62eeffd93f71380", null ],
+    [ "Reset", "d1/d1c/a24427.html#a6b9b2ed76e26f908ff2272ad8744a59e", null ],
+    [ "UpdateAI", "d1/d1c/a24427.html#a3b022feb2303875d32ad981e84f66854", null ],
+    [ "WaypointReached", "d1/d1c/a24427.html#acd6f45abb93f3f043cd85647405a50f6", null ],
+    [ "WaypointReached", "d1/d1c/a24427.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "bTake", "d1/d1c/a24427.html#ac697fc6cbc20c7f316845ed26436049b", null ],
+    [ "uiTakeTimer", "d1/d1c/a24427.html#a5d4826dcf893f444a42dedba57460110", null ]
 ];

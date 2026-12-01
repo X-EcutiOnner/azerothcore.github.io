@@ -1,5 +1,7 @@
 var a15139 =
 [
-    [ "npc_pilgrims_bounty_plate", "d4/d08/a15139.html#ac0217b8fb3a0fbf418ce2d3ca286f2eb", null ],
-    [ "SpellHit", "d4/d08/a15139.html#a7797b7a532336542ef37f0643df8dec0", null ]
+    [ "HandleEffectApply", "d4/d08/a15139.html#ad48d832fef881bfb517fb8df694b7507", null ],
+    [ "HandleEffectRemove", "d4/d08/a15139.html#a1534b010301dbaff66d41443142c50b7", null ],
+    [ "PrepareAuraScript", "d4/d08/a15139.html#ab4bba02a5e2196ad65ccea94a4615a9d", null ],
+    [ "Register", "d4/d08/a15139.html#a97a0003cca808e5b03f720bb3be07419", null ]
 ];

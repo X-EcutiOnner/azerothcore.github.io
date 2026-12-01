@@ -1,15 +1,9 @@
 var a19963 =
 [
-    [ "boss_varosAI", "d4/dcb/a19963.html#a3e6815b80a3f9f5e8c53bb762e9058f2", null ],
-    [ "EnterEvadeMode", "d4/dcb/a19963.html#a0b7eeef4529b47357d729852cdeab002", null ],
-    [ "JustDied", "d4/dcb/a19963.html#a2724167a66a059e1c0ca1612d8405d68", null ],
-    [ "JustEngagedWith", "d4/dcb/a19963.html#a2f25555ca2884f6bffb289d209e87740", null ],
-    [ "JustSummoned", "d4/dcb/a19963.html#a24b2a1e438b02c67e64b79adb0cfeafe", null ],
-    [ "MoveInLineOfSight", "d4/dcb/a19963.html#a87f743f03dc19659d0e77ee23cd2c327", null ],
-    [ "Reset", "d4/dcb/a19963.html#aef24d04954a26bb6381c860403e84288", null ],
-    [ "UpdateAI", "d4/dcb/a19963.html#acc1ac3c2bf5cb1a7732f375285467423", null ],
-    [ "events", "d4/dcb/a19963.html#a36746118770c936e7606962365e102d8", null ],
-    [ "pInstance", "d4/dcb/a19963.html#a9cf7c0159753512ae7dea8a2f6a9da74", null ],
-    [ "step", "d4/dcb/a19963.html#af4c8e11f0aad369f09902eb1ccc48059", null ],
-    [ "ZapAngle", "d4/dcb/a19963.html#aef225fcf580c5e500d3242ac4be24260", null ]
+    [ "HandleApply", "d4/dcb/a19963.html#a29679ed64fc288dc0e85beed2971d4be", null ],
+    [ "HandleRemove", "d4/dcb/a19963.html#a1f1c3e0ea24174605a7be8fa02e30518", null ],
+    [ "Load", "d4/dcb/a19963.html#a0b5d70a7a9bf27696295ccbbffd2a8b9", null ],
+    [ "PrepareAuraScript", "d4/dcb/a19963.html#a2804f25643e59f3922291abcb055b641", null ],
+    [ "Register", "d4/dcb/a19963.html#a711b5744770d0c9fb5aacb550f2384fa", null ],
+    [ "Validate", "d4/dcb/a19963.html#aa239a693db5fa38ac260a37b25e0e6d9", null ]
 ];

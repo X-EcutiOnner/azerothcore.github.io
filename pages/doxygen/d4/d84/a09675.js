@@ -1,10 +1,14 @@
 var a09675 =
 [
-    [ "AIRelocationNotifier", "d4/d84/a09675.html#a05c1f74272dff612eeda6c50d1c6fb43", null ],
-    [ "Visit", "d4/d84/a09675.html#a06dd774a24d4a1da36a2a862c0ad97df", null ],
-    [ "Visit", "d4/d84/a09675.html#a0ec9a2499d73516dd2d4a0319990924a", null ],
-    [ "Visit", "d4/d84/a09675.html#a3cbdb164a6239614ef6ade13ddb5d33c", null ],
-    [ "i_unit", "d4/d84/a09675.html#ab1dd814e4d94ed2989bb07012a24d40e", null ],
-    [ "includePlayers", "d4/d84/a09675.html#ac7985b8f0282180a063ccfba7583917e", null ],
-    [ "isCreature", "d4/d84/a09675.html#a199f4b91d00dd4db90855e5521d87a95", null ]
+    [ "areaMapOffset", "d4/d84/a09675.html#a70f82337112bb8cbff0b3344666885a1", null ],
+    [ "areaMapSize", "d4/d84/a09675.html#adfbbb622974b7942f47dd16d2300246f", null ],
+    [ "buildMagic", "d4/d84/a09675.html#a82d0f500f9e84cf6c8bf917a98f92115", null ],
+    [ "heightMapOffset", "d4/d84/a09675.html#a7623bee6b8cf7d6e39b8716aa72f8514", null ],
+    [ "heightMapSize", "d4/d84/a09675.html#a71c9cd42801697a927543e3acd4c3daf", null ],
+    [ "holesOffset", "d4/d84/a09675.html#a876d70dcd6ccec9ad09de77718c02150", null ],
+    [ "holesSize", "d4/d84/a09675.html#a3c3cc1895a47dc69265f4b58166c3f6b", null ],
+    [ "liquidMapOffset", "d4/d84/a09675.html#ac62deafcc7b435caf4a0f6aafd3d85be", null ],
+    [ "liquidMapSize", "d4/d84/a09675.html#a5aa18af3a8e029e8842ddf72fc5d5267", null ],
+    [ "mapMagic", "d4/d84/a09675.html#a2691fbc981b2ed5e1d748cd9c0859548", null ],
+    [ "versionMagic", "d4/d84/a09675.html#abe722f653ba057fbba84401acbaffbfa", null ]
 ];

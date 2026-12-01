@@ -1,6 +1,6 @@
 var a17055 =
 [
-    [ "npc_toc_warriorAI", "d8/d73/a17059.html", "d8/d73/a17059" ],
-    [ "npc_toc_warrior", "d4/de2/a17055.html#a3e969be07603ef59389106769010660c", null ],
-    [ "GetAI", "d4/de2/a17055.html#a557d9aa512c485e37b4a05b57ab3d1a4", null ]
+    [ "npc_toc_shadow_priestAI", "d8/d73/a17059.html", "d8/d73/a17059" ],
+    [ "npc_toc_shadow_priest", "d4/de2/a17055.html#a05020cd5c5363933dcea7a5901d1ac21", null ],
+    [ "GetAI", "d4/de2/a17055.html#a93b38d23759da3b7417dbb94b4a951da", null ]
 ];

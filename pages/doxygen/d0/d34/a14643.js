@@ -1,9 +1,6 @@
 var a14643 =
 [
-    [ "boss_jindo", "d0/d34/a14643.html#a9aafe0282e0b5de90ce62b3f8b3cfb14", null ],
-    [ "EnterEvadeMode", "d0/d34/a14643.html#a8b80f12d0b9b8e9c7aa7ec46fbb71500", null ],
-    [ "JustEngagedWith", "d0/d34/a14643.html#a7f612a1e5033c5097856222cee41f2af", null ],
-    [ "JustSummoned", "d0/d34/a14643.html#ac7382289d174ec70703b76dc4e451d39", null ],
-    [ "UpdateAI", "d0/d34/a14643.html#aad8885f79fc527954102fc1b78ca8ad7", null ],
-    [ "_scheduler", "d0/d34/a14643.html#a7ddbdc4d85936fd54fced20ff31e91cd", null ]
+    [ "boss_arlokkAI", "da/d0c/a14647.html", "da/d0c/a14647" ],
+    [ "boss_arlokk", "d0/d34/a14643.html#a55bb21239e05acff18d2fb147449800e", null ],
+    [ "GetAI", "d0/d34/a14643.html#a58b8cc7a198784b48faaab1b069d397c", null ]
 ];

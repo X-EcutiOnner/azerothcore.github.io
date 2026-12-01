@@ -1,7 +1,6 @@
 var a15439 =
 [
-    [ "npc_tarethaAI", "da/dd7/a15443.html", "da/dd7/a15443" ],
-    [ "npc_taretha", "d8/dd5/a15439.html#a54379e06518ff972e91e25e295731f5a", null ],
-    [ "GetAI", "d8/dd5/a15439.html#a5045bb7119b12800ee0053818fcae5fe", null ],
-    [ "OnGossipHello", "d8/dd5/a15439.html#ac689e97b3fd54e9c9e40ed5b9aeca099", null ]
+    [ "boss_mal_ganisAI", "da/dd7/a15443.html", "da/dd7/a15443" ],
+    [ "boss_mal_ganis", "d8/dd5/a15439.html#a604becb65e766f4fb71d2ae168d1be4e", null ],
+    [ "GetAI", "d8/dd5/a15439.html#aa747abd11310c3535ea2ea37e4aac28b", null ]
 ];

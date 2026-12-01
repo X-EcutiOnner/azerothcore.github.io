@@ -1,9 +1,10 @@
 var a09891 =
 [
-    [ "NearestAssistCreatureInCreatureRangeCheck", "df/d3f/a09891.html#ac9e380add6c9df4afc707007528c7434", null ],
-    [ "NearestAssistCreatureInCreatureRangeCheck", "df/d3f/a09891.html#aa26e19df606a366147e1db4fd1aa6eac", null ],
-    [ "operator()", "df/d3f/a09891.html#a9a085d16b30849537441f809052ac196", null ],
-    [ "i_enemy", "df/d3f/a09891.html#a0ba09da942c48e523c278cff0e0a4139", null ],
-    [ "i_obj", "df/d3f/a09891.html#a905ea6b07b97ed23de4f4cf9946642af", null ],
-    [ "i_range", "df/d3f/a09891.html#ab82a4b97ebb2bef047ae85404b0e3da0", null ]
+    [ "MostHPPercentMissingInRange", "df/d3f/a09891.html#aaef0deb21e2470b45cafc22a8c4d18a5", null ],
+    [ "operator()", "df/d3f/a09891.html#ab1734490a3db95ad715756e85ecfaf77", null ],
+    [ "i_hpPct", "df/d3f/a09891.html#a41a3b1c4d1f27a2d727e7a18e2e30a7d", null ],
+    [ "i_maxHpPct", "df/d3f/a09891.html#afd12795ef0cd99e05e4e21f869582416", null ],
+    [ "i_minHpPct", "df/d3f/a09891.html#a11c197d3eea1a8ded0b20f707e6ed5d0", null ],
+    [ "i_obj", "df/d3f/a09891.html#a724cf058a6bcf02864a49bb288e32ce6", null ],
+    [ "i_range", "df/d3f/a09891.html#a021acff6bdb6aef9ab24c19d8798884f", null ]
 ];

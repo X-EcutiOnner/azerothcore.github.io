@@ -1,10 +1,13 @@
 var a29027 =
 [
-    [ "PvPDifficultyEntry", "db/d48/a29027.html#acdf17ca6dce80b7311bd6ae79ce16001", null ],
-    [ "GetBracketId", "db/d48/a29027.html#a4bcbc99d34ef8eaa7c15dbd33332c480", null ],
-    [ "bracketId", "db/d48/a29027.html#a670bce11b1d934167d8b3e990ea49d4a", null ],
-    [ "difficulty", "db/d48/a29027.html#a33ac017d785a4586a78e715d97836720", null ],
-    [ "mapId", "db/d48/a29027.html#a58c251f56a928bedbc7b9e8c6cbdbc5d", null ],
-    [ "maxLevel", "db/d48/a29027.html#a1385166568239f2118b65377df8b4b55", null ],
-    [ "minLevel", "db/d48/a29027.html#acd07e8d759af1b73ec7543f6e70df242", null ]
+    [ "DBCDatabaseLoader", "db/d48/a29027.html#a2efbbd3799e5f72fecaeaf9365579482", null ],
+    [ "DBCDatabaseLoader", "db/d48/a29027.html#a7d93e6d37796f341edcf25062743c5b5", null ],
+    [ "CloneStringToPool", "db/d48/a29027.html#a68e5ae50c980aa81b051d0622575bb2d", null ],
+    [ "Load", "db/d48/a29027.html#a1b116dca8b01e0462a2e6c08245a49a3", null ],
+    [ "operator=", "db/d48/a29027.html#a46f7d5670840892f7a8714ce0b6cde13", null ],
+    [ "_dbcFormat", "db/d48/a29027.html#aa749118514d0b784ac6df295bd820d8e", null ],
+    [ "_recordSize", "db/d48/a29027.html#a6721538ebbcfe020fb195d44b3bdbd11", null ],
+    [ "_sqlIndexPos", "db/d48/a29027.html#ac1b5b191615d3e3121ea70965b0d495a", null ],
+    [ "_sqlTableName", "db/d48/a29027.html#ab6590071edf5311ccf484d48e4fd125e", null ],
+    [ "_stringPool", "db/d48/a29027.html#a52b5b86f0efb8ad0716bc0171a3aa740", null ]
 ];

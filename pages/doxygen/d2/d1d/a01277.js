@@ -1,4 +1,4 @@
 var a01277 =
 [
-    [ "ScriptRegistry< MovementHandlerScript >", "d2/d1d/a01277.html#adecbf467a875ee8886c336d96a2f97dc", null ]
+    [ "ScriptRegistry< DatabaseScript >", "d2/d1d/a01277.html#aea9c85b8c04ac043bf7c7cb880a57d95", null ]
 ];

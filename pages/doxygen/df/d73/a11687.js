@@ -1,5 +1,6 @@
 var a11687 =
 [
-    [ "QuestUpdateAddItem", "df/d73/a11687.html#a9b4b63df9e35135e17df5d87fb7e24df", null ],
-    [ "Write", "df/d73/a11687.html#af60dccc05c2033f9cf855977d7f827e0", null ]
+    [ "PetStopAttack", "df/d73/a11687.html#a4a68127f3290d4f2e288600757dd3282", null ],
+    [ "Read", "df/d73/a11687.html#a22dd8d9fcbadbec5ba046812f5cdac51", null ],
+    [ "PetGUID", "df/d73/a11687.html#af7b95e5b976af2fa7bb4c61319f7eb97", null ]
 ];

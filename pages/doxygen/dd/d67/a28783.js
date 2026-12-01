@@ -1,5 +1,6 @@
 var a28783 =
 [
-    [ "npc_stable_masterAI", "dd/d67/a28783.html#a5c6f9bca1004af163ddb074b606330be", null ],
-    [ "sGossipSelect", "dd/d67/a28783.html#a09205661674dd011ffe425deaadde053", null ]
+    [ "spawnedCreatureEntry", "dd/d67/a28783.html#a32b390dfff99d5fd3c49359779718af4", null ],
+    [ "spawnType", "dd/d67/a28783.html#a056dabf4092da4ef3155a661607ca772", null ],
+    [ "thisCreatureEntry", "dd/d67/a28783.html#a97d3cd7c2751fe85d9724ff1f808ba98", null ]
 ];

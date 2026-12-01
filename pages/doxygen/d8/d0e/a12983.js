@@ -1,13 +1,8 @@
 var a12983 =
 [
-    [ "go_suppression_device", "d8/d0e/a12983.html#ae8d3a5e9ca0bd621065bad9b8ee2733b", null ],
-    [ "Activate", "d8/d0e/a12983.html#aab10f7c30f4c7fcf89aa295d830da56f", null ],
-    [ "Deactivate", "d8/d0e/a12983.html#aaf01b7e3317e4b032e7c202ebfcb9a68", null ],
-    [ "DoAction", "d8/d0e/a12983.html#a036467db9b2661e7048216b03451861b", null ],
-    [ "InitializeAI", "d8/d0e/a12983.html#a6f40d8e47699b711466d8d36bdaa424c", null ],
-    [ "OnStateChanged", "d8/d0e/a12983.html#aa4690aee138b9cdda0d2c98045bcb443", null ],
-    [ "UpdateAI", "d8/d0e/a12983.html#a00fb90b16c82f9d968cc29275c05675a", null ],
-    [ "_active", "d8/d0e/a12983.html#a1accabc06137c07e9f74ea91d068672c", null ],
-    [ "_events", "d8/d0e/a12983.html#a43fc9da45057e18811a0efc69e01edc8", null ],
-    [ "_instance", "d8/d0e/a12983.html#a8c6b389e2df34d5f47b2599fc78ad072", null ]
+    [ "boss_highlord_omokk", "d8/d0e/a12983.html#a31dd2c47b3ed33fa65d3b6a7a5cb384c", null ],
+    [ "JustDied", "d8/d0e/a12983.html#a2a8931227eb65759ceebd27919976cb5", null ],
+    [ "JustEngagedWith", "d8/d0e/a12983.html#acd876b6f282341d1d20ea2ed81dc2de6", null ],
+    [ "Reset", "d8/d0e/a12983.html#ada6bf702dc1827e60b558b4fb752b789", null ],
+    [ "UpdateAI", "d8/d0e/a12983.html#a131ebd1dd8d95c7d910af1b21442c861", null ]
 ];

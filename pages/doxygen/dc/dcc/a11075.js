@@ -1,8 +1,9 @@
 var a11075 =
 [
-    [ "PlayedTime", "dc/dcc/a11075.html#abc477d90a27dc41a7c643448302464cf", null ],
-    [ "Write", "dc/dcc/a11075.html#a147071f2545cd91213d6c92dab7438c7", null ],
-    [ "LevelTime", "dc/dcc/a11075.html#a2bf832827f9497a59bbfac714799b4b5", null ],
-    [ "TotalTime", "dc/dcc/a11075.html#ae762fe00339a8f4ca6f9e14bb8515251", null ],
-    [ "TriggerScriptEvent", "dc/dcc/a11075.html#a434b33c61ba5e2d91f084cbfe425c964", null ]
+    [ "ServerPacket", "dc/dcc/a11075.html#a4d2bf169dd705b886da8ff58a7ef4bd2", null ],
+    [ "Clear", "dc/dcc/a11075.html#aa54f2fa66cfe4682ca56cf01f9e1296a", null ],
+    [ "GetOpcode", "dc/dcc/a11075.html#a639ab6c078d7c746bcb328526df705be", null ],
+    [ "Move", "dc/dcc/a11075.html#a659397042201ae571bb564872e54d2c6", null ],
+    [ "Read", "dc/dcc/a11075.html#ae49aa7bce566d9f0ea3c7bbb487a119d", null ],
+    [ "ShrinkToFit", "dc/dcc/a11075.html#a6fa19a94d57484aaff3498be01495258", null ]
 ];

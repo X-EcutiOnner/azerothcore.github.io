@@ -1,6 +1,7 @@
 var a22347 =
 [
-    [ "HandleHealPct", "d7/dd1/a22347.html#aa297ef88b58849610b1b3bfdb0142eab", null ],
-    [ "PrepareSpellScript", "d7/dd1/a22347.html#a902b733a4b106439c49f8c80de8e9bf3", null ],
-    [ "Register", "d7/dd1/a22347.html#a52f253d2a3b9b3890020107b7722ad96", null ]
+    [ "HandleDummy", "d7/dd1/a22347.html#abfb58e49821e6a563940e8ba518db850", null ],
+    [ "PrepareSpellScript", "d7/dd1/a22347.html#a61ca2f71b0fa323a54f716415b25b75e", null ],
+    [ "Register", "d7/dd1/a22347.html#a7a2cc833ae8d079b821caabf55b6f0e5", null ],
+    [ "Validate", "d7/dd1/a22347.html#a21daeadffbfd28621d897dfe67dd11a8", null ]
 ];

@@ -1,5 +1,6 @@
 var a12959 =
 [
-    [ "go_father_flame", "d4/df1/a12959.html#aa23829f617c48bb6da57ff7977886e75", null ],
-    [ "OnStateChanged", "d4/df1/a12959.html#ad0e85a66d65d908c532c2bfde0605b39", null ]
+    [ "RestoreAttack", "d4/df1/a12959.html#a8c5b3b0cbe7f5bfebb1c09987c4066e3", null ],
+    [ "Execute", "d4/df1/a12959.html#a633e5abe4a3a9353df63d3778b8d71bc", null ],
+    [ "_boss", "d4/df1/a12959.html#a493ef909da834b0befd90f57f54fb10c", null ]
 ];

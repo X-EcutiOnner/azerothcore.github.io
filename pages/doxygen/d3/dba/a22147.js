@@ -1,6 +1,6 @@
 var a22147 =
 [
-    [ "HandleOnEffectRemove", "d3/dba/a22147.html#a5aeae7d8fc2fb8c8a1ce446ba1887c51", null ],
-    [ "PrepareAuraScript", "d3/dba/a22147.html#af415e4d7ea0b4b881af94eb7ea0c3f4c", null ],
-    [ "Register", "d3/dba/a22147.html#a242faa8822f9cdb7762d8ec3b6245b30", null ]
+    [ "npc_mrfloppyAI", "d8/de2/a22151.html", "d8/de2/a22151" ],
+    [ "npc_mrfloppy", "d3/dba/a22147.html#a0515ca75aba9b7f6f5577b53e7520f6e", null ],
+    [ "GetAI", "d3/dba/a22147.html#a88590566309f3fc155eb6dc26055a161", null ]
 ];

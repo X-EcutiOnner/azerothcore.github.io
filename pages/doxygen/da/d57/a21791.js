@@ -1,9 +1,7 @@
 var a21791 =
 [
-    [ "npc_bloodmage_laurithAI", "da/d57/a21791.html#a75dca4f2e90318f334e7e6385d4f7a6f", null ],
-    [ "Reset", "da/d57/a21791.html#afe9b10dfcee3b241a48e6f2e40eec657", null ],
-    [ "SetGUID", "da/d57/a21791.html#a6fa0d042dda8b709925aa04a3d0a17c8", null ],
-    [ "UpdateAI", "da/d57/a21791.html#a9752f518441071dd4a60cd63423bf9a3", null ],
-    [ "_events", "da/d57/a21791.html#a35facab84094071d952792a4c3e5015d", null ],
-    [ "_playerGUID", "da/d57/a21791.html#a6aab8db1d55d4fe3251b544c292711e8", null ]
+    [ "HandleScriptEffect", "da/d57/a21791.html#a0c6b2f8713f59b3048224f0cb7786913", null ],
+    [ "PrepareSpellScript", "da/d57/a21791.html#adf4c5fb99c1ea11c984bffd9b54ee7ce", null ],
+    [ "Register", "da/d57/a21791.html#acef977e377c9d6e638056223256da4ef", null ],
+    [ "Validate", "da/d57/a21791.html#aaecfe98d6c72c2675bf83d586588dbc0", null ]
 ];

@@ -1,6 +1,6 @@
 var a20439 =
 [
-    [ "achievement_flame_leviathan_towers", "de/dad/a20439.html#a491d66bdd373b6044e406126719ef910", null ],
-    [ "OnCheck", "de/dad/a20439.html#ad6e9dee3f05afaca0a355b714bf75ea6", null ],
-    [ "_towerCount", "de/dad/a20439.html#a1099385340b30a1a75655e2e7d2ba3cc", null ]
+    [ "npc_salvaged_chopper", "de/dad/a20439.html#ad2d875ba3e7de8e44213cd8fdf383df0", null ],
+    [ "PassengerBoarded", "de/dad/a20439.html#a12e63e4a2ce543293a398bfe3e9635ad", null ],
+    [ "SwapActionButton", "de/dad/a20439.html#afe67864f4315ad1fa876572c840cc190", null ]
 ];

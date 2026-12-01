@@ -1,9 +1,7 @@
 var a27403 =
 [
-    [ "HandleKnockBack", "dc/d10/a27403.html#acaa8f445874270f34ea5b42a506671db", null ],
-    [ "HandleScript", "dc/d10/a27403.html#a29e47298601cb55c5442a3fa59bb3646", null ],
-    [ "Load", "dc/d10/a27403.html#a45700aba665b601b2c860af5a869d1af", null ],
-    [ "PrepareSpellScript", "dc/d10/a27403.html#aad1c175a2611152278d847ac59f93090", null ],
-    [ "Register", "dc/d10/a27403.html#ad790d435f422fabd128e601fb2dff103", null ],
-    [ "Validate", "dc/d10/a27403.html#a889a129ddc3ea6fcd7f440fc7c163e08", null ]
+    [ "HandleDummy", "dc/d10/a27403.html#a367bd26543382ad71668fbe4f524d823", null ],
+    [ "PrepareSpellScript", "dc/d10/a27403.html#a71cde3f81fdb253d8e93a19be104e9db", null ],
+    [ "Register", "dc/d10/a27403.html#a7c73e3381592bef44d2265aff296b301", null ],
+    [ "Validate", "dc/d10/a27403.html#a03d59b6859286dbe460b348df6de63d7", null ]
 ];

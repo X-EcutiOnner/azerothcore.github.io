@@ -1,6 +1,8 @@
 var a23771 =
 [
-    [ "instance_hellfire_ramparts_InstanceMapScript", "d5/d6d/a23775.html", "d5/d6d/a23775" ],
-    [ "instance_hellfire_ramparts", "d9/d56/a23771.html#ab6ee671123dd0d736e9745e45e04b8da", null ],
-    [ "GetInstanceScript", "d9/d56/a23771.html#a6f2dc361984b33c1d14d62d67a563e8d", null ]
+    [ "ApplyStun", "d9/d56/a23771.html#a5a5b921dc45418485919e599e80f8ca8", null ],
+    [ "HandleScriptEffect", "d9/d56/a23771.html#a32619710179250a6a0b408856a888153", null ],
+    [ "PrepareSpellScript", "d9/d56/a23771.html#afb61d7dcc8ad52da4dcad3d7593f08ad", null ],
+    [ "Register", "d9/d56/a23771.html#aa753fd45caa1b515911d8fdf6fa78754", null ],
+    [ "Validate", "d9/d56/a23771.html#a66d91a87078c663903cd836344eec867", null ]
 ];

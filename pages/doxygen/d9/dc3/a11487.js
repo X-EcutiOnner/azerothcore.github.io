@@ -1,8 +1,8 @@
 var a11487 =
 [
-    [ "PauseMirrorTimer", "d9/dc3/a11487.html#a05ccc52cb56d38cadb27fbde2563df45", null ],
-    [ "PauseMirrorTimer", "d9/dc3/a11487.html#ad6e7a6eb3edadc235dc5bb97802381ac", null ],
-    [ "Write", "d9/dc3/a11487.html#aea61f9e668173b65eac3b9f42ddd68a1", null ],
-    [ "Paused", "d9/dc3/a11487.html#a7adf6dcd7e712792ea94bad77f8be232", null ],
-    [ "Timer", "d9/dc3/a11487.html#a4a041bf772ef3f145bde6be9f8ecdc13", null ]
+    [ "AutoStoreBagItem", "d9/dc3/a11487.html#a09e4b117d8789d513a0e766986340140", null ],
+    [ "Read", "d9/dc3/a11487.html#a172832ec72012278b000f38d761823b4", null ],
+    [ "DestinationBag", "d9/dc3/a11487.html#a7472dfd7ccd78051bc8808832f8e74cb", null ],
+    [ "SourceBag", "d9/dc3/a11487.html#a27e27653e6f00869070de7354adff52d", null ],
+    [ "SourceSlot", "d9/dc3/a11487.html#a517202ccb270d78289630404beb61afc", null ]
 ];

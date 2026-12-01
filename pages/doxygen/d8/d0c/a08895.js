@@ -1,5 +1,15 @@
 var a08895 =
 [
-    [ "PackedGuidReader", "d8/d0c/a08895.html#aec7af2ed383e06998a0fa12b94da90e3", null ],
-    [ "Guid", "d8/d0c/a08895.html#a4de5d725a22f0a8ae4bb83cb51a72588", null ]
+    [ "Bound", "d8/d0c/a08895.html#a47780b5f8a7f54aa0377989fb9292cbb", null ],
+    [ "Count", "d8/d0c/a08895.html#a2b363e3e7c6e9b9fd615c58393cd06f4", null ],
+    [ "CreatorGuid", "d8/d0c/a08895.html#a6b84fb815781b42b1ad2ba8aa2bc23e0", null ],
+    [ "Enchantments", "d8/d0c/a08895.html#a4e6a53544c606374da9b611d68c76785", null ],
+    [ "Id", "d8/d0c/a08895.html#a4e93c3052626ba5e368609aa81a618ec", null ],
+    [ "ItemEntry", "d8/d0c/a08895.html#afb02af58744af204181434f216fa7d8a", null ],
+    [ "ItemGuid", "d8/d0c/a08895.html#ab7060a7c758092dfb7047d3bb67172e8", null ],
+    [ "Loot", "d8/d0c/a08895.html#acb85220f11388742df8f0904f81b9037", null ],
+    [ "Money", "d8/d0c/a08895.html#a821672b5e2064196bde9a4238d8a20ae", null ],
+    [ "OwnerGuid", "d8/d0c/a08895.html#a33e8309e41e5afe40f4d7a78efa7f201", null ],
+    [ "RandomPropertyId", "d8/d0c/a08895.html#af479923b65c9bbfe7bb139f4b223f266", null ],
+    [ "Source", "d8/d0c/a08895.html#a67d3df162e923db168f96072307d1473", null ]
 ];

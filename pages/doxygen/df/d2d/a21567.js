@@ -1,13 +1,18 @@
 var a21567 =
 [
-    [ "boss_toravonAI", "df/d2d/a21567.html#a98474fcfbc56c7850ae054b7489eaa4f", null ],
-    [ "AttackStart", "df/d2d/a21567.html#ac4e2ed28ba7863630cd54c8f6c11455f", null ],
-    [ "JustDied", "df/d2d/a21567.html#ad501bb34a0014be0abc965aae5383e21", null ],
-    [ "JustEngagedWith", "df/d2d/a21567.html#af6a6cfd1ec54546c2e70ea60f871b564", null ],
-    [ "JustSummoned", "df/d2d/a21567.html#a431dafbcc3a6581d771e810a85a92a0b", null ],
-    [ "Reset", "df/d2d/a21567.html#a4af8eb8863e7ee1559bc156b7f28e8d8", null ],
-    [ "UpdateAI", "df/d2d/a21567.html#a97c16b1689cfdb7fa680381964cb272a", null ],
-    [ "events", "df/d2d/a21567.html#ae2a3b691f1580275228204ea8ccaf846", null ],
-    [ "pInstance", "df/d2d/a21567.html#a912bcccd309ccd1f043c5aae633e78fe", null ],
-    [ "summons", "df/d2d/a21567.html#a56ca98fa12190d6d9d459bc5e569ae04", null ]
+    [ "boss_ymironAI", "df/d2d/a21567.html#a3a4d81b7a0f3f27f94fea60eff043696", null ],
+    [ "EnterEvadeMode", "df/d2d/a21567.html#a8fbc8526e82efea3e2eddedc421b85a2", null ],
+    [ "JustDied", "df/d2d/a21567.html#ad1da47485b8f17ea550a1b6bc943eb9a", null ],
+    [ "JustEngagedWith", "df/d2d/a21567.html#aed0cc8f034454db0046a5adce7f9d8a0", null ],
+    [ "KilledUnit", "df/d2d/a21567.html#ae1d69402520e1cf4d3a17c0ca9af35bd", null ],
+    [ "MovementInform", "df/d2d/a21567.html#a6e3c14da21d45bb7ddfba25d4487bba7", null ],
+    [ "Reset", "df/d2d/a21567.html#a2b6619a51641a82109e98fd4decd22e3", null ],
+    [ "SpellHitTarget", "df/d2d/a21567.html#a2f2782926ee9a59fc5188d02347f9ca8", null ],
+    [ "UpdateAI", "df/d2d/a21567.html#aaa447c1c6092bfc7c1d117d32b2c5673", null ],
+    [ "BoatNum", "df/d2d/a21567.html#ac5663f283d1a97fea1646c1ec230a7dc", null ],
+    [ "BoatOrder", "df/d2d/a21567.html#a319095910309b0a78d321c4d33994542", null ],
+    [ "events", "df/d2d/a21567.html#af2d8d9a2ec7ec5876c99ae909d3befd2", null ],
+    [ "pInstance", "df/d2d/a21567.html#a115529fcbc5a0c8b57152be49915d575", null ],
+    [ "summons", "df/d2d/a21567.html#aaa5d90d3940c84adebce772c594b0ee2", null ],
+    [ "summons2", "df/d2d/a21567.html#aa82280ec0e02924d653b62298ed7e471", null ]
 ];

@@ -1,6 +1,6 @@
 var a24363 =
 [
-    [ "npc_dragonmaw_peonAI", "d0/d3d/a24367.html", "d0/d3d/a24367" ],
-    [ "npc_dragonmaw_peon", "dd/d76/a24363.html#a356f8f1181d62dd5a4bc41c98ab21720", null ],
-    [ "GetAI", "dd/d76/a24363.html#aab1e4aee65a5465bc545a9c067200d2a", null ]
+    [ "go_magtheridons_head", "dd/d76/a24363.html#af5816b083f1856196bec7a75f0a995f3", null ],
+    [ "InitializeAI", "dd/d76/a24363.html#a84fd97c0dfc2826a0b7795a9fbd70cd5", null ],
+    [ "OnStateChanged", "dd/d76/a24363.html#a28682d161074b71e1f2d70236ff2b897", null ]
 ];

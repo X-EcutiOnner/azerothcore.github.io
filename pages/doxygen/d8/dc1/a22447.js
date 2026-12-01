@@ -1,7 +1,6 @@
 var a22447 =
 [
-    [ "HandleDummy", "d8/dc1/a22447.html#a68c638c6e056cbadb101ddd025909f54", null ],
-    [ "PrepareSpellScript", "d8/dc1/a22447.html#a5a857bace5232d259145a0a095f70eec", null ],
-    [ "Register", "d8/dc1/a22447.html#af9c657e1fac6ee630af0bea337fbff62", null ],
-    [ "Validate", "d8/dc1/a22447.html#a21e9eaf2eea4b46986b8e8b911bd0508", null ]
+    [ "npc_still_at_it_triggerAI", "df/df8/a22451.html", "df/df8/a22451" ],
+    [ "npc_still_at_it_trigger", "d8/dc1/a22447.html#a23366d00bd3b8217bdca7f0fca05d9bd", null ],
+    [ "GetAI", "d8/dc1/a22447.html#ae273ea6295f50248d303983d4b4137df", null ]
 ];

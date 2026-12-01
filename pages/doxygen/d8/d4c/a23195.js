@@ -1,7 +1,6 @@
 var a23195 =
 [
-    [ "CalculateAmount", "d8/d4c/a23195.html#af0db71393c0b4a7bd5f4e11bd0212d06", null ],
-    [ "PrepareAuraScript", "d8/d4c/a23195.html#a5af876b76d9239808ac72c5b6177cdcb", null ],
-    [ "Register", "d8/d4c/a23195.html#a6d0d47536e6ef74a88c97019843d478c", null ],
-    [ "Update", "d8/d4c/a23195.html#afd2ed6f36d1596a2de753f04c5563c5f", null ]
+    [ "boss_reliquary_of_soulsAI", "d9/d53/a23199.html", "d9/d53/a23199" ],
+    [ "boss_reliquary_of_souls", "d8/d4c/a23195.html#a0c73fc6221da0b19903e534932ca6406", null ],
+    [ "GetAI", "d8/d4c/a23195.html#a55b717fe2b1bfdda84fec6c63852ae7c", null ]
 ];

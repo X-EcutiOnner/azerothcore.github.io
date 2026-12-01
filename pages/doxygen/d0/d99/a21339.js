@@ -1,9 +1,6 @@
 var a21339 =
 [
-    [ "npc_vrykul_skeleton", "d0/d99/a21339.html#afda2014efb0ce63ee41c46cf2ad6c130", null ],
-    [ "DamageTaken", "d0/d99/a21339.html#a840244c4183987e4fda533edb2ddeff2", null ],
-    [ "Reset", "d0/d99/a21339.html#af950342b2177c84c101485736855b998", null ],
-    [ "UpdateAI", "d0/d99/a21339.html#a80cd072eef6b0bf03a9a6a2fe22e252a", null ],
-    [ "events", "d0/d99/a21339.html#a897bb5b5519f6f507bca49c5c5de17f6", null ],
-    [ "pInstance", "d0/d99/a21339.html#a834f0162540683c20f9fa0f9e32eee33", null ]
+    [ "entry", "d0/d99/a21339.html#aa9907022aea07d150223562376672353", null ],
+    [ "guid", "d0/d99/a21339.html#af6bd3717f5e809607edd72ed4c9200ef", null ],
+    [ "index", "d0/d99/a21339.html#a004f733fe69f93716e2280977be5dfb8", null ]
 ];

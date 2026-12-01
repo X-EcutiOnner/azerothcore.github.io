@@ -1,12 +1,11 @@
 var a11911 =
 [
-    [ "UnitAura", "d1/d2c/a11911.html#ada4033955271dfb21d16a95b316087f5", null ],
-    [ "_ApplyForTarget", "d1/d2c/a11911.html#a920549cf55c8def37149b00ae971127d", null ],
-    [ "_UnapplyForTarget", "d1/d2c/a11911.html#af4d453cee6758e633bdcae0049581898", null ],
-    [ "FillTargetMap", "d1/d2c/a11911.html#add5ce04446338e078c5986420abfd16e", null ],
-    [ "GetDiminishGroup", "d1/d2c/a11911.html#a8ebf7b01e7f324938f68ad4ce74d56b5", null ],
-    [ "Remove", "d1/d2c/a11911.html#a28f714404942bb5c614ac844cf937546", null ],
-    [ "SetDiminishGroup", "d1/d2c/a11911.html#a6d858a153c5d3046574f3387ab852050", null ],
-    [ "Aura::Create", "d1/d2c/a11911.html#ae2c0fdfb409846fec5e861de60797112", null ],
-    [ "m_AuraDRGroup", "d1/d2c/a11911.html#a4b413c5e62eee76875a22345059e6124", null ]
+    [ "Player", "d1/d2c/a11911.html#a7f4241aa9ecc051c75f779af132a52ed", null ],
+    [ "WorldSession", "d1/d2c/a11911.html#a65b5c30bf4f5f118a199e378d903aaf6", null ],
+    [ "Face", "d1/d2c/a11911.html#a6334464eea38be514f3faa7538b39a5a", null ],
+    [ "FacialHair", "d1/d2c/a11911.html#a44643270b211d275eb94283842791407", null ],
+    [ "Gender", "d1/d2c/a11911.html#a14321ea3595debe2836eceab8a82f944", null ],
+    [ "HairColor", "d1/d2c/a11911.html#aeaa7ce4ecea7f42def63049424a2dd6b", null ],
+    [ "HairStyle", "d1/d2c/a11911.html#ade5b2dff213547ab4d707070f8979085", null ],
+    [ "Skin", "d1/d2c/a11911.html#a2876110e687e7248e8c64fcb3a3a80db", null ]
 ];

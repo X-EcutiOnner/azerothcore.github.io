@@ -1,8 +1,8 @@
 var a09359 =
 [
-    [ "MailLevelReward", "d8/de5/a09359.html#accd52642cbbab457b69dba54a6ffa23b", null ],
-    [ "MailLevelReward", "d8/de5/a09359.html#a3e98aa5c30b0b5648784f9aaf5349a76", null ],
-    [ "mailTemplateId", "d8/de5/a09359.html#afdf6684bcd2751822bd00ba1509ef933", null ],
-    [ "raceMask", "d8/de5/a09359.html#a341088acd89b79161d932367f4f1798d", null ],
-    [ "senderEntry", "d8/de5/a09359.html#a2b678ac953209691b38d583cffab55b5", null ]
+    [ "VehicleSeat", "d8/de5/a09359.html#ad2d19e3fc73c06cd7c8e339bd2b45a0c", null ],
+    [ "IsEmpty", "d8/de5/a09359.html#a9f68076857cb85ee7679f04043acdedc", null ],
+    [ "Passenger", "d8/de5/a09359.html#ac334f2f573bf52f164d570f8b83fc197", null ],
+    [ "SeatAddon", "d8/de5/a09359.html#a3c46401aa5859287e4bcb24141c848cc", null ],
+    [ "SeatInfo", "d8/de5/a09359.html#add0cf92d445f6ea0cf910b0bc0d80b62", null ]
 ];

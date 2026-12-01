@@ -1,6 +1,8 @@
 var a18075 =
 [
-    [ "npc_high_overlord_saurfang_igbAI", "d0/dd6/a18079.html", "d0/dd6/a18079" ],
-    [ "npc_high_overlord_saurfang_igb", "de/dd7/a18075.html#ae68d42f65851a753874705511bb83330", null ],
-    [ "GetAI", "de/dd7/a18075.html#a54b6da97a40665232d28a20bac9b7ef3", null ]
+    [ "HandleHit", "de/dd7/a18075.html#ace9793d64d5378ef33bf30e8d0be8bd6", null ],
+    [ "HandleScript", "de/dd7/a18075.html#a5fe0b684473bd5dd1ff9b12432ff3de8", null ],
+    [ "Load", "de/dd7/a18075.html#ab1d81386ae3ccd332c01864d7f456017", null ],
+    [ "PrepareSpellScript", "de/dd7/a18075.html#ae3ef753ff4c99aa8bed20ce3369a7e0f", null ],
+    [ "Register", "de/dd7/a18075.html#a7edb44f70501c2e760d29c8f78a4e087", null ]
 ];

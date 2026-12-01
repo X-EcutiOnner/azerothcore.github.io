@@ -1,6 +1,6 @@
 var a27691 =
 [
-    [ "CheckProc", "d4/d68/a27691.html#a3b98aef2d745773a55ac10daded629e7", null ],
-    [ "PrepareAuraScript", "d4/d68/a27691.html#ab49dc1c178c4089fe8f708da3cd22bf2", null ],
-    [ "Register", "d4/d68/a27691.html#a5c0c53a39fdc770f8c6e9a86cd87c74a", null ]
+    [ "HandleEffectApply", "d4/d68/a27691.html#ab77ea5638ea12f2e305487b1080d0b0b", null ],
+    [ "PrepareAuraScript", "d4/d68/a27691.html#aed642c73ab31fb63aa497ada45863ae6", null ],
+    [ "Register", "d4/d68/a27691.html#ab9c68d7368ed71d2c5585df31b09cdd7", null ]
 ];

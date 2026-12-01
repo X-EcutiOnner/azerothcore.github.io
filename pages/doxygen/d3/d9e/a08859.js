@@ -1,9 +1,9 @@
 var a08859 =
 [
-    [ "Reset", "d3/d9e/a08859.html#a9c210ff536b49481f71bc6c3f60ee864", null ],
-    [ "guid", "d3/d9e/a08859.html#ac115013e34f67bc1444fef4fc96c843e", null ],
-    [ "pos", "d3/d9e/a08859.html#adff317cbf0c2d159d8ffddf52b4751b3", null ],
-    [ "seat", "d3/d9e/a08859.html#ad57bea2ae3beb6a086a116989b0d528f", null ],
-    [ "time", "d3/d9e/a08859.html#acec3991f0d19fd9f72e9837eef516057", null ],
-    [ "time2", "d3/d9e/a08859.html#a426c651d2f359847b033a4d7f278a191", null ]
+    [ "artKits", "d3/d9e/a08859.html#a7ae038f7051f3da177d3cdc95ef608d2", null ],
+    [ "entry", "d3/d9e/a08859.html#ae1378dcb4327a4d000c3299a32f9d23f", null ],
+    [ "faction", "d3/d9e/a08859.html#a77e0b2613b7a1cda1bd306f066e63a39", null ],
+    [ "flags", "d3/d9e/a08859.html#a4120c9184b4cfab7afada48ccf8e713e", null ],
+    [ "maxgold", "d3/d9e/a08859.html#ae80fd304ee4d02d5e0d13ec6136ec736", null ],
+    [ "mingold", "d3/d9e/a08859.html#a3b1c3dd6f223bd93cda6e993a64b61d1", null ]
 ];

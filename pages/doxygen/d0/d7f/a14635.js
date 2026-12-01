@@ -1,10 +1,8 @@
 var a14635 =
 [
-    [ "npc_batrider", "d0/d7f/a14635.html#a6304a39ea92d48508a17dc059c47bc1b", null ],
-    [ "DamageTaken", "d0/d7f/a14635.html#ad4818b1363082a91223526908c38777c", null ],
-    [ "JustEngagedWith", "d0/d7f/a14635.html#a02e950fd30e4a0637d078d49c5c50d48", null ],
-    [ "Reset", "d0/d7f/a14635.html#abee249da6f3bb6c2fd859812b02d7b65", null ],
-    [ "UpdateAI", "d0/d7f/a14635.html#a828e5ab4b3ff52d7daf9a3a6a5412f52", null ],
-    [ "_mode", "d0/d7f/a14635.html#acd53ec78a754219511af1ad2f11422a9", null ],
-    [ "_scheduler", "d0/d7f/a14635.html#ad90beb6685c031a8b0ce4ec8ea3daa3f", null ]
+    [ "HandleScriptEffect", "d0/d7f/a14635.html#af7f22d3b7ba136ec2af88656b9805168", null ],
+    [ "PrepareSpellScript", "d0/d7f/a14635.html#aa7b7a3d099b95c9adeb3d9e2198ed8d3", null ],
+    [ "Register", "d0/d7f/a14635.html#a6a6d95c6d33bc8d90a2022e1ce23c635", null ],
+    [ "Validate", "d0/d7f/a14635.html#a94a5697e9d8a068fe6ae34b8aaf974fd", null ],
+    [ "spells", "d0/d7f/a14635.html#a902fc17746af82a4c58fe599c9616ce2", null ]
 ];

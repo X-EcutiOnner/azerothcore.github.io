@@ -1,8 +1,7 @@
 var a29779 =
 [
-    [ "auraHasCanProcFromProcs", "d1/d7d/a29779.html#af3e394eb5563aa4a76bd51d6c52f6db2", null ],
-    [ "isTriggered", "d1/d7d/a29779.html#aae527e9b8a2969ef67e9c4fbaf43c381", null ],
-    [ "procAuraSpellId", "d1/d7d/a29779.html#ae198c80e6c72eeb72da0abcde8a0f13a", null ],
-    [ "spellHasNotAProc", "d1/d7d/a29779.html#ab2f859d45c5a9a02301ecc117bf3e25e", null ],
-    [ "triggeredByAuraSpellId", "d1/d7d/a29779.html#ad62562e342e1d090e3f26f7c40a35795", null ]
+    [ "~ByteBufferException", "d1/d7d/a29779.html#a0ab73f9061c040127f70dbfc9a176509", null ],
+    [ "message", "d1/d7d/a29779.html#ab1a64d8fc18565a04c347de29184f68c", null ],
+    [ "what", "d1/d7d/a29779.html#a87896f7ab19f3032937f5f84e8cf440a", null ],
+    [ "msg_", "d1/d7d/a29779.html#a314bdbb7063219f8256df894602e6b02", null ]
 ];

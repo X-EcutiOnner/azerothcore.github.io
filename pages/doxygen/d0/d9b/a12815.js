@@ -1,7 +1,15 @@
 var a12815 =
 [
-    [ "boss_gorosh_the_dervish", "d0/d9b/a12815.html#a49b79326e3eae3f42be4955f30982ffe", null ],
-    [ "JustEngagedWith", "d0/d9b/a12815.html#ad3b7ab3db30d16549cd85c471bbb190b", null ],
-    [ "UpdateAI", "d0/d9b/a12815.html#adf24561c335f1023f44f76709e66bc83", null ],
-    [ "nextWhirlwindTime", "d0/d9b/a12815.html#a61b57a2db3d097a0da74a502fb272339", null ]
+    [ "worldstate_commandscript", "d0/d9b/a12815.html#aa409f7a2baed14a591d9567d1fb1ffcf", null ],
+    [ "GetCommands", "d0/d9b/a12815.html#a9c2b9e6f00727da760ca2be2c0c1aff7", null ],
+    [ "HandleScourgeInvasionBattlesWonCommand", "d0/d9b/a12815.html#a1c2167ce554327d674161b7c4f63585c", null ],
+    [ "HandleScourgeInvasionCommand", "d0/d9b/a12815.html#a11aeedef82a93f8799fd788a8c492335", null ],
+    [ "HandleScourgeInvasionStartZone", "d0/d9b/a12815.html#af242372bd32ed79d839af82f82423837", null ],
+    [ "HandleScourgeInvasionStateCommand", "d0/d9b/a12815.html#a5ba0b973087f921dbb764037c8b36134", null ],
+    [ "HandleSunsReachReclamationCounterCommand", "d0/d9b/a12815.html#a78ccd5fd1fe4562d93f69199112044d2", null ],
+    [ "HandleSunsReachReclamationPhaseCommand", "d0/d9b/a12815.html#a4b7049c1c9932b098441a3af4d7cd03c", null ],
+    [ "HandleSunsReachReclamationStatusCommand", "d0/d9b/a12815.html#a1534e35532bc29b8d03594af30e4cdfa", null ],
+    [ "HandleSunsReachReclamationSubPhaseCommand", "d0/d9b/a12815.html#a2307687ae1d3cb3f6e5237af4d8f8595", null ],
+    [ "HandleSunwellGateCommand", "d0/d9b/a12815.html#a45b73e47c8e9b21063d02922a83e103b", null ],
+    [ "HandleSunwellGateCounterCommand", "d0/d9b/a12815.html#a805ab7fa1900feeb3e3034263c3a0a4d", null ]
 ];

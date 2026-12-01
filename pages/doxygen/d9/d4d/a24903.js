@@ -1,7 +1,8 @@
 var a24903 =
 [
-    [ "HandleProc", "d9/d4d/a24903.html#a15592382213762145eb30d85bfcbd60a", null ],
-    [ "PrepareAuraScript", "d9/d4d/a24903.html#a82201b03b7b642e7898889412a617712", null ],
-    [ "Register", "d9/d4d/a24903.html#aba014f9b0000d19cabbc5a9c763b934b", null ],
-    [ "Validate", "d9/d4d/a24903.html#af586c09b1ba0b25d37c43624d3871c4e", null ]
+    [ "HandleEffectApply", "d9/d4d/a24903.html#a9a93b47a1f24554a94e364b07f74ba55", null ],
+    [ "HandleEffectRemove", "d9/d4d/a24903.html#abb7f01239b5a982ded0244d781c4d856", null ],
+    [ "PrepareAuraScript", "d9/d4d/a24903.html#a9517667d1f79557b3ec2ef6fdfd1bc1b", null ],
+    [ "Register", "d9/d4d/a24903.html#ae2847d4059ad2822be5703c4d0c79bdb", null ],
+    [ "Validate", "d9/d4d/a24903.html#abc30fd53a7f9234755c292db533ba99c", null ]
 ];

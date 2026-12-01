@@ -1,8 +1,12 @@
 var a14499 =
 [
-    [ "npc_zulaman_hostageAI", "db/d01/a14503.html", "db/d01/a14503" ],
-    [ "npc_zulaman_hostage", "d4/d66/a14499.html#a12f9ad1889cacb60103c1e921c2fa0e9", null ],
-    [ "GetAI", "d4/d66/a14499.html#a0ae144dc154dd028b409c9d2393f890c", null ],
-    [ "OnGossipHello", "d4/d66/a14499.html#a89d68a976f916a4de2196b57ec0026b0", null ],
-    [ "OnGossipSelect", "d4/d66/a14499.html#a114f6fbfab90944fd49babcba4b48a11", null ]
+    [ "npc_tapoke_slim_jahnAI", "d4/d66/a14499.html#aeb2bca4d3233d8790b1ccfdd559f2e41", null ],
+    [ "AttackedBy", "d4/d66/a14499.html#a25bf491c19fe0bb3116c6df46cb370e5", null ],
+    [ "DamageTaken", "d4/d66/a14499.html#a3dbb7abb6559a6f853cc77423d7153e9", null ],
+    [ "JustEngagedWith", "d4/d66/a14499.html#a544b8eaee365217a4a735ed39b4607b2", null ],
+    [ "JustSummoned", "d4/d66/a14499.html#ae468305fbe930baf0a1547f2e6de9953", null ],
+    [ "Reset", "d4/d66/a14499.html#a5aeaa5511584d1095639e7df584019c5", null ],
+    [ "WaypointReached", "d4/d66/a14499.html#a886ba3133f77a93cfae9c4a7e9fb0609", null ],
+    [ "WaypointReached", "d4/d66/a14499.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "IsFriendSummoned", "d4/d66/a14499.html#a1e4291187ff400e6f326ef4acbff41ee", null ]
 ];

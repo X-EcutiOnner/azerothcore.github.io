@@ -1,10 +1,8 @@
 var a28959 =
 [
-    [ "ID", "dd/d2e/a28959.html#a906c42770a619884f08b67e2870bff93", null ],
-    [ "reqarenapoints", "dd/d2e/a28959.html#a5d45007a832d6120e29c7821c07646de", null ],
-    [ "reqarenaslot", "dd/d2e/a28959.html#ad1e4b8f94a743bac02bbadbc8d62ad0b", null ],
-    [ "reqhonorpoints", "dd/d2e/a28959.html#aca509fb7e234bc54632ff988bf37e6ad", null ],
-    [ "reqitem", "dd/d2e/a28959.html#a9cba8872c909260a55dcfdf7f4726899", null ],
-    [ "reqitemcount", "dd/d2e/a28959.html#a615c5fe0966b5054303ebe1290adc9b6", null ],
-    [ "reqpersonalarenarating", "dd/d2e/a28959.html#af4ff8d55234b03637e4b2fbd10778e97", null ]
+    [ "npc_minion_spawner", "dd/d2e/a28959.html#ab49641074ae46f21a3fdc1c2f71396ba", null ],
+    [ "CanSpawnRareMinion", "dd/d2e/a28959.html#a007376c8f66a3963651f81ddd14cbbfc", null ],
+    [ "JustSummoned", "dd/d2e/a28959.html#a1742c98edca62e3d80a32f33d6ed2f97", null ],
+    [ "Reset", "dd/d2e/a28959.html#a0b55c1648c37399ad99d340bdf20cb49", null ],
+    [ "UpdateAI", "dd/d2e/a28959.html#a24f93f1314bb73edb369e188eda83104", null ]
 ];

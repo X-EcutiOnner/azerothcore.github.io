@@ -1,8 +1,6 @@
 var a15935 =
 [
-    [ "npc_injured_draeneiAI", "d6/dbb/a15935.html#a6832ec8b005e75ff66b0fd04e5ff3daa", null ],
-    [ "JustEngagedWith", "d6/dbb/a15935.html#adcc5750f0ab037a7ac38b9fa64b75a74", null ],
-    [ "MoveInLineOfSight", "d6/dbb/a15935.html#a514556f4a81c6f1f8b7caaa526c08662", null ],
-    [ "Reset", "d6/dbb/a15935.html#adcb601f739a91ce71926791885152471", null ],
-    [ "UpdateAI", "d6/dbb/a15935.html#af4d723ac0a95f9dad12e82d5bc987f50", null ]
+    [ "HandleOnHit", "d6/dbb/a15935.html#abf5a21f1c88241024e6d3b3c5bffe449", null ],
+    [ "PrepareSpellScript", "d6/dbb/a15935.html#aa78fc03dacb373c5108e6a5d92e035c6", null ],
+    [ "Register", "d6/dbb/a15935.html#a1e608d67914c0071a913d96d70c625d6", null ]
 ];

@@ -1,8 +1,10 @@
 var a12231 =
 [
-    [ "ToCloud9GuildHooks", "d2/d3b/a12231.html#af92ed08219fca9b8967779a936332bee", null ],
-    [ "~ToCloud9GuildHooks", "d2/d3b/a12231.html#a6352d89ded523200d4a60b91ff5c7fa4", null ],
-    [ "OnGuildMemberAdded", "d2/d3b/a12231.html#aea11728fdf49e5a6677051ab61d87180", null ],
-    [ "OnGuildMemberLeft", "d2/d3b/a12231.html#adada89524f817edcc5d2cfafb93ee6a1", null ],
-    [ "OnGuildMemberRemoved", "d2/d3b/a12231.html#a98d80a4bec269157bebfabbddfd60054", null ]
+    [ "TargetHook", "d2/d3b/a12231.html#afcada203ddd8752107c74bbf0e7c24eb", null ],
+    [ "CheckEffect", "d2/d3b/a12231.html#af02ad1f1fb914aac52095d7e41f12c94", null ],
+    [ "GetTarget", "d2/d3b/a12231.html#a238979ffaaa644bd65ffd4e7cb20d797", null ],
+    [ "ToString", "d2/d3b/a12231.html#a424e03e457dc15a2689f344e614a882f", null ],
+    [ "area", "d2/d3b/a12231.html#aceec6f0ea91d45a11233122c3bc843ed", null ],
+    [ "dest", "d2/d3b/a12231.html#a28f2f6f3338a2c261ee754508ee48e60", null ],
+    [ "targetType", "d2/d3b/a12231.html#aed2e0e651bdd5453d716db464ac0ab55", null ]
 ];

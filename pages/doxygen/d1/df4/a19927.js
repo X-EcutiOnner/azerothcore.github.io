@@ -1,6 +1,6 @@
 var a19927 =
 [
-    [ "boss_drakosAI", "d0/dd2/a19931.html", "d0/dd2/a19931" ],
-    [ "boss_drakos", "d1/df4/a19927.html#aa70ae2809af4f24eea0b83b42d695448", null ],
-    [ "GetAI", "d1/df4/a19927.html#a16dcc7f9da254d0bddc19394a1cd4ab0", null ]
+    [ "HandleScript", "d1/df4/a19927.html#aaa7bd24d0b1245e0c2b04c21fa4ef85c", null ],
+    [ "PrepareSpellScript", "d1/df4/a19927.html#ad1eae4d206e9e9e48230f60a2961fddb", null ],
+    [ "Register", "d1/df4/a19927.html#ae6685e7fd80373f2fc9a37cd4065f8b6", null ]
 ];

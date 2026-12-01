@@ -1,7 +1,7 @@
 var a14639 =
 [
-    [ "HandleScriptEffect", "dc/d80/a14639.html#ace68732d578fbaeb2b209bfded88853a", null ],
-    [ "PrepareSpellScript", "dc/d80/a14639.html#a42a69995e8f527a383e96e2ead832f72", null ],
-    [ "Register", "dc/d80/a14639.html#abb26c89a617bc27f8c2a1cfbb0935234", null ],
-    [ "Validate", "dc/d80/a14639.html#a7697caf8e5390d290b353fb6a291aa10", null ]
+    [ "HandleEffect", "dc/d80/a14639.html#a8cda8eff109af7441d6990a236a52b80", null ],
+    [ "PrepareSpellScript", "dc/d80/a14639.html#acc2698ba702be211bef63cefa41005f4", null ],
+    [ "Register", "dc/d80/a14639.html#a5d6dccbb44a5d95055755673ad70707f", null ],
+    [ "Validate", "dc/d80/a14639.html#a0b106298aa550e4fe9e8a449ed7eaa51", null ]
 ];

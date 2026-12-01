@@ -1,6 +1,5 @@
 var a13487 =
 [
-    [ "npc_image_of_medivhAI", "d0/d96/a13491.html", "d0/d96/a13491" ],
-    [ "npc_image_of_medivh", "d4/dc1/a13487.html#a55ee6f97bc7f144209927a2813cab6a9", null ],
-    [ "GetAI", "d4/dc1/a13487.html#a11769c47fda3f1c4d8d80329f70d1957", null ]
+    [ "at_karazhan_mirkblood_approach", "d4/dc1/a13487.html#a032600991e9fc1aaf026adf2e63314e5", null ],
+    [ "OnTrigger", "d4/dc1/a13487.html#aaece848faa4f1086ac0b16802a1e765e", null ]
 ];

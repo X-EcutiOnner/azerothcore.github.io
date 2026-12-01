@@ -1,10 +1,10 @@
 var a05763 =
 [
-    [ "Category", "d8/d36/a05763.html#a6a7956fedac99271428968ba339f464f", null ],
-    [ "Tags", "d8/d36/a05763.html#ac22787b2dadd4d3991f72f6ccab5c225", null ],
-    [ "Text", "d8/d36/a05763.html#ab63598f64896186fde81048550767b28", null ],
-    [ "Timestamp", "d8/d36/a05763.html#a8248a27d920ca431493750e3f2dec48b", null ],
-    [ "Title", "d8/d36/a05763.html#a857d2d4843480b9967334f079351292a", null ],
-    [ "Type", "d8/d36/a05763.html#af9962592650ba24fd9b3c0ee9ce06f7f", null ],
-    [ "Value", "d8/d36/a05763.html#a09832a09e989c3851e72f4ec198f0e20", null ]
+    [ "Find", "d8/d36/a05763.html#a1d6a7cd1596aa03a8e53609c7d7b6e33", null ],
+    [ "GetElements", "d8/d36/a05763.html#a653b00a9d570ae9d9276a061beda3f35", null ],
+    [ "GetElements", "d8/d36/a05763.html#a209cbb9e5ba70b9f5f66e64e2c36411d", null ],
+    [ "Insert", "d8/d36/a05763.html#ad61d9aa314133d8eba934fe56cff48e0", null ],
+    [ "Remove", "d8/d36/a05763.html#a5a9666fc5f0136a778d8c542a386d4bf", null ],
+    [ "Size", "d8/d36/a05763.html#a289258c9015016a70d2867df7e113def", null ],
+    [ "_elements", "d8/d36/a05763.html#adda6657e9a0fd08b105cd4d6b2baa9d3", null ]
 ];

@@ -1,5 +1,6 @@
 var a17211 =
 [
-    [ "boss_fjolaAI", "da/db0/a17211.html#aa46fdff841d01f28ef50aa5363082f71", null ],
-    [ "JustSummoned", "da/db0/a17211.html#a59a3f2453f923d4f19c63e88402d1a76", null ]
+    [ "boss_dreadscaleAI", "df/dd0/a17215.html", "df/dd0/a17215" ],
+    [ "boss_dreadscale", "da/db0/a17211.html#ab3276e515419303358b0ee59bc92c12e", null ],
+    [ "GetAI", "da/db0/a17211.html#ab8c8cebfa6843404338ea5bc3ac8f3f7", null ]
 ];

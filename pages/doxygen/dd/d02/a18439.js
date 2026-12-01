@@ -1,6 +1,6 @@
 var a18439 =
 [
-    [ "HandleScript", "dd/d02/a18439.html#a54ecb69bf0c54c170b12c9a4b88b55fb", null ],
-    [ "PrepareSpellScript", "dd/d02/a18439.html#a50560d754709e6b9ec6863142c1ffce3", null ],
-    [ "Register", "dd/d02/a18439.html#ab29deadceb953d6fb5d997b21ee4bb1c", null ]
+    [ "npc_gas_cloudAI", "d3/dde/a18443.html", "d3/dde/a18443" ],
+    [ "npc_gas_cloud", "dd/d02/a18439.html#a99c887cb8a5cc87bbfca026447368b8e", null ],
+    [ "GetAI", "dd/d02/a18439.html#a1c76a148f9c1acec473f102b6a24e3bb", null ]
 ];

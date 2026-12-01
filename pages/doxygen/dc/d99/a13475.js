@@ -1,5 +1,6 @@
 var a13475 =
 [
-    [ "textid", "dc/d99/a13475.html#a7dac5c31d7df501f28eee3e1dec0523a", null ],
-    [ "timer", "dc/d99/a13475.html#ab7851f383e7221c6ff2700ee345d9504", null ]
+    [ "HandleHit", "dc/d99/a13475.html#ae6dbaebdc4b0248215416e8d4550d2cb", null ],
+    [ "PrepareSpellScript", "dc/d99/a13475.html#ae08237f9eb95cc8a4b53a7de50af7b91", null ],
+    [ "Register", "dc/d99/a13475.html#a84853f416eb8250dc3d863dbe22a157f", null ]
 ];

@@ -1,6 +1,6 @@
 var a15907 =
 [
-    [ "instance_wailing_caverns_InstanceMapScript", "d8/d43/a15911.html", "d8/d43/a15911" ],
-    [ "instance_wailing_caverns", "db/de1/a15907.html#a906f59c39f59237e9eedb479dfc7d825", null ],
-    [ "GetInstanceScript", "db/de1/a15907.html#a0f1020e86443d6902b3c4d8726f3e610", null ]
+    [ "boss_veknilash", "db/de1/a15907.html#a73a4095c3dd0ffbd9d7ef5a8a837f13f", null ],
+    [ "IAmVeklor", "db/de1/a15907.html#a454027d829b962ee0feebb6fd5687714", null ],
+    [ "JustEngagedWith", "db/de1/a15907.html#ace8de3d9a397d0571da1f5bdd2ba84d5", null ]
 ];

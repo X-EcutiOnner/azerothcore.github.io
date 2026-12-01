@@ -1,6 +1,6 @@
 var a10879 =
 [
-    [ "LootScript", "d2/d8d/a10879.html#acb6898fdb67e5bdcf0de945da5ec667d", null ],
-    [ "IsDatabaseBound", "d2/d8d/a10879.html#ad60b605eac89be48efd339127e9cb9cd", null ],
-    [ "OnLootMoney", "d2/d8d/a10879.html#a56a57baead49f6815a9979b181a55375", null ]
+    [ "BattlegroundMapScript", "d2/d8d/a10879.html#aa976810defac9b6838553f8d28ea9366", null ],
+    [ "checkValidity", "d2/d8d/a10879.html#a90584770132eb71cffc6e25a674750ad", null ],
+    [ "isAfterLoadScript", "d2/d8d/a10879.html#a0148a79556f82c990fe0fc494d03c7ab", null ]
 ];

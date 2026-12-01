@@ -1,7 +1,27 @@
 var a18799 =
 [
-    [ "CheckTargetCount", "d1/d59/a18799.html#a67a1cbbf74fe91a32a51d9ad5056f048", null ],
-    [ "PrepareSpellScript", "d1/d59/a18799.html#abd32198867e7f01b21b7de6224a597d4", null ],
-    [ "Register", "d1/d59/a18799.html#a671bede7fbc68085cd6075f412822869", null ],
-    [ "Validate", "d1/d59/a18799.html#a2f64421bb71988f06a7e2cb71a097d75", null ]
+    [ "boss_the_lich_kingAI", "d1/d59/a18799.html#ab8b78326fe92f51a9fe21943a3bb980c", null ],
+    [ "CanAIAttack", "d1/d59/a18799.html#ae4ebbccc403bcc3621437a36f8678b93", null ],
+    [ "DamageTaken", "d1/d59/a18799.html#a787f4d84930767b71b4af9e5092734c4", null ],
+    [ "DoAction", "d1/d59/a18799.html#a179ff0d1381abc320efc88a4da0e1c2a", null ],
+    [ "EnterEvadeMode", "d1/d59/a18799.html#a1d71569f5da22dd4046a76525bff6452", null ],
+    [ "GetData", "d1/d59/a18799.html#a5b289363b4ac0b2be62a8df7deae8ed7", null ],
+    [ "JustDied", "d1/d59/a18799.html#a80cfbecffa68f9fc42028ebdac0975c4", null ],
+    [ "JustEngagedWith", "d1/d59/a18799.html#a401e1c529438c1ce08943ba2da8f1347", null ],
+    [ "JustSummoned", "d1/d59/a18799.html#a0e1ab5732b70522e47036f067866eef3", null ],
+    [ "KilledUnit", "d1/d59/a18799.html#acb8e6c03bbace5d66166c98c13a98290", null ],
+    [ "MovementInform", "d1/d59/a18799.html#a4d66d60d0e129b3a873d0c91c03e02f4", null ],
+    [ "Reset", "d1/d59/a18799.html#ad6653183f1dda6bfe3659a94993772ab", null ],
+    [ "SetData", "d1/d59/a18799.html#a13f8561d1d131b7e57904678a64ae1de", null ],
+    [ "SpellHit", "d1/d59/a18799.html#ac756adaba702219440fee3bfc2548f3c", null ],
+    [ "SpellHitTarget", "d1/d59/a18799.html#a43ba267fd91585541e69e3911c0291d7", null ],
+    [ "SummonedCreatureDies", "d1/d59/a18799.html#af81105d937124f49bd722ca787d31d58", null ],
+    [ "UpdateAI", "d1/d59/a18799.html#a06c2609a2cff0d6b684dc197e6a29e9b", null ],
+    [ "_bFordringMustFallYell", "d1/d59/a18799.html#a0e932a7e98d4e5d5fce8c35926acc185", null ],
+    [ "_bFrostmournePhase", "d1/d59/a18799.html#af867d86aa20366bfbbfaf8083fe35271", null ],
+    [ "_lastTalkTimeBuff", "d1/d59/a18799.html#af948b1ee8415f61e3d4fb8841c1ff9e3", null ],
+    [ "_necroticPlagueStack", "d1/d59/a18799.html#ad8a8a978402cc32046b67a42621d8d42", null ],
+    [ "_phase", "d1/d59/a18799.html#ae069cec361b187a657a707d6613f32b7", null ],
+    [ "_positionCheckTimer", "d1/d59/a18799.html#a94896994f59ab4c38479a5c97742128a", null ],
+    [ "_vileSpiritExplosions", "d1/d59/a18799.html#a94f291e9cf428fe2912c666fa49360d8", null ]
 ];

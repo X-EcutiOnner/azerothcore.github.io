@@ -1,8 +1,7 @@
 var a09963 =
 [
-    [ "AllWorldObjectsInExactRange", "d8/dd7/a09963.html#a0281d22587b9b1bdbfbdd8dccc625186", null ],
-    [ "operator()", "d8/dd7/a09963.html#afe0bea69ddd5e275363361bf37284840", null ],
-    [ "_equals", "d8/dd7/a09963.html#aebb4cb9e84cf91cca235fe663dba8d60", null ],
-    [ "_object", "d8/dd7/a09963.html#a5fba0e3c7cde76bfe56f8e9e9716412b", null ],
-    [ "_range", "d8/dd7/a09963.html#ae40de8ce49bb429243e5059b6d14398f", null ]
+    [ "NearestVisibleDetectableContestedGuardUnitCheck", "d8/dd7/a09963.html#a470ab1e22a90a00752717d76b45a7aab", null ],
+    [ "NearestVisibleDetectableContestedGuardUnitCheck", "d8/dd7/a09963.html#a042697dbc7622f5ff96bd1ade1afe5eb", null ],
+    [ "operator()", "d8/dd7/a09963.html#a031abed7dd2e5523991bf72d47e8e050", null ],
+    [ "me", "d8/dd7/a09963.html#a6cb490747146e1861006654deea366eb", null ]
 ];

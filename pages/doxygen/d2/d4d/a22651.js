@@ -1,6 +1,7 @@
 var a22651 =
 [
-    [ "npc_released_offspring_harkoaAI", "d2/d4d/a22651.html#ab1002f002987b6ea2366129afd48d65c", null ],
-    [ "MovementInform", "d2/d4d/a22651.html#a56d52be3fdbc2e4176efe09ba58f55c7", null ],
-    [ "Reset", "d2/d4d/a22651.html#a3ddc30ce39acef3bb5e6f8400a084393", null ]
+    [ "npc_wg_demolisher_engineer", "d2/d4d/a22651.html#a722ff6bac34730bfb5f36584d7a62ff8", null ],
+    [ "canBuild", "d2/d4d/a22651.html#a5dd51b0d0a05ebfb648faab570e27881", null ],
+    [ "OnGossipHello", "d2/d4d/a22651.html#ac3b0bbfd66bb94f29a6d733999b8c6ba", null ],
+    [ "OnGossipSelect", "d2/d4d/a22651.html#a3ecf69f45918bef0cb51023327ac9693", null ]
 ];

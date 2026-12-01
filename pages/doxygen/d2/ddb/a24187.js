@@ -1,6 +1,6 @@
 var a24187 =
 [
-    [ "go_apexis_relic", "d2/ddb/a24187.html#a91ff5a986ee62b628456e9f5c75f6bc9", null ],
-    [ "OnGossipHello", "d2/ddb/a24187.html#ae8f7167ba5b973881e32d604691dc15a", null ],
-    [ "OnGossipSelect", "d2/ddb/a24187.html#a025cc7cc9c69f0eb461445170972ab52", null ]
+    [ "HandleScriptEffect", "d2/ddb/a24187.html#a032b00bcd9bda0cd04f93848e4630c6a", null ],
+    [ "PrepareSpellScript", "d2/ddb/a24187.html#ad99a318c6b3ee834aa3c3591a0f8a330", null ],
+    [ "Register", "d2/ddb/a24187.html#aa96de13af039d8dfab0ae1a5d30e21a8", null ]
 ];

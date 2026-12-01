@@ -1,9 +1,8 @@
 var a21287 =
 [
-    [ "npc_ulduar_keeperAI", "d3/d33/a21287.html#ac69d21f3820f2c01a80ff664c317d111", null ],
-    [ "DoAction", "d3/d33/a21287.html#a03011d04761926d67e43c0bea5a0901f", null ],
-    [ "Reset", "d3/d33/a21287.html#a86971339e6fcbffb3c019e4dc29972b3", null ],
-    [ "SpellHit", "d3/d33/a21287.html#a18f22ca155646a6f40e0627f9d6dc337", null ],
-    [ "UpdateAI", "d3/d33/a21287.html#a9af455266dd2a843ac1a2c4e56d50e78", null ],
-    [ "_keeper", "d3/d33/a21287.html#ad8cd47f6c75042d589fc6fae4603c9f2", null ]
+    [ "FilterTargets", "d3/d33/a21287.html#a9079f7163e23814eccfadd393f857c22", null ],
+    [ "HandleScriptEffect", "d3/d33/a21287.html#aae469190c1edc1fe45914bad1dac4e93", null ],
+    [ "PrepareSpellScript", "d3/d33/a21287.html#a1bced7e9364a1abb7b718b6786eada9f", null ],
+    [ "Register", "d3/d33/a21287.html#a97265071f226fbd17c37d432cf9e2350", null ],
+    [ "Validate", "d3/d33/a21287.html#aeec0bdd2e39db2da657247376ddcd195", null ]
 ];

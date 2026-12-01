@@ -1,6 +1,5 @@
 var a22803 =
 [
-    [ "instance_auchenai_crypts_InstanceMapScript", "d8/d37/a22807.html", "d8/d37/a22807" ],
-    [ "instance_auchenai_crypts", "d3/df9/a22803.html#a8b16924167c54a9d8120bac67bc10fed", null ],
-    [ "GetInstanceScript", "d3/df9/a22803.html#a99e47df95fde07d4a6e7687634805b93", null ]
+    [ "OutdoorPvP_grizzly_hills", "d3/df9/a22803.html#aa020d8120c62874fb15b4623bbb714d9", null ],
+    [ "GetOutdoorPvP", "d3/df9/a22803.html#add8a0c81bcc55c7b382c25fa077b80ce", null ]
 ];

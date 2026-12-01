@@ -1,6 +1,10 @@
 var a17871 =
 [
-    [ "KnockIntoAir", "d0/dc2/a17871.html#a1f9fb1f258613ca6657abba26969961f", null ],
-    [ "PrepareSpellScript", "d0/dc2/a17871.html#acf66a4b14ffce76b6c8dc7cc5906f229", null ],
-    [ "Register", "d0/dc2/a17871.html#a35a7758630c1769228fedff84ad929e8", null ]
+    [ "npc_dark_nucleusAI", "d0/dc2/a17871.html#a9558da93ec684d5c4e79e686e6bfb142", null ],
+    [ "AttackStart", "d0/dc2/a17871.html#a3dec28dd13257b944df0c559d26a76e0", null ],
+    [ "DamageTaken", "d0/dc2/a17871.html#adfb2ad6f6b36fa122511a6ed10e22b99", null ],
+    [ "JustDied", "d0/dc2/a17871.html#a464d479ad80d55e54c7ea2c8b8c03a81", null ],
+    [ "Reset", "d0/dc2/a17871.html#ac84f79f84e721ab1306c8eed8658b143", null ],
+    [ "UpdateAI", "d0/dc2/a17871.html#a3a08457c34d4dd904a99a78875d6318c", null ],
+    [ "timer", "d0/dc2/a17871.html#ac5f9824276987b81aef5cfee05158049", null ]
 ];

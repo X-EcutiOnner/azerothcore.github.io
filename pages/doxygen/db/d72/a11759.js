@@ -1,7 +1,8 @@
 var a11759 =
 [
-    [ "OpcodeHandler", "df/d84/a05115.html#gad7dc8101b537abe699b18ae8de444a81", null ],
-    [ "~OpcodeHandler", "df/d84/a05115.html#ga5400057a3d849035aedda259828a5af5", null ],
-    [ "Name", "df/d84/a05115.html#ga0f1d1acde7c65e2b5c29357b232a7061", null ],
-    [ "Status", "df/d84/a05115.html#gace7959058ad5b5e617c7b043f5c63b7c", null ]
+    [ "QuestConfirmAccept", "db/d72/a11759.html#a96504f0bcddeb3f339552d95052595c9", null ],
+    [ "Write", "db/d72/a11759.html#add2f826fb7a8c9eed85e46a217dff0fc", null ],
+    [ "PlayerGuid", "db/d72/a11759.html#a591f77f3c6de30ac07e62a5bedded7d5", null ],
+    [ "QuestId", "db/d72/a11759.html#a4c857c0b173f5fd19f2a83123e8e0d44", null ],
+    [ "QuestTitle", "db/d72/a11759.html#abf35fe4b947f0b645010009388d80bcd", null ]
 ];

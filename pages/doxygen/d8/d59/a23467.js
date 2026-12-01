@@ -1,6 +1,6 @@
 var a23467 =
 [
-    [ "HandlePeriodic", "d8/d59/a23467.html#a25c698e911ec02d9cd7f757ba87281df", null ],
-    [ "PrepareAuraScript", "d8/d59/a23467.html#a7bf79bc5e5f509b52965f03e998db399", null ],
-    [ "Register", "d8/d59/a23467.html#ab3eec9f591384c7c1c684651c38aa614", null ]
+    [ "HandleScriptEffect", "d8/d59/a23467.html#a62ed9bff154c5aab74e044f8f9982263", null ],
+    [ "PrepareSpellScript", "d8/d59/a23467.html#a0e87265cf22ef8b4e302b8e216123395", null ],
+    [ "Register", "d8/d59/a23467.html#a0d722447d91991462245e8b392d20e10", null ]
 ];

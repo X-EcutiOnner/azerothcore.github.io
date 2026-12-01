@@ -1,5 +1,7 @@
 var a11215 =
 [
-    [ "GuildDelete", "dc/d90/a11215.html#a86733335c7b60d5b9eb8616692da3a7f", null ],
-    [ "Read", "dc/d90/a11215.html#ae5ca379b187902323638f4c10be0a4d0", null ]
+    [ "Flags", "dc/d90/a11215.html#a46bfcae3e4788d6ea4e6ee71b8a16edd", null ],
+    [ "TabFlags", "dc/d90/a11215.html#af9c7b68d1bd48da88f65fa40a01ccc72", null ],
+    [ "TabWithdrawItemLimit", "dc/d90/a11215.html#af16392abbddf27a8b21fd21d998501e6", null ],
+    [ "WithdrawGoldLimit", "dc/d90/a11215.html#a3dc50115a24b686d3a2fa9e28a7042af", null ]
 ];

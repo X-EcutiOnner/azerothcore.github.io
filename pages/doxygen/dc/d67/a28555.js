@@ -1,5 +1,5 @@
 var a28555 =
 [
-    [ "item_captured_frog", "dc/d67/a28555.html#ad41b743c98c9534453eca8cf1f367366", null ],
-    [ "OnUse", "dc/d67/a28555.html#a1156467ca046a077ea494f92c488bf54", null ]
+    [ "go_jump_a_tron", "dc/d67/a28555.html#a23306caf54a4282d290eec5daa3bfbc5", null ],
+    [ "OnGossipHello", "dc/d67/a28555.html#ae45085de26fc6ad4c3fa2bddf0bf20ec", null ]
 ];

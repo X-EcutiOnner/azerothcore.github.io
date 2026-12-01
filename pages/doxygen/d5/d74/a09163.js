@@ -1,11 +1,8 @@
 var a09163 =
 [
-    [ "UnitActionBarEntry", "d5/d74/a09163.html#a41f9020c4811b14fc543ddece6af86d7", null ],
-    [ "GetAction", "d5/d74/a09163.html#afd77e2f64ec856059759d05ddf77876e", null ],
-    [ "GetType", "d5/d74/a09163.html#a0615e6ad9cf5523d6dc85bd529e65f32", null ],
-    [ "IsActionBarForSpell", "d5/d74/a09163.html#a2af43ec77fcd077b2fe9ca3a6d80123b", null ],
-    [ "SetAction", "d5/d74/a09163.html#aa00953783b0b3de3beb755a054c77730", null ],
-    [ "SetActionAndType", "d5/d74/a09163.html#a110840d38445795957ee0425175b4fb6", null ],
-    [ "SetType", "d5/d74/a09163.html#a38e0dcad391d09e475f90be5a5382f78", null ],
-    [ "packedData", "d5/d74/a09163.html#aa50957a4c707ce3dbdfd62a75e3cb8eb", null ]
+    [ "checkLeaderOnly", "d5/d74/a09163.html#ade8f2e22abe69a9a32085e4d901bc83b", null ],
+    [ "faction", "d5/d74/a09163.html#a23c649e494795b27856b67225370a820", null ],
+    [ "id", "d5/d74/a09163.html#a5d5b8f6fe0bfc5ae98c2fb10e3a18360", null ],
+    [ "note", "d5/d74/a09163.html#a0e800dd8869fedbe71e5b14aa3c79d8a", null ],
+    [ "priority", "d5/d74/a09163.html#a3a66018ae4e7a7e755962f1edae58d29", null ]
 ];

@@ -1,6 +1,6 @@
 var a14879 =
 [
-    [ "PeriodicTick", "d9/db4/a14879.html#a0832c36a9497674374b2998398bfc3a4", null ],
-    [ "PrepareAuraScript", "d9/db4/a14879.html#a89acb64235da1ff59da90a509fbeec9d", null ],
-    [ "Register", "d9/db4/a14879.html#aab689a2cb84dcd064736171035640584", null ]
+    [ "npc_brewfest_bark_trigger", "d9/db4/a14879.html#a110d654792e1f5dae8b17f014ea3d425", null ],
+    [ "GetTextFor", "d9/db4/a14879.html#aedc2eded9d0d69e5052c54b1f681f868", null ],
+    [ "MoveInLineOfSight", "d9/db4/a14879.html#a271a440f21b4abddd9aa087e1e64a3d0", null ]
 ];

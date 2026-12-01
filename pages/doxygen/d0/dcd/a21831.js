@@ -1,6 +1,7 @@
 var a21831 =
 [
-    [ "npc_steam_powered_auctioneerAI", "db/d26/a21835.html", "db/d26/a21835" ],
-    [ "npc_steam_powered_auctioneer", "d0/dcd/a21831.html#ae8c918c639ce0c3ddc14b8cf7f0ef855", null ],
-    [ "GetAI", "d0/dcd/a21831.html#a39a2f0c187078c759bc4a391e0a81068", null ]
+    [ "npc_valiance_keep_cannoneerAI", "d0/dcd/a21831.html#a0769e975c5c7ff1cfbfa6089e3e55e3f", null ],
+    [ "Reset", "d0/dcd/a21831.html#a65718076e65b68cae0a54ff4112fdb4b", null ],
+    [ "UpdateAI", "d0/dcd/a21831.html#a75f16f2b028ca341db6e08536be06bfa", null ],
+    [ "uiTimer", "d0/dcd/a21831.html#a0cf5f0413b1cded835252a38e272f835", null ]
 ];

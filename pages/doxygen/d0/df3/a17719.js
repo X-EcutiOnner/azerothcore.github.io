@@ -1,7 +1,5 @@
 var a17719 =
 [
-    [ "HandleApplyAura", "d0/df3/a17719.html#ac71784d7d135df4828ddcf5c85c4301c", null ],
-    [ "PrepareSpellScript", "d0/df3/a17719.html#a097bf3b27e4b2d9ceddea07b9c0b8ce9", null ],
-    [ "Register", "d0/df3/a17719.html#a80638966202cb9e27d204ea621e379ef", null ],
-    [ "Validate", "d0/df3/a17719.html#aaa3505a74905b91f52e37b0ded0ba7fd", null ]
+    [ "Entry", "d0/df3/a17719.html#a900afd155f65f4d4276edf7efed0ae37", null ],
+    [ "PathId", "d0/df3/a17719.html#ad0bd11de284c76de5f20155aac6ae64e", null ]
 ];

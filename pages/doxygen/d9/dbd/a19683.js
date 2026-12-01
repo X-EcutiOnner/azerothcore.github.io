@@ -1,6 +1,6 @@
 var a19683 =
 [
-    [ "boss_maexxnaAI", "d0/d46/a19687.html", "d0/d46/a19687" ],
-    [ "boss_maexxna", "d9/dbd/a19683.html#ae47a789ac8abe50932b9e000c83b02b2", null ],
-    [ "GetAI", "d9/dbd/a19683.html#ab438df4cb61625da35552ca7c867dc64", null ]
+    [ "FilterTargets", "d9/dbd/a19683.html#a2df81e30554809a0d5b45d2f471bb71f", null ],
+    [ "PrepareSpellScript", "d9/dbd/a19683.html#aa51d9c578b782fbe0e7e3cf13789b702", null ],
+    [ "Register", "d9/dbd/a19683.html#a4c1eab348e54011f1a2f827fc251ca13", null ]
 ];

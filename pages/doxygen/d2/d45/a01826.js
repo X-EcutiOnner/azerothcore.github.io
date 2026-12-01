@@ -1,22 +1,46 @@
 var a01826 =
 [
-    [ "ScriptPointMove", "d3/d39/a11029.html", "d3/d39/a11029" ],
-    [ "SystemMgr", "dc/dd8/a11033.html", "dc/dd8/a11033" ],
-    [ "sScriptSystemMgr", "d2/d45/a01826.html#a95cfdf568913b08b669f19b401f888a7", null ],
-    [ "TEXT_SOURCE_RANGE", "d2/d45/a01826.html#a55d384db121a9bd513042ebdeb40e602", null ],
-    [ "ScriptPointVector", "d2/d45/a01826.html#aab50bb2bd1f4c2c015d1ed573408733a", null ],
-    [ "eEscortFaction", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476", [
-      [ "FACTION_ESCORT_A_NEUTRAL_PASSIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476ae8f5cc64dc2681d7820b83cf2706b6d9", null ],
-      [ "FACTION_ESCORT_H_NEUTRAL_PASSIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476a76f714900c0c47ea2066410f61de6bea", null ],
-      [ "FACTION_ESCORT_N_NEUTRAL_PASSIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476a19efd80bb177a094d312d3ad2c957e54", null ],
-      [ "FACTION_ESCORT_A_NEUTRAL_ACTIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476a38e0e3e6e5620e31120d084e73b63cf1", null ],
-      [ "FACTION_ESCORT_H_NEUTRAL_ACTIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476aa2786ec02fa5514ae8d0091a51d8dd04", null ],
-      [ "FACTION_ESCORT_N_NEUTRAL_ACTIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476aed8fe9002c1d3c315038f7df31c6f7ae", null ],
-      [ "FACTION_ESCORT_N_FRIEND_PASSIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476aac0cf8b8049ca4f1750637f7eaa1d96b", null ],
-      [ "FACTION_ESCORT_N_FRIEND_ACTIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476af9b814fa1617dc2a10a9764234998470", null ],
-      [ "FACTION_ESCORT_A_PASSIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476a569c2ddb2269af72a41a1a3cd525b013", null ],
-      [ "FACTION_ESCORT_H_PASSIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476ad766637f2bae4d1bbb75b2ac4ffd7e73", null ],
-      [ "FACTION_ESCORT_N_ACTIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476a088789de59f359faa6e7270fbc3282cb", null ],
-      [ "FACTION_ESCORT_H_ACTIVE", "d2/d45/a01826.html#a3c2424ea523bc5d5e44a7fa49a67f476aa84d311b43a21c70f8891649f42f48cb", null ]
-    ] ]
+    [ "Object", "d7/dc3/a08931.html", "d7/dc3/a08931" ],
+    [ "MovementInfo", "d6/d3e/a08939.html", "d6/d3e/a08939" ],
+    [ "MovementInfo::TransportInfo", "dd/da4/a08943.html", "dd/da4/a08943" ],
+    [ "MovementInfo::JumpInfo", "d6/d29/a08947.html", "d6/d29/a08947" ],
+    [ "GridObject< T >", "d2/dd8/a08951.html", "d2/dd8/a08951" ],
+    [ "FlaggedValuesArray32< T_VALUES, T_FLAGS, FLAG_TYPE, ARRAY_SIZE >", "d5/d6e/a08955.html", "d5/d6e/a08955" ],
+    [ "MovableMapObject", "d6/ded/a08959.html", "d6/ded/a08959" ],
+    [ "UpdatableMapObject", "dc/d26/a08963.html", "dc/d26/a08963" ],
+    [ "WorldObject", "dd/d59/a08967.html", "dd/d59/a08967" ],
+    [ "Acore::ObjectDistanceOrderPred", "d0/daf/a08971.html", "d0/daf/a08971" ],
+    [ "UpdateDataMapType", "d2/d45/a01826.html#ac58dd2c514e262c6b68700fb72c69231", null ],
+    [ "GOSummonType", "d2/d45/a01826.html#a3f5846dbc17f13c4c2b88a15593bbfba", [
+      [ "GO_SUMMON_TIMED_OR_CORPSE_DESPAWN", "d2/d45/a01826.html#a3f5846dbc17f13c4c2b88a15593bbfbaa842fffe6e187c8821e8b7f1cdbbcaac1", null ],
+      [ "GO_SUMMON_TIMED_DESPAWN", "d2/d45/a01826.html#a3f5846dbc17f13c4c2b88a15593bbfbaa740b94fbb874c9de6553b126eeff3e50", null ]
+    ] ],
+    [ "MapObjectCellMoveState", "d2/d45/a01826.html#a1833d9b1810b160d0c00f297af237b07", [
+      [ "MAP_OBJECT_CELL_MOVE_NONE", "d2/d45/a01826.html#a1833d9b1810b160d0c00f297af237b07afb882558defaa808483ae0d24e1d12e1", null ],
+      [ "MAP_OBJECT_CELL_MOVE_ACTIVE", "d2/d45/a01826.html#a1833d9b1810b160d0c00f297af237b07acdf663aceba2a09ee27f33056500cf58", null ],
+      [ "MAP_OBJECT_CELL_MOVE_INACTIVE", "d2/d45/a01826.html#a1833d9b1810b160d0c00f297af237b07a08ca33ead1d9abd8a15f213e09e1e23a", null ]
+    ] ],
+    [ "NotifyFlags", "d2/d45/a01826.html#ae6d03ea53b22c98f9dd7e3ce829cf389", [
+      [ "NOTIFY_NONE", "d2/d45/a01826.html#ae6d03ea53b22c98f9dd7e3ce829cf389aae40b53764f8cda7335d348860245cb9", null ],
+      [ "NOTIFY_AI_RELOCATION", "d2/d45/a01826.html#ae6d03ea53b22c98f9dd7e3ce829cf389ac8f5884b0cde878e7d080be2be35f12d", null ],
+      [ "NOTIFY_VISIBILITY_CHANGED", "d2/d45/a01826.html#ae6d03ea53b22c98f9dd7e3ce829cf389ae24fd40d89da822e12587f23612eb053", null ],
+      [ "NOTIFY_ALL", "d2/d45/a01826.html#ae6d03ea53b22c98f9dd7e3ce829cf389a8073de571f5d684d5b4ddd10a525322c", null ]
+    ] ],
+    [ "PhaseMasks", "d2/d45/a01826.html#a154255f23e41069883118fc4f0d23157", [
+      [ "PHASEMASK_NORMAL", "d2/d45/a01826.html#a154255f23e41069883118fc4f0d23157aa253161c3caae282ce3c6922048db060", null ],
+      [ "PHASEMASK_ANYWHERE", "d2/d45/a01826.html#a154255f23e41069883118fc4f0d23157a212ead88887027cc3575f2b07c08af57", null ]
+    ] ],
+    [ "TempSummonType", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148", [
+      [ "TEMPSUMMON_TIMED_OR_DEAD_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a7fcc17b9aac93c81619414e6af366e39", null ],
+      [ "TEMPSUMMON_TIMED_OR_CORPSE_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a9d16b839c0bff9df1f7adfe701da0882", null ],
+      [ "TEMPSUMMON_TIMED_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a68d0fa29801bfa0be2b983f167b0c0f2", null ],
+      [ "TEMPSUMMON_TIMED_DESPAWN_OUT_OF_COMBAT", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a792ae85af0a6c91140415668fdfef99a", null ],
+      [ "TEMPSUMMON_CORPSE_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148aca87dcb32ebfdc5d2d1acd159abe8fd9", null ],
+      [ "TEMPSUMMON_CORPSE_TIMED_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148ae10d0bfbb29fbbfe0e3c50203548d01a", null ],
+      [ "TEMPSUMMON_DEAD_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a2ed37622e9cac6dbba3d2bb354307493", null ],
+      [ "TEMPSUMMON_MANUAL_DESPAWN", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a494d31263c972013b6b0e42f6c00e14a", null ],
+      [ "TEMPSUMMON_DESPAWNED", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148ab372a9ecde35043aa67d1ee162a37687", null ],
+      [ "TEMPSUMMON_TIMED_DESPAWN_OOC_ALIVE", "d2/d45/a01826.html#a38c6d8d01cbe0c49b035f348f7724148a1e689534a035355813f5eac245564af7", null ]
+    ] ],
+    [ "HEARTBEAT_INTERVAL", "d2/d45/a01826.html#a8cd21ff3f4267aa848be64aa30c71d24", null ]
 ];

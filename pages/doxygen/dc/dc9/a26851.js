@@ -1,9 +1,8 @@
 var a26851 =
 [
-    [ "Load", "dc/dc9/a26851.html#ae8329a18e94b3830e19bcbcbdf055dd2", null ],
-    [ "PrepareSpellScript", "dc/dc9/a26851.html#a7a082f577937bf9f794bfb21bbc416f1", null ],
-    [ "Register", "dc/dc9/a26851.html#a7b8f209bff9c2f1dff96f3d90c66cad4", null ],
-    [ "TriggerHeal", "dc/dc9/a26851.html#acad9295c5c6b46bd969a4fb528a8ec25", null ],
-    [ "Validate", "dc/dc9/a26851.html#a5f53a97e97f7959c51e1b5947f7c4418", null ],
-    [ "healPct", "dc/dc9/a26851.html#a33b4d26c34903e45b7274e369f096ce1", null ]
+    [ "CheckProc", "dc/dc9/a26851.html#ac3f606ee9c54ab23bdd1277594112ed1", null ],
+    [ "HandleProc", "dc/dc9/a26851.html#a9d6d6d752da222fd0edbb045840893fd", null ],
+    [ "PrepareAuraScript", "dc/dc9/a26851.html#a62a1ae18832157f00ee2eea31ff13d01", null ],
+    [ "Register", "dc/dc9/a26851.html#a5c417d0c4e46ebd2356f2d78ba5eee14", null ],
+    [ "Validate", "dc/dc9/a26851.html#a9e8a8a231ee04be353be7f0bf320776b", null ]
 ];

@@ -1,7 +1,8 @@
 var a27683 =
 [
-    [ "HandleProc", "dd/df5/a27683.html#a46726e3e05e386892ea86d74d161e8d0", null ],
-    [ "PrepareAuraScript", "dd/df5/a27683.html#acda7b1b6e91a433b72c2a5dd0e165685", null ],
-    [ "Register", "dd/df5/a27683.html#a33cd336a6ca68e66e6046cfdac776fee", null ],
-    [ "Validate", "dd/df5/a27683.html#a5f2c7d754a37e6ae02d4aaec758841e5", null ]
+    [ "CheckProc", "dd/df5/a27683.html#a6abcfe33cfddde117eb9d19bdf834c3f", null ],
+    [ "HandleProc", "dd/df5/a27683.html#a4ee92efd0a312f7b5b4e0e19184cd085", null ],
+    [ "PrepareAuraScript", "dd/df5/a27683.html#ac45288980b444c92daecc1392a2cd38c", null ],
+    [ "Register", "dd/df5/a27683.html#ac93280657ee8d64aced09b95dac270d4", null ],
+    [ "Validate", "dd/df5/a27683.html#ad7b22c7da5d72a392d342624c46b456b", null ]
 ];

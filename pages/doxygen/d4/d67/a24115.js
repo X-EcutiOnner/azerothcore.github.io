@@ -1,9 +1,6 @@
 var a24115 =
 [
-    [ "boss_nethermancer_sepethrea", "d4/d67/a24115.html#aae77446e9a8f2ac41601049d3fe9ffd4", null ],
-    [ "EnterEvadeMode", "d4/d67/a24115.html#a0ac9dd29b73e8734318851ffd9a09162", null ],
-    [ "JustDied", "d4/d67/a24115.html#a2ac13176ebffa245fd9e0ba6173f30cc", null ],
-    [ "JustEngagedWith", "d4/d67/a24115.html#a89851b9f6eb94270fe22151d3a968bec", null ],
-    [ "JustSummoned", "d4/d67/a24115.html#acf98dbddcd55131cb9cdebe6d319e2c2", null ],
-    [ "KilledUnit", "d4/d67/a24115.html#ad9606ca8c1fe6f68f72ec415cc70ef2f", null ]
+    [ "AfterRemove", "d4/d67/a24115.html#a1794dcf8ebca0bd0c4fce5acb8b45de0", null ],
+    [ "PrepareAuraScript", "d4/d67/a24115.html#ad5871ce865820456177362c6b790778f", null ],
+    [ "Register", "d4/d67/a24115.html#a41e19fb2509051bbd2d9e43c59f16486", null ]
 ];

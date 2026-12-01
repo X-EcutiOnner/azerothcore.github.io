@@ -1,8 +1,8 @@
 var a09887 =
 [
-    [ "AnyAssistCreatureInRangeCheck", "de/da2/a09887.html#a2e9cbff4e627fe8ccf67997123afe0a6", null ],
-    [ "operator()", "de/da2/a09887.html#a314a4800047f7e661cd011010b3f148e", null ],
-    [ "i_enemy", "de/da2/a09887.html#a37318ae783e6cf4a658063aab149e8a3", null ],
-    [ "i_funit", "de/da2/a09887.html#add1071091d1696c3f537483810dcb6f1", null ],
-    [ "i_range", "de/da2/a09887.html#a4bcf67be5bae4649d82586349d30be04", null ]
+    [ "MostHPMissingInRange", "de/da2/a09887.html#afaa26b685d4e6b0b8d3e7f062ae9fe72", null ],
+    [ "operator()", "de/da2/a09887.html#a420388204d8a1420552b902fbcb2bebe", null ],
+    [ "i_hp", "de/da2/a09887.html#a4a70531f3dc19e7a2eedde0a03142297", null ],
+    [ "i_obj", "de/da2/a09887.html#a6f803fd737b4cc81c7b9c890c49b497e", null ],
+    [ "i_range", "de/da2/a09887.html#acef63da9004997c7f25056651284efa9", null ]
 ];

@@ -1,7 +1,11 @@
 var a14419 =
 [
-    [ "FilterTargets", "d7/dc4/a14419.html#aebe9055301495dd3a21736b9a2a35f31", null ],
-    [ "HandleDamageCalc", "d7/dc4/a14419.html#aa28bc0b1824d3d0825135fcd88057dfe", null ],
-    [ "PrepareSpellScript", "d7/dc4/a14419.html#a03b8e21e58988d9fc774205263c0817f", null ],
-    [ "Register", "d7/dc4/a14419.html#aeba1ceddd5b6fcd951e6ac789b50c5a5", null ]
+    [ "npc_highborne_lamenterAI", "d7/dc4/a14419.html#ad91cd657166a12d3c34adcf7b11d076f", null ],
+    [ "JustEngagedWith", "d7/dc4/a14419.html#a77a978fdb0ba0de506f66ec0b2906229", null ],
+    [ "Reset", "d7/dc4/a14419.html#a7cf9338767e8edf0a87a5552703de87a", null ],
+    [ "UpdateAI", "d7/dc4/a14419.html#a1048c558b825b58dbc7a3d97869a3e88", null ],
+    [ "EventCast", "d7/dc4/a14419.html#a02ed3216c8b71e3d2be695866dbc0089", null ],
+    [ "EventCastTimer", "d7/dc4/a14419.html#afc490ae2382fd7097b3877c7f9eadf6b", null ],
+    [ "EventMove", "d7/dc4/a14419.html#aca22c73db989f0393926067506794e43", null ],
+    [ "EventMoveTimer", "d7/dc4/a14419.html#a36d1993262eb0a7200e2bec625f5b4d1", null ]
 ];

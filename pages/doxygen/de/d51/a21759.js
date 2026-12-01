@@ -1,6 +1,6 @@
 var a21759 =
 [
-    [ "npc_valiance_keep_cannoneerAI", "da/d26/a21763.html", "da/d26/a21763" ],
-    [ "npc_valiance_keep_cannoneer", "de/d51/a21759.html#a11f6060a7c6cd7be60001f5c259c94d3", null ],
-    [ "GetAI", "de/d51/a21759.html#a8bfc1505dedee28d1517ba6a7738ffd5", null ]
+    [ "HandleEffectPeriodic", "de/d51/a21759.html#affa7fb949d4b1a05813df0da17fef3bb", null ],
+    [ "PrepareAuraScript", "de/d51/a21759.html#a79dbb866c06cd1c031cae2f1370146d5", null ],
+    [ "Register", "de/d51/a21759.html#a1fb46036f0860440f3a9201e0d86cdc4", null ]
 ];

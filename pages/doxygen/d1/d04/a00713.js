@@ -1,6 +1,6 @@
 var a00713 =
 [
-    [ "SetupLibrariesForWindows", "d1/d04/a00713.html#ab801d0877d7ea0652bb6f94fb17842e4", null ],
-    [ "DefaultProvider", "d1/d04/a00713.html#ab217c6bb86b0f962ea820f3ffe079708", null ],
-    [ "LegacyProvider", "d1/d04/a00713.html#a81b4206923925a193dca5c3acd946bc2", null ]
+    [ "CONFIG_HIGH_PRIORITY", "d1/d04/a00713.html#a04727fe99a83f6b774ac1fb1b8468f3e", null ],
+    [ "CONFIG_PROCESSOR_AFFINITY", "d1/d04/a00713.html#a714853b6677573f2aa289978eee5b83f", null ],
+    [ "SetProcessPriority", "d1/d04/a00713.html#ac0ccc1e4fc992fb43f068cb8f6b3fd7b", null ]
 ];

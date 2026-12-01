@@ -1,6 +1,6 @@
 var a28755 =
 [
-    [ "npc_locksmith", "dc/d82/a28755.html#af959a6395ebc33109405f18f262e4ecb", null ],
-    [ "OnGossipHello", "dc/d82/a28755.html#aec977cf39f11a7bc2f13c2bde8e97351", null ],
-    [ "OnGossipSelect", "dc/d82/a28755.html#a62ec02e226255ff1f81895391a6494b8", null ]
+    [ "npc_taxi", "dc/d82/a28755.html#ac67282316d6ded2ff62b8a1800b8fae1", null ],
+    [ "OnGossipHello", "dc/d82/a28755.html#a1bce89202ea3ed3fcbebd19a305c6a78", null ],
+    [ "OnGossipSelect", "dc/d82/a28755.html#a5a7443abba8cf98a3073195177981edc", null ]
 ];

@@ -1,5 +1,6 @@
 var a15563 =
 [
-    [ "npc_idol_room_spawnerAI", "de/d71/a15563.html#a77c4aa88d213271166158c8e75d41a69", null ],
-    [ "SetData", "de/d71/a15563.html#aa0626c837086b4a275f4d51d1659a242", null ]
+    [ "NpcRunToHome", "de/d71/a15563.html#ac190e89b494554e391e6ebd878d7f8e8", null ],
+    [ "Execute", "de/d71/a15563.html#a0da766e3bae0d8d97a46ef82b3873cc0", null ],
+    [ "_owner", "de/d71/a15563.html#a7dd38171a6e55665fc28a74212313e51", null ]
 ];

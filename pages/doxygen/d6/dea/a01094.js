@@ -1,22 +1,23 @@
 var a01094 =
 [
-    [ "ServerMailCondition", "d0/d60/a10285.html", "d0/d60/a10285" ],
-    [ "ServerMailItems", "d7/d0e/a10289.html", "d7/d0e/a10289" ],
-    [ "ServerMail", "d6/df6/a10293.html", "d6/df6/a10293" ],
-    [ "ServerMailMgr", "d8/d52/a10297.html", "d8/d52/a10297" ],
-    [ "sServerMailMgr", "d6/dea/a01094.html#a6423d219eaead162b40b6021eadca0c4", null ],
-    [ "ServerMailContainer", "d6/dea/a01094.html#a9c10c94a0a8508b3af2e92d3455d063b", null ],
-    [ "ServerMailConditionType", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2b", [
-      [ "Invalid", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba4bbb8f967da6d1a610596d7257179c2b", null ],
-      [ "Level", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2baa0db49ba470c1c9ae2128c3470339153", null ],
-      [ "PlayTime", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2bad50a5da6b13baa381b72761aae02cde3", null ],
-      [ "Quest", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba07bf513a88c3df282a30cb374f8a933d", null ],
-      [ "Achievement", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2bae29be78e8cf65f9f1a934917f9e0903e", null ],
-      [ "Reputation", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba8d9bec4f224970e231041639de877092", null ],
-      [ "Faction", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba3dcd53a8339c060c69c660b1b89b5201", null ],
-      [ "Race", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba4e221fc084bb69a82315a154d6dd7879", null ],
-      [ "Class", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba9bd81329febf6efe22788e03ddeaf0af", null ],
-      [ "AccountFlags", "d6/dea/a01094.html#ab25c41bc314095f74fe678a33e086a2ba1c14759edfa3dbd063ee9d758a175225", null ]
-    ] ],
-    [ "ServerMailConditionTypePairs", "d6/dea/a01094.html#af981b509cb816fa6720cf16cceaa9081", null ]
+    [ "SPECTATOR_ADDON_PREFIX", "d6/dea/a01094.html#ad208fe13d99ebdd4ecc344c284d15e68", null ],
+    [ "SPECTATOR_ADDON_VERSION", "d6/dea/a01094.html#ae3d7b03163a946f567eb34e902d0b424", null ],
+    [ "SPECTATOR_BUFFER_LEN", "d6/dea/a01094.html#adf210ab6f5a013e4f37def30f79b2a2c", null ],
+    [ "SPECTATOR_COOLDOWN_MAX", "d6/dea/a01094.html#a5caad2c604ec8c4fe2b2653a9a629d23", null ],
+    [ "SPECTATOR_COOLDOWN_MIN", "d6/dea/a01094.html#ad2182c49e417fd86e25b7c2a209d044b", null ],
+    [ "SPECTATOR_SPELL_BINDSIGHT", "d6/dea/a01094.html#a45eed6b7e374a4b2ea26b3dd5ee915d0", null ],
+    [ "SPECTATOR_SPELL_SPEED", "d6/dea/a01094.html#a3a183131cf51fa6957a40f07d8d524ef", null ],
+    [ "CreatePacket", "d6/dea/a01094.html#a20983eb9cb8e3f584a4d8f752586d06b", null ],
+    [ "HandleResetCommand", "d6/dea/a01094.html#a4508ccc26eb193b85e4d229a088c6be5", null ],
+    [ "HandleSpectatorSpectateCommand", "d6/dea/a01094.html#ac3b35eed76fdcf00f43b226912317b4a", null ],
+    [ "HandleSpectatorWatchCommand", "d6/dea/a01094.html#ae611c9f6783ca983d1ff667f36dd7c7d", null ],
+    [ "SendCommand", "d6/dea/a01094.html#a4824203dd64e1ddcd47642df9d465ea0", null ],
+    [ "SendCommand_Aura", "d6/dea/a01094.html#aa91b97db06e674ba164d16553f06bd78", null ],
+    [ "SendCommand_Cooldown", "d6/dea/a01094.html#a6ac67ec99795d45c6966aff3a3131712", null ],
+    [ "SendCommand_GUID", "d6/dea/a01094.html#ad7435c751432d6ae5879dd991afedb0b", null ],
+    [ "SendCommand_Spell", "d6/dea/a01094.html#a5907920bd398f8a871b5a57bc5d31bf5", null ],
+    [ "SendCommand_String", "d6/dea/a01094.html#aef6e3ee8768fae8862eaa6443f72599f", null ],
+    [ "SendCommand_UInt32Value", "d6/dea/a01094.html#a9ecfc7fe94ba63752a0a11967ab67acf", null ],
+    [ "SendPacketTo", "d6/dea/a01094.html#a2df095851f72dcb92f74c87c9fbc56f1", null ],
+    [ "ShouldSendAura", "d6/dea/a01094.html#a29f78349223aca49d417c3f818b2dd4c", null ]
 ];

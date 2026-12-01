@@ -1,10 +1,11 @@
 var a27979 =
 [
-    [ "CalculateBuffer", "dd/db8/a27979.html#a3fa1917fc77575531e485cd0228bcc00", null ],
-    [ "Detonate", "dd/db8/a27979.html#aa005ef9fba06c26dec9998153119c90f", null ],
-    [ "HandleProc", "dd/db8/a27979.html#a35edcf5f57dee1bbb63321cd67b200db", null ],
-    [ "OnRemove", "dd/db8/a27979.html#ae5ea7f0286f7e4c45611874b5ef79750", null ],
-    [ "PrepareAuraScript", "dd/db8/a27979.html#a325ad66cd69a15260e274562250c8e32", null ],
-    [ "Register", "dd/db8/a27979.html#a2d107c9db0b3b1859cb284b741a77ef8", null ],
-    [ "Validate", "dd/db8/a27979.html#ae7de3e43a47e6b35d0dead23ac51325e", null ]
+    [ "CalcPeriodic", "dd/db8/a27979.html#aeb804ef41ec5600c18b5b1c9fcf37479", null ],
+    [ "CalculateAPAmount", "dd/db8/a27979.html#a55f649687813eb915c71ead6afb27276", null ],
+    [ "CalculateResistanceAmount", "dd/db8/a27979.html#a12a0f547198d150b0c51e481dd0ff6aa", null ],
+    [ "CalculateSPAmount", "dd/db8/a27979.html#a114c868f0dc31f3370588b1bd1f18894", null ],
+    [ "CalculateStatAmount", "dd/db8/a27979.html#ae7ba2e3eca6c93325ede8b100e32bd3c", null ],
+    [ "HandlePeriodic", "dd/db8/a27979.html#af5076795e8bf6abd45590a060f9e5b52", null ],
+    [ "PrepareAuraScript", "dd/db8/a27979.html#aa512873852c0eea9947472fcb60fbfc2", null ],
+    [ "Register", "dd/db8/a27979.html#a40ed4ca839b9783d9a8e9930f87a2eb8", null ]
 ];

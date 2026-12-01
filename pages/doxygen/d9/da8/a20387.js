@@ -1,8 +1,5 @@
 var a20387 =
 [
-    [ "OnApply", "d9/da8/a20387.html#a5aec8606684637bbdb1e819254f5d483", null ],
-    [ "OnRemove", "d9/da8/a20387.html#add485a2fd5fdd068d7258d3c9c0d9c2b", null ],
-    [ "PrepareAuraScript", "d9/da8/a20387.html#adcc21606209dc2f32c1173c7ab4c5579", null ],
-    [ "Register", "d9/da8/a20387.html#af1db6ca387cf0733ba4b9c324172d692", null ],
-    [ "Validate", "d9/da8/a20387.html#a332d01b39295ea9a11773be9aa9c3fb3", null ]
+    [ "achievement_auriaya_nine_lives", "d9/da8/a20387.html#a750304bc946a7ecefec29dc18c429d3b", null ],
+    [ "OnCheck", "d9/da8/a20387.html#ae1b7ee75a3e7343c3f5f8043b4e39362", null ]
 ];

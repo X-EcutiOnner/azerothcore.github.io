@@ -1,10 +1,7 @@
 var a09895 =
 [
-    [ "NearestCreatureEntryWithLiveStateInObjectRangeCheck", "d7/dd7/a09895.html#aa9f15d071efe7ca7bb975489fec2afbd", null ],
-    [ "NearestCreatureEntryWithLiveStateInObjectRangeCheck", "d7/dd7/a09895.html#a1e25384d08beeee84d83e401f5a5a565", null ],
-    [ "operator()", "d7/dd7/a09895.html#abc2ab6f33a6a58a6e692cc32e8139839", null ],
-    [ "i_alive", "d7/dd7/a09895.html#a7a01388f86d25fa0728d94c6e1a7f752", null ],
-    [ "i_entry", "d7/dd7/a09895.html#ae2bf2c0a0f431f5de445fbee26b60a57", null ],
-    [ "i_obj", "d7/dd7/a09895.html#aa0340c79c37f3494b01c52f034705aa4", null ],
-    [ "i_range", "d7/dd7/a09895.html#a695af00612b17e0182ad76a5c3be2356", null ]
+    [ "FriendlyCCedInRange", "d7/dd7/a09895.html#ae8dcff3f285f208b0db8aa3efed202a1", null ],
+    [ "operator()", "d7/dd7/a09895.html#a0e241f930cee855664aeac3604d5c023", null ],
+    [ "i_obj", "d7/dd7/a09895.html#a73d3e29bbdc7fd4aa162be3cb7ecbe08", null ],
+    [ "i_range", "d7/dd7/a09895.html#a49e79f3aea0c7e8c321c9f297b71a9b2", null ]
 ];

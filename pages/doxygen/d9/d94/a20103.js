@@ -1,7 +1,8 @@
 var a20103 =
 [
-    [ "HandleScript", "d9/d94/a20103.html#a5d778f906e1ee820cc97b0b32839cc78", null ],
-    [ "PrepareSpellScript", "d9/d94/a20103.html#a34337690029eedb60a17572dbbf1e1f9", null ],
-    [ "Register", "d9/d94/a20103.html#ad554d79e1a98490085b22f5038d058da", null ],
-    [ "Validate", "d9/d94/a20103.html#a0932ccc5652bc4901aacbe2cf8d6c7d8", null ]
+    [ "HandleEffectPeriodic", "d9/d94/a20103.html#abb453e3d38677be7082f2cd4e43134cc", null ],
+    [ "HandleOnEffectApply", "d9/d94/a20103.html#a3ec47d5d9fdbdcfe671e02c3b0f55980", null ],
+    [ "PrepareAuraScript", "d9/d94/a20103.html#ac00c6d9b1cccb38b5d87b3139295614c", null ],
+    [ "Register", "d9/d94/a20103.html#ae4de4f0f2f4dc4ac98706ddd898df7c5", null ],
+    [ "Validate", "d9/d94/a20103.html#a09481646f8ec90b0135d93d83cc18929", null ]
 ];

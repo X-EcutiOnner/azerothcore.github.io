@@ -1,12 +1,12 @@
 var a20055 =
 [
-    [ "boss_ionar", "d2/d31/a20055.html#a323da67c3ff33d09d07cf0369600a473", null ],
-    [ "JustDied", "d2/d31/a20055.html#a8caea41ed747f86ae5d1437be1e95f8d", null ],
-    [ "JustEngagedWith", "d2/d31/a20055.html#a16abbb5ac05ef6c471ad051be25525a8", null ],
-    [ "KilledUnit", "d2/d31/a20055.html#ae6b1225147bc146066185d4d21c19f14", null ],
-    [ "Reset", "d2/d31/a20055.html#ac37b88ca61994d12f731e50b5ddbbb0f", null ],
-    [ "ScheduleEvents", "d2/d31/a20055.html#af74dda7ad9cd156036689694b3bb9986", null ],
-    [ "SpellHit", "d2/d31/a20055.html#a85c0ba28de5a684435246539d2106dcd", null ],
-    [ "Split", "d2/d31/a20055.html#a6ec30b8222b887ff51c8f41b8a9bdeef", null ],
-    [ "UpdateAI", "d2/d31/a20055.html#ad6fb218e743bad9fec357ea7d862744d", null ]
+    [ "npc_oculus_drakeAI", "d2/d31/a20055.html#a214d9b77a5653f1a5f60106081eaf683", null ],
+    [ "IsSummonedBy", "d2/d31/a20055.html#a151e59f7b6032d5ed62f9f0ed2923f40", null ],
+    [ "MovementInform", "d2/d31/a20055.html#a5f6de11b9cd3c0d6593d7d249cb59555", null ],
+    [ "PassengerBoarded", "d2/d31/a20055.html#a5efc6f166b5fd77fa329b17e1e143379", null ],
+    [ "SpellHitTarget", "d2/d31/a20055.html#aebb8fb75777d7fc3ddc69dc558b08f7e", null ],
+    [ "UpdateAI", "d2/d31/a20055.html#a8ecaebfcf1c1fbe8ed263be6148ccef6", null ],
+    [ "despawnTimer", "d2/d31/a20055.html#a560dc0936a78267a4036b209c6718732", null ],
+    [ "JustSummoned", "d2/d31/a20055.html#a8b656a464525e881944e72e9486b0eb9", null ],
+    [ "m_pInstance", "d2/d31/a20055.html#a4df6c06ec857086f7a2747cab2c4703c", null ]
 ];

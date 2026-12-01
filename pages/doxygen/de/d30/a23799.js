@@ -1,6 +1,11 @@
 var a23799 =
 [
-    [ "HandleHit", "de/d30/a23799.html#ab948b958955c2413ad6e15dfa09fd3cd", null ],
-    [ "PrepareSpellScript", "de/d30/a23799.html#a37ff09e6b82d69c85b5bd98e84968569", null ],
-    [ "Register", "de/d30/a23799.html#acb1b681f587817614c2b3684585369db", null ]
+    [ "boss_kiggler_the_crazed", "de/d30/a23799.html#a6f6cd74a8d2b12809f2710f784340fda", null ],
+    [ "AttackStart", "de/d30/a23799.html#a47c18487637dcb911852573e3aec85a2", null ],
+    [ "JustDied", "de/d30/a23799.html#acf82f68ccfeabd33bc387dbe7ea0e997", null ],
+    [ "JustEngagedWith", "de/d30/a23799.html#acd10951a5b148579d0bd4196cc2e686e", null ],
+    [ "Reset", "de/d30/a23799.html#a3bd8ca2488b2db298a198038a849189e", null ],
+    [ "UpdateAI", "de/d30/a23799.html#a16e2b767ca4b05eba79726ccb6e11204", null ],
+    [ "_scheduler", "de/d30/a23799.html#af041c254910df663a03fcc815db635da", null ],
+    [ "instance", "de/d30/a23799.html#aa78db443f19814c66b977fe008de74fa", null ]
 ];

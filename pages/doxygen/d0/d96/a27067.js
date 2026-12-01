@@ -1,8 +1,7 @@
 var a27067 =
 [
-    [ "CalculateAmount", "d0/d96/a27067.html#aa1810db9a7b8fbc3572621ff35e0eeb1", null ],
-    [ "PrepareAuraScript", "d0/d96/a27067.html#ad40d44271840b8e2bd1dc22b6a04290e", null ],
-    [ "ReflectDamage", "d0/d96/a27067.html#ad8b5f9a7952fc33d7e1fee28e4872212", null ],
-    [ "Register", "d0/d96/a27067.html#a18b19ee8823e2d1747caeefaf457ad8d", null ],
-    [ "Validate", "d0/d96/a27067.html#af2936ba4a29fc8735a3cabe805c77355", null ]
+    [ "HandleProc", "d0/d96/a27067.html#ab743366a1ee3e2a77ecafde5a06439d0", null ],
+    [ "PrepareAuraScript", "d0/d96/a27067.html#afcf7c0209a22464b7cf72f2b4fa74eaf", null ],
+    [ "Register", "d0/d96/a27067.html#a1898ee4e5e69f7b00b242340e53c131f", null ],
+    [ "Validate", "d0/d96/a27067.html#a84495f575255d3359490021254edb31b", null ]
 ];

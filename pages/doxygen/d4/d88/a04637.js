@@ -1,10 +1,5 @@
 var a04637 =
 [
-    [ "spell_utgarde_pinnacle_beast_mark", "d2/de9/a21517.html", "d2/de9/a21517" ],
-    [ "UtgardeSpells", "d4/d88/a04637.html#ae8fa29243650c07aed99f9ee3cad321a", [
-      [ "SPELL_BEAST_MARK_NORMAL", "d4/d88/a04637.html#ae8fa29243650c07aed99f9ee3cad321aa515971380a351ffe4dc21aefd7d9a8aa", null ],
-      [ "SPELL_BEAST_MARK_DAMAGE_N", "d4/d88/a04637.html#ae8fa29243650c07aed99f9ee3cad321aa519ee30eba59f71f788bd5aaa9ea8a4f", null ],
-      [ "SPELL_BEAST_MARK_DAMAGE_H", "d4/d88/a04637.html#ae8fa29243650c07aed99f9ee3cad321aa28cc83c9c8ba75d8dd51298affc35aa7", null ]
-    ] ],
-    [ "AddSC_utgarde_pinnacle", "d4/d88/a04637.html#aa865b80ad4fb44b0c96fa45f08d06d71", null ]
+    [ "battleground_commandscript", "d6/dcb/a12591.html", "d6/dcb/a12591" ],
+    [ "AddSC_battleground_commandscript", "d4/d88/a04637.html#a0ed79dc5d2c7a9dfb1ee86635a6d4175", null ]
 ];

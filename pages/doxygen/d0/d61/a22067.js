@@ -1,7 +1,7 @@
 var a22067 =
 [
-    [ "HandlePeriodic", "d0/d61/a22067.html#a39e103c4bd60ce54eb7ecbdb37013e04", null ],
-    [ "PrepareAuraScript", "d0/d61/a22067.html#ac198489764c878822e38a1ea225ab287", null ],
-    [ "Register", "d0/d61/a22067.html#a66933e6f4b5689b0b05de63aa7402354", null ],
-    [ "Validate", "d0/d61/a22067.html#a0db3843573837c53aeeaca69a6019d06", null ]
+    [ "FilterTargets", "d0/d61/a22067.html#af62588a225f0b701a0f9321677ae22b8", null ],
+    [ "HandleScript", "d0/d61/a22067.html#ad68fad08b2613de096e504bb7dea61cd", null ],
+    [ "PrepareSpellScript", "d0/d61/a22067.html#a76ac3fe280585a4e2b2d599b4bcc7846", null ],
+    [ "Register", "d0/d61/a22067.html#a8fdbf1c7ab67c0ef094d738ec9a169d8", null ]
 ];

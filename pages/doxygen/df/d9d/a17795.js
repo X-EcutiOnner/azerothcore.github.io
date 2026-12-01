@@ -1,6 +1,6 @@
 var a17795 =
 [
-    [ "boss_prince_valanarAI", "d6/d71/a17799.html", "d6/d71/a17799" ],
-    [ "boss_prince_valanar_icc", "df/d9d/a17795.html#a7bfa4e13fa5cc19313c7ce9877d1c631", null ],
-    [ "GetAI", "df/d9d/a17795.html#a2f7f58d57f5ed107d1f972d061105fd4", null ]
+    [ "HandlePeriodic", "df/d9d/a17795.html#a27ad5fef0695f006c2f8795ac0fbce53", null ],
+    [ "PrepareAuraScript", "df/d9d/a17795.html#a29b00511d9a215fd0e00702e7a2dca0c", null ],
+    [ "Register", "df/d9d/a17795.html#a9753daf5cdc812e9027c1153b450686d", null ]
 ];

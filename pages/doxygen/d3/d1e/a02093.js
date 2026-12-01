@@ -1,4 +1,5 @@
 var a02093 =
 [
-    [ "VehicleScript", "d2/d5c/a10985.html", "d2/d5c/a10985" ]
+    [ "GetWeatherData", "d3/d1e/a02093.html#gaeca3a72d5a44b5beb019b99cf0b30aff", null ],
+    [ "LoadWeatherData", "d3/d1e/a02093.html#ga6c7d8a9fc5dfce0880220f4b5b8cd623", null ]
 ];

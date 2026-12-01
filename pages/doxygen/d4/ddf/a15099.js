@@ -1,6 +1,8 @@
 var a15099 =
 [
-    [ "HandleAfterEffectApply", "d4/ddf/a15099.html#a54b406a450bb2b56cd32ee152ea1414e", null ],
-    [ "PrepareAuraScript", "d4/ddf/a15099.html#a917379c33352721b5b76c1d9dac0c025", null ],
-    [ "Register", "d4/ddf/a15099.html#a846d79564d76d6000c2276045775d7da", null ]
+    [ "npc_hallows_end_train_fire", "d4/ddf/a15099.html#a0aacc53a7410590e8d1f05aa8d3e37ba", null ],
+    [ "Reset", "d4/ddf/a15099.html#afdda52e0adce23f56fa9d1357469a17d", null ],
+    [ "SpellHit", "d4/ddf/a15099.html#a5767b2a5a2ca1813812cf078b0dd1189", null ],
+    [ "UpdateAI", "d4/ddf/a15099.html#a686a565e1743c31166d8d57f67a0adce", null ],
+    [ "timer", "d4/ddf/a15099.html#a7fa7d23a587ab632d1b9a2b803f83cd4", null ]
 ];

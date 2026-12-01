@@ -1,6 +1,8 @@
 var a20271 =
 [
-    [ "HandleInstaKill", "d4/d67/a20271.html#a9371a2cc86616fd04e47939d45f01cae", null ],
-    [ "PrepareSpellScript", "d4/d67/a20271.html#a38eed301f1db3ea7ac15b626e5927500", null ],
-    [ "Register", "d4/d67/a20271.html#a9aaf3e86a2c14ee79cc013b3978621ee", null ]
+    [ "go_celestial_planetarium_accessAI", "d4/d67/a20271.html#aca4d0e9babd6eefe84edc281f8a44cf2", null ],
+    [ "GossipHello", "d4/d67/a20271.html#af159df46fecf2cd74ac4ec9fa006dc03", null ],
+    [ "UpdateAI", "d4/d67/a20271.html#a9b2bfb74a12e3258476387fc78cde574", null ],
+    [ "_locked", "d4/d67/a20271.html#a37f83dbbb05e461d613a4c38001f785c", null ],
+    [ "events", "d4/d67/a20271.html#aa03b8d270054f2b71c1d625abe322fb8", null ]
 ];

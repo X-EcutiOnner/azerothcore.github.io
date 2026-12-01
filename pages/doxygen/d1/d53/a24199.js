@@ -1,7 +1,6 @@
 var a24199 =
 [
-    [ "HandleEffect", "d1/d53/a24199.html#acb353dbdd050bfc6aa4b4b5f6433dc03", null ],
-    [ "PrepareSpellScript", "d1/d53/a24199.html#ad95bc33917e1aa968eedc636f6e3ddcb", null ],
-    [ "Register", "d1/d53/a24199.html#ac2b2bd2581a638553167d5c8099a70cd", null ],
-    [ "Validate", "d1/d53/a24199.html#a7702b0e876ab5ccd750d1072ee70ed69", null ]
+    [ "instance_the_eye_InstanceMapScript", "da/db2/a24203.html", "da/db2/a24203" ],
+    [ "instance_the_eye", "d1/d53/a24199.html#a685064ba70095a3fc27ae1a8b33d3c88", null ],
+    [ "GetInstanceScript", "d1/d53/a24199.html#a811c7d161469f33ce4fb7d792ce30a4e", null ]
 ];

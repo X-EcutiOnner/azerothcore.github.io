@@ -1,7 +1,5 @@
 var a02834 =
 [
-    [ "IsAcceptedClientBuild", "d3/d57/a02834.html#a50a906b5a3fdca3508aee0997881a717", null ],
-    [ "IsPostBCAcceptedClientBuild", "d3/d57/a02834.html#ad4f22daf9d88367d90d92416f470a28c", null ],
-    [ "IsPreBCAcceptedClientBuild", "d3/d57/a02834.html#a96896fc9dad2c304f681a24776f6726b", null ],
-    [ "MAX_PRE_BC_CLIENT_BUILD", "d3/d57/a02834.html#ac023f15b280fc65fdefefb77f2f7be7b", null ]
+    [ "SpellHistory::PersistenceHelper< Player >", "d8/d75/a12083.html", "d8/d75/a12083" ],
+    [ "SpellHistory::PersistenceHelper< Pet >", "df/d22/a12087.html", "df/d22/a12087" ]
 ];

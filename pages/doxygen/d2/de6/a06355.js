@@ -1,11 +1,24 @@
 var a06355 =
 [
-    [ "AppliedFileEntry", "d2/de6/a06355.html#ac925dd4c2f889ae84e8be8cba9a0ef06", null ],
-    [ "GetStateAsString", "d2/de6/a06355.html#a803f0ee67f0d3944b0933cf97723b5d3", null ],
-    [ "StateConvert", "d2/de6/a06355.html#a16274f0e9e6669be265ba75f79c4b10f", null ],
-    [ "StateConvert", "d2/de6/a06355.html#ac35fc4abcc60015c56765ceebc6fdb8f", null ],
-    [ "hash", "d2/de6/a06355.html#af39f798a10c2675e870d4d62f1d0a10c", null ],
-    [ "name", "d2/de6/a06355.html#a8fc429eae6816054b5828952a5698a4c", null ],
-    [ "state", "d2/de6/a06355.html#a7899f60d95db04e776b7ccfbc1003cfb", null ],
-    [ "timestamp", "d2/de6/a06355.html#a13703e88b76f26858696b33a8bc8f862", null ]
+    [ "ResultSet", "d2/de6/a06355.html#aae8d7b3396a33b4c21dc22e8360af940", null ],
+    [ "~ResultSet", "d2/de6/a06355.html#a905f1a69b25f355dcd2172bb0815847b", null ],
+    [ "ResultSet", "d2/de6/a06355.html#aee46505bc4c8e6d78d8423d57bf04d95", null ],
+    [ "AssertRows", "d2/de6/a06355.html#a5bc86f44786c0f8014da04f713412529", null ],
+    [ "begin", "d2/de6/a06355.html#a17f9556c90c98d87bb9eae8709dfdaf0", null ],
+    [ "CleanUp", "d2/de6/a06355.html#a1bceb52e28ae6337c9e485bc0d16884c", null ],
+    [ "end", "d2/de6/a06355.html#a4dca707eedb6af024ad97c669f3edb21", null ],
+    [ "Fetch", "d2/de6/a06355.html#a6965e700fa9aab13cd3ed4048d51664f", null ],
+    [ "FetchTuple", "d2/de6/a06355.html#a8c8baa98e39583e18f9444052967b8b2", null ],
+    [ "GetFieldCount", "d2/de6/a06355.html#aaafa70a194d4ed4cadd034c4aaf00719", null ],
+    [ "GetFieldName", "d2/de6/a06355.html#a4d49e9b8865499750ac9ad73da84ba87", null ],
+    [ "GetRowCount", "d2/de6/a06355.html#a16890572d4d0e422fcf347970262d9e1", null ],
+    [ "NextRow", "d2/de6/a06355.html#a3d63f8274e3b485176855e2ade9e0642", null ],
+    [ "operator=", "d2/de6/a06355.html#af8b2009fed9c3900c7dfb007fa883aac", null ],
+    [ "operator[]", "d2/de6/a06355.html#a4acd14adb4f464db07de66aa5220a082", null ],
+    [ "_currentRow", "d2/de6/a06355.html#a063bf701c2219869bc15c9bb2cb4574f", null ],
+    [ "_fieldCount", "d2/de6/a06355.html#a050d86e2b341e4a17aaff6614be227f5", null ],
+    [ "_fieldMetadata", "d2/de6/a06355.html#a988f7985e48faf079a373751e63903ca", null ],
+    [ "_fields", "d2/de6/a06355.html#a6c6df427c8f223bde84929df62b906ae", null ],
+    [ "_result", "d2/de6/a06355.html#ae4021491a4cdc89d2c69a83e8dbc1a4c", null ],
+    [ "_rowCount", "d2/de6/a06355.html#a0a717e8c1c68c596d3bd534cc5ec52f4", null ]
 ];

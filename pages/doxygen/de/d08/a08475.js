@@ -1,10 +1,7 @@
 var a08475 =
 [
-    [ "AssistDelayEvent", "de/d08/a08475.html#a022b9cf38b8e059df2dceca38e366b7d", null ],
-    [ "AssistDelayEvent", "de/d08/a08475.html#a5371fc2a2f9334b821058b96d0c6bc13", null ],
-    [ "AddAssistant", "de/d08/a08475.html#a987303ec41927528e9a5abfd9ab75512", null ],
-    [ "Execute", "de/d08/a08475.html#a5afd295abeb1295e43f48b8951b24c35", null ],
-    [ "m_assistants", "de/d08/a08475.html#ac6de6befda582bd38f92afda01204e94", null ],
-    [ "m_owner", "de/d08/a08475.html#aabcce364c8009e8172b9d090059ce48c", null ],
-    [ "m_victim", "de/d08/a08475.html#a47aff9ce39f5fec3718d6564e53b799e", null ]
+    [ "LfgJoinResultData", "de/d08/a08475.html#a1d711d49a6b49f55eb3771352b294b95", null ],
+    [ "lockmap", "de/d08/a08475.html#aff918b3c02ca76982a964402175f8ad7", null ],
+    [ "result", "de/d08/a08475.html#aa713cbc1930962d520883523f6f6446c", null ],
+    [ "state", "de/d08/a08475.html#a2eee5e81651a7a9be245e4b717ab53ed", null ]
 ];

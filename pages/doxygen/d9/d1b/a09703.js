@@ -1,13 +1,8 @@
 var a09703 =
 [
-    [ "WorldObjectWorker", "d9/d1b/a09703.html#a15dd68579f1a92f015cfac8577db7422", null ],
-    [ "Visit", "d9/d1b/a09703.html#ae264461e49602fd0b8a17e30ed554c64", null ],
-    [ "Visit", "d9/d1b/a09703.html#a3021825347d132f1368a77d29a8318df", null ],
-    [ "Visit", "d9/d1b/a09703.html#a7b7869c7d151e8abc924f517ecfdef82", null ],
-    [ "Visit", "d9/d1b/a09703.html#a7de6ea339a8113d242dd099ca4d36927", null ],
-    [ "Visit", "d9/d1b/a09703.html#a29196fa36ce32a0cec68d0d67372a400", null ],
-    [ "Visit", "d9/d1b/a09703.html#a17097541c49264c15ebfe474f54aeca2", null ],
-    [ "i_do", "d9/d1b/a09703.html#aa16ce8cce21d4590ef6612e14fb48919", null ],
-    [ "i_mapTypeMask", "d9/d1b/a09703.html#a6f8e447b9693154f56ce010869acadb9", null ],
-    [ "i_phaseMask", "d9/d1b/a09703.html#affa6245985c5d271900be12104ab6bb6", null ]
+    [ "V8Type", "d9/d1b/a09703.html#a004cbcd4de33cc555da6f6036d735dc0", null ],
+    [ "V9Type", "d9/d1b/a09703.html#a3ec26bc3c9f2e579bf920bf169f3a223", null ],
+    [ "gridIntHeightMultiplier", "d9/d1b/a09703.html#a626b7ad6821722d17bab6e21db618615", null ],
+    [ "v8", "d9/d1b/a09703.html#a8b352fc11c1e705277f8d81b512e3103", null ],
+    [ "v9", "d9/d1b/a09703.html#a37d2628b9fd45b5d5a12baa9eb6efc3c", null ]
 ];

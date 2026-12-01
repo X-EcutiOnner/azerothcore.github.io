@@ -1,5 +1,7 @@
 var a20547 =
 [
-    [ "achievement_smell_saronite", "dd/d3e/a20547.html#a42dce2aefa2561952dcf5289126035a8", null ],
-    [ "OnCheck", "dd/d3e/a20547.html#a5180e3e53fa0f4d32d2a305d315bc8b3", null ]
+    [ "boss_freya_healthy_spore", "dd/d3e/a20547.html#abc2492b9cf96cb00940b18fac549fb00", null ],
+    [ "Reset", "dd/d3e/a20547.html#abe3f794707aa722e73b1728700876083", null ],
+    [ "UpdateAI", "dd/d3e/a20547.html#ac8c952848687cd883aaefe466b799e3b", null ],
+    [ "_despawnTimer", "dd/d3e/a20547.html#a8d8b6fe5895efb48750a65c2dfe8a1df", null ]
 ];

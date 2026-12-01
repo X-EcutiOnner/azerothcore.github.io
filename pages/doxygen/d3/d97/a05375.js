@@ -1,8 +1,5 @@
 var a05375 =
 [
-    [ "LocationInfoCallback", "d3/d97/a05375.html#a81b8c00fcc0a1780445ffbdf85decfdf", null ],
-    [ "operator()", "d3/d97/a05375.html#abd524e5a87daa798258d7851c526cd88", null ],
-    [ "locInfo", "d3/d97/a05375.html#a9a8b8529a571b3652cd898b2888d8027", null ],
-    [ "prims", "d3/d97/a05375.html#a19c87ad1c9665c3ddfbfa89ccdee5c10", null ],
-    [ "result", "d3/d97/a05375.html#a1ada8b8a1742f02b2d1f28ee82903246", null ]
+    [ "GetBounds", "d3/d97/a05375.html#af54bd6c6ebe09db97b585d15e04ed707", null ],
+    [ "GetBounds2", "d3/d97/a05375.html#ac79766d4e41cfb637ed0224b4f42f1c2", null ]
 ];

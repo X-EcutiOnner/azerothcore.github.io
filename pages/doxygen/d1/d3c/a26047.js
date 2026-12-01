@@ -1,6 +1,6 @@
 var a26047 =
 [
-    [ "HandleActivateObject", "d1/d3c/a26047.html#a0d14ca0b21716855a04a0a9267f3e019", null ],
-    [ "PrepareSpellScript", "d1/d3c/a26047.html#a684079434128bacd3d8b8b71c14dc56a", null ],
-    [ "Register", "d1/d3c/a26047.html#a266301f59c809c03d0ccfc48a2ace302", null ]
+    [ "CheckCast", "d1/d3c/a26047.html#a1fbbba8bdc9f775963a999aa00a5a256", null ],
+    [ "PrepareSpellScript", "d1/d3c/a26047.html#a481f9d36567607697c3ad5d9501bba48", null ],
+    [ "Register", "d1/d3c/a26047.html#afff66ccf4f6596475f4b58c529472f26", null ]
 ];

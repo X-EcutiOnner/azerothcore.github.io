@@ -1,6 +1,6 @@
 var a18187 =
 [
-    [ "IgbTeleportOnVictoryCheck", "d5/dba/a18187.html#a29ee8cac93b9920e598da9205406e608", null ],
-    [ "operator()", "d5/dba/a18187.html#acf85943e238179e911434358f1593be2", null ],
-    [ "_inst", "d5/dba/a18187.html#a015353ecb66da16c697152b7ad3c527e", null ]
+    [ "npc_gunship_mageAI", "d6/d63/a18191.html", "d6/d63/a18191" ],
+    [ "npc_gunship_mage", "d5/dba/a18187.html#a52c7a072bd1426a1c22da84aa0640bca", null ],
+    [ "GetAI", "d5/dba/a18187.html#a9a0bc091a6cf8bbc7d17cf3d3172e6ff", null ]
 ];

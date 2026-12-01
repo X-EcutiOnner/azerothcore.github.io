@@ -1,6 +1,8 @@
 var a15395 =
 [
-    [ "npc_cos_stratholme_citizienAI", "dd/dde/a15399.html", "dd/dde/a15399" ],
-    [ "npc_cos_stratholme_citizien", "db/d0d/a15395.html#a92f8d88ecfa9cc47d6799107e5de0107", null ],
-    [ "GetAI", "db/d0d/a15395.html#a4f5f132b903241021a4e53dd60c0f43b", null ]
+    [ "hyjalTyrandeAI", "db/d0d/a15395.html#ac2f5449b60cd137dbc1f6ddc8afe5309", null ],
+    [ "JustDied", "db/d0d/a15395.html#af5c7b843b8e1a7c0864b55853bc62097", null ],
+    [ "JustEngagedWith", "db/d0d/a15395.html#a158589b567d22c8f6e0be462bad8299d", null ],
+    [ "Reset", "db/d0d/a15395.html#a5ea52a1ee3730630d1efbdac4ad24c80", null ],
+    [ "UpdateAI", "db/d0d/a15395.html#a9e825f9d87df6227b73eb965488eff8a", null ]
 ];

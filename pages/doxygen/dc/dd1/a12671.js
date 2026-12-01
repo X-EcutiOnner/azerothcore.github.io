@@ -1,12 +1,14 @@
 var a12671 =
 [
-    [ "rbac_commandscript", "dc/dd1/a12671.html#ad5d80b189a8ddaf6b5927c81668a7d74", null ],
-    [ "GetCommands", "dc/dd1/a12671.html#a79aea8dac765cfb1a2f12264b58b4227", null ],
-    [ "GetRBACData", "dc/dd1/a12671.html#a00da7ed9027950938ec869e678111502", null ],
-    [ "GetSecurityLevelName", "dc/dd1/a12671.html#afcfc224e4b39db42ed6efeb5e49ecc7a", null ],
-    [ "HandleRBACListPermissionsCommand", "dc/dd1/a12671.html#a80f84e8eeebfd70b4ac7bc049bf4759c", null ],
-    [ "HandleRBACPermDenyCommand", "dc/dd1/a12671.html#acc074437ff26c253cf91772de9117fbf", null ],
-    [ "HandleRBACPermGrantCommand", "dc/dd1/a12671.html#ad4254acff93e13b7218b086281d13676", null ],
-    [ "HandleRBACPermListCommand", "dc/dd1/a12671.html#a324227f3398500ca0a5b7dd141698951", null ],
-    [ "HandleRBACPermRevokeCommand", "dc/dd1/a12671.html#adf8932879f77b25833cf55dc2924ac29", null ]
+    [ "instance_commandscript", "dc/dd1/a12671.html#a4d0b308b35a1aa21c66c8bd406ffa82f", null ],
+    [ "GetBossName", "dc/dd1/a12671.html#ad43fc6c424433ec6ad058b19bd081ff4", null ],
+    [ "GetCommands", "dc/dd1/a12671.html#a092d62969c835f6bf2a08ca3e05f04d5", null ],
+    [ "GetEncounterNames", "dc/dd1/a12671.html#ae1c2d4f20494465d73b2cc9e780d234d", null ],
+    [ "HandleInstanceBindCommand", "dc/dd1/a12671.html#a381c767032c5006a68d64fc119f0aed1", null ],
+    [ "HandleInstanceGetBossStateCommand", "dc/dd1/a12671.html#a0530ca6481073d6bafd11596546140b0", null ],
+    [ "HandleInstanceListBindsCommand", "dc/dd1/a12671.html#abf42411f9c78ce59b21b34691e3d4233", null ],
+    [ "HandleInstanceSaveDataCommand", "dc/dd1/a12671.html#a4b494a8b1de470612436fbb9fa433416", null ],
+    [ "HandleInstanceSetBossStateCommand", "dc/dd1/a12671.html#aec65b5af811eae2cbcf17571e9d1473b", null ],
+    [ "HandleInstanceStatsCommand", "dc/dd1/a12671.html#a9547a0a88a3bcd7407c449f3f2f25f44", null ],
+    [ "HandleInstanceUnbindCommand", "dc/dd1/a12671.html#a553ec8691fdf67922fc552b900768d22", null ]
 ];

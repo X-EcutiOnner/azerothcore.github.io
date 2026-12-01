@@ -1,6 +1,7 @@
 var a20607 =
 [
-    [ "FilterTargets", "de/d12/a20607.html#a16c036791c9dc94490d0504d6e530bad", null ],
-    [ "PrepareSpellScript", "de/d12/a20607.html#a0c1a162a3dfb2b508f9efaebe478ca74", null ],
-    [ "Register", "de/d12/a20607.html#a061c3091e981f09d20016c4f523f3c17", null ]
+    [ "HandleAfterEffectApply", "de/d12/a20607.html#a672526de2c71dcae79bacef88f34dc26", null ],
+    [ "PrepareAuraScript", "de/d12/a20607.html#a1da221b63cb7fcd0dbb580e8cf0003ce", null ],
+    [ "Register", "de/d12/a20607.html#a9ba7c109fe96881dd47ba47366890e2b", null ],
+    [ "Validate", "de/d12/a20607.html#ab5833f6218760a7d9829b5d453436302", null ]
 ];

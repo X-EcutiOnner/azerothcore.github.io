@@ -1,8 +1,20 @@
 var a15879 =
 [
-    [ "npc_obsidian_eradicator", "d7/dcc/a15879.html#a84a6c414b3d74468143984e57f83e383", null ],
-    [ "JustEngagedWith", "d7/dcc/a15879.html#ab03b7138306a04a00938bf1cdb9a7966", null ],
-    [ "Reset", "d7/dcc/a15879.html#a7c76c7d3a69e464c0dcb6a96226baa61", null ],
-    [ "UpdateAI", "d7/dcc/a15879.html#a1697d83e89559f047d5bab652007bb61", null ],
-    [ "_targetGUIDs", "d7/dcc/a15879.html#abd83775d1eab5ab2a3aadd7fd925c3ae", null ]
+    [ "boss_ouro", "d7/dcc/a15879.html#a624700c5010edda9e7880070bd7495d7", null ],
+    [ "CanAIAttack", "d7/dcc/a15879.html#a7b9682b239a2d436069b9e6be1d90648", null ],
+    [ "CastBoulderIfReady", "d7/dcc/a15879.html#a742eb08e0f27ecec69cca7957f648be9", null ],
+    [ "CastGroundRupture", "d7/dcc/a15879.html#a2b8d88aeb824890a090f3bec544f5de2", null ],
+    [ "DamageTaken", "d7/dcc/a15879.html#aa571cee2fee8a79917f4c63b94a9a1b6", null ],
+    [ "Emerge", "d7/dcc/a15879.html#ac0b0c890f8cec105e6c284f6c1c5dd78", null ],
+    [ "EnterEvadeMode", "d7/dcc/a15879.html#aee5769af48127617d40fa440d042e434", null ],
+    [ "IsPlayerWithinMeleeRange", "d7/dcc/a15879.html#a9f9b4a53cf5c7e9d4e98d2d57e500172", null ],
+    [ "JustEngagedWith", "d7/dcc/a15879.html#a20b0b4a3770564595f40e1375b2811d7", null ],
+    [ "JustEnteredCombat", "d7/dcc/a15879.html#a6f4b3ba160f58e628e1c156c13cc1ca0", null ],
+    [ "Reset", "d7/dcc/a15879.html#a8d8e471d0a76950d4bcbdb3e6d1b77bf", null ],
+    [ "SpellHitTarget", "d7/dcc/a15879.html#a53fb0c076ce60d769d21fa740fa73308", null ],
+    [ "Submerge", "d7/dcc/a15879.html#aa39a371112f585da952331c200b8b5aa", null ],
+    [ "UpdateAI", "d7/dcc/a15879.html#ab59237535be7a86cb4c0db4819a4d9d5", null ],
+    [ "_enraged", "d7/dcc/a15879.html#a14a147b2cb47bbc5bd7cdeb49fd22328", null ],
+    [ "_submerged", "d7/dcc/a15879.html#aff594fd1558ac0c150ef7dc44b185863", null ],
+    [ "_submergeMelee", "d7/dcc/a15879.html#a1f9afe42fad602f470456929214f40d3", null ]
 ];

@@ -1,9 +1,36 @@
 var a05291 =
 [
-    [ "MDLCallback", "d8/dbd/a05291.html#a15e08f65291f990bd11de495b1e28d2f", null ],
-    [ "operator()", "d8/dbd/a05291.html#a2d833b0b756430387afea647936a2e6b", null ],
-    [ "operator()", "d8/dbd/a05291.html#a82fb959951da68976d4557acfd7fadba", null ],
-    [ "_callback", "d8/dbd/a05291.html#a8eae05fc208dcc7f50147bf55c47764c", null ],
-    [ "objects", "d8/dbd/a05291.html#aacc57507f0c5deb99b5c647b55039065", null ],
-    [ "objects_size", "d8/dbd/a05291.html#a92fa352db4ba43afd590677d0ae1e5d9", null ]
+    [ "EffectApplyResult", "da/dda/a30271.html", "da/dda/a30271" ],
+    [ "EffectDesc", "d1/d49/a30263.html", "d1/d49/a30263" ],
+    [ "SpellDesc", "d6/df1/a30267.html", "d6/df1/a30267" ],
+    [ "AuraType", "d8/dbd/a05291.html#ab3c8788e4514711f326743e17cf18f33", [
+      [ "AURA_NONE", "d8/dbd/a05291.html#ab3c8788e4514711f326743e17cf18f33a6d4b017b9d6a47c80166fe40a50f7c0c", null ],
+      [ "AURA_MOD_DECREASE_SPEED", "d8/dbd/a05291.html#ab3c8788e4514711f326743e17cf18f33a1bb3542c472e476df1856aac0f5ccf48", null ],
+      [ "AURA_PERIODIC_DAMAGE", "d8/dbd/a05291.html#ab3c8788e4514711f326743e17cf18f33a6a2e2898c74255e2be848f8d851cd61b", null ],
+      [ "AURA_TRANSFORM", "d8/dbd/a05291.html#ab3c8788e4514711f326743e17cf18f33a856d9e6ed0a25dd7d099adeed0e46680", null ],
+      [ "AURA_MOD_STUN", "d8/dbd/a05291.html#ab3c8788e4514711f326743e17cf18f33a42c1557fe57b7d46ec7aaf73f8767ace", null ]
+    ] ],
+    [ "EffectType", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09b", [
+      [ "EFFECT_NONE", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09ba24edc96a60f35387b2a916bbd47597b9", null ],
+      [ "EFFECT_SCHOOL_DAMAGE", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09ba8c7f6ace4b718c242badbdd606f2f326", null ],
+      [ "EFFECT_HEALTH_LEECH", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09badf7d20f7f73744f8801a9e3722859857", null ],
+      [ "EFFECT_POWER_DRAIN", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09ba7f780b287e075a337dec7f1eff2f7fe6", null ],
+      [ "EFFECT_POWER_BURN", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09baa3b002d33deb9b0c599313ec88fbacbe", null ],
+      [ "EFFECT_NORMALIZED_WEAPON_DMG", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09bad0131549c4802cb811d2fabffcb09a86", null ],
+      [ "EFFECT_WEAPON_PERCENT_DAMAGE", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09ba789f2fcff65ef9724496bdd61374c413", null ],
+      [ "EFFECT_APPLY_AURA", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09ba841daad67e5ce4267a3b709cb925597a", null ],
+      [ "EFFECT_DUMMY", "d8/dbd/a05291.html#ad4f0bfb68d839af88604b04ff47ee09ba3beec166914f7490f010caa66eca7140", null ]
+    ] ],
+    [ "ApplyEffectsWithMovementImmunity", "d8/dbd/a05291.html#a3f6167aede97490fe6c435b6e981ee31", null ],
+    [ "ComputeSpellHitResult", "d8/dbd/a05291.html#a687cb216770a0868d03198480599bde5", null ],
+    [ "HasOnlyDamageEffects", "d8/dbd/a05291.html#ac2464881723f07e073fd8ad85dbbaa61", null ],
+    [ "IsBlockedBySchoolImmunity", "d8/dbd/a05291.html#aa9048e95a3ceb76f45272b1240af4a2c", null ],
+    [ "IsDamageEffect", "d8/dbd/a05291.html#a751e7c7dd00eb27194700629d22d50c6", null ],
+    [ "IsEffectBlockedByStunImmunity", "d8/dbd/a05291.html#accf0cc423cf1c4e9bf5ac0b660caed24", null ],
+    [ "IsFullyImmunedByStunImmunity", "d8/dbd/a05291.html#aaa953489abf2a825aea7d2aef9f904a3", null ],
+    [ "IsStunSpell", "d8/dbd/a05291.html#a95ec40b4341833086e531ed73dba7147", null ],
+    [ "MakeCycloneLikeSpell", "d8/dbd/a05291.html#a6db007c75130da75c1510de68536e7fd", null ],
+    [ "MakeDamageOnlySpell", "d8/dbd/a05291.html#ac9b0d1a51efd792514de07f8af0268cd", null ],
+    [ "MakeFrostboltLikeSpell", "d8/dbd/a05291.html#a4ae8bc0e855177e9fb9212a0b24fa2c0", null ],
+    [ "MakeSlowOnlySpell", "d8/dbd/a05291.html#ae0dcf3406441c72889d7703c788095a6", null ]
 ];

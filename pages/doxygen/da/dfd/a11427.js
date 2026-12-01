@@ -1,6 +1,6 @@
 var a11427 =
 [
-    [ "CancelTempEnchantment", "da/dfd/a11427.html#aa70516ab1b16789cb7b705751162b70b", null ],
-    [ "Read", "da/dfd/a11427.html#a2c77f79d63247d7aa321cf6bda026ffa", null ],
-    [ "EquipmentSlot", "da/dfd/a11427.html#a0b06dfb31f70cc547c54723d0bf70952", null ]
+    [ "SetRaidDifficultyClient", "da/dfd/a11427.html#afba49b9e3994eb461ac1b827d0c0fac7", null ],
+    [ "Read", "da/dfd/a11427.html#a347a86f33f0c31a1c3279028d7dfc46c", null ],
+    [ "Mode", "da/dfd/a11427.html#a445a55f5069f60a184b119c57cfedf9a", null ]
 ];

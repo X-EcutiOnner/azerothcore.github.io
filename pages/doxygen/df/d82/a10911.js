@@ -1,12 +1,4 @@
 var a10911 =
 [
-    [ "ServerScript", "df/d82/a10911.html#aba875505244ddfcea9db09dd79574128", null ],
-    [ "CanPacketReceive", "df/d82/a10911.html#ada6045c5dcd48a011d66bd2998000d27", null ],
-    [ "CanPacketSend", "df/d82/a10911.html#ae7d02121a95adcc53263d006bc14da2f", null ],
-    [ "OnNetworkStart", "df/d82/a10911.html#ab51ce520816236687820d1f72bae0ed6", null ],
-    [ "OnNetworkStart", "df/d82/a10911.html#a22b726d849ee171482ca7d6e0e1e4527", null ],
-    [ "OnNetworkStop", "df/d82/a10911.html#a1f2e87caed202bbcde98e2cb0c8f19c6", null ],
-    [ "OnPacketSent", "df/d82/a10911.html#ad08d62dc05666261820ab9a358eb82fb", null ],
-    [ "OnSocketClose", "df/d82/a10911.html#a8386aef9c139f06732a5f36eadccec6c", null ],
-    [ "OnSocketOpen", "df/d82/a10911.html#a22e84aee366a0010a753b7ed3403172f", null ]
+    [ "DynamicObjectScript", "df/d82/a10911.html#aef90c6acd4e392c12a0d5350f6aa1679", null ]
 ];

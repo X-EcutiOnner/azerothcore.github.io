@@ -1,6 +1,8 @@
 var a16371 =
 [
-    [ "go_troll_cageAI", "d9/d2a/a16375.html", "d9/d2a/a16375" ],
-    [ "go_troll_cage", "db/d19/a16371.html#ac571df719edabd9e9ecf5c8bb0e153c2", null ],
-    [ "GetAI", "db/d19/a16371.html#a807f526225dc9a6b27ac64a7f4a3d9b8", null ]
+    [ "npc_lakota_windsongAI", "db/d19/a16371.html#a922172a38ca75adef66a2653eda7fa98", null ],
+    [ "DoSpawnBandits", "db/d19/a16371.html#aa63601ac87b674cb5d0594213d1e7ea9", null ],
+    [ "Reset", "db/d19/a16371.html#aee7a86275f93021e0e5db249b636bcd4", null ],
+    [ "WaypointReached", "db/d19/a16371.html#a6435c8b1521206789131889e5fa527a6", null ],
+    [ "WaypointReached", "db/d19/a16371.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

@@ -1,6 +1,19 @@
 var a09059 =
 [
-    [ "SkillStatusData", "db/db0/a09059.html#a7594ceb20110da34f3aa68ac69996b94", null ],
-    [ "pos", "db/db0/a09059.html#a51ccb328b807f2c7fd275d843218f466", null ],
-    [ "uState", "db/db0/a09059.html#a232801ad25897a82739916d5be4fdc22", null ]
+    [ "PetInfo", "db/db0/a09059.html#a1bee56222719503aef508dd3f2ddd2f1", null ],
+    [ "ActionBar", "db/db0/a09059.html#affe10e9845d23f597df23ed271d91039", null ],
+    [ "CreatedBySpellId", "db/db0/a09059.html#a40d2f28579271de9b1533b5d412fecbb", null ],
+    [ "CreatureId", "db/db0/a09059.html#a879009caeaa61fdef801db178599197e", null ],
+    [ "DisplayId", "db/db0/a09059.html#ab7128ea7655961abfb3f8f074006bc7c", null ],
+    [ "Experience", "db/db0/a09059.html#aee5536e251e20d8f4ee293f7f5eab2d3", null ],
+    [ "Happiness", "db/db0/a09059.html#a39ee3606989e65fc284a6701482c2aa9", null ],
+    [ "Health", "db/db0/a09059.html#a5e0835afbf2f396e8030236484984628", null ],
+    [ "LastSaveTime", "db/db0/a09059.html#afafdbe4176d1bf26ab5022ab2d219ed6", null ],
+    [ "Level", "db/db0/a09059.html#aabcf03700a0207df9086a6f7a354a7b9", null ],
+    [ "Mana", "db/db0/a09059.html#a25a72a18fd6e38dea4db6ff8d3942423", null ],
+    [ "Name", "db/db0/a09059.html#adb037d9f6d2606baa469c5c63385476a", null ],
+    [ "PetNumber", "db/db0/a09059.html#af57645f36ae45c0045abe991419b797d", null ],
+    [ "ReactState", "db/db0/a09059.html#ad7cd098ff265de389412626fad6d6d6f", null ],
+    [ "Type", "db/db0/a09059.html#ae8fa5344688bb4bf34b806f9b67ef32c", null ],
+    [ "WasRenamed", "db/db0/a09059.html#a98827cf01b6f610692fe4295582ead34", null ]
 ];

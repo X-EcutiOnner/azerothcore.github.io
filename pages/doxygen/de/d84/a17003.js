@@ -1,7 +1,8 @@
 var a17003 =
 [
-    [ "npc_toc_paladinAI", "de/d84/a17003.html#a025d39c04e864ebd77f4f930ec20b1e5", null ],
-    [ "myCanCast", "de/d84/a17003.html#a06130e6e440d0b25d8b5566de6190cbc", null ],
-    [ "UpdateAI", "de/d84/a17003.html#a32943f1c3ffd0239c85ac1b81786f049", null ],
-    [ "events", "de/d84/a17003.html#ae47a32bbb05cf2f634ae18bc672ec004", null ]
+    [ "FilterTargets", "de/d84/a17003.html#ac3959f4cf933706670141b55f416261f", null ],
+    [ "HandleDummy", "de/d84/a17003.html#ac57917574982b287ba63461af131e5cf", null ],
+    [ "PrepareSpellScript", "de/d84/a17003.html#a90e3d97ea8bf2097873db5e0e7fcc625", null ],
+    [ "Register", "de/d84/a17003.html#a0b4ee5d84c722947e37ba16c406b49cb", null ],
+    [ "Validate", "de/d84/a17003.html#a4f4ea1db690ed60ed4ad70a324930ba0", null ]
 ];

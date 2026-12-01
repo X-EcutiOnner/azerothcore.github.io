@@ -1,11 +1,12 @@
 var a23291 =
 [
-    [ "boss_doomlordkazzakAI", "d0/ddd/a23291.html#a86a942b48bf1146fb3ab445dc386cab9", null ],
-    [ "JustDied", "d0/ddd/a23291.html#a33d0bc150c3c2701f4c0c4d8f39fce29", null ],
-    [ "JustEngagedWith", "d0/ddd/a23291.html#a8086a5f8f6edd94525b9aedd083b7b00", null ],
-    [ "JustRespawned", "d0/ddd/a23291.html#a174912c149657f4d88446f4ac0631598", null ],
-    [ "KilledUnit", "d0/ddd/a23291.html#adb91f475b0e8cb73821860c3c5cc226b", null ],
-    [ "Reset", "d0/ddd/a23291.html#a51b19c8e7c5f85c41b3168165bb8b40b", null ],
-    [ "UpdateAI", "d0/ddd/a23291.html#a28a0a8345fcd5411491409854acef729", null ],
-    [ "_inBerserk", "d0/ddd/a23291.html#a996d17128aca96c00c8416957ebc24d0", null ]
+    [ "boss_teron_gorefiend", "d0/ddd/a23291.html#a81845f22aa383cdc57912ee9655b7bf9", null ],
+    [ "JustDied", "d0/ddd/a23291.html#aa080c8d17bc51142c1cecadf7a0376a2", null ],
+    [ "JustEngagedWith", "d0/ddd/a23291.html#a9f658d42cf27a54c62a71e28b5dfadee", null ],
+    [ "JustSummoned", "d0/ddd/a23291.html#a71db567c5be7396add349e2f1b455a50", null ],
+    [ "KilledUnit", "d0/ddd/a23291.html#a70dbf2b2a08cf915866afd51f8a74018", null ],
+    [ "Reset", "d0/ddd/a23291.html#af32df2d958c618dc08d3da40b92bf3aa", null ],
+    [ "SetData", "d0/ddd/a23291.html#a139c351471a3f19c7e59cf8e40913820", null ],
+    [ "UpdateAI", "d0/ddd/a23291.html#a0bdd92c94adf066fdbf8ba9bcb1a1ba1", null ],
+    [ "_intro", "d0/ddd/a23291.html#a99c62157084373e8eddd4497360cc047", null ]
 ];

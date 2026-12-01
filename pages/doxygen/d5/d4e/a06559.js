@@ -1,12 +1,5 @@
 var a06559 =
 [
-    [ "NullCreatureAI", "d5/d4e/a06559.html#aa9969eeb9a79559c9f2d3bd907b3fd85", null ],
-    [ "AttackStart", "d5/d4e/a06559.html#a94d4594e1f39143ea41ce00aeecec4b4", null ],
-    [ "EnterEvadeMode", "d5/d4e/a06559.html#a726edd296c16ed2414fcc1827f88238f", null ],
-    [ "JustEnteredCombat", "d5/d4e/a06559.html#ac9ccd2d260170b218acf1997a0bded97", null ],
-    [ "JustStartedThreateningMe", "d5/d4e/a06559.html#a191e098763d9b73db74f843aa77115e6", null ],
-    [ "MoveInLineOfSight", "d5/d4e/a06559.html#a12c54c92a08e81751563ec9522236b28", null ],
-    [ "OnCharmed", "d5/d4e/a06559.html#a77b274955dcfdf2d10bbc43b64330f8d", null ],
-    [ "Permissible", "d5/d4e/a06559.html#a77595426da50819a0ff0744930d19b23", null ],
-    [ "UpdateAI", "d5/d4e/a06559.html#ab200fcf78dee74a2ec808c01f5855236", null ]
+    [ "Subject", "d5/d4e/a06559.html#ad9bd686973c6e59518889bd5d9b6a11f", null ],
+    [ "Text", "d5/d4e/a06559.html#a95f203f9e53a61988a4d2af6ac6820a2", null ]
 ];

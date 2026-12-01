@@ -1,17 +1,13 @@
 var a07963 =
 [
-    [ "HasFlag", "d7/dbd/a07963.html#a23315bfbd0748f82c948051697079c24", null ],
-    [ "IsModerator", "d7/dbd/a07963.html#af664dc84e5a60301c4fce6fda8971062", null ],
-    [ "IsMuted", "d7/dbd/a07963.html#a5d1e0f8e424033e34338940677ca054c", null ],
-    [ "IsOwner", "d7/dbd/a07963.html#a4687757cb7df9778f0f5eb67714c917c", null ],
-    [ "IsOwnerGM", "d7/dbd/a07963.html#ad4e1573168c91372dc4af2847d4ad454", null ],
-    [ "SetFlag", "d7/dbd/a07963.html#a9cb5a3ce70a2afcc553992f4a65b80e1", null ],
-    [ "SetModerator", "d7/dbd/a07963.html#a0a0cbaa77040171b7b50f89914946a8a", null ],
-    [ "SetMuted", "d7/dbd/a07963.html#adf989acef0b1e53a9dc2d3210db646b7", null ],
-    [ "SetOwner", "d7/dbd/a07963.html#aac6a9ea0bf478901e62c729ac6a3e9cd", null ],
-    [ "SetOwnerGM", "d7/dbd/a07963.html#a2e4be6dfb921ad07ebd0de3abb81f5e4", null ],
-    [ "_gmStatus", "d7/dbd/a07963.html#a15686cee4d1d0d8f39c13341bc9df624", null ],
-    [ "flags", "d7/dbd/a07963.html#ae9ed61476c5f13dddf4aa5e98fe8c5c4", null ],
-    [ "player", "d7/dbd/a07963.html#afba1915e2dd4109928180e33884b8412", null ],
-    [ "plrPtr", "d7/dbd/a07963.html#a5c986d75e173cc42160143ae7621ab6b", null ]
+    [ "BattlegroundICScore", "d7/dbd/a07963.html#a3b8798fdb479885fbe4b7cecb2f84f68", null ],
+    [ "BuildObjectivesBlock", "d7/dbd/a07963.html#a4a10d0be9c318048feb4e76ffae9472c", null ],
+    [ "GetAttr1", "d7/dbd/a07963.html#af6c42bbd1b8f3f94fe838ce5df610a80", null ],
+    [ "GetAttr2", "d7/dbd/a07963.html#a758fa51038f232c7d65cd0168a4608c2", null ],
+    [ "GetBasesAssaulted", "d7/dbd/a07963.html#a7793e9b005d28e3b9e6a170e13a9b463", null ],
+    [ "GetBasesDefended", "d7/dbd/a07963.html#aad6e95e6a34b03ba4376e9e6999fadad", null ],
+    [ "UpdateScore", "d7/dbd/a07963.html#a690ede108b8ce8dfa45a2b7457e53a3c", null ],
+    [ "BattlegroundIC", "d7/dbd/a07963.html#a2d7503354e4bdce9f2a06d48b649da2f", null ],
+    [ "BasesAssaulted", "d7/dbd/a07963.html#a5050b80f9d1855cb8b97830f9e80124f", null ],
+    [ "BasesDefended", "d7/dbd/a07963.html#a70c2965b6b1e99239e0dcc1c03ccb552", null ]
 ];

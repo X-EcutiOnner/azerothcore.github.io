@@ -1,7 +1,7 @@
 var a27903 =
 [
-    [ "HandleTeleport", "da/d7c/a27903.html#a7ba7b82988dab5fd8e691b5b87c3d959", null ],
-    [ "PrepareAuraScript", "da/d7c/a27903.html#a2307b7eccd4dd08d7e97ece704ddc4fb", null ],
-    [ "Register", "da/d7c/a27903.html#a82432a4448d8c23ea2a39b4b26eb1b58", null ],
-    [ "Validate", "da/d7c/a27903.html#adabf22bd591a10662ffbf0354a18a936", null ]
+    [ "HandleProc", "da/d7c/a27903.html#a8f2bbc26b297039a02a7f1a8ce7d79e3", null ],
+    [ "PrepareAuraScript", "da/d7c/a27903.html#aa55d2774f59d8e8435facba876521236", null ],
+    [ "Register", "da/d7c/a27903.html#a3fb6281aa70ce55d4b020e24c747a7f3", null ],
+    [ "Validate", "da/d7c/a27903.html#a09492d02ca945634ca8c4620debbefa8", null ]
 ];

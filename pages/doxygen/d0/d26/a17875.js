@@ -1,6 +1,6 @@
 var a17875 =
 [
-    [ "PrepareSpellScript", "d0/d26/a17875.html#a37899f12707930d038de38bae92c9aff", null ],
-    [ "Register", "d0/d26/a17875.html#a3677d2e7db842f899e6e2d2c8c9a3d42", null ],
-    [ "SelectDest", "d0/d26/a17875.html#a4caabf8afac621ef70bbbac1a2b5177e", null ]
+    [ "npc_ball_of_flameAI", "da/d50/a17879.html", "da/d50/a17879" ],
+    [ "npc_ball_of_flame", "d0/d26/a17875.html#a353bf8385dea6c2e4a489bd14c87e0fe", null ],
+    [ "GetAI", "d0/d26/a17875.html#ac0309668f9f0ca85a644d4928966e577", null ]
 ];

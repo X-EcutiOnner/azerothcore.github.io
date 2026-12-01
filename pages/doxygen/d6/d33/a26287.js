@@ -1,10 +1,6 @@
 var a26287 =
 [
-    [ "CalcPeriodic", "d6/d33/a26287.html#a6ec300503503fa6f12a48a8494d41edd", null ],
-    [ "Load", "d6/d33/a26287.html#a349827fe659ff3bee0a5dfc677c04825", null ],
-    [ "PrepareAuraScript", "d6/d33/a26287.html#a8c12c4ae3835322602347b654d96a8b7", null ],
-    [ "Register", "d6/d33/a26287.html#aeba6dda1114bc738cddff4d40d48ccd7", null ],
-    [ "Update", "d6/d33/a26287.html#afa9e6eec798c354231b5f95e260c7111", null ],
-    [ "Validate", "d6/d33/a26287.html#adb891e80c5bf15b4a0798aa01a45c9e0", null ],
-    [ "_spell_id", "d6/d33/a26287.html#a2836863ea4bafc73f2adbb9176cbec60", null ]
+    [ "HandleScript", "d6/d33/a26287.html#ab923050ce4613538ee4837daba09dd33", null ],
+    [ "PrepareSpellScript", "d6/d33/a26287.html#a9fa37b95f9c3788764922f4414c383f5", null ],
+    [ "Register", "d6/d33/a26287.html#a4bacedda40b04934e7473f7a92f6a314", null ]
 ];

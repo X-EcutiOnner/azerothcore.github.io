@@ -1,7 +1,6 @@
 var a24919 =
 [
-    [ "CalculateAmount", "d4/df3/a24919.html#af51a8e22ddfe0648f08a4190d730fbda", null ],
-    [ "CheckProc", "d4/df3/a24919.html#a2f80dcd9e5922af55dee096c95079062", null ],
-    [ "PrepareAuraScript", "d4/df3/a24919.html#af54ef254d0897140255960146507e986", null ],
-    [ "Register", "d4/df3/a24919.html#ad6e4bd4390f6f88494984af792a11b90", null ]
+    [ "RaiseDeadCheck", "d4/df3/a24919.html#abc6439e5b457f2f6e832f504167a392d", null ],
+    [ "operator()", "d4/df3/a24919.html#a9647e6afd21e7397f05349e66bea4326", null ],
+    [ "_caster", "d4/df3/a24919.html#a7b1647934c5e64de65d38b9fba2d343a", null ]
 ];

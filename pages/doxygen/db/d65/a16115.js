@@ -1,6 +1,7 @@
 var a16115 =
 [
-    [ "npc_omenAI", "d1/d06/a16119.html", "d1/d06/a16119" ],
-    [ "npc_omen", "db/d65/a16115.html#aff955303a8b9741838779a59dd496f62", null ],
-    [ "GetAI", "db/d65/a16115.html#a8023ad3298000d9819c46f46a93166d4", null ]
+    [ "npc_tharnarianAI", "d1/d06/a16119.html", "d1/d06/a16119" ],
+    [ "npc_tharnarian", "db/d65/a16115.html#a39d9d9842a7a42c5381e38d10285aa15", null ],
+    [ "GetAI", "db/d65/a16115.html#aaff8dad5d2bdb1571ed2e7a14c64899f", null ],
+    [ "OnQuestReward", "db/d65/a16115.html#a88e82aa6c08fa85491c87d7a558efd9b", null ]
 ];

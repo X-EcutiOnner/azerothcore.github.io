@@ -1,13 +1,7 @@
 var a25683 =
 [
-    [ "CalcPeriodic", "db/d14/a25683.html#a3ac8408619d30ad092b624c2894d40bb", null ],
-    [ "CalculateExpertiseAmount", "db/d14/a25683.html#ae974eed8254bace2a758917a4b629fa9", null ],
-    [ "CalculateSpellHitAmount", "db/d14/a25683.html#ad42047dcb29d96224f6bd44064b1da32", null ],
-    [ "CalculateSpellPenAmount", "db/d14/a25683.html#a300e649beb785c4ebc84eb1b0613164e", null ],
-    [ "HandleEffectApply", "db/d14/a25683.html#ac01bc37e10b1072fb12aeb0bbfbdcc41", null ],
-    [ "HandlePeriodic", "db/d14/a25683.html#a26c15c411ff09d8107dfc360b71dbc0a", null ],
-    [ "PrepareAuraScript", "db/d14/a25683.html#a8b1230d7a14f87966ecf834fcbf83b58", null ],
-    [ "Register", "db/d14/a25683.html#a47cb8f043f8b8984615520db25696f8e", null ],
-    [ "cap", "db/d14/a25683.html#a5e168cfe5d9b620d523ea780f1e18cc7", null ],
-    [ "maxChance", "db/d14/a25683.html#a11f2c759a5587eb865560eceff5b8414", null ]
+    [ "HandleEffectPeriodic", "db/d14/a25683.html#a76e5aea0f1a3698e8034a1cbb08f4196", null ],
+    [ "PrepareAuraScript", "db/d14/a25683.html#affc698127fe0656df25bd094c02a7e50", null ],
+    [ "Register", "db/d14/a25683.html#a4707bfaeb86b3540920a6772e1726e26", null ],
+    [ "Validate", "db/d14/a25683.html#aef839f163d7e623a54b163e1c27542cd", null ]
 ];

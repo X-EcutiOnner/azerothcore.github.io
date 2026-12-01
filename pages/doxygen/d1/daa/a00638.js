@@ -1,4 +1,4 @@
 var a00638 =
 [
-    [ "MessageBuffer", "dd/da9/a05929.html", "dd/da9/a05929" ]
+    [ "Acore::Encoding::Base32", "d6/d64/a05779.html", "d6/d64/a05779" ]
 ];

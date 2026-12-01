@@ -1,6 +1,6 @@
 var a20211 =
 [
-    [ "HandlePeriodic", "d5/d27/a20211.html#a0a77c0b232e24e5cb8b3392ac8adbd3a", null ],
-    [ "PrepareAuraScript", "d5/d27/a20211.html#a7c6b6839da4a93f656800c9ae174c832", null ],
-    [ "Register", "d5/d27/a20211.html#ae28e67baa12488e248efd46ef5a7cb11", null ]
+    [ "boss_sjonnir_malformed_oozeAI", "d4/d31/a20215.html", "d4/d31/a20215" ],
+    [ "boss_sjonnir_malformed_ooze", "d5/d27/a20211.html#ad151bc07b032b6cceed046d1b25ecc08", null ],
+    [ "GetAI", "d5/d27/a20211.html#a22807bb07692511c5ec87073d98c2604", null ]
 ];

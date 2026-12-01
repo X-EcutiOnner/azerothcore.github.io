@@ -1,12 +1,14 @@
 var a30011 =
 [
-    [ "TestVisibilityScript", "d6/d1a/a30011.html#af45bf0b44aa15f43caf35b37ffd0c73d", null ],
-    [ "EnsureRegistered", "d6/d1a/a30011.html#a0d804be5b25476f6883b5fc9d4582f31", null ],
-    [ "OnPlayerSetServerSideVisibility", "d6/d1a/a30011.html#a6b3701188303b644b28a52ec42bec846", null ],
-    [ "Reset", "d6/d1a/a30011.html#a26ef73c940ccbf6fbcfce0b59900c887", null ],
-    [ "CallCount", "d6/d1a/a30011.html#afc108ad7a9b6734a45e52bf8ecfaae9f", null ],
-    [ "Instance", "d6/d1a/a30011.html#adcf0326aa1e32db109ec920857868138", null ],
-    [ "LastPlayer", "d6/d1a/a30011.html#ae5ef9d343ed754282b99fd3b951659ff", null ],
-    [ "LastSecurity", "d6/d1a/a30011.html#a788ffb301e1351e45248a6b8686aaa6b", null ],
-    [ "LastType", "d6/d1a/a30011.html#aae555f8cabfcd443b0e078fa75bf5104", null ]
+    [ "SetUp", "d6/d1a/a30011.html#a77eba369912e1969b3f049cb3a5c0ca4", null ],
+    [ "TearDown", "d6/d1a/a30011.html#adc8da5178618fb9742ea60920560d6ff", null ],
+    [ "PERM_ADMIN_1", "d6/d1a/a30011.html#afaa2c4b6a7112d04a95cd85143b0f4f0", null ],
+    [ "PERM_GM_1", "d6/d1a/a30011.html#a378e309848a3ee8b3f0e610572ba6124", null ],
+    [ "PERM_MOD_1", "d6/d1a/a30011.html#a05f115edd8aa321527de060f17c2e956", null ],
+    [ "PERM_PLAYER_1", "d6/d1a/a30011.html#a2c61447c90608ed3b714ba4e28efca76", null ],
+    [ "PERM_PLAYER_2", "d6/d1a/a30011.html#a31cc52a84454c48879c558f9698cd29b", null ],
+    [ "SEC_ADMINISTRATOR", "d6/d1a/a30011.html#aaddb5fa0a6d385cda760eaf92a7f59b3", null ],
+    [ "SEC_GAMEMASTER", "d6/d1a/a30011.html#ac922fc5904bb31a878f28a210b1a5740", null ],
+    [ "SEC_MODERATOR", "d6/d1a/a30011.html#a82e9196ebe8fe4f4672abe9cfbc6f163", null ],
+    [ "SEC_PLAYER", "d6/d1a/a30011.html#ad8c087c8b8503262387306039b44f09c", null ]
 ];

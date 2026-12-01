@@ -1,9 +1,6 @@
 var a14823 =
 [
-    [ "CheckCast", "d8/ddd/a14823.html#a02965b55e8efadbd21e5afdd824f1dec", null ],
-    [ "FilterTargets", "d8/ddd/a14823.html#a9638048b4107db116474abf8e18d7760", null ],
-    [ "HandleBeforeHit", "d8/ddd/a14823.html#a3567c72e999ad6ca9db15b4d6ddadafb", null ],
-    [ "HandleScriptEffect", "d8/ddd/a14823.html#a47d6a6c1fcb2b04782e54d3797c1f42c", null ],
-    [ "PrepareSpellScript", "d8/ddd/a14823.html#aab9211291bd9dab8255d94e4eb07bf8e", null ],
-    [ "Register", "d8/ddd/a14823.html#a73e6c9c91dccb309207fa3aeb6bd9d6f", null ]
+    [ "boss_renatakiAI", "d7/d7d/a14827.html", "d7/d7d/a14827" ],
+    [ "boss_renataki", "d8/ddd/a14823.html#a8504ed2df8c8f8a85fc9d0e99cc24ec6", null ],
+    [ "GetAI", "d8/ddd/a14823.html#a386b7ef3d1fc4070eb300cf4fdaa4d9a", null ]
 ];

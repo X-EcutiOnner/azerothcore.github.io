@@ -1,8 +1,6 @@
 var a24511 =
 [
-    [ "go_skull_pile", "d7/d10/a24511.html#a9cf8dfef432c4967c60f66e645585770", null ],
-    [ "OnGossipHello", "d7/d10/a24511.html#ac95d39ea03e78fee2a10603d8c7f8840", null ],
-    [ "OnGossipSelect", "d7/d10/a24511.html#afb8e8db2705355e975fa48c98e09f20b", null ],
-    [ "SendActionMenu", "d7/d10/a24511.html#a048dd224b46ead864958ad524d76167f", null ],
-    [ "_result", "d7/d10/a24511.html#af74fcd75404c0886128401d661067394", null ]
+    [ "npc_lord_illidan_stormrageAI", "d9/d5c/a24515.html", "d9/d5c/a24515" ],
+    [ "npc_lord_illidan_stormrage", "d7/d10/a24511.html#ad2f213749e170ec4f9903396d132f5f3", null ],
+    [ "GetAI", "d7/d10/a24511.html#a9aaedc4326b90621965dad522f4af897", null ]
 ];

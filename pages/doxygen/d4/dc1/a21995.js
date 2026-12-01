@@ -1,6 +1,6 @@
 var a21995 =
 [
-    [ "GhoulTargetCheck", "d4/dc1/a21995.html#acd743b2b1407c5171fbf410a02ff07bf", null ],
-    [ "operator()", "d4/dc1/a21995.html#a6722cfe5a1ceecccf2c07924b2975f46", null ],
-    [ "_alive", "d4/dc1/a21995.html#ab44092ca1cd6d7c17d7c63e0a8333453", null ]
+    [ "npc_injured_7th_legion_soldierAI", "d4/dc1/a21995.html#a6929ef42a003f1337d71f9b23fa37c6e", null ],
+    [ "MovementInform", "d4/dc1/a21995.html#a999bc868db485578fcc70ae7e056b778", null ],
+    [ "Reset", "d4/dc1/a21995.html#a3021c037acdb141fc3ca4d6f3b146bbf", null ]
 ];

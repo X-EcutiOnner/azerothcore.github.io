@@ -1,6 +1,7 @@
 var a02498 =
 [
-    [ "trigger_periodic", "d7/d2a/a28543.html", "d7/d2a/a28543" ],
-    [ "trigger_periodic::trigger_periodicAI", "d8/d33/a28547.html", "d8/d33/a28547" ],
-    [ "AddSC_generic_creature", "dd/dd4/a02498.html#a50f66c4d6429b38157e35a75a0daa31d", null ]
+    [ "UpdateTime", "d4/d21/a12391.html", "d4/d21/a12391" ],
+    [ "WorldUpdateTime", "d0/d7c/a12395.html", "d0/d7c/a12395" ],
+    [ "AVG_DIFF_COUNT", "dd/dd4/a02498.html#ac09527fd6979f77130f2ef6be46850eb", null ],
+    [ "sWorldUpdateTime", "dd/dd4/a02498.html#a911ff49ac052e337a0927c080aec20b2", null ]
 ];

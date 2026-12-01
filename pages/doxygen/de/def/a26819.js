@@ -1,16 +1,7 @@
 var a26819 =
 [
-    [ "Spell", "de/def/a26819.html#ae62bcfdf7168a58818ffc8b302cffcb7", [
-      [ "PAL_SPELL_ARDENT_DEFENDER_DEBUFF", "de/def/a26819.html#ae62bcfdf7168a58818ffc8b302cffcb7a85895054b57340dab995dc14f826314b", null ],
-      [ "PAL_SPELL_ARDENT_DEFENDER_HEAL", "de/def/a26819.html#ae62bcfdf7168a58818ffc8b302cffcb7a717b484434bc8fda128b67bd90a123fe", null ]
-    ] ],
-    [ "spell_pal_ardent_defender", "de/def/a26819.html#a9bc7f72089287dbac352b308489c7781", null ],
-    [ "Absorb", "de/def/a26819.html#aee6b0b00078a880dc5ed6684991ee8c8", null ],
-    [ "CalculateAmount", "de/def/a26819.html#a749742ceb8be20f5d327becbea7c64d5", null ],
-    [ "Load", "de/def/a26819.html#a3718265890fad2a6c6d53b5f401d16dd", null ],
-    [ "PrepareAuraScript", "de/def/a26819.html#a33dd57579e724aee0c6f2a8d767fc3c8", null ],
-    [ "Register", "de/def/a26819.html#af405994d4be5f11ce63028d0dba1e1da", null ],
-    [ "Validate", "de/def/a26819.html#a74fafd4bde88c2e581cac555a131b39d", null ],
-    [ "absorbPct", "de/def/a26819.html#a408fe2ab57ae0adcf803c71b5f6cd724", null ],
-    [ "healPct", "de/def/a26819.html#a325024973959856c000f380b0bfc3bda", null ]
+    [ "AfterRemove", "de/def/a26819.html#a9dc5ef5c5545fc382e221ca9473ac3bd", null ],
+    [ "PrepareAuraScript", "de/def/a26819.html#a0fd3e297a66df888f6e30f93b9f60947", null ],
+    [ "Register", "de/def/a26819.html#a2b1872fa0342e0f530b61fc7a5bf876b", null ],
+    [ "Validate", "de/def/a26819.html#ae08f33e0271166afa87208faa30684c4", null ]
 ];

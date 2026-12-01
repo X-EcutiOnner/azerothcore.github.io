@@ -1,7 +1,5 @@
 var a15119 =
 [
-    [ "HandleDummy", "d1/da9/a15119.html#a05c3589ee04eed87449f652db065f0e9", null ],
-    [ "PrepareSpellScript", "d1/da9/a15119.html#afb79a2cf5359e7ec69746cd89d8cd727", null ],
-    [ "Register", "d1/da9/a15119.html#a51207fcd4f272e120fe1af2ac78c1f80", null ],
-    [ "Validate", "d1/da9/a15119.html#a5fc6dae87ffb634cc0de389196751b22", null ]
+    [ "go_loosely_turned_soilAI", "d1/da9/a15119.html#a603641bc52d26521d64afaaeed3abc4d", null ],
+    [ "CanBeSeen", "d1/da9/a15119.html#a424b51b08d17ceb04b015cd535256889", null ]
 ];

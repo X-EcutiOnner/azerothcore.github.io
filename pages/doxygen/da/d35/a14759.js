@@ -1,17 +1,7 @@
 var a14759 =
 [
-    [ "instance_zulgurub_InstanceMapScript", "da/d35/a14759.html#aacbb3bb0d212ffafae475c74790d9c63", null ],
-    [ "GetData", "da/d35/a14759.html#ae8c0fa463d3e5b5dafb7b14b5d32a4b1", null ],
-    [ "GetGuidData", "da/d35/a14759.html#a0da827e64e90a1f97b75038621a195ff", null ],
-    [ "OnCreatureCreate", "da/d35/a14759.html#a951c6f5e1dc460cd820fba49add52898", null ],
-    [ "OnGameObjectCreate", "da/d35/a14759.html#a7649a9bcdfafd3c8d7001555e60910af", null ],
-    [ "RemoveHakkarPowerStack", "da/d35/a14759.html#a0234565dc9c87e32bcd0a7f19e2336b6", null ],
-    [ "SetBossState", "da/d35/a14759.html#aaf5d69e4993591e0f936e2109df1fb07", null ],
-    [ "_arlokkGUID", "da/d35/a14759.html#a92d30a8e0691e5bc6a58ff26cc06df36", null ],
-    [ "_edgeOfMadnessGUID", "da/d35/a14759.html#aa7bbbb942592651857f933503da0e808", null ],
-    [ "_gahzrankaGUID", "da/d35/a14759.html#af0e854382a2316363c50d60f03095097", null ],
-    [ "_goGongOfBethekkGUID", "da/d35/a14759.html#a1f33ff891c8289a49dd2b979a064c323", null ],
-    [ "_hakkarGUID", "da/d35/a14759.html#aeca34a55f3c378311ae1b46313cf22de", null ],
-    [ "_jindoTheHexxerGUID", "da/d35/a14759.html#a48ec95fa51ddf50aa0249a3798bbc898", null ],
-    [ "_vilebranchSpeakerGUID", "da/d35/a14759.html#a07cff6b252eb9b08855bc8bd7e5d7735", null ]
+    [ "HandleOnHit", "da/d35/a14759.html#a561799e6241b1fe17cd09f17c447107b", null ],
+    [ "PrepareSpellScript", "da/d35/a14759.html#ad98ba2831e93bd601b51a5c6a7e8441d", null ],
+    [ "Register", "da/d35/a14759.html#ad9b601b73631285cb5a79e30dfe4a8cc", null ],
+    [ "Validate", "da/d35/a14759.html#adb339686c5e9dcb298712455dc8435bf", null ]
 ];

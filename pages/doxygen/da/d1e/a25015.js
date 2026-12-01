@@ -1,8 +1,7 @@
 var a25015 =
 [
-    [ "AfterApply", "da/d1e/a25015.html#a9c2591beacd941893338109719c03e3f", null ],
-    [ "AfterRemove", "da/d1e/a25015.html#a0be2a66b615dd926de7073392a8e5062", null ],
-    [ "PrepareAuraScript", "da/d1e/a25015.html#a4763d0c69c12611244f68ba5a5b1ccce", null ],
-    [ "Register", "da/d1e/a25015.html#a36fb81d0bf4cf92773db60a70de52dda", null ],
-    [ "Validate", "da/d1e/a25015.html#a86b51ec85105b0396972f0c3d7b770c1", null ]
+    [ "CalculateAmount", "da/d1e/a25015.html#a44c3c1c97f0b87b261614e7eb0ce7d4d", null ],
+    [ "PrepareAuraScript", "da/d1e/a25015.html#aaf070525419cc8af56cd0002bbef2391", null ],
+    [ "Register", "da/d1e/a25015.html#ad37c82f88ebfb8c68aef2e574c0c4dcf", null ],
+    [ "Validate", "da/d1e/a25015.html#a3b8d5d04ec015240d941790bd02598f8", null ]
 ];

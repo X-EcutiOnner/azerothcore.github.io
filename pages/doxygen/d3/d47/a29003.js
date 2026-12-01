@@ -1,8 +1,5 @@
 var a29003 =
 [
-    [ "areaTriggerText", "d3/d47/a29003.html#a32bb8c4a4defce661d108627e25b645a", null ],
-    [ "Difficulty", "d3/d47/a29003.html#add8ed75cd6aaa3412e6222b869bb4113", null ],
-    [ "MapId", "d3/d47/a29003.html#aa107ad302ec2aa3ce2289ba392e1c32e", null ],
-    [ "maxPlayers", "d3/d47/a29003.html#a7ab33229ffee11a27861439053c79831", null ],
-    [ "resetTime", "d3/d47/a29003.html#a891a741efb049b51996e1a6110efc52d", null ]
+    [ "go_transport_the_iron_eagle", "d3/d47/a29003.html#aba17edc2e3ac8e1b9996116c6f9bdc6f", null ],
+    [ "EventInform", "d3/d47/a29003.html#af1970d07730ab0e5f688200289f48b69", null ]
 ];

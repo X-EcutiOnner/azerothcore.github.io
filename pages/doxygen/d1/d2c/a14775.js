@@ -1,6 +1,6 @@
 var a14775 =
 [
-    [ "npc_brewfest_keg_reciver", "d1/d2c/a14775.html#af12e7608f3f715650e6c265ac18920e4", null ],
-    [ "MoveInLineOfSight", "d1/d2c/a14775.html#ae719a770598c6347d4ee6b9e77d30eae", null ],
-    [ "sGossipSelect", "d1/d2c/a14775.html#ad56ba9921e94cbd4ba1d6c1ddd1efe24", null ]
+    [ "npc_ohganAI", "d9/d29/a14779.html", "d9/d29/a14779" ],
+    [ "npc_ohgan", "d1/d2c/a14775.html#ae391f2b36c68952ca5eaf773c29cbcad", null ],
+    [ "GetAI", "d1/d2c/a14775.html#a129dc2fcd449850403e0dcb99725da90", null ]
 ];

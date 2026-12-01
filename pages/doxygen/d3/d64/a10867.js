@@ -1,7 +1,10 @@
 var a10867 =
 [
-    [ "InstanceMapScript", "d3/d64/a10867.html#a4efcd2ea9d4bd654b7454cd55541af14", null ],
-    [ "checkValidity", "d3/d64/a10867.html#a221dd91e2d2f761e66d990a6cae42306", null ],
-    [ "GetInstanceScript", "d3/d64/a10867.html#aa5a9acfc5a7c81a4953fe0e296f9bcc8", null ],
-    [ "IsDatabaseBound", "d3/d64/a10867.html#ab77651bb427813a7e119057c3dc53ca8", null ]
+    [ "ArenaTeamScript", "d3/d64/a10867.html#adc9b99bd34d10fc966b0d5ce3af54469", null ],
+    [ "IsDatabaseBound", "d3/d64/a10867.html#a4d30f94084ae63eadd952c05b13f3ff4", null ],
+    [ "OnGetArenaPoints", "d3/d64/a10867.html#aa4b2d40921443cefee2775da6ca31b3e", null ],
+    [ "OnGetSlotByType", "d3/d64/a10867.html#a1ff67b327073bb8ebf10e7fddce92835", null ],
+    [ "OnQueueIdToArenaType", "d3/d64/a10867.html#a2a26e8c87c5fa7e85eb2f0517ced29e8", null ],
+    [ "OnSetArenaMaxPlayersPerTeam", "d3/d64/a10867.html#a776548946a09dcb3e76bd97f3c425e7f", null ],
+    [ "OnTypeIDToQueueID", "d3/d64/a10867.html#abcdd905b695f926e503db610d80ada3c", null ]
 ];

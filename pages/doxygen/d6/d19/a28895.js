@@ -1,5 +1,6 @@
 var a28895 =
 [
-    [ "go_transport_the_purple_princess", "d6/d19/a28895.html#ab0c79197964857d578036693a2c18e8a", null ],
-    [ "EventInform", "d6/d19/a28895.html#ac5b73f1bea180797169138f8e9228783", null ]
+    [ "npc_stable_masterAI", "df/d8a/a28899.html", "df/d8a/a28899" ],
+    [ "npc_stable_master", "d6/d19/a28895.html#ad327340f47e10bec7f077192227b0899", null ],
+    [ "GetAI", "d6/d19/a28895.html#a7e34e18d2dad465eb88b0388fa830490", null ]
 ];

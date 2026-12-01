@@ -1,6 +1,10 @@
 var a26247 =
 [
-    [ "HandleTriggerSpell", "d3/d14/a26247.html#a2c9f565aec4c42900037dd387549df18", null ],
-    [ "PrepareAuraScript", "d3/d14/a26247.html#a5864bbba50001cdb84b0015d08134c56", null ],
-    [ "Register", "d3/d14/a26247.html#a5a41ac9e41201ec3defc05c324a792c9", null ]
+    [ "spell_item_defibrillate", "d3/d14/a26247.html#ab64fdd36fc646ca0bcb2010380199ede", null ],
+    [ "HandleScript", "d3/d14/a26247.html#a7abbc5b8e5c5231d5c6809c45b815b69", null ],
+    [ "PrepareSpellScript", "d3/d14/a26247.html#a6a7ad6c9bb9bee3b093bd06b1b259468", null ],
+    [ "Register", "d3/d14/a26247.html#ad2faa26a2874f68e8e419e59cafbf10b", null ],
+    [ "Validate", "d3/d14/a26247.html#ad871a6bef7ba074f32abe1bf062dffe1", null ],
+    [ "_chance", "d3/d14/a26247.html#a680092f30ebc6b322e5d01a1100b308c", null ],
+    [ "_failSpell", "d3/d14/a26247.html#a4cb3e7f0b0b85c57f27fe2f3ab70647b", null ]
 ];

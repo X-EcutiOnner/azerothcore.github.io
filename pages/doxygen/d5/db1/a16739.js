@@ -1,7 +1,6 @@
 var a16739 =
 [
-    [ "OnApply", "d5/db1/a16739.html#ad072d243dd148e1b34aea29a2e5d175e", null ],
-    [ "PrepareAuraScript", "d5/db1/a16739.html#ae657ceca517aa3f725ba72c18ddbaf1c", null ],
-    [ "Register", "d5/db1/a16739.html#a4eab0bd70eb884f7736e90f9001d3cc7", null ],
-    [ "Validate", "d5/db1/a16739.html#a2c9e4d82bd25f439e01a05700563b122", null ]
+    [ "boss_general_zarithrianAI", "d4/d8c/a16743.html", "d4/d8c/a16743" ],
+    [ "boss_general_zarithrian", "d5/db1/a16739.html#a030c53b6ef1d75027ddfd298d49ab330", null ],
+    [ "GetAI", "d5/db1/a16739.html#a22ba4e0769dd9404ae043fb9c16233ff", null ]
 ];

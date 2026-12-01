@@ -1,5 +1,6 @@
 var a28503 =
 [
-    [ "go_massive_seaforium_charge", "de/ddd/a28503.html#adae43b764f237932923cd18207e4d23c", null ],
-    [ "OnGossipHello", "de/ddd/a28503.html#a187e28c773ad904f245d11d3f5b9d7e3", null ]
+    [ "go_bear_trapAI", "de/ddf/a28507.html", "de/ddf/a28507" ],
+    [ "go_bear_trap", "de/ddd/a28503.html#a6301aa23009ac2599fc37b81bb3a0750", null ],
+    [ "GetAI", "de/ddd/a28503.html#afb882fd4cc2e4379bb8d5afff210a679", null ]
 ];

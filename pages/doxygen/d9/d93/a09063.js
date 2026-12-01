@@ -1,10 +1,6 @@
 var a09063 =
 [
-    [ "EquipmentSet", "d9/d93/a09063.html#acd3085c12c795daceae86e94448109e2", null ],
-    [ "Guid", "d9/d93/a09063.html#aae529ea61a2ad4f114b6a108564f5474", null ],
-    [ "IconName", "d9/d93/a09063.html#a40233dfcc23f125ff88693d6c7d7fab5", null ],
-    [ "IgnoreMask", "d9/d93/a09063.html#af116e824d23f000f424f3b261618e827", null ],
-    [ "Items", "d9/d93/a09063.html#a113e6e5883afe38d446a6d435cd34a01", null ],
-    [ "Name", "d9/d93/a09063.html#a2b4691a1b44ae47e7d3c2e63f88d78ba", null ],
-    [ "state", "d9/d93/a09063.html#a7e2270a6041dda26f8bc7f8c82597e7f", null ]
+    [ "Autocast", "d9/d93/a09063.html#a67fbff928f7496ee067344bcdff5dcc7", null ],
+    [ "Entry", "d9/d93/a09063.html#aa5330ff405d3eb140e85d7a5f41636db", null ],
+    [ "Spell", "d9/d93/a09063.html#a3a25c7994ec0f43dbe0e41fc0c2a83cf", null ]
 ];

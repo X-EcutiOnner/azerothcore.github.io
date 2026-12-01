@@ -1,6 +1,7 @@
 var a16359 =
 [
-    [ "HandleOpenLock", "dd/d29/a16359.html#a32bfb203e9ecfbcfa75f6c3e7a17fade", null ],
-    [ "PrepareSpellScript", "dd/d29/a16359.html#a646a42455b6a46c9f7cbb4b0229122cd", null ],
-    [ "Register", "dd/d29/a16359.html#a5dcac6f609ec93074ec3ce195101f592", null ]
+    [ "npc_wizzlecrank_shredderAI", "d8/d62/a16363.html", "d8/d62/a16363" ],
+    [ "npc_wizzlecrank_shredder", "dd/d29/a16359.html#a56a29a61d6f1a5981019f6c059b4da64", null ],
+    [ "GetAI", "dd/d29/a16359.html#a5c42cc6d8cf2642333731138077af66e", null ],
+    [ "OnQuestAccept", "dd/d29/a16359.html#afcd5aaea5234b6510825d9ce5e809aa6", null ]
 ];

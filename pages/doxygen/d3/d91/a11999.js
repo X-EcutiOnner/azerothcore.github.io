@@ -1,7 +1,7 @@
 var a11999 =
 [
-    [ "DiminishDurationLimit", "d3/d91/a11999.html#a18e94b40a8746c854b2fcca37ceb14f6", null ],
-    [ "DiminishGroup", "d3/d91/a11999.html#ad48e4fbc6984602d0196accea51867de", null ],
-    [ "DiminishMaxLevel", "d3/d91/a11999.html#a4b04f3f569b5b73d2f8a9eda429c3f5d", null ],
-    [ "DiminishReturnType", "d3/d91/a11999.html#a64a6fc19521245f1145ab6c769175803", null ]
+    [ "DynObjAura", "d3/d91/a11999.html#aef75bb5d60c10ac63821b0e9baf6eb7a", null ],
+    [ "FillTargetMap", "d3/d91/a11999.html#af8e36643ed675ff5652e4665bee9b0c3", null ],
+    [ "Remove", "d3/d91/a11999.html#ada3f65b4a817e2337da43da437b93a3b", null ],
+    [ "Aura::Create", "d3/d91/a11999.html#ae2c0fdfb409846fec5e861de60797112", null ]
 ];

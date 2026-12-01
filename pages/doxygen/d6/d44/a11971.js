@@ -1,9 +1,8 @@
 var a11971 =
 [
-    [ "WorldObjectSpellAreaTargetCheck", "d6/d44/a11971.html#a27df2d4c2d8c39b06a3e11681e16876e", null ],
-    [ "operator()", "d6/d44/a11971.html#a36a7194e3ffbdc2ea1c4bd5ed5997da4", null ],
-    [ "_position", "d6/d44/a11971.html#a680c45dd148161657da011a1772375ca", null ],
-    [ "_range", "d6/d44/a11971.html#a4ee3762b4a7f35d252cbb5337d61d92c", null ],
-    [ "_referenceType", "d6/d44/a11971.html#a87252b8b2dd0d38417c236718aadaa98", null ],
-    [ "_searchReason", "d6/d44/a11971.html#aad544cdfe9423a7967dfed64aeaed995", null ]
+    [ "SkillExtraItemEntry", "d6/d44/a11971.html#a3f7a8bc0b81407e7d5567c7da3e65ec5", null ],
+    [ "SkillExtraItemEntry", "d6/d44/a11971.html#a39a44cb09912cb0a15a5dd3b18787d16", null ],
+    [ "additionalCreateChance", "d6/d44/a11971.html#a299d886468e9caf22f9d6ce80a64c247", null ],
+    [ "newMaxOrEntry", "d6/d44/a11971.html#adfda967d36154b039495f0b289a5c9d1", null ],
+    [ "requiredSpecialization", "d6/d44/a11971.html#a0ba0ba6f012a10b717ca4e6c2f46cf26", null ]
 ];

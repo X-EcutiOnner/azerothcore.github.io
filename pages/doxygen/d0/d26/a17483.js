@@ -1,8 +1,11 @@
 var a17483 =
 [
-    [ "npc_hor_risen_witch_doctor", "d0/d26/a17483.html#a68e2913f88427b1d6cb35351d9b749a0", null ],
-    [ "JustDied", "d0/d26/a17483.html#ac742da67a5624aebdbbbdc51378cfc82", null ],
-    [ "JustEngagedWith", "d0/d26/a17483.html#ae612bec2e909abb2574298f4a34116f3", null ],
-    [ "Reset", "d0/d26/a17483.html#a63b9343146a8c950f5d31f21cd5f4838", null ],
-    [ "UpdateAI", "d0/d26/a17483.html#a87948e1bac92033fa700e1c0ce27cbf5", null ]
+    [ "npc_ghostly_priest", "d0/d26/a17483.html#a154f4a7f9cd3c4088eada04c44f66f2b", null ],
+    [ "AttackStart", "d0/d26/a17483.html#acbc2eb708773500136deebb8542d36aa", null ],
+    [ "DoAction", "d0/d26/a17483.html#a0687e1c766c89b8b90cb620a4a2bef6d", null ],
+    [ "EnterEvadeMode", "d0/d26/a17483.html#ac944330e3834bd4c65e30c595752746c", null ],
+    [ "JustDied", "d0/d26/a17483.html#ae7ef06904aa2039d3552a2a62b846042", null ],
+    [ "JustEngagedWith", "d0/d26/a17483.html#ada930b20b8f3b07f2da7bfa44025ed32", null ],
+    [ "Reset", "d0/d26/a17483.html#a3bb7596f2a15c76eeb8f2b79fab8ddf1", null ],
+    [ "UpdateAI", "d0/d26/a17483.html#a3722469ea1445f7dbaf834853a9ed654", null ]
 ];

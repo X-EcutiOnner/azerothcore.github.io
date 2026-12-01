@@ -1,11 +1,5 @@
 var a28675 =
 [
-    [ "npc_air_force_botsAI", "d2/d4c/a28675.html#a062eb272826d52ffd9b72054f970b761", null ],
-    [ "GetSummonedGuard", "d2/d4c/a28675.html#ac4f39049ba15caf314939f12b82ccd05", null ],
-    [ "MoveInLineOfSight", "d2/d4c/a28675.html#a474231c0ce93b4db0789bcc8f6767c19", null ],
-    [ "Reset", "d2/d4c/a28675.html#a016911d354f3b00e2db3e4f3722cda7f", null ],
-    [ "SummonGuard", "d2/d4c/a28675.html#a8da57471dfa875f55f52c3d2b068a0f3", null ],
-    [ "SpawnAssoc", "d2/d4c/a28675.html#a6f2f7ffd24dd32780c441fd6ce29dfbf", null ],
-    [ "SpawnedFactionTemplate", "d2/d4c/a28675.html#a1cf2c5c3c7f3f0669f14f4543dbfd5dc", null ],
-    [ "SpawnedGUID", "d2/d4c/a28675.html#a3c8ae595a3b4a436c2f94aa84cb9ee56", null ]
+    [ "item_generic_limit_chance_above_60", "d2/d4c/a28675.html#abc18809810f0a7668020d01c482be84b", null ],
+    [ "OnCastItemCombatSpell", "d2/d4c/a28675.html#aa34809cfd53edb6a77d3fa415a079d72", null ]
 ];

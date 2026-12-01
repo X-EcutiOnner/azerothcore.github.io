@@ -1,8 +1,13 @@
 var a23119 =
 [
-    [ "HandleEffectApply", "de/dfd/a23119.html#a94993441ef94f84c85aa10c693cf34fe", null ],
-    [ "HandleEffectRemove", "de/dfd/a23119.html#a047a1dd4bab33d7d5b2631c0862ba4b0", null ],
-    [ "PrepareAuraScript", "de/dfd/a23119.html#a0ced86fc2e108e7bba9727d26eac3ff3", null ],
-    [ "Register", "de/dfd/a23119.html#a0dbd8b0bc1dfad8bda0e48ab57b4db3f", null ],
-    [ "Validate", "de/dfd/a23119.html#a964637541cd64e64b4e02c00d36abf2d", null ]
+    [ "boss_illidari_council_memberAI", "de/dfd/a23119.html#ac32366dfad13cd37ced2428d041e25c9", null ],
+    [ "DamageTaken", "de/dfd/a23119.html#a1006bbdb6e39b6ceb52037e1b3cdb788", null ],
+    [ "DoAction", "de/dfd/a23119.html#a203310b84d71a24145b1c39e7faff182", null ],
+    [ "EnterEvadeMode", "de/dfd/a23119.html#a9bf2376cd75e0dc825de3839eda857eb", null ],
+    [ "JustDied", "de/dfd/a23119.html#a135c8e8f4113b1c9c05e5b26e61e639c", null ],
+    [ "JustEngagedWith", "de/dfd/a23119.html#a5c43bfb6e1781a83bfad36668ac724f2", null ],
+    [ "KilledUnit", "de/dfd/a23119.html#aa0cb7a373d521038e8e41e354f6bc3f7", null ],
+    [ "Reset", "de/dfd/a23119.html#a8e75d47f56d14d9b66d10b74c3479839", null ],
+    [ "events", "de/dfd/a23119.html#ad47a350f5ed066e04816e72961a80bd0", null ],
+    [ "instance", "de/dfd/a23119.html#adb11720cd0fd87a42b9a78490a70251e", null ]
 ];

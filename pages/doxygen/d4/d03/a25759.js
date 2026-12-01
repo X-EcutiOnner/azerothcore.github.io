@@ -1,7 +1,5 @@
 var a25759 =
 [
-    [ "HandleProc", "d4/d03/a25759.html#a8a66eb1c15d8da265deed2c8a8a9cd50", null ],
-    [ "PrepareAuraScript", "d4/d03/a25759.html#aa2fd33ce33d6882292ba8ee588743fd3", null ],
-    [ "Register", "d4/d03/a25759.html#ab09dcc534ebda11da4a2234ee82233a2", null ],
-    [ "Validate", "d4/d03/a25759.html#a33c8ed96d3d4efd8841c10af7b7bf470", null ]
+    [ "PrepareSpellScript", "d4/d03/a25759.html#a096ce1292821f201af5f294877ee25e0", null ],
+    [ "Register", "d4/d03/a25759.html#a804d6dec38ea4e59a72ed09882dc9e95", null ]
 ];

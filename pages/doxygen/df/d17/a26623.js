@@ -1,9 +1,7 @@
 var a26623 =
 [
-    [ "HandleAfterCast", "df/d17/a26623.html#afd2fbc51ac1e99789994021af36688f3", null ],
-    [ "HandleTriggerSpell", "df/d17/a26623.html#ae140ab00101f081454b55e12a7c54440", null ],
-    [ "Load", "df/d17/a26623.html#a3dbb3541f0ec3f614d1f18fd92f9bc03", null ],
-    [ "PrepareSpellScript", "df/d17/a26623.html#a7fd1a83dd49cee4f52913a40caf3ef88", null ],
-    [ "Register", "df/d17/a26623.html#a3e9d0ff0bd71ea6d87fb9a7edcfa9a1c", null ],
-    [ "_triggerSpellId", "df/d17/a26623.html#a9a3efd5cf45d15cf8112a82d33dca731", null ]
+    [ "HandleProc", "df/d17/a26623.html#a7bf47ecb24b3427dda1980f68b41cfe8", null ],
+    [ "PrepareAuraScript", "df/d17/a26623.html#a92468411049bd05eda99e676edefcf6e", null ],
+    [ "Register", "df/d17/a26623.html#a32ca1fb3bb75fb98cb8aec38adf54325", null ],
+    [ "Validate", "df/d17/a26623.html#a9a531733a3e7426a3bf6aa50ab86f4d9", null ]
 ];

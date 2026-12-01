@@ -1,4 +1,7 @@
 var a12051 =
 [
-    [ "cone_degrees", "d3/d62/a12051.html#a7de6ce8a79e37a3097d6eaa5e1bf2210", null ]
+    [ "WorldObjectSpellNearbyTargetCheck", "d3/d62/a12051.html#a221449b52f64ad03527f69a95f5b8b0f", null ],
+    [ "operator()", "d3/d62/a12051.html#a731ee07d028a5ee63ecd14321c83664d", null ],
+    [ "_position", "d3/d62/a12051.html#a7b19899dd015a73bd1ae4c71fa9ae79d", null ],
+    [ "_range", "d3/d62/a12051.html#abfec0df490876b2b83dcdee4da75a77f", null ]
 ];

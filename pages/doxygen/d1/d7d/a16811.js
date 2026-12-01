@@ -1,13 +1,10 @@
 var a16811 =
 [
-    [ "boss_eadricAI", "d1/d7d/a16811.html#a461043fe1bff0f5478e2a57504e7477c", null ],
-    [ "DamageTaken", "d1/d7d/a16811.html#a440899ffdeda7794ef4fa5530638eecc", null ],
-    [ "JustEngagedWith", "d1/d7d/a16811.html#a09a0cebcdffb00e37e9d60111c582669", null ],
-    [ "KilledUnit", "d1/d7d/a16811.html#a0bc5d9ba3f45460e62eebdad4e68b8bd", null ],
-    [ "MovementInform", "d1/d7d/a16811.html#aa20253b3f0aec2678b2e3b1c3a9d1a47", null ],
-    [ "Reset", "d1/d7d/a16811.html#a8776bc2937ed9dc4decd1e71929edf65", null ],
-    [ "SpellHit", "d1/d7d/a16811.html#aef7c66b9ff0a728c140899940a2d7e85", null ],
-    [ "UpdateAI", "d1/d7d/a16811.html#a38e8052f3e5d8d81bb4b79fb41717efb", null ],
-    [ "events", "d1/d7d/a16811.html#a5804ea238fd1c32201c3be943d2fe5ca", null ],
-    [ "pInstance", "d1/d7d/a16811.html#a43a8f2beebae9bb27ff03e0e9af2d36b", null ]
+    [ "spell_halion_marks_aura", "d1/d7d/a16811.html#a66f602bcf6a0a5e5cef2ac9dbc0f1807", null ],
+    [ "BeforeDispel", "d1/d7d/a16811.html#a48fb48567091c8fd9d365ea3ff8730cc", null ],
+    [ "OnRemove", "d1/d7d/a16811.html#a1c9fefecd33db13e06f267c41e6b0375", null ],
+    [ "PrepareAuraScript", "d1/d7d/a16811.html#acd5285ea5c378b31526440d263c54770", null ],
+    [ "Register", "d1/d7d/a16811.html#ac84d4ab83e56314ff15ee363cafd2feb", null ],
+    [ "_removeSpellId", "d1/d7d/a16811.html#aeef9d928c6a8739337251e144558b169", null ],
+    [ "_summonSpellId", "d1/d7d/a16811.html#a01e8677e4f55dbb55cca1bf16dec48b2", null ]
 ];

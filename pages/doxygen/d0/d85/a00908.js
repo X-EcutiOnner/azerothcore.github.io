@@ -1,6 +1,9 @@
 var a00908 =
 [
-    [ "GetDominantOtherSameSpellApp", "d0/d85/a00908.html#a35cf5d451332db8c1e4a11f23b11d0ec", null ],
-    [ "IsPaladinAuraDominant", "d0/d85/a00908.html#a2c54ebda028a15512cff94e01f9f92d8", null ],
-    [ "UPDATE_TARGET_MAP_INTERVAL", "d0/d85/a00908.html#a49c1eff45f8eb67e523f8593923a5df0", null ]
+    [ "FactionState", "d9/df4/a10803.html", "d9/df4/a10803" ],
+    [ "ReputationMgr", "dd/d19/a10807.html", "dd/d19/a10807" ],
+    [ "FactionStateList", "d0/d85/a00908.html#ad6532434415723ae38cfd01814db70c4", null ],
+    [ "ForcedReactions", "d0/d85/a00908.html#a7f488a06b2477791f620e975ea444f4e", null ],
+    [ "RepListID", "d0/d85/a00908.html#a5d6355bb0de767f549aeb8f1e6481624", null ],
+    [ "ReputationRankStrIndex", "d0/d85/a00908.html#a6fbbe7a01d0d6b56a15a773ad0199b5b", null ]
 ];

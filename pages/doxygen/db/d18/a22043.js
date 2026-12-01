@@ -1,11 +1,5 @@
 var a22043 =
 [
-    [ "npc_torturer_lecraftAI", "db/d18/a22043.html#a0886d83c8ab8b7db728928ecf922031b", null ],
-    [ "JustEngagedWith", "db/d18/a22043.html#ac6fa83aa5673bd6c90e128f06e56049e", null ],
-    [ "Reset", "db/d18/a22043.html#a13177e318e7777ecb13ba71c4f10f425", null ],
-    [ "SpellHit", "db/d18/a22043.html#a837805efcb6c99de55646a232f151ae8", null ],
-    [ "UpdateAI", "db/d18/a22043.html#a45919da006b0e767ec38810a6fcbac5d", null ],
-    [ "_events", "db/d18/a22043.html#a7879e11a94c32266ed11dc352ae7e802", null ],
-    [ "_playerGUID", "db/d18/a22043.html#ab792ceb52fe5c04851f69b9c2922822d", null ],
-    [ "_textCounter", "db/d18/a22043.html#aa7560f419ca1486efb9d6c3bda3cedf1", null ]
+    [ "at_q24545_frostmourne_cavern", "db/d18/a22043.html#a76e2d8424b5fcd037fabfa9b878d21e1", null ],
+    [ "OnTrigger", "db/d18/a22043.html#a9016ef31fde1bbcaf57a17e64ea8d503", null ]
 ];

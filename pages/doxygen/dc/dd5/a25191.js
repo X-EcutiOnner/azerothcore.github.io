@@ -1,6 +1,8 @@
 var a25191 =
 [
-    [ "CalculateAmount", "dc/dd5/a25191.html#a9e54ae3e90ee8bf0fab966a497f761b3", null ],
-    [ "PrepareAuraScript", "dc/dd5/a25191.html#a51f9c0f92100c02e1fe7d127fecd902f", null ],
-    [ "Register", "dc/dd5/a25191.html#a5c89e7e53a7f41665ff25d57df8f7afb", null ]
+    [ "CheckProc", "dc/dd5/a25191.html#a1b9f36ea8dae6ad947a75bbe23f7fc2d", null ],
+    [ "HandleProc", "dc/dd5/a25191.html#a506420e3e109bf8f4e7c83b101c80c3c", null ],
+    [ "PrepareAuraScript", "dc/dd5/a25191.html#a5e81587c47cbb6f331b6d5f8f22d7616", null ],
+    [ "Register", "dc/dd5/a25191.html#a38de7578466df47ebe6fc7b5bfab616b", null ],
+    [ "Validate", "dc/dd5/a25191.html#ad81044da0924211cbbaccc671839983c", null ]
 ];

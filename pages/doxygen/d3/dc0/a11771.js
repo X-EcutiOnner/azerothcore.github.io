@@ -1,12 +1,10 @@
 var a11771 =
 [
-    [ "OpcodeTable", "df/d84/a05115.html#gacb286fdd22f1781abfb0d820b1f345aa", null ],
-    [ "OpcodeTable", "df/d84/a05115.html#ga0d719536cf746ad04a8ecc4fcca4a869", null ],
-    [ "~OpcodeTable", "df/d84/a05115.html#gac4e0724e0795156122c4fd8f07ade628", null ],
-    [ "Initialize", "df/d84/a05115.html#gac64814869d378e5bb7fa18144693fac1", null ],
-    [ "operator=", "df/d84/a05115.html#ga2153d4fe6b752cc2269cbfec7e8c3c84", null ],
-    [ "operator[]", "df/d84/a05115.html#gaa2cde2ecf8628ce12487ec9ce8fa37d1", null ],
-    [ "ValidateAndSetClientOpcode", "df/d84/a05115.html#ga95313e8e04ed3ab47f7104db9cf1db09", null ],
-    [ "ValidateAndSetServerOpcode", "df/d84/a05115.html#ga42b9c6fd72c2f463ab5cb3fb562151b6", null ],
-    [ "_internalTableClient", "df/d84/a05115.html#ga8c0d7f9f6248f9652fd8b8021b9a7677", null ]
+    [ "QuestUpdateAddKill", "d3/dc0/a11771.html#ac6e44b351690b0a24565a13cad87ec89", null ],
+    [ "Write", "d3/dc0/a11771.html#a6f2392423f15178d7a07665a808e6e64", null ],
+    [ "CreatureEntry", "d3/dc0/a11771.html#abc41116b77ad21277dbf88b7c904bfe7", null ],
+    [ "CurrentCount", "d3/dc0/a11771.html#a6427713c318210153964d9ee29df155b", null ],
+    [ "ObjectiveGuid", "d3/dc0/a11771.html#a00e241b298e0351d26c59ac59df3ad62", null ],
+    [ "QuestId", "d3/dc0/a11771.html#a9f7eccb75e106acd2d8a1372aa85fd4f", null ],
+    [ "RequiredCount", "d3/dc0/a11771.html#a0a1a4435755f778bb263ad65d305a5e9", null ]
 ];

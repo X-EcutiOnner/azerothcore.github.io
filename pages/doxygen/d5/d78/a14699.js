@@ -1,6 +1,5 @@
 var a14699 =
 [
-    [ "LaunchHit", "d5/d78/a14699.html#a10bb54a1a0cd992e9e944870684f3a21", null ],
-    [ "PrepareSpellScript", "d5/d78/a14699.html#a95e85ecfcc5b72c250a0bc184b1d32a7", null ],
-    [ "Register", "d5/d78/a14699.html#a19c6111ea0c3506ddc2d8459c192f04f", null ]
+    [ "at_zulgurub_temple_speech", "d5/d78/a14699.html#ab727ad7cb7f0a0e8309bbab233766cde", null ],
+    [ "_OnTrigger", "d5/d78/a14699.html#a6176a8a2391baf320186868a2e8671ac", null ]
 ];

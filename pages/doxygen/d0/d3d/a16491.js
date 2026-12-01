@@ -1,20 +1,11 @@
 var a16491 =
 [
-    [ "boss_hadronox", "d0/d3d/a16491.html#a5f99247a1eb3ca11741c656db9f91864", null ],
-    [ "DamageTaken", "d0/d3d/a16491.html#a4c74557d814776061fe6df4c234885f1", null ],
-    [ "DoAction", "d0/d3d/a16491.html#a822059f4efa5e311bf3f79698ed3aa6e", null ],
-    [ "GetData", "d0/d3d/a16491.html#a9666b5af984f15afd52b9a81a12fd334", null ],
-    [ "IsInCombatWithPlayer", "d0/d3d/a16491.html#a00d15de04d2f63c71b762d8c05161295", null ],
-    [ "JustEngagedWith", "d0/d3d/a16491.html#a0ecc876405753200c1c2fe575635ffb0", null ],
-    [ "JustSummoned", "d0/d3d/a16491.html#a3a5680abcef0529dcfca6c27f42f8f61", null ],
-    [ "KilledUnit", "d0/d3d/a16491.html#a721fabc47cb7416879e73e143898ddef", null ],
-    [ "MoveDownRamp", "d0/d3d/a16491.html#aeef83df3c0736575a709d7588e726cf7", null ],
-    [ "MovementInform", "d0/d3d/a16491.html#a5e7c5226b0fb26a3c2d75726d5323af6", null ],
-    [ "Reset", "d0/d3d/a16491.html#a0d73acbe4061d48c2c5deb4203d0c9fb", null ],
-    [ "SummonCrusherPack", "d0/d3d/a16491.html#ab58a7949dd4797849cf98152e541b9a9", null ],
-    [ "SummonedCreatureEvade", "d0/d3d/a16491.html#a23fb17d6eb7a03e7efe0bffb28adee0c", null ],
-    [ "UpdateAI", "d0/d3d/a16491.html#aef361a41c7a3db94c00b594dd82ffabd", null ],
-    [ "_crushersLeft", "d0/d3d/a16491.html#a386cafa7de8fcaf6ac5d823af01fc443", null ],
-    [ "_doorsWebbed", "d0/d3d/a16491.html#a1515f5161e04e97734c538d7dede2902", null ],
-    [ "_lastPlayerCombatState", "d0/d3d/a16491.html#a0cd1b2eae097b327e845e5a3038c6342", null ]
+    [ "boss_amanitar", "d0/d3d/a16491.html#a660bdf8dd64bbffda4ee1ec603c41402", null ],
+    [ "EnterEvadeMode", "d0/d3d/a16491.html#a6b3cf0ea01ce34b4281116ca8387732d", null ],
+    [ "JustDied", "d0/d3d/a16491.html#a138049712649ff414950d9d0ca05d712", null ],
+    [ "JustEngagedWith", "d0/d3d/a16491.html#abdb9931da725ddbdbf951770fd230245", null ],
+    [ "Reset", "d0/d3d/a16491.html#aab3faca4526947a72d8ca049a605f5be", null ],
+    [ "SummonedCreatureDespawn", "d0/d3d/a16491.html#a4b9dccf5b2fe46ac9f6d5eab54ba5d43", null ],
+    [ "SummonMushroom", "d0/d3d/a16491.html#afc5b4942931f6020b2894b901650fc35", null ],
+    [ "_mushroomsDeque", "d0/d3d/a16491.html#a4ba2415d6134cdc435114cd3af235b6d", null ]
 ];

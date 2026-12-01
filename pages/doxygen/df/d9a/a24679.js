@@ -1,8 +1,8 @@
 var a24679 =
 [
-    [ "CheckProc", "df/d9a/a24679.html#a2a008e6d73c39d789aa176e9e5872544", null ],
-    [ "HandleProc", "df/d9a/a24679.html#abd05fec42193d2de8f42e95d8c90d8ca", null ],
-    [ "PrepareAuraScript", "df/d9a/a24679.html#a0c1452114b1f5698bf87024f66663546", null ],
-    [ "Register", "df/d9a/a24679.html#a83bcce64d93f0eaf286bbfd17062832e", null ],
-    [ "Validate", "df/d9a/a24679.html#ad160e59cf489a1d2fbaa11b1e919826a", null ]
+    [ "npc_pet_gen_valkyr_guardian", "df/d9a/a24679.html#a546f0b0b4273de8216e9f688c2d68209", null ],
+    [ "InitializeAI", "df/d9a/a24679.html#ac32c8bb1e1014015a0ab92417bbc78a9", null ],
+    [ "OwnerAttacked", "df/d9a/a24679.html#a7f0bcedd78d88cdc802ba66c0ff7d927", null ],
+    [ "UpdateAI", "df/d9a/a24679.html#a9a5a233763365c6cca5618459a23a816", null ],
+    [ "targetCheck", "df/d9a/a24679.html#aa530b6b6415c85cd76f44d625329c2fb", null ]
 ];

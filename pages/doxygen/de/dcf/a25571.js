@@ -1,6 +1,6 @@
 var a25571 =
 [
-    [ "PrepareSpellScript", "de/dcf/a25571.html#abb178100d4e5fa4032118f86aa34127d", null ],
-    [ "Register", "de/dcf/a25571.html#a50e902cc281b909259097a8bed5651f2", null ],
-    [ "RemoveVehicleAuras", "de/dcf/a25571.html#a4ec803f3164d6e38ddf10f4a0ca392e0", null ]
+    [ "HandleDummy", "de/dcf/a25571.html#a0bcbef8a2d5978498556a217ac618fed", null ],
+    [ "PrepareSpellScript", "de/dcf/a25571.html#a5901c22f3a10fdbd21d934f5cb8cd76d", null ],
+    [ "Register", "de/dcf/a25571.html#a2c6d9c273a3d281dacefc20970912166", null ]
 ];

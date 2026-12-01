@@ -1,6 +1,7 @@
 var a16507 =
 [
-    [ "npc_anub_ar_crusher_crypt_fiend", "d3/deb/a16507.html#a89abbce738f115c26dae9dacb065cc3d", null ],
-    [ "DoEngagedWith", "d3/deb/a16507.html#a20cdbe7eb580cd9f9763019d8927182f", null ],
-    [ "DoEvent", "d3/deb/a16507.html#a276eca6e65b32905f6919d49530ccc2f", null ]
+    [ "npc_ahnkahar_nerubian", "d3/deb/a16507.html#ae18cdf09bae50751e266e95caf165f8e", null ],
+    [ "Reset", "d3/deb/a16507.html#a387831015ec8e4bc65cff8c8550bb176", null ],
+    [ "UpdateAI", "d3/deb/a16507.html#a9a773127e4f94bcdf142718355eae0e8", null ],
+    [ "uiSprintTimer", "d3/deb/a16507.html#a27a6f57a6b145cc595896d1ad453064f", null ]
 ];

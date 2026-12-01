@@ -1,8 +1,6 @@
 var a26215 =
 [
-    [ "OnRemove", "d4/d44/a26215.html#a645e869079e711a87f1a957b42a35e98", null ],
-    [ "OnStackChange", "d4/d44/a26215.html#adea8a4a7140e2f9fd4a44ef2a7b4d85b", null ],
-    [ "PrepareAuraScript", "d4/d44/a26215.html#a5f9e9d07879705917e1cd261808f0a8f", null ],
-    [ "Register", "d4/d44/a26215.html#ac86068a892255e38244c487a7456cd9f", null ],
-    [ "Validate", "d4/d44/a26215.html#a74cb62725d939000a1c4ab32b4f4335f", null ]
+    [ "HandleOnEffectHit", "d4/d44/a26215.html#a07157e7255d52acf6eb5d5e5c17e2190", null ],
+    [ "PrepareSpellScript", "d4/d44/a26215.html#a0b2fd34dda3b23b574f6a5a0c4435006", null ],
+    [ "Register", "d4/d44/a26215.html#a59c6a1618faa5a44e1c37337b39a3cba", null ]
 ];

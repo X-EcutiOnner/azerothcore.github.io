@@ -1,7 +1,7 @@
 var a13163 =
 [
-    [ "HandlePeriodic", "d1/da2/a13163.html#a5651e7ecab22d2286f85e56b8eccc003", null ],
-    [ "PrepareAuraScript", "d1/da2/a13163.html#a5dca8e116c05d11961cbd7995314441e", null ],
-    [ "Register", "d1/da2/a13163.html#a5972e66a8c05c5ae64e6666d0f35cb6e", null ],
-    [ "Validate", "d1/da2/a13163.html#a689b93dcf39828f507ef2b7f72d1ca01", null ]
+    [ "HandleDummy", "d1/da2/a13163.html#a2299a8b99013fb9f9c2b8e81cfc541cc", null ],
+    [ "PrepareSpellScript", "d1/da2/a13163.html#ad07165f81a7f407c716f90691ecb9817", null ],
+    [ "Register", "d1/da2/a13163.html#a28fb28ca049b87dd76fddc3af222fd9c", null ],
+    [ "Validate", "d1/da2/a13163.html#a8ce6773c7d0fd501fa7b26f04fd22796", null ]
 ];

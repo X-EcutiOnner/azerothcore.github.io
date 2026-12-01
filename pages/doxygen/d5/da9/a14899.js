@@ -1,11 +1,9 @@
 var a14899 =
 [
-    [ "npc_high_oracle_soo_roo", "d5/da9/a14899.html#a86f5f3c3869e9fa7afcfc9425dfdfdde", null ],
-    [ "MoveInLineOfSight", "d5/da9/a14899.html#ae3b4da2d6b888cf6325bb93b3fdbde7f", null ],
-    [ "Reset", "d5/da9/a14899.html#a89a60a83a46e0095045b2353e50483ed", null ],
-    [ "UpdateAI", "d5/da9/a14899.html#ac22cfa519e478da643a51ae887f306fd", null ],
-    [ "orphanGUID", "d5/da9/a14899.html#acd6636eb290a2fe4470b04d467ff7fa1", null ],
-    [ "phase", "d5/da9/a14899.html#abeec923d25d21773f9d8f8ba1deb0148", null ],
-    [ "playerGUID", "d5/da9/a14899.html#a329832491f86c6fcc9ccc4c98b19991e", null ],
-    [ "timer", "d5/da9/a14899.html#aa5238d3ee361374681947de874391a1f", null ]
+    [ "HandleEffectPeriodic", "d5/da9/a14899.html#a798c8ddfc71e703bfe1e3c1f2d926cef", null ],
+    [ "HandleEffectRemove", "d5/da9/a14899.html#a96ed7366e568b70e82d622586740aa56", null ],
+    [ "Load", "d5/da9/a14899.html#a85cbc44e586330e2adfc0656a428bd7b", null ],
+    [ "PrepareAuraScript", "d5/da9/a14899.html#abd1f851112a50b79e815cdd894275bab", null ],
+    [ "Register", "d5/da9/a14899.html#aa3cd85aed063017c4737e7660fa81f37", null ],
+    [ "questTick", "d5/da9/a14899.html#ae2980e5f4934ce2ba5b755b7d45fab82", null ]
 ];

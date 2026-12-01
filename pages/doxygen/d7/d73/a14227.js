@@ -1,6 +1,6 @@
 var a14227 =
 [
-    [ "ModDestHeight", "d7/d73/a14227.html#ae5e63f8d6e9e3fa05a82cd5708b44527", null ],
-    [ "PrepareSpellScript", "d7/d73/a14227.html#a7447499330dc583210b7a172265dbb69", null ],
-    [ "Register", "d7/d73/a14227.html#a75e577bbe27b2742f6209b7d295dcafa", null ]
+    [ "npc_rinjiAI", "db/d37/a14231.html", "db/d37/a14231" ],
+    [ "npc_rinji", "d7/d73/a14227.html#af89b9c77b1a57dc506de0398a0d4b957", null ],
+    [ "GetAI", "d7/d73/a14227.html#a5457ac00ce0b195752640358b912af10", null ]
 ];

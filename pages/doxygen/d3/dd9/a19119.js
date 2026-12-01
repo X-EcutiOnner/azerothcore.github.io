@@ -1,13 +1,6 @@
 var a19119 =
 [
-    [ "npc_highlord_tirion_fordringAI", "d3/dd9/a19119.html#a8852f9196a6609f317b6113ac2eee9ee", null ],
-    [ "Reset", "d3/dd9/a19119.html#a80051b1b2a663997304b1754a3f9ff25", null ],
-    [ "SetData", "d3/dd9/a19119.html#a5642aab7afc50a7494c43ae7a130d571", null ],
-    [ "UpdateAI", "d3/dd9/a19119.html#ac3c8dc2e5bf6e0c3f380f395a785ad49", null ],
-    [ "_bolvarFordragon", "d3/dd9/a19119.html#a8e8ae990a6e70a70ce6de3a13300261c", null ],
-    [ "_damnedKills", "d3/dd9/a19119.html#a56e035884d2ab94629c133efc1fc8feb", null ],
-    [ "_events", "d3/dd9/a19119.html#a8d8d6f1b8dc65b28a8117426e3767762", null ],
-    [ "_factionNPC", "d3/dd9/a19119.html#acf9a436edcbfe3fcf47f56c5cf90cfb2", null ],
-    [ "_instance", "d3/dd9/a19119.html#acd16d6200b08df23576aa9ccbb060d31", null ],
-    [ "_theLichKing", "d3/dd9/a19119.html#afbe85d7002e34cfcb9414f2beda4e0a2", null ]
+    [ "HandleScript", "d3/dd9/a19119.html#a567509ccadbc74b3ba9e420f08a0c2b4", null ],
+    [ "PrepareSpellScript", "d3/dd9/a19119.html#aac5f2cb3e5f498ae46598e95eece825d", null ],
+    [ "Register", "d3/dd9/a19119.html#a11c40abf4db37e1498b1a7ee5089f083", null ]
 ];

@@ -1,6 +1,7 @@
 var a27395 =
 [
-    [ "PrepareSpellScript", "d4/d81/a27395.html#ac0322966abdb57fbe19c3e2117caa56b", null ],
-    [ "Register", "d4/d81/a27395.html#a7ddfa827654b6bb0a11aaddf41dc62f9", null ],
-    [ "SetDest", "d4/d81/a27395.html#ad1012e0f8ae1cf2ff18d886e10d6fca6", null ]
+    [ "HandleEffectApply", "d4/d81/a27395.html#a475d0bab96e226853368be3b68c5a2d3", null ],
+    [ "HandleEffectRemove", "d4/d81/a27395.html#aa22a095e40789ac562a64c20d7eadb28", null ],
+    [ "PrepareAuraScript", "d4/d81/a27395.html#a2b06b0dc1a4c2f5b5e4657e11a097660", null ],
+    [ "Register", "d4/d81/a27395.html#a91e75a059828a30d509fd22be19048f8", null ]
 ];

@@ -1,10 +1,7 @@
 var a26679 =
 [
-    [ "CheckProc", "d0/d11/a26679.html#a787008462dce35eb27deda41301b146d", null ],
-    [ "HandleProc", "d0/d11/a26679.html#a5b791c7cb8dae574fef801ce42dc6aa1", null ],
-    [ "Load", "d0/d11/a26679.html#a9760351c28f5f9948f0b64ae2ca91c24", null ],
-    [ "PrepareAuraScript", "d0/d11/a26679.html#ab3d5e71597c67ec0aed70f7e5d2319ac", null ],
-    [ "Register", "d0/d11/a26679.html#aa4ef731870355dc386fcd07c5f19d090", null ],
-    [ "Validate", "d0/d11/a26679.html#ad04864f0710262364cf40e071446d87c", null ],
-    [ "_procTargetGUID", "d0/d11/a26679.html#a1cabf65eacb5d10d9430a3ff320bfe1d", null ]
+    [ "HandleProc", "d0/d11/a26679.html#ad96085df198965575061ab989195983a", null ],
+    [ "PrepareAuraScript", "d0/d11/a26679.html#a61a84072d467596b8b2b2704ecbca03a", null ],
+    [ "Register", "d0/d11/a26679.html#a357e5c8a332989f93276667da1adf9f6", null ],
+    [ "Validate", "d0/d11/a26679.html#aa1d3ef35912daa094bd9527280d0064b", null ]
 ];

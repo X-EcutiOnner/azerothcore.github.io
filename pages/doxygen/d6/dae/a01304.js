@@ -1,4 +1,4 @@
 var a01304 =
 [
-    [ "ScriptRegistry< AchievementScript >", "d6/dae/a01304.html#ac6173262cca5c83f03287161a75446ab", null ]
+    [ "ScriptRegistry< GroupScript >", "d6/dae/a01304.html#a6ad2435b6116a997a5bacd47b955d688", null ]
 ];

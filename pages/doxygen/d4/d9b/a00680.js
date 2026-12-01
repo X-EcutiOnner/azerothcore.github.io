@@ -1,4 +1,4 @@
 var a00680 =
 [
-    [ "Acore::SignalHandler", "d2/d5c/a05941.html", "d2/d5c/a05941" ]
+    [ "RefMgr< TO, FROM >", "d4/da5/a05699.html", "d4/da5/a05699" ]
 ];

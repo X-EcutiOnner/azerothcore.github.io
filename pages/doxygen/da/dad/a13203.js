@@ -1,24 +1,9 @@
 var a13203 =
 [
-    [ "instance_molten_core", "da/dad/a13203.html#a3587b8cf036cd3c3cd0e312792b808fa", null ],
-    [ "CheckMajordomoExecutus", "da/dad/a13203.html#ac6bb07caf497eae2d06d421b618f8688", null ],
-    [ "DoAction", "da/dad/a13203.html#af66d87ef9e0a463c59c88df3fc080245", null ],
-    [ "GetGuidData", "da/dad/a13203.html#adc7def6a19b8510b8f5ce16c83d54be4", null ],
-    [ "OnCreatureCreate", "da/dad/a13203.html#a89cbb06ebad5f4f0cc61b86f7990dc33", null ],
-    [ "OnCreatureRemove", "da/dad/a13203.html#a5581618f1f8c6c2885ae3d780ff99ec8", null ],
-    [ "OnGameObjectCreate", "da/dad/a13203.html#a835722e7e7fedb40d3f4a486cfb2f3df", null ],
-    [ "OnPlayerEnter", "da/dad/a13203.html#aa67497f900a6413785ce9820a4a2514c", null ],
-    [ "SetBossState", "da/dad/a13203.html#ac27d52bddf49112920609dfcfdea7edb", null ],
-    [ "SummonMajordomoExecutus", "da/dad/a13203.html#a2ee0ccb5b08ec4cb00e91a215186bd5e", null ],
-    [ "_cacheOfTheFirelordGUID", "da/dad/a13203.html#a141c69ce71329aae0d0ac3b39cc069b3", null ],
-    [ "_circlesGUIDs", "da/dad/a13203.html#abd45bf933b6d9d696d3e91556d01f181", null ],
-    [ "_garrGUID", "da/dad/a13203.html#add64d7ebe269389feb628942fa1d5878", null ],
-    [ "_golemaggGUID", "da/dad/a13203.html#a014fad86d14cc0ff6d1312e3258fe2dc", null ],
-    [ "_golemaggMinionsGUIDS", "da/dad/a13203.html#a318b8eed216bfd1354a43356bb7b8548", null ],
-    [ "_lavaSplashGUID", "da/dad/a13203.html#acda9153786478516dc9bd05a6c797057", null ],
-    [ "_lavaSteamGUID", "da/dad/a13203.html#a023f46e20526ac26ddb0f10fa300a6d4", null ],
-    [ "_magmadarGUID", "da/dad/a13203.html#aa4120e388eb005d5477bf90c0fbff0ca", null ],
-    [ "_majordomoExecutusGUID", "da/dad/a13203.html#a6dade32c4c6fb80aa12ca4d4c4fed5ae", null ],
-    [ "_ragnarosGUID", "da/dad/a13203.html#af2003ab048f752c0c565870aa0b20b17", null ],
-    [ "_runesGUIDs", "da/dad/a13203.html#a8c2cf1b9854b6af21c89afec8f7a77b9", null ]
+    [ "boss_baron_geddon", "da/dad/a13203.html#a1e7cf41aff13c376dafa35a992c378d8", null ],
+    [ "DamageTaken", "da/dad/a13203.html#a2a5a0ca6e40ac736171a8b80b0e66dad", null ],
+    [ "ExecuteEvent", "da/dad/a13203.html#af81a1ef4345e55f3d537baeb0e9528f4", null ],
+    [ "JustEngagedWith", "da/dad/a13203.html#abdb3ce69b8a50b2f2c9c02ce1b3a86fb", null ],
+    [ "Reset", "da/dad/a13203.html#aee0a2c6587a7f743491f3a3e31ed6527", null ],
+    [ "armageddonCasted", "da/dad/a13203.html#a4ea01568770a91e6734d45e3730c62cc", null ]
 ];

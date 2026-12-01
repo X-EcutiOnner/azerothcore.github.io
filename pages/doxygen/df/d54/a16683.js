@@ -1,6 +1,8 @@
 var a16683 =
 [
-    [ "npc_halion_controllerAI", "d1/dfb/a16687.html", "d1/dfb/a16687" ],
-    [ "npc_halion_controller", "df/d54/a16683.html#ac88ff15ce4d89d737eb6dd6b649e1218", null ],
-    [ "GetAI", "df/d54/a16683.html#a3c5ea3f0597c070005744ea788a05383", null ]
+    [ "npc_twilight_summon", "df/d54/a16683.html#a34697edd1af94814862a50a038625f93", null ],
+    [ "DoAction", "df/d54/a16683.html#a78ef5af35959e8bedbf7a23569a2f8bd", null ],
+    [ "Reset", "df/d54/a16683.html#aa909fac05e93a78d3f70222fb82a6841", null ],
+    [ "UpdateAI", "df/d54/a16683.html#afe47f7af23aa7ef5b59473579c649859", null ],
+    [ "fadeArmorTimer", "df/d54/a16683.html#a998e2efd9e25915d32b953d684352511", null ]
 ];

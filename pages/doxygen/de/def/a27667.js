@@ -1,7 +1,6 @@
 var a27667 =
 [
-    [ "HandleDispel", "de/def/a27667.html#aeab02cfd37c20aaf57e70aca62c82d99", null ],
-    [ "PrepareAuraScript", "de/def/a27667.html#a9dc5d5dc34bc9aed6094c0c55533ad5e", null ],
-    [ "Register", "de/def/a27667.html#a9cfb0fe1465c55b97032ae528ce00bcb", null ],
-    [ "Validate", "de/def/a27667.html#ad29fdb4b99e9782cf8bace07384fa87c", null ]
+    [ "HandleProc", "de/def/a27667.html#a88c2793fb6043d4d4e970a99df38681a", null ],
+    [ "PrepareAuraScript", "de/def/a27667.html#aa2b2e8a0b209d96828ad8c5dd84726b6", null ],
+    [ "Register", "de/def/a27667.html#a9e69ca6fa962ccf17c090243a91b4d51", null ]
 ];

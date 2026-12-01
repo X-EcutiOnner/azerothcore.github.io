@@ -1,6 +1,7 @@
 var a22375 =
 [
-    [ "npc_bushwhackerAI", "d9/d7e/a22379.html", "d9/d7e/a22379" ],
-    [ "npc_bushwhacker", "d8/d43/a22375.html#ad87a9fdec3d5dbaef429c88905a5f6e8", null ],
-    [ "GetAI", "d8/d43/a22375.html#ab3190b66069e820abf3637bb877066a0", null ]
+    [ "HandleScriptEffect", "d8/d43/a22375.html#ad20cf97a7dd442d5670a22095b487a01", null ],
+    [ "PrepareSpellScript", "d8/d43/a22375.html#ab0f6da0cb3115e54dbb59f0e6f823d02", null ],
+    [ "Register", "d8/d43/a22375.html#a996ea344ea2a3312cb8886565b80972d", null ],
+    [ "Validate", "d8/d43/a22375.html#a29bf5a9615e02281f426bf521a045567", null ]
 ];

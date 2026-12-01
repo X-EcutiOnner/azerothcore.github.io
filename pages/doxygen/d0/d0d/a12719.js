@@ -1,5 +1,5 @@
 var a12719 =
 [
-    [ "npcEntry", "d0/d0d/a12719.html#a866b12ea5416f36c36bbea1a35a6a490", null ],
-    [ "spellId", "d0/d0d/a12719.html#a8c2fd26e0e9de5f9292c8b993ba9f9be", null ]
+    [ "flag", "d0/d0d/a12719.html#ae1419ecdb46b888ad0250ff77ccb9b6e", null ],
+    [ "text", "d0/d0d/a12719.html#a87700bc5f863f448b346c2aec2152ba4", null ]
 ];

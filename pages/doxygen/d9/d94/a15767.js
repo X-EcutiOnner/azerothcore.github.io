@@ -1,10 +1,21 @@
 var a15767 =
 [
-    [ "boss_huhuran", "d9/d94/a15767.html#a64e0b20891992764c708cbb661c18196", null ],
-    [ "DamageTaken", "d9/d94/a15767.html#adb47086f29b41f4168ad5d1b2728547d", null ],
-    [ "JustEngagedWith", "d9/d94/a15767.html#a08f1d6550680d5bcf07332eade115730", null ],
-    [ "Reset", "d9/d94/a15767.html#a45571aa6bd0c7915fb666cae1c5c4544", null ],
-    [ "UpdateAI", "d9/d94/a15767.html#a23962e668f046b373f94ea6a2d75574a", null ],
-    [ "_berserk", "d9/d94/a15767.html#a5f3f17d0b239f95ed4eb0bfac85c4463", null ],
-    [ "_hardEnrage", "d9/d94/a15767.html#a5612bf8b1eedec159b316b28e6f4c915", null ]
+    [ "npc_general_andorov", "d9/d94/a15767.html#ac3bbdeaad9c7bb303a5de6773916dcff", null ],
+    [ "GetData", "d9/d94/a15767.html#adf1b6a0767c3633c96d41d6a8c59e670", null ],
+    [ "InitializeAI", "d9/d94/a15767.html#a701221e8fd8830a3586d9791fd8eca56", null ],
+    [ "JustDied", "d9/d94/a15767.html#ae6342cc5d033bc2900594cabccaf7233", null ],
+    [ "JustEngagedWith", "d9/d94/a15767.html#a9f1261cde233466b814b53be03406370", null ],
+    [ "JustSummoned", "d9/d94/a15767.html#a3add3fa13ffae3cd688eaf564c3f835d", null ],
+    [ "KilledUnit", "d9/d94/a15767.html#a728b73ed109ee6b2b45eb3f1415b4744", null ],
+    [ "MoveInLineOfSight", "d9/d94/a15767.html#a230803b7f29829118d105ec768941ffa", null ],
+    [ "sGossipSelect", "d9/d94/a15767.html#a38eadfe7e465c276f7496c5b51f60d03", null ],
+    [ "UpdateEscortAI", "d9/d94/a15767.html#ab5f5af15cf76071dcce833514bb8c867", null ],
+    [ "WaypointReached", "d9/d94/a15767.html#ab9edc924b6e5ade56e3f6443a7454eaa", null ],
+    [ "WaypointReached", "d9/d94/a15767.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "_initialAttackTimer", "d9/d94/a15767.html#a38dd94fea45cf2c1821cb01e3d3e70d8", null ],
+    [ "_paused", "d9/d94/a15767.html#aa0708d2c1e4829371b93697744fb10b7", null ],
+    [ "_summons", "d9/d94/a15767.html#ac8cb94b3870f655b61a52cdb5076fc4c", null ],
+    [ "Endwaypoint", "d9/d94/a15767.html#a6897bb1ed63743ce8b225786d63910df", null ],
+    [ "events", "d9/d94/a15767.html#aa7eace59bc5f630cafba513f9e2ec0f8", null ],
+    [ "instance", "d9/d94/a15767.html#ae79d42dc7fa334ace67f07651ce4720a", null ]
 ];

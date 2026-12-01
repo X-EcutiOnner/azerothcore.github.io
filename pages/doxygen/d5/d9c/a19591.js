@@ -1,6 +1,7 @@
 var a19591 =
 [
-    [ "npc_boss_gothik_minionAI", "da/d1e/a19595.html", "da/d1e/a19595" ],
-    [ "npc_boss_gothik_minion", "d5/d9c/a19591.html#a6cabeae812639ac179133245d85a0e15", null ],
-    [ "GetAI", "d5/d9c/a19591.html#a8abb1ec265f9eeb646a858bee06cfb92", null ]
+    [ "HandleTriggerSpell", "d5/d9c/a19591.html#a0e75076c2aed1544c544b976ee9cfbcd", null ],
+    [ "PrepareAuraScript", "d5/d9c/a19591.html#a6ce4c5c2b6797b38225ac3348aad5892", null ],
+    [ "Register", "d5/d9c/a19591.html#af87272995f6eeb3bc53cf472f5c3e9d3", null ],
+    [ "Validate", "d5/d9c/a19591.html#a813bad39641956fff697580f271416d2", null ]
 ];

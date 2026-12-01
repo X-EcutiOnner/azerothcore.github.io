@@ -1,6 +1,6 @@
 var a23607 =
 [
-    [ "HandleScript", "da/d1a/a23607.html#ae45f8a366c1594d3723b83ee6e006957", null ],
-    [ "PrepareSpellScript", "da/d1a/a23607.html#a217953fda43e2c3abdd0d24ddbabc75d", null ],
-    [ "Register", "da/d1a/a23607.html#a6b9e449a64747f0a5715424295b1c30f", null ]
+    [ "HandleScript", "da/d1a/a23607.html#ad81007cd08ee18bfc7cda4221cbc8482", null ],
+    [ "PrepareSpellScript", "da/d1a/a23607.html#a60f0bb4882d3f75f0839cd0d8ab2707d", null ],
+    [ "Register", "da/d1a/a23607.html#ac06f4246c5cecc4875bc93811eaeb839", null ]
 ];

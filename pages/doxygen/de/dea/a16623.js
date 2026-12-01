@@ -1,6 +1,6 @@
 var a16623 =
 [
-    [ "npc_baltharus_the_warborn_cloneAI", "d3/d18/a16627.html", "d3/d18/a16627" ],
-    [ "npc_baltharus_the_warborn_clone", "de/dea/a16623.html#a7ed0731a015709ecd3c0c26fafb795ff", null ],
-    [ "GetAI", "de/dea/a16623.html#a87b50fbc3a67345f375b41c3cb2ba754", null ]
+    [ "FilterTargets", "de/dea/a16623.html#aff3223d9b3df91f9261aa2f45373f846", null ],
+    [ "PrepareSpellScript", "de/dea/a16623.html#a3ca9ba182a313fb741b15df63408a90e", null ],
+    [ "Register", "de/dea/a16623.html#af333c3c72251a2d1c0ee4effdbc0b155", null ]
 ];

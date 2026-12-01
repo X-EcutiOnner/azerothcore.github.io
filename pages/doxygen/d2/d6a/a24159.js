@@ -1,6 +1,6 @@
 var a24159 =
 [
-    [ "npc_nether_drakeAI", "d7/d8f/a24163.html", "d7/d8f/a24163" ],
-    [ "npc_nether_drake", "d2/d6a/a24159.html#a253ec3c91857b899ea9e2c824870b760", null ],
-    [ "GetAI", "d2/d6a/a24159.html#a58d269e2c73cae07bb507162b742fe8f", null ]
+    [ "HandlePeriodic", "d2/d6a/a24159.html#a0a6da7aad8b7fcc92092f7a3c5bc0768", null ],
+    [ "PrepareAuraScript", "d2/d6a/a24159.html#a75d72d196ded2ee109d0231d4342890a", null ],
+    [ "Register", "d2/d6a/a24159.html#a148013ea68bbc573bddc1c3639dba019", null ]
 ];

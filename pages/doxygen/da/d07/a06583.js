@@ -1,6 +1,8 @@
 var a06583 =
 [
-    [ "KillMagnetEvent", "da/d07/a06583.html#a1f044cb51674faebe45c0e2119601b59", null ],
-    [ "Execute", "da/d07/a06583.html#a2905731d24060dfa7c2069b05adfa2b2", null ],
-    [ "_self", "da/d07/a06583.html#a0fe06efbc00b38f98f2e077d7dfb1941", null ]
+    [ "BannedAddon", "da/d07/a06583.html#aadd8cb8602ec03455a91b4f49767fdc8", null ],
+    [ "Id", "da/d07/a06583.html#aa7d9dbd83fd1ef10fb125c798e293606", null ],
+    [ "NameMD5", "da/d07/a06583.html#a67c4437044d747ff9867a71967697767", null ],
+    [ "Timestamp", "da/d07/a06583.html#af62257c39a4ae1eba959086e981b0d19", null ],
+    [ "VersionMD5", "da/d07/a06583.html#acb8dbe824f71363eb81504f43a126d96", null ]
 ];

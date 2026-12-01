@@ -1,4 +1,5 @@
 var a01967 =
 [
-    [ "ScriptRegistry< BattlefieldScript >", "de/d46/a01967.html#a66e07787094ffe5d2156ad0768c6dd4e", null ]
+    [ "ArenaScore", "da/d1e/a07759.html", "da/d1e/a07759" ],
+    [ "ArenaTeamScore", "d0/d17/a07763.html", "d0/d17/a07763" ]
 ];

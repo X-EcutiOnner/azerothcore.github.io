@@ -1,14 +1,16 @@
 var a14507 =
 [
-    [ "npc_harrison_jones", "d0/dd3/a14507.html#ae408c9533166f8919c121053a3efff6c", null ],
-    [ "DoAction", "d0/dd3/a14507.html#a2ecf8a9f807e879530ee6a094475e67b", null ],
-    [ "JustEngagedWith", "d0/dd3/a14507.html#a884e5973ed597eeeb606f5b8a2b1c028", null ],
-    [ "MovementInform", "d0/dd3/a14507.html#a5ee27ccc1aea33ecc8aee5b703e05174", null ],
-    [ "OpenMassiveGateAndCallGuards", "d0/dd3/a14507.html#a8f15098ad66e2d13ddfababc2ad2e33b", null ],
-    [ "Reset", "d0/dd3/a14507.html#a11b1b2da283ddaa475f3f42534702f5b", null ],
-    [ "sGossipSelect", "d0/dd3/a14507.html#ae56b80041fa198063a9ce87729142420", null ],
-    [ "SpellHit", "d0/dd3/a14507.html#ad3ead59986b9340529bb6c6f42dbc137", null ],
-    [ "UpdateAI", "d0/dd3/a14507.html#a0c64f294257e98522e0f32171aee6080", null ],
-    [ "_instance", "d0/dd3/a14507.html#adb995a4b18607a5bd7555ce6989c2525", null ],
-    [ "_phase", "d0/dd3/a14507.html#a1620b4f7407aa49c3e16876148c49ba7", null ]
+    [ "boss_akilzon", "d0/dd3/a14507.html#a8c56c6920488ac507e24db384782e2ab", null ],
+    [ "DoAction", "d0/dd3/a14507.html#a691625a18583d58b1be4d2caeb21b1e0", null ],
+    [ "HandleStormSequence", "d0/dd3/a14507.html#a54d2f18adf59dc89553dd1778e5ea0b1", null ],
+    [ "JustDied", "d0/dd3/a14507.html#a93b34ed1f80dc138e54f77eb4f64b1bc", null ],
+    [ "JustEngagedWith", "d0/dd3/a14507.html#a1b0225e1361e103e6b2c7a24a5c5af21", null ],
+    [ "KilledUnit", "d0/dd3/a14507.html#a1a5ffe4c6aabeaa39971f2376761a7d7", null ],
+    [ "Reset", "d0/dd3/a14507.html#a69302e4ac8f349e884f0745fe66edce2", null ],
+    [ "SetWeather", "d0/dd3/a14507.html#a9c8eeed625f33153819df19b6c2c5670", null ],
+    [ "SummonEagles", "d0/dd3/a14507.html#acde7c47a3ebee988753cd2af93fe16d4", null ],
+    [ "_birdGUIDs", "d0/dd3/a14507.html#ad5c56493e1e6331ae09bb70b920282fc", null ],
+    [ "_cycloneGUID", "d0/dd3/a14507.html#aaa712019eb5d17684d7f048f81e36270", null ],
+    [ "_isRaining", "d0/dd3/a14507.html#af61142c59ca9c5868afe7bc94ca40dcf", null ],
+    [ "_targetGUID", "d0/dd3/a14507.html#a4e8349e5ea281a40b9623b14e235bf41", null ]
 ];

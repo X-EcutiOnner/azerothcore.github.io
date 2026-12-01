@@ -1,14 +1,9 @@
 var a06555 =
 [
-    [ "PossessedAI", "dc/de9/a06555.html#a29bfe06f4f6f0398e3a0a385b179cdbe", null ],
-    [ "AttackStart", "dc/de9/a06555.html#a293a49d5cffd58dff103b0aacc558cde", null ],
-    [ "EnterEvadeMode", "dc/de9/a06555.html#ad99b9c297289b819157be56d8049320e", null ],
-    [ "JustDied", "dc/de9/a06555.html#aae94a4a6d6e67d05d18573845ecebfd7", null ],
-    [ "JustEnteredCombat", "dc/de9/a06555.html#a0e6c1036adcc5c27ddc8b3d1ab066659", null ],
-    [ "JustExitedCombat", "dc/de9/a06555.html#a3facfbb176dfcf2b4cba9d373f707eaa", null ],
-    [ "JustStartedThreateningMe", "dc/de9/a06555.html#a48c81735e921d8f0206e1f2b9ddb346e", null ],
-    [ "KilledUnit", "dc/de9/a06555.html#a8e6d316c08dd6fba53c8ed2edab9ea34", null ],
-    [ "MoveInLineOfSight", "dc/de9/a06555.html#a7d81135d9c23cb9b9ec48b441dd050e2", null ],
-    [ "Permissible", "dc/de9/a06555.html#aafc2d20dff60c6e5401eaa579844430d", null ],
-    [ "UpdateAI", "dc/de9/a06555.html#a3ce62a71e3f963f0b660bc987bf85051", null ]
+    [ "itemId", "dc/de9/a06555.html#adc6041f4426ca3d377644b18a0ba22f9", null ],
+    [ "mailTemplate", "dc/de9/a06555.html#adc59ba563519ed9e673b734c4e40e7b8", null ],
+    [ "sender", "dc/de9/a06555.html#a9a4e0b2063f2c03f8783681cca41b5d7", null ],
+    [ "subject", "dc/de9/a06555.html#a45644f308278529f822080f8274180d8", null ],
+    [ "text", "dc/de9/a06555.html#a4d57dcb4d130552f5bf756308d79307c", null ],
+    [ "titleId", "dc/de9/a06555.html#a94440f7e5c023d929e0e7f7d821bb309", null ]
 ];

@@ -1,6 +1,5 @@
 var a15123 =
 [
-    [ "HandleDummy", "d9/d97/a15123.html#a5e0797e5af760b618b1498f405766de8", null ],
-    [ "PrepareSpellScript", "d9/d97/a15123.html#a3be664b18a2474857e8a2b199ea93aaf", null ],
-    [ "Register", "d9/d97/a15123.html#a2254e486bda73e07f8327c3412c7852b", null ]
+    [ "go_pumpkin_shrine", "d9/d97/a15123.html#ab9b05caa7ef7d740a0c46171c2160a19", null ],
+    [ "OnGossipSelect", "d9/d97/a15123.html#a35763a67d39c1d68974a9602ce26b699", null ]
 ];

@@ -1,8 +1,10 @@
 var a16887 =
 [
-    [ "npc_toc5_player_vehicleAI", "dc/d98/a16887.html#afa00a6254b482aae5397be04860ac8ba", null ],
-    [ "BeforeSpellClick", "dc/d98/a16887.html#aac7db7f40b47a9c098c98bacb7569faf", null ],
-    [ "OnCharmed", "dc/d98/a16887.html#ace805882a25a9d075d811714e607fa2b", null ],
-    [ "PassengerBoarded", "dc/d98/a16887.html#aca35804df751185193ff5865255d3687", null ],
-    [ "Reset", "dc/d98/a16887.html#a5439b98d544124836d2cf9762f764cea", null ]
+    [ "instance_ruby_sanctum_InstanceMapScript", "dc/d98/a16887.html#a98a097bfa32aedc3fe1d6600f147c94f", null ],
+    [ "FillInitialWorldStates", "dc/d98/a16887.html#a92cf11c73a596e0be141d9626ff10d3d", null ],
+    [ "GetGuidData", "dc/d98/a16887.html#aaee1be892a411ed2fe720aff91c1dbbe", null ],
+    [ "OnCreatureCreate", "dc/d98/a16887.html#a18f4f8286f7ca85b1a366b1ca3ffe6b3", null ],
+    [ "OnPlayerEnter", "dc/d98/a16887.html#a74b01d2d0b48e95f758a1143fccf40ae", null ],
+    [ "SetBossState", "dc/d98/a16887.html#a3542b2f1f54fc25720bba1b4f2d12e5f", null ],
+    [ "_zarithrianSpawnStalkerGUIDs", "dc/d98/a16887.html#a6d322fcd42cbdcf1b21bf6153dd42d1e", null ]
 ];

@@ -1,7 +1,6 @@
 var a26259 =
 [
-    [ "HandleDummy", "db/dbe/a26259.html#ad6d449ac393851166d8be653639c7d05", null ],
-    [ "PrepareSpellScript", "db/dbe/a26259.html#acb0b66631c0b3df227ee371e2e4000ac", null ],
-    [ "Register", "db/dbe/a26259.html#a8dcd509be4d9034e8c0262bdcb2cf189", null ],
-    [ "Validate", "db/dbe/a26259.html#af8f4e6bb32120c8113ddddcda17ae51d", null ]
+    [ "PartyTimeEmoteEvent", "db/dbe/a26259.html#a525efd58fc8465658208058e6dc5d31c", null ],
+    [ "Execute", "db/dbe/a26259.html#a65a796ff4efece46c519f7bdf1524bb8", null ],
+    [ "_player", "db/dbe/a26259.html#a61ecb44828c6e4c868def8899791feb3", null ]
 ];

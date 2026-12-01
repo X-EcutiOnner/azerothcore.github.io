@@ -1,7 +1,12 @@
 var a19607 =
 [
-    [ "FilterTargets", "da/db8/a19607.html#a56ff062a6014099623466145a66284cc", null ],
-    [ "PrepareSpellScript", "da/db8/a19607.html#aa14623bb948ff457e52979facf74ffab", null ],
-    [ "Register", "da/db8/a19607.html#a9494bea35088161c9a520395d714fde1", null ],
-    [ "Validate", "da/db8/a19607.html#a6a02bc1a79a5f4fefe3b1e2900eaf0b4", null ]
+    [ "boss_faerlinaAI", "da/db8/a19607.html#a3a97178599b9053c23a079ed1a2ed163", null ],
+    [ "JustDied", "da/db8/a19607.html#a7ac2e510568a9dad710beaad42db0544", null ],
+    [ "JustEngagedWith", "da/db8/a19607.html#a830dfa4fed62b4588ea8866174d3653a", null ],
+    [ "KilledUnit", "da/db8/a19607.html#a6f7a6e66abcf4f4dd685bbb805920900", null ],
+    [ "MoveInLineOfSight", "da/db8/a19607.html#aa5cd735c22d46e1b756f87f3952033a1", null ],
+    [ "Reset", "da/db8/a19607.html#acee81492b9b751df587a3a2cdd691ab3", null ],
+    [ "SpellHit", "da/db8/a19607.html#aa4fac163e31dcd9353238f993259d5ec", null ],
+    [ "SummonHelpers", "da/db8/a19607.html#af2fbf866f87d568ee6028f0931d3b74e", null ],
+    [ "_introDone", "da/db8/a19607.html#a9febd1d69c27140ddd2ac018181c67ec", null ]
 ];

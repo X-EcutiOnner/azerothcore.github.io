@@ -1,10 +1,7 @@
 var a21735 =
 [
-    [ "npc_jenny", "dc/d7b/a21735.html#ab845ba4551900a03c5a995d348a1be55", null ],
-    [ "DamageTaken", "dc/d7b/a21735.html#a8700091c82bfff473f3d5563deb69e0b", null ],
-    [ "Initialize", "dc/d7b/a21735.html#aab8c540ebb90ebbaef961b1feb3013a3", null ],
-    [ "MoveInLineOfSight", "dc/d7b/a21735.html#acd0939cee3ecb9d961d09815d9c50f71", null ],
-    [ "UpdateFollowerAI", "dc/d7b/a21735.html#afbd142855602bcf7a8cd8e4cc4760cf0", null ],
-    [ "_events", "dc/d7b/a21735.html#aa98caf8b706551470c943b4b722a85ae", null ],
-    [ "_fezzix", "dc/d7b/a21735.html#ac2115c122c2eac2d5a36d1795d1e6bf0", null ]
+    [ "npc_azure_raider", "dc/d7b/a21735.html#a841b0fb8a0ca5ca82f3183835281d0e7", null ],
+    [ "Reset", "dc/d7b/a21735.html#a3579986a1769467cb17d3b15242e0551", null ],
+    [ "UpdateAI", "dc/d7b/a21735.html#a7aa0c785e976167ef384d7c4dac3294f", null ],
+    [ "_events", "dc/d7b/a21735.html#a8d25c785974cb8c50b55b547b982b06f", null ]
 ];

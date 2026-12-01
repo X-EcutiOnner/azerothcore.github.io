@@ -1,8 +1,6 @@
 var a27443 =
 [
-    [ "CheckCast", "d0/de3/a27443.html#a16983545e25f3e02064e2b3d573b2bb8", null ],
-    [ "CheckQuest", "d0/de3/a27443.html#abc927d932c1d5e05eab1918364d68ed5", null ],
-    [ "HandleActiveObject", "d0/de3/a27443.html#a95f7bd6dd52b19bb1c09975a7286882a", null ],
-    [ "PrepareSpellScript", "d0/de3/a27443.html#a96e69476965cc2466213a5371a57093a", null ],
-    [ "Register", "d0/de3/a27443.html#a83c48e1c42a6a6dd892f0f4d6a20687b", null ]
+    [ "HandleDummy", "d0/de3/a27443.html#afb85971597df327fa44271ee0c4b3d04", null ],
+    [ "PrepareSpellScript", "d0/de3/a27443.html#a43052fedbec62cfbdbbf24fbfcbca047", null ],
+    [ "Register", "d0/de3/a27443.html#a7a249dd2bcdccf1a19d151d041a25215", null ]
 ];

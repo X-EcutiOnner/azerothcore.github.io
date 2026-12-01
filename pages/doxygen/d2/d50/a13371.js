@@ -1,6 +1,5 @@
 var a13371 =
 [
-    [ "HandleHit", "d2/d50/a13371.html#ae6dbaebdc4b0248215416e8d4550d2cb", null ],
-    [ "PrepareSpellScript", "d2/d50/a13371.html#ae08237f9eb95cc8a4b53a7de50af7b91", null ],
-    [ "Register", "d2/d50/a13371.html#a84853f416eb8250dc3d863dbe22a157f", null ]
+    [ "npc_chess_move_trigger", "d2/d50/a13371.html#a6c0c37677db45ee11ebe158893d99632", null ],
+    [ "DamageTaken", "d2/d50/a13371.html#af413c7af2254c1cc06462b2a62ac88db", null ]
 ];

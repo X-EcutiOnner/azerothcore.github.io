@@ -1,6 +1,7 @@
 var a14075 =
 [
-    [ "npc_balance_of_light_and_shadowAI", "d9/d1c/a14079.html", "d9/d1c/a14079" ],
-    [ "npc_balance_of_light_and_shadow", "df/dad/a14075.html#a55229e3ea8dd9c52972185b36c08908b", null ],
-    [ "GetAI", "df/dad/a14075.html#a07e0547e6bf81cc7ff9fe0aa4a851388", null ]
+    [ "OnPeriodic", "df/dad/a14075.html#a25e7a59384f262a36c74696a1befa01d", null ],
+    [ "PrepareAuraScript", "df/dad/a14075.html#a9b82fde3e38054b686f9b2a110cfaa1e", null ],
+    [ "Register", "df/dad/a14075.html#a65e469ba04d8cd2aa23d934bf2915721", null ],
+    [ "Validate", "df/dad/a14075.html#a6843deda5be8b684c06a86920714f255", null ]
 ];

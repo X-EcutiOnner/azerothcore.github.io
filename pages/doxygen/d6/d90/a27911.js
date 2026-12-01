@@ -1,6 +1,7 @@
 var a27911 =
 [
-    [ "HandleAfterHit", "d6/d90/a27911.html#a177bcf10d6b8fa586ff0cac3834367f9", null ],
-    [ "PrepareSpellScript", "d6/d90/a27911.html#ac16ef2ff92440deab6c69f4824bdd619", null ],
-    [ "Register", "d6/d90/a27911.html#a46fe3d7ebd663d1cb27aa473a56e81eb", null ]
+    [ "HandleProc", "d6/d90/a27911.html#a9531d72f68dfc46cb6a49c9d10ee14dc", null ],
+    [ "PrepareAuraScript", "d6/d90/a27911.html#a4bd22c4f4cbd80ca26b0e27081dcb406", null ],
+    [ "Register", "d6/d90/a27911.html#a5cdc48d549e97060e837c6396e19cfb4", null ],
+    [ "Validate", "d6/d90/a27911.html#ad69695289aca17548b11199a84bbaf37", null ]
 ];

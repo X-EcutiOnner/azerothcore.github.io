@@ -1,7 +1,7 @@
 var a25755 =
 [
-    [ "HandleProc", "db/d8b/a25755.html#af2da4e2be8fbb73a398308a0cdc86112", null ],
-    [ "PrepareAuraScript", "db/d8b/a25755.html#af463b573b0202e74f77c46fadca3b5e0", null ],
-    [ "Register", "db/d8b/a25755.html#a6e435d0802370379fa0d1707442eaa58", null ],
-    [ "Validate", "db/d8b/a25755.html#a1fe293134b3f57386ab412357ce968e4", null ]
+    [ "HandleScript", "db/d8b/a25755.html#a12f4c4a85f19ceb55d274428cf2b25a4", null ],
+    [ "PrepareSpellScript", "db/d8b/a25755.html#acf1173670c35c84ae7aba29be00d31cf", null ],
+    [ "Register", "db/d8b/a25755.html#a5a2c59463a0546b6f5cd375b3671b86b", null ],
+    [ "Validate", "db/d8b/a25755.html#a437a018fd6917bee51bdbba7cf29e53d", null ]
 ];

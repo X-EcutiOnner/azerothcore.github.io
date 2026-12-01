@@ -1,7 +1,10 @@
 var a09939 =
 [
-    [ "PlayerAtMinimumRangeAway", "d4/d4a/a09939.html#a12eb5ff486232f88c7303741ebd8e65e", null ],
-    [ "operator()", "d4/d4a/a09939.html#a1cfda97a0590e033f9b6043c8de2d0a0", null ],
-    [ "fRange", "d4/d4a/a09939.html#a0c58929de429694f24877525287f15a6", null ],
-    [ "unit", "d4/d4a/a09939.html#a4ea0f83c3287079cff40fac15272fa94", null ]
+    [ "AnyAoETargetUnitInObjectRangeCheck", "d4/d4a/a09939.html#a93d850e2d5f094b97ca5c09bf1d236a9", null ],
+    [ "operator()", "d4/d4a/a09939.html#af9a0c32593544a73aae22cd397eef63a", null ],
+    [ "_spellInfo", "d4/d4a/a09939.html#a1317c9df0d5792ad3122ff1ed1a31458", null ],
+    [ "i_funit", "d4/d4a/a09939.html#aa00b184a24ea73293114f92126f58f24", null ],
+    [ "i_obj", "d4/d4a/a09939.html#aa4acf0089c978408e30b08d539f2512f", null ],
+    [ "i_range", "d4/d4a/a09939.html#ad386efa8206906fd99816694a6a8d69b", null ],
+    [ "i_targetForPlayer", "d4/d4a/a09939.html#af5ce329f3493b97f59c61c3e87af48b1", null ]
 ];

@@ -1,7 +1,6 @@
 var a23507 =
 [
-    [ "PeriodicTick", "db/d98/a23507.html#afb5cc6129423cb4f7c3da50977da01f2", null ],
-    [ "PrepareAuraScript", "db/d98/a23507.html#aea6ca9c5d490f62ae737bfc07751da42", null ],
-    [ "Register", "db/d98/a23507.html#ad0eb66e0bab8441e1bb3db42967df7ff", null ],
-    [ "Validate", "db/d98/a23507.html#ae07f6e7de08ada74b4cb9ac890c70c35", null ]
+    [ "OnPeriodic", "db/d98/a23507.html#adfd5a3a6d9c16cd6acdb1f24e7874f20", null ],
+    [ "PrepareAuraScript", "db/d98/a23507.html#a8444053fa146a4163ea905634be78dfc", null ],
+    [ "Register", "db/d98/a23507.html#aad8868dc3d00fd3ea648abe7b536970d", null ]
 ];

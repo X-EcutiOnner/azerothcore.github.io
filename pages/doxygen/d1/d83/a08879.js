@@ -1,16 +1,23 @@
 var a08879 =
 [
-    [ "UpdateState", "d1/d83/a08879.html#aa4f58928ebfbd115280b12866d9b7d23", [
-      [ "NotUpdating", "d1/d83/a08879.html#aa4f58928ebfbd115280b12866d9b7d23a29cf8e7615ba78787e84d5298e9835ba", null ],
-      [ "PendingAdd", "d1/d83/a08879.html#aa4f58928ebfbd115280b12866d9b7d23acc2e650db938ff5bf5525de448cd8ddf", null ],
-      [ "Updating", "d1/d83/a08879.html#aa4f58928ebfbd115280b12866d9b7d23ad1caed37f15232d71507dbf81af2a919", null ]
-    ] ],
-    [ "UpdatableMapObject", "d1/d83/a08879.html#a5602f3b21fe1299e300e71d645f3eaee", null ],
-    [ "GetMapUpdateListOffset", "d1/d83/a08879.html#a52bf945e86eba8c73701a3e378503eeb", null ],
-    [ "GetUpdateState", "d1/d83/a08879.html#a90b2d1a9f5b356f013ac4a357020de66", null ],
-    [ "SetMapUpdateListOffset", "d1/d83/a08879.html#aef864d62d4cbefb63647fe691d69dfd4", null ],
-    [ "SetUpdateState", "d1/d83/a08879.html#a7c95f861c7e13c17e2ebf8088882a709", null ],
-    [ "Map", "d1/d83/a08879.html#ad2f32e921244459f7cc6d50355429cc6", null ],
-    [ "_mapUpdateListOffset", "d1/d83/a08879.html#af4aaf71a3308e72af67f20bf0e7ced57", null ],
-    [ "_mapUpdateState", "d1/d83/a08879.html#a46f9010396bb1bd84fb654bbe2795f8e", null ]
+    [ "Bag", "d1/d83/a08879.html#ae0593c22c7dd8b32cab469af92fb200c", null ],
+    [ "~Bag", "d1/d83/a08879.html#aac5b94be9c36a9fca542bca3e32260c1", null ],
+    [ "AddToWorld", "d1/d83/a08879.html#a1660f8f1c97cfbb512b1835946e05ea4", null ],
+    [ "BuildCreateUpdateBlockForPlayer", "d1/d83/a08879.html#a680840268e86a6974c2d89d8bd17d338", null ],
+    [ "Create", "d1/d83/a08879.html#a644dbcae3484ba9065f0081457d5084f", null ],
+    [ "DeleteFromDB", "d1/d83/a08879.html#ac1f55a19c69604914ab2f7576d3be016", null ],
+    [ "GetBagSize", "d1/d83/a08879.html#a0888242c34d30adde36a583c7352a339", null ],
+    [ "GetDebugInfo", "d1/d83/a08879.html#a88bd93c16e7b35f299b8b013835d646e", null ],
+    [ "GetFreeSlots", "d1/d83/a08879.html#ad5f4da5a3bc645d29c15651190a41d5e", null ],
+    [ "GetItemByPos", "d1/d83/a08879.html#a80149f0d19426c9f8502713bce59af7e", null ],
+    [ "GetItemCount", "d1/d83/a08879.html#ab4967fad85ab0291fef6bda19a0e7a67", null ],
+    [ "GetItemCountWithLimitCategory", "d1/d83/a08879.html#ae6e6f304dbac50eb9ee6a0628c7cb391", null ],
+    [ "GetSlotByItemGUID", "d1/d83/a08879.html#ad8c47ab6e44c8dd8713d4af4b07a5df4", null ],
+    [ "IsEmpty", "d1/d83/a08879.html#a37797a614a3504571c15047fc9df131d", null ],
+    [ "LoadFromDB", "d1/d83/a08879.html#ae34ce4a4d974410aca8880ee0db1cf18", null ],
+    [ "RemoveFromWorld", "d1/d83/a08879.html#a2cf52acefeda5787376ae93d4679d6e9", null ],
+    [ "RemoveItem", "d1/d83/a08879.html#abc8317240a86c65cc2e7152681e9a5e1", null ],
+    [ "SaveToDB", "d1/d83/a08879.html#a3e7264c06a4249594fbf23d43707f635", null ],
+    [ "StoreItem", "d1/d83/a08879.html#a1765d07e4de76b9b1cf6eccb125143a1", null ],
+    [ "m_bagslot", "d1/d83/a08879.html#ad2fdcedba1dec947bfddfcd55a4d92a0", null ]
 ];

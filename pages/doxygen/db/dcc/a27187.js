@@ -1,7 +1,9 @@
 var a27187 =
 [
-    [ "HandleEffectRemove", "db/dcc/a27187.html#a814687d3938e966f8721438e1a722f77", null ],
-    [ "PrepareAuraScript", "db/dcc/a27187.html#a2144b0602501471a4001883ce9de6db3", null ],
-    [ "Register", "db/dcc/a27187.html#a9d696dc7e58692216fa1cf6cc7c011a9", null ],
-    [ "AuraEffectHandleModes", "db/dcc/a27187.html#ab291f6c6f269ec7004df39a043f49efd", null ]
+    [ "CheckCast", "db/dcc/a27187.html#ad6b60c449d57503508c9a94ca6e919f9", null ],
+    [ "HandleDummy", "db/dcc/a27187.html#a7f79495525687fba6229f48935b2558a", null ],
+    [ "Load", "db/dcc/a27187.html#a0c73457e44a3d64bdccee78d28893672", null ],
+    [ "PrepareSpellScript", "db/dcc/a27187.html#a4826d7b257ee05bfe0d6db3d30a924e9", null ],
+    [ "Register", "db/dcc/a27187.html#ab9f09394ab301350a2abaefde90632fe", null ],
+    [ "Validate", "db/dcc/a27187.html#a9b9d5f862e9910f1a12780ff54b067ca", null ]
 ];

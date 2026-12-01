@@ -1,7 +1,8 @@
 var a24867 =
 [
-    [ "CheckProc", "d0/d7e/a24867.html#a841b1a19cafcbf3b3bf82867cbb23384", null ],
-    [ "HandleProc", "d0/d7e/a24867.html#a1d2e356b47d793bf9193b03f635ce579", null ],
-    [ "PrepareAuraScript", "d0/d7e/a24867.html#addfa11cf74409b4bb369c2bbf583c13c", null ],
-    [ "Register", "d0/d7e/a24867.html#a180fbfc09087cb2cd919734c447fef10", null ]
+    [ "CheckCast", "d0/d7e/a24867.html#a94851a2b6a62138e28466317e9e88480", null ],
+    [ "HandleDummy", "d0/d7e/a24867.html#a970684d219c99519512c437a8efd8d43", null ],
+    [ "PrepareSpellScript", "d0/d7e/a24867.html#a39b726e6c5809a6f8100970e8b71fc71", null ],
+    [ "Register", "d0/d7e/a24867.html#a7acf718f0a1109d384fd2b9dd23ca62c", null ],
+    [ "Validate", "d0/d7e/a24867.html#a59cca008a97447e257bf24071301b366", null ]
 ];

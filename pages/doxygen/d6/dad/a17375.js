@@ -1,9 +1,8 @@
 var a17375 =
 [
-    [ "HandlePeriodicTick", "d6/dad/a17375.html#a8d3713d113cbcfd610938544e52fe6ec", null ],
-    [ "Load", "d6/dad/a17375.html#a6f2cb6a9dd83a887314cdd9f7741acae", null ],
-    [ "PrepareAuraScript", "d6/dad/a17375.html#a0d00fd1bbc8dfce6cbc3234865bab42b", null ],
-    [ "Register", "d6/dad/a17375.html#a75dbd486e1ccb8c12bbf8001434ae66a", null ],
-    [ "Validate", "d6/dad/a17375.html#aae7b42d8e7fa2dc76d2584534877625c", null ],
-    [ "dir", "d6/dad/a17375.html#a7dd1959596e8ad1628498215249eb7a2", null ]
+    [ "HandleRemove", "d6/dad/a17375.html#a362b16f69a19adae6b673bd9ead55a83", null ],
+    [ "PeriodicTick", "d6/dad/a17375.html#aa432052d61dc48066433b41b84ffbe5f", null ],
+    [ "PrepareAuraScript", "d6/dad/a17375.html#a3ffbd618820adf77b2c64a29816f5204", null ],
+    [ "Register", "d6/dad/a17375.html#ac2ac207d2e193a9c2f9904b394113c4d", null ],
+    [ "Validate", "d6/dad/a17375.html#abed6574398a7d005e95feba6b54243a1", null ]
 ];

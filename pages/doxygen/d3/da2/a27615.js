@@ -1,10 +1,9 @@
 var a27615 =
 [
-    [ "CalculateAPAmount", "d3/da2/a27615.html#abba0772c18bf98696dc1f236da79401e", null ],
-    [ "CalculateResistanceAmount", "d3/da2/a27615.html#a2db04d2d4af16e34cb69b71dbcd0c066", null ],
-    [ "CalculateSPAmount", "d3/da2/a27615.html#a4ecc412bb7d5e89a886c9ad4cc562187", null ],
-    [ "CalculateStatAmount", "d3/da2/a27615.html#a9269eee5ef676c466e662305389988f0", null ],
-    [ "HandleEffectApply", "d3/da2/a27615.html#aa818ca9c4e7b1320f97931525faff1c4", null ],
-    [ "PrepareAuraScript", "d3/da2/a27615.html#a5b35686a2ddd761343d811a8472c1c3b", null ],
-    [ "Register", "d3/da2/a27615.html#a9bf7cd6309b4724462b03c1080324f83", null ]
+    [ "Absorb", "d3/da2/a27615.html#a22b175a7a07f950b5be1aad60e096e4f", null ],
+    [ "CalculateAmount", "d3/da2/a27615.html#a9aa29ca1e77a2ef060d94d4d07a7c0e6", null ],
+    [ "Load", "d3/da2/a27615.html#acf7851d34fa2368c9e711e8b3943c09b", null ],
+    [ "PrepareAuraScript", "d3/da2/a27615.html#ac273b669dc396561d9ec8b523659363f", null ],
+    [ "Register", "d3/da2/a27615.html#a656f4770b0f7099f5926a8063f7d740c", null ],
+    [ "absorbPct", "d3/da2/a27615.html#a31d7ca52ace4e22652403292969baf55", null ]
 ];

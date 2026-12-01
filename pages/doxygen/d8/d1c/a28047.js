@@ -1,8 +1,8 @@
 var a28047 =
 [
-    [ "HandleEffect", "d8/d1c/a28047.html#a1c1a06362742abcf83e1817c468de3d3", null ],
-    [ "PrepareSpellScript", "d8/d1c/a28047.html#a0e2cce13a3b2c8b8e9ace8876def8b9c", null ],
-    [ "Register", "d8/d1c/a28047.html#a56108b37bc69809ce80d424e2bcb3f55", null ],
-    [ "SendMiss", "d8/d1c/a28047.html#afda727460aebc8fe97d5c18d0195ea2c", null ],
-    [ "Validate", "d8/d1c/a28047.html#ab9533351a176f4e0d641a6e36a75d6b9", null ]
+    [ "Load", "d8/d1c/a28047.html#af6c19828b80a6cc06e4c9c207e7c52b8", null ],
+    [ "OnRemove", "d8/d1c/a28047.html#a097cf2a2abecda1e89f85bc4bd4ec029", null ],
+    [ "PrepareAuraScript", "d8/d1c/a28047.html#a2161d27a90b3f87fd07f75723b6d9e13", null ],
+    [ "Register", "d8/d1c/a28047.html#a932760326c822f1b47df1afdec6bb9cb", null ],
+    [ "Validate", "d8/d1c/a28047.html#a69bcfedb7f566c572201aadc9e75df08", null ]
 ];

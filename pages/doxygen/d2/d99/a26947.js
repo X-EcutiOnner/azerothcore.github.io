@@ -1,9 +1,8 @@
 var a26947 =
 [
-    [ "CheckProc", "d2/d99/a26947.html#a1ea48d77c2bb5b26c12384e4e11411ff", null ],
-    [ "HandleProc", "d2/d99/a26947.html#afe1282b6df7593066469f3ddf7ff8a33", null ],
-    [ "PrepareAuraScript", "d2/d99/a26947.html#a9585ecde57ccfa26f59174732e3132fc", null ],
-    [ "Register", "d2/d99/a26947.html#aff856108cd0b92c3a4eaeb4c354ee56f", null ],
-    [ "Validate", "d2/d99/a26947.html#a65e88419d625dc6e8033b573ce7f18ee", null ],
-    [ "_triggeredSpellId", "d2/d99/a26947.html#a560ade778e046213f60f48364ea3800c", null ]
+    [ "HandleEffectApply", "d2/d99/a26947.html#a1182bd57a03ad093b53e3864bdff127c", null ],
+    [ "HandleEffectRemove", "d2/d99/a26947.html#a6374ece2a04c3d5bc81bb31cc5bc78e1", null ],
+    [ "PrepareAuraScript", "d2/d99/a26947.html#acbe4a19f4f2502fc1ae4e13a2c8906ab", null ],
+    [ "Register", "d2/d99/a26947.html#ac3a9249da3071736026d66a9551ca16d", null ],
+    [ "Validate", "d2/d99/a26947.html#a0ebac0cb6933ac4c562c3c91e06614dd", null ]
 ];

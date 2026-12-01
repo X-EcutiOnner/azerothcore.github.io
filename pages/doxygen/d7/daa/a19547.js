@@ -1,6 +1,6 @@
 var a19547 =
 [
-    [ "boss_faerlinaAI", "d7/d4d/a19551.html", "d7/d4d/a19551" ],
-    [ "boss_faerlina", "d7/daa/a19547.html#a86543ac855287e3de2e3ffcde66fb1cb", null ],
-    [ "GetAI", "d7/daa/a19547.html#aed8214323ff5b792d9bd6aae478e7848", null ]
+    [ "npc_isle_of_conquest_turretAI", "d7/d4d/a19551.html", "d7/d4d/a19551" ],
+    [ "npc_isle_of_conquest_turret", "d7/daa/a19547.html#ac080845203adef25e6841133b7e2f4dc", null ],
+    [ "GetAI", "d7/daa/a19547.html#a0f532e12439e900b3cb77619f1ecd17d", null ]
 ];

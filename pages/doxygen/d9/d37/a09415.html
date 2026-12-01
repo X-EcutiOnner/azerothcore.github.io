@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: PetLevelInfo Struct Reference</title>
+<title>AzerothCore: TempSummonGroupKey Struct Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -106,38 +106,41 @@ $(document).ready(function(){initNavTree('d9/d37/a09415.html','../../'); initRes
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="../../dd/def/a09412.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">PetLevelInfo Struct Reference</div></div>
+  <div class="headertitle"><div class="title">TempSummonGroupKey Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Key for storing temp summon data in TempSummonDataContainer.  
+ <a href="../../d9/d37/a09415.html#details">More...</a></p>
 
 <p><code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ad8e757abeae500063e963ffef5469809"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#ad8e757abeae500063e963ffef5469809">PetLevelInfo</a> ()</td></tr>
-<tr class="separator:ad8e757abeae500063e963ffef5469809"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1bd752c8fc7d037d6942b32859ce1ad"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#ae1bd752c8fc7d037d6942b32859ce1ad">TempSummonGroupKey</a> (<a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> summonerEntry, <a class="el" href="../../dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188">SummonerType</a> summonerType, <a class="el" href="../../dc/d4d/a00620.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> group)</td></tr>
+<tr class="separator:ae1bd752c8fc7d037d6942b32859ce1ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae92c7712bd58b9b773ddaac3d2b8a345"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#ae92c7712bd58b9b773ddaac3d2b8a345">operator&lt;</a> (<a class="el" href="../../d9/d37/a09415.html">TempSummonGroupKey</a> const &amp;rhs) const</td></tr>
+<tr class="separator:ae92c7712bd58b9b773ddaac3d2b8a345"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Public Attributes</h2></td></tr>
-<tr class="memitem:a897aabacdbe9cbc4afcc40ab059c12be"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../da/de8/a02852.html#a0f8923f02eb7dfba43a426b8320354da">MAX_STATS</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a897aabacdbe9cbc4afcc40ab059c12be">stats</a> = { }</td></tr>
-<tr class="separator:a897aabacdbe9cbc4afcc40ab059c12be"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a322dcab3af8f98726aa6addf38e8891b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a322dcab3af8f98726aa6addf38e8891b">health</a> {0}</td></tr>
-<tr class="separator:a322dcab3af8f98726aa6addf38e8891b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27352e73d6ed3945e398e0634dee1e96"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a27352e73d6ed3945e398e0634dee1e96">mana</a> {0}</td></tr>
-<tr class="separator:a27352e73d6ed3945e398e0634dee1e96"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab7097f75cf86bd6f135f21dace61a89e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#ab7097f75cf86bd6f135f21dace61a89e">armor</a> {0}</td></tr>
-<tr class="separator:ab7097f75cf86bd6f135f21dace61a89e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a299d1c7f4c28893e09de79cd816afa95"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a299d1c7f4c28893e09de79cd816afa95">min_dmg</a> {0}</td></tr>
-<tr class="separator:a299d1c7f4c28893e09de79cd816afa95"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a092f2600f64f2af885142b2e96d1fe64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a092f2600f64f2af885142b2e96d1fe64">max_dmg</a> {0}</td></tr>
-<tr class="separator:a092f2600f64f2af885142b2e96d1fe64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a0ecac0e82ce63c9e64f2e17d941df447"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a0ecac0e82ce63c9e64f2e17d941df447">_summonerEntry</a></td></tr>
+<tr class="memdesc:a0ecac0e82ce63c9e64f2e17d941df447"><td class="mdescLeft">&#160;</td><td class="mdescRight">Summoner's entry.  <a href="../../d9/d37/a09415.html#a0ecac0e82ce63c9e64f2e17d941df447">More...</a><br /></td></tr>
+<tr class="separator:a0ecac0e82ce63c9e64f2e17d941df447"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6bf8fb36092134f63409f3cddc5f810"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188">SummonerType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#ac6bf8fb36092134f63409f3cddc5f810">_summonerType</a></td></tr>
+<tr class="memdesc:ac6bf8fb36092134f63409f3cddc5f810"><td class="mdescLeft">&#160;</td><td class="mdescRight">Summoner's type, see SummonerType for available types.  <a href="../../d9/d37/a09415.html#ac6bf8fb36092134f63409f3cddc5f810">More...</a><br /></td></tr>
+<tr class="separator:ac6bf8fb36092134f63409f3cddc5f810"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a90f3bf90363f88828cc217dd7ceda6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d4d/a00620.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d37/a09415.html#a1a90f3bf90363f88828cc217dd7ceda6">_summonGroup</a></td></tr>
+<tr class="memdesc:a1a90f3bf90363f88828cc217dd7ceda6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Summon's group id.  <a href="../../d9/d37/a09415.html#a1a90f3bf90363f88828cc217dd7ceda6">More...</a><br /></td></tr>
+<tr class="separator:a1a90f3bf90363f88828cc217dd7ceda6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"></div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ad8e757abeae500063e963ffef5469809" name="ad8e757abeae500063e963ffef5469809"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad8e757abeae500063e963ffef5469809">&#9670;&#160;</a></span>PetLevelInfo()</h2>
+<div class="textblock"><p >Key for storing temp summon data in TempSummonDataContainer. </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ae1bd752c8fc7d037d6942b32859ce1ad" name="ae1bd752c8fc7d037d6942b32859ce1ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1bd752c8fc7d037d6942b32859ce1ad">&#9670;&#160;</a></span>TempSummonGroupKey()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146,10 +149,27 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">PetLevelInfo::PetLevelInfo </td>
+          <td class="memname">TempSummonGroupKey::TempSummonGroupKey </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramtype"><a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>summonerEntry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188">SummonerType</a>&#160;</td>
+          <td class="paramname"><em>summonerType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d4d/a00620.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&#160;</td>
+          <td class="paramname"><em>group</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
   </td>
@@ -158,109 +178,124 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  536</span>    {</div>
-<div class="line"><span class="lineno">  537</span>        <a class="code hl_variable" href="../../d9/d37/a09415.html#a897aabacdbe9cbc4afcc40ab059c12be">stats</a>.fill(0);</div>
-<div class="line"><span class="lineno">  538</span>    }</div>
-<div class="ttc" id="aa09415_html_a897aabacdbe9cbc4afcc40ab059c12be"><div class="ttname"><a href="../../d9/d37/a09415.html#a897aabacdbe9cbc4afcc40ab059c12be">PetLevelInfo::stats</a></div><div class="ttdeci">std::array&lt; uint32, MAX_STATS &gt; stats</div><div class="ttdef"><b>Definition:</b> ObjectMgr.h:540</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   70</span>        : <a class="code hl_variable" href="../../d9/d37/a09415.html#a0ecac0e82ce63c9e64f2e17d941df447">_summonerEntry</a>(summonerEntry), <a class="code hl_variable" href="../../d9/d37/a09415.html#ac6bf8fb36092134f63409f3cddc5f810">_summonerType</a>(summonerType), <a class="code hl_variable" href="../../d9/d37/a09415.html#a1a90f3bf90363f88828cc217dd7ceda6">_summonGroup</a>(group)</div>
+<div class="line"><span class="lineno">   71</span>    {</div>
+<div class="line"><span class="lineno">   72</span>    }</div>
+<div class="ttc" id="aa09415_html_a0ecac0e82ce63c9e64f2e17d941df447"><div class="ttname"><a href="../../d9/d37/a09415.html#a0ecac0e82ce63c9e64f2e17d941df447">TempSummonGroupKey::_summonerEntry</a></div><div class="ttdeci">uint32 _summonerEntry</div><div class="ttdoc">Summoner's entry.</div><div class="ttdef"><b>Definition:</b> ObjectMgr.h:81</div></div>
+<div class="ttc" id="aa09415_html_a1a90f3bf90363f88828cc217dd7ceda6"><div class="ttname"><a href="../../d9/d37/a09415.html#a1a90f3bf90363f88828cc217dd7ceda6">TempSummonGroupKey::_summonGroup</a></div><div class="ttdeci">uint8 _summonGroup</div><div class="ttdoc">Summon's group id.</div><div class="ttdef"><b>Definition:</b> ObjectMgr.h:83</div></div>
+<div class="ttc" id="aa09415_html_ac6bf8fb36092134f63409f3cddc5f810"><div class="ttname"><a href="../../d9/d37/a09415.html#ac6bf8fb36092134f63409f3cddc5f810">TempSummonGroupKey::_summonerType</a></div><div class="ttdeci">SummonerType _summonerType</div><div class="ttdoc">Summoner's type, see SummonerType for available types.</div><div class="ttdef"><b>Definition:</b> ObjectMgr.h:82</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00540">stats</a>.</p>
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="ae92c7712bd58b9b773ddaac3d2b8a345" name="ae92c7712bd58b9b773ddaac3d2b8a345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae92c7712bd58b9b773ddaac3d2b8a345">&#9670;&#160;</a></span>operator&lt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool TempSummonGroupKey::operator&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d37/a09415.html">TempSummonGroupKey</a> const &amp;&#160;</td>
+          <td class="paramname"><em>rhs</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   75</span>    {</div>
+<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">return</span> std::tie(<a class="code hl_variable" href="../../d9/d37/a09415.html#a0ecac0e82ce63c9e64f2e17d941df447">_summonerEntry</a>, <a class="code hl_variable" href="../../d9/d37/a09415.html#ac6bf8fb36092134f63409f3cddc5f810">_summonerType</a>, <a class="code hl_variable" href="../../d9/d37/a09415.html#a1a90f3bf90363f88828cc217dd7ceda6">_summonGroup</a>) &lt;</div>
+<div class="line"><span class="lineno">   77</span>               std::tie(rhs._summonerEntry, rhs._summonerType, rhs._summonGroup);</div>
+<div class="line"><span class="lineno">   78</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00081">_summonerEntry</a>, <a class="el" href="../../#l00082">_summonerType</a>, and <a class="el" href="../../#l00083">_summonGroup</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="ab7097f75cf86bd6f135f21dace61a89e" name="ab7097f75cf86bd6f135f21dace61a89e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7097f75cf86bd6f135f21dace61a89e">&#9670;&#160;</a></span>armor</h2>
+<a id="a0ecac0e82ce63c9e64f2e17d941df447" name="a0ecac0e82ce63c9e64f2e17d941df447"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ecac0e82ce63c9e64f2e17d941df447">&#9670;&#160;</a></span>_summonerEntry</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> PetLevelInfo::armor {0}</td>
+          <td class="memname"><a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> TempSummonGroupKey::_summonerEntry</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00197">spell_dk_raise_ally::HandleDummy()</a>, <a class="el" href="../../#l01018">Guardian::InitStatsForLevel()</a>, and <a class="el" href="../../#l04207">ObjectMgr::LoadPetLevelInfo()</a>.</p>
+<p>Summoner's entry. </p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00074">operator&lt;()</a>.</p>
 
 </div>
 </div>
-<a id="a322dcab3af8f98726aa6addf38e8891b" name="a322dcab3af8f98726aa6addf38e8891b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a322dcab3af8f98726aa6addf38e8891b">&#9670;&#160;</a></span>health</h2>
+<a id="ac6bf8fb36092134f63409f3cddc5f810" name="ac6bf8fb36092134f63409f3cddc5f810"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6bf8fb36092134f63409f3cddc5f810">&#9670;&#160;</a></span>_summonerType</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> PetLevelInfo::health {0}</td>
+          <td class="memname"><a class="el" href="../../dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188">SummonerType</a> TempSummonGroupKey::_summonerType</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00197">spell_dk_raise_ally::HandleDummy()</a>, <a class="el" href="../../#l01018">Guardian::InitStatsForLevel()</a>, and <a class="el" href="../../#l04207">ObjectMgr::LoadPetLevelInfo()</a>.</p>
+<p>Summoner's type, see SummonerType for available types. </p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00074">operator&lt;()</a>.</p>
 
 </div>
 </div>
-<a id="a27352e73d6ed3945e398e0634dee1e96" name="a27352e73d6ed3945e398e0634dee1e96"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27352e73d6ed3945e398e0634dee1e96">&#9670;&#160;</a></span>mana</h2>
+<a id="a1a90f3bf90363f88828cc217dd7ceda6" name="a1a90f3bf90363f88828cc217dd7ceda6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a90f3bf90363f88828cc217dd7ceda6">&#9670;&#160;</a></span>_summonGroup</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> PetLevelInfo::mana {0}</td>
+          <td class="memname"><a class="el" href="../../dc/d4d/a00620.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> TempSummonGroupKey::_summonGroup</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01018">Guardian::InitStatsForLevel()</a>, and <a class="el" href="../../#l04207">ObjectMgr::LoadPetLevelInfo()</a>.</p>
+<p>Summon's group id. </p>
 
-</div>
-</div>
-<a id="a092f2600f64f2af885142b2e96d1fe64" name="a092f2600f64f2af885142b2e96d1fe64"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a092f2600f64f2af885142b2e96d1fe64">&#9670;&#160;</a></span>max_dmg</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> PetLevelInfo::max_dmg {0}</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="../../#l01018">Guardian::InitStatsForLevel()</a>, and <a class="el" href="../../#l04207">ObjectMgr::LoadPetLevelInfo()</a>.</p>
-
-</div>
-</div>
-<a id="a299d1c7f4c28893e09de79cd816afa95" name="a299d1c7f4c28893e09de79cd816afa95"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a299d1c7f4c28893e09de79cd816afa95">&#9670;&#160;</a></span>min_dmg</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> PetLevelInfo::min_dmg {0}</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="../../#l01018">Guardian::InitStatsForLevel()</a>, and <a class="el" href="../../#l04207">ObjectMgr::LoadPetLevelInfo()</a>.</p>
-
-</div>
-</div>
-<a id="a897aabacdbe9cbc4afcc40ab059c12be" name="a897aabacdbe9cbc4afcc40ab059c12be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a897aabacdbe9cbc4afcc40ab059c12be">&#9670;&#160;</a></span>stats</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::array&lt;<a class="el" href="../../d8/ddd/a00380.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>, <a class="el" href="../../da/de8/a02852.html#a0f8923f02eb7dfba43a426b8320354da">MAX_STATS</a>&gt; PetLevelInfo::stats = { }</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="../../#l00197">spell_dk_raise_ally::HandleDummy()</a>, <a class="el" href="../../#l01018">Guardian::InitStatsForLevel()</a>, <a class="el" href="../../#l04207">ObjectMgr::LoadPetLevelInfo()</a>, and <a class="el" href="../../#l00535">PetLevelInfo()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00074">operator&lt;()</a>.</p>
 
 </div>
 </div>
@@ -269,8 +304,8 @@ Public Attributes</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../d9/d37/a09415.html">PetLevelInfo</a></li>
-    <li class="footer">Generated on Tue Sep 1 2026 00:09:31 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../d9/d37/a09415.html">TempSummonGroupKey</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:34:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

@@ -1,6 +1,7 @@
 var a20979 =
 [
-    [ "PrepareSpellScript", "db/d08/a20979.html#a3c8337cc17ec735fc97f5195a1e820b6", null ],
-    [ "Register", "db/d08/a20979.html#ae0cc2794b1d2b8de442dbf30f7da8883", null ],
-    [ "SelectPillar", "db/d08/a20979.html#a2eaa34f9f3b3d255fc5091fb5b48f60a", null ]
+    [ "HandleFused", "db/d08/a20979.html#ab5ea77be32486664ff6c5ff7dc01f7dd", null ],
+    [ "PrepareAuraScript", "db/d08/a20979.html#a438c63656d2a976883fa13232cc5dc6e", null ],
+    [ "Register", "db/d08/a20979.html#a17300c74645f9298d8422535a61fe077", null ],
+    [ "Validate", "db/d08/a20979.html#a55ca732a3d0e3a69f055fd915037a5f0", null ]
 ];

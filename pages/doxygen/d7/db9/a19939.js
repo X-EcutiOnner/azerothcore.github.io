@@ -1,13 +1,15 @@
 var a19939 =
 [
-    [ "npc_oculus_unstable_sphereAI", "d7/db9/a19939.html#a800ccd2508f8ec0e53bd185b8944acb0", null ],
-    [ "AttackStart", "d7/db9/a19939.html#a1dac85f0dae65d12740b54fe5d140a25", null ],
-    [ "MoveInLineOfSight", "d7/db9/a19939.html#a248dad12dc76b4efa2a64c02d4af4b3c", null ],
-    [ "MovementInform", "d7/db9/a19939.html#a1d6a80a4f7e9239a781bebaedfd389d7", null ],
-    [ "PickNewLocation", "d7/db9/a19939.html#a5afcf52182ed8d90aae71d46a9d33a92", null ],
-    [ "Reset", "d7/db9/a19939.html#ac2e391d0149b62823ac9074d45c694cf", null ],
-    [ "UpdateAI", "d7/db9/a19939.html#acd8fd7a6353642c8e4a61eae0150c07f", null ],
-    [ "gonext", "d7/db9/a19939.html#a6b1d2ce8ec85e5a063c215c0adef9e0e", null ],
-    [ "located", "d7/db9/a19939.html#ab8a13498d8c9926c3d6496a0d4707557", null ],
-    [ "timer", "d7/db9/a19939.html#a8e62f1613ccaba5d93758d6573f4dd6c", null ]
+    [ "boss_anomalus", "d7/db9/a19939.html#aa4dd8fac7c360beb834382f624ed2246", null ],
+    [ "CheckEvadeIfOutOfCombatArea", "d7/db9/a19939.html#ada0735330bff29a8c04706c980e6bbfc", null ],
+    [ "GetData", "d7/db9/a19939.html#ad48aebb50cda7ee621f71803669f04c2", null ],
+    [ "JustDied", "d7/db9/a19939.html#a41e257481921a122dba30348559e05fb", null ],
+    [ "JustEngagedWith", "d7/db9/a19939.html#a7224e8cf6e849d7115f88c7198fdb023", null ],
+    [ "JustSummoned", "d7/db9/a19939.html#a3c0413f30d96268cab724856334e61ee", null ],
+    [ "Reset", "d7/db9/a19939.html#a80bec5060c1b6747f2b418b90bcc18eb", null ],
+    [ "SetData", "d7/db9/a19939.html#aa79ec9829862b573cd0f38f965d737e8", null ],
+    [ "UpdateAI", "d7/db9/a19939.html#a5d3d77b49e256e09bbb613e810dfc60b", null ],
+    [ "_empowered", "d7/db9/a19939.html#a067c4b5dfb5e68a3d91f043d34ea0929", null ],
+    [ "achievement", "d7/db9/a19939.html#a2db4d6d2d6a19642607560e93ae8bd77", null ],
+    [ "activeRifts", "d7/db9/a19939.html#ac7632bd47c4d64ac032fd066138f22cf", null ]
 ];

@@ -1,8 +1,7 @@
 var a24999 =
 [
-    [ "AfterApply", "de/d94/a24999.html#a4d2941ebb326d603ac08f428f811c29b", null ],
-    [ "AfterRemove", "de/d94/a24999.html#ac1e50413041edbecd5cc4189a1121cb5", null ],
-    [ "PrepareAuraScript", "de/d94/a24999.html#afa99d3e45e4a54c41b59ec317ffdd9b9", null ],
-    [ "Register", "de/d94/a24999.html#a78e30a950b9fc08dff5072028816b8b4", null ],
-    [ "Validate", "de/d94/a24999.html#ac3502abb9d6ef213ffd2413eba7916b2", null ]
+    [ "HandleProc", "de/d94/a24999.html#af3169e55f8dea7f0efffd11fbe8e06fe", null ],
+    [ "PrepareAuraScript", "de/d94/a24999.html#abe4d50c9839defc99ca9806cd9d5445f", null ],
+    [ "Register", "de/d94/a24999.html#a2eb1b84ad1af2437e298255b0499b03d", null ],
+    [ "Validate", "de/d94/a24999.html#ae8fa6922908b4204e16a81b739d01fb1", null ]
 ];

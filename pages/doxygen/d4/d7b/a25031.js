@@ -1,7 +1,8 @@
 var a25031 =
 [
-    [ "FilterTargets", "d4/d7b/a25031.html#a9abf4baaba572636dba3980e5ae777c5", null ],
-    [ "Load", "d4/d7b/a25031.html#a812e4e461c0ebed6f7c4cc36e88a3367", null ],
-    [ "PrepareSpellScript", "d4/d7b/a25031.html#a4e98fbf669c030263ed2e5759a5bd6e8", null ],
-    [ "Register", "d4/d7b/a25031.html#a2d72f5771d6563260a6e81122e4a2be5", null ]
+    [ "CheckProc", "d4/d7b/a25031.html#a1b7b855383b04bd1b627c6f1e33ad7a5", null ],
+    [ "HandleProc", "d4/d7b/a25031.html#a726af9faf0170050f662cb1cc99e6ec8", null ],
+    [ "PrepareAuraScript", "d4/d7b/a25031.html#a204655e4eea1cf8694c62ddae6d5a760", null ],
+    [ "Register", "d4/d7b/a25031.html#a23e8088d6d9626ec4c3f8fc6e66c1e24", null ],
+    [ "Validate", "d4/d7b/a25031.html#a5a3006bb5d54d68b8eb529a8c680c5c0", null ]
 ];

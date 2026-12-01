@@ -1,7 +1,5 @@
 var a11295 =
 [
-    [ "GuildBankLogQueryResults", "da/df8/a11295.html#a878f9545b3141a327de85771de4f1779", null ],
-    [ "Write", "da/df8/a11295.html#aafdb5114c7d0e8a2d18a848f3c94aa38", null ],
-    [ "Entry", "da/df8/a11295.html#a5f3704df5311f06833c3243201d35930", null ],
-    [ "Tab", "da/df8/a11295.html#a214db612bb08e557dd41d3962c827dca", null ]
+    [ "GuildDelete", "da/df8/a11295.html#a86733335c7b60d5b9eb8616692da3a7f", null ],
+    [ "Read", "da/df8/a11295.html#ae5ca379b187902323638f4c10be0a4d0", null ]
 ];

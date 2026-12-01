@@ -1,6 +1,7 @@
 var a24811 =
 [
-    [ "CheckTargets", "d0/d0a/a24811.html#abb6ffb41731b05b868f82498b373d8b9", null ],
-    [ "PrepareSpellScript", "d0/d0a/a24811.html#a4ce2790448bd39c19daf8caae7ef5a9d", null ],
-    [ "Register", "d0/d0a/a24811.html#aeefc7910c2960dbf3a49da6ed3c15523", null ]
+    [ "CheckProc", "d0/d0a/a24811.html#a64414347ed5e132c3268451653082821", null ],
+    [ "HandleProc", "d0/d0a/a24811.html#a8a3eab47b8214b59275aeaa8a02e4240", null ],
+    [ "PrepareAuraScript", "d0/d0a/a24811.html#a88277eeea14f7799e27a4a897e6e8c0c", null ],
+    [ "Register", "d0/d0a/a24811.html#a3ce0dcd5becd38e10e2bb6e3d2f28e89", null ]
 ];

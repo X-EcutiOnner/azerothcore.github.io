@@ -1,6 +1,7 @@
 var a28263 =
 [
-    [ "npc_dream_fogAI", "d6/d99/a28267.html", "d6/d99/a28267" ],
-    [ "npc_dream_fog", "d5/dbe/a28263.html#ae50306be88f15c9dfc4d0f12c63c68e6", null ],
-    [ "GetAI", "d5/dbe/a28263.html#a48c45fec086e3a50462deed44734ba38", null ]
+    [ "HandleDummy", "d5/dbe/a28263.html#a120ae48454922c30b0df0a1caf464216", null ],
+    [ "PrepareSpellScript", "d5/dbe/a28263.html#ad8cde850116b8d4beef798724c6e4283", null ],
+    [ "Register", "d5/dbe/a28263.html#a516709e073a7cc84ada03058195da728", null ],
+    [ "Validate", "d5/dbe/a28263.html#ad647af566f06c7e76ef573f670d514ca", null ]
 ];

@@ -1,6 +1,6 @@
 var a26207 =
 [
-    [ "HandleProc", "d3/d44/a26207.html#aa333d52d905e722554d8d61c4b9cb656", null ],
-    [ "PrepareAuraScript", "d3/d44/a26207.html#aac4320b061d627e4ffef737d2e858ef3", null ],
-    [ "Register", "d3/d44/a26207.html#ad58fea9afa6a3596437a324ec525982e", null ]
+    [ "HandlePeriodicTick", "d3/d44/a26207.html#a058eeb1e0489340763a58d92d4bed832", null ],
+    [ "PrepareAuraScript", "d3/d44/a26207.html#a3d71859b7e7f914a395f131dd4a6b4ab", null ],
+    [ "Register", "d3/d44/a26207.html#ae5a8adc3fe7cc5c5d7dd715449d3442f", null ]
 ];

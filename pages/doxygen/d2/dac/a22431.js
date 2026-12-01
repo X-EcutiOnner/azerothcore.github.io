@@ -1,6 +1,12 @@
 var a22431 =
 [
-    [ "npc_iron_watcherAI", "dd/da8/a22435.html", "dd/da8/a22435" ],
-    [ "npc_iron_watcher", "d2/dac/a22431.html#a174e19241ca6cd1619fbae074d11c8ba", null ],
-    [ "GetAI", "d2/dac/a22431.html#af3b80b838e192737762ceed599b0be9a", null ]
+    [ "npc_plague_cauldron_ghoul", "d2/dac/a22431.html#af4548895d0f14f8634b3f1999fd5544c", null ],
+    [ "IsSummonedBy", "d2/dac/a22431.html#aaf5e0deaf6e94d5dce6c54bfcec623c7", null ],
+    [ "JustEngagedWith", "d2/dac/a22431.html#a10e84fc7b4f50d45b580f9088b0f9bf0", null ],
+    [ "Land", "d2/dac/a22431.html#aceae56263f0fa2f1831971f473966b2f", null ],
+    [ "MovementInform", "d2/dac/a22431.html#ac1875f2e63bf044b185a6292f4dc77d3", null ],
+    [ "Reset", "d2/dac/a22431.html#a7e361b9b992040444b479cd2103fcea5", null ],
+    [ "SetData", "d2/dac/a22431.html#a9ef9e6168e3f457d119884921ebf2d02", null ],
+    [ "UpdateAI", "d2/dac/a22431.html#a4debe95cb729ccbdc69783ca96b7bace", null ],
+    [ "_jumpId", "d2/dac/a22431.html#abac29a9e5c614dbf9440d71c6d12bf11", null ]
 ];

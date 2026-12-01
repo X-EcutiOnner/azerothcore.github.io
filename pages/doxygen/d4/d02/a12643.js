@@ -1,10 +1,7 @@
 var a12643 =
 [
-    [ "pool_commandscript", "d4/d02/a12643.html#a41308abbe25e1e50325923f62f2fa3af", null ],
-    [ "GetCommands", "d4/d02/a12643.html#a973b565473bd8f9ef5cfd61740d114b4", null ],
-    [ "GetPoolSpawns", "d4/d02/a12643.html#ac3fa702ac995b4a2767e5235747ae222", null ],
-    [ "HandlePoolInfoCommand", "d4/d02/a12643.html#aac45a4a6c51a92aa03acde1789e1a039", null ],
-    [ "HandlePoolLookupCommand", "d4/d02/a12643.html#a377a405a1dae394c6f17579c0f2751eb", null ],
-    [ "ListPoolMembers", "d4/d02/a12643.html#a63f8bf7dc197ed163cf87f9423c8f4d9", null ],
-    [ "StatusTag", "d4/d02/a12643.html#ad72421c1425d9a8cd4809b372d2c1e5b", null ]
+    [ "gear_commandscript", "d4/d02/a12643.html#a2e37c7d761982f7185b2418ae5aa4315", null ],
+    [ "GetCommands", "d4/d02/a12643.html#a9212aa39f13c646b1b8cf8be78cc8a6a", null ],
+    [ "HandleGearRepairCommand", "d4/d02/a12643.html#a28cd5680f07f984326d79d91adbbfd70", null ],
+    [ "HandleGearStatsCommand", "d4/d02/a12643.html#acca4bc7e8cae51ee2a6172b32f87aa56", null ]
 ];

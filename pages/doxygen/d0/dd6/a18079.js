@@ -1,20 +1,7 @@
 var a18079 =
 [
-    [ "npc_high_overlord_saurfang_igbAI", "d0/dd6/a18079.html#a1fce8cbcb5259774c0019c19bae334d0", null ],
-    [ "AttackStart", "d0/dd6/a18079.html#a7c04475d2de487a26aa3e7f58ad219e5", null ],
-    [ "CanAIAttack", "d0/dd6/a18079.html#a58b5476b42ea1d249cb3795da86509db", null ],
-    [ "DamageTaken", "d0/dd6/a18079.html#ae2715e5410ddf25734469594f72c7373", null ],
-    [ "DoAction", "d0/dd6/a18079.html#acf222bf3f1204215918e339d57e6ee37", null ],
-    [ "EnterEvadeMode", "d0/dd6/a18079.html#a8c66bcf54ba7d2c5a8d89a792e89fc8f", null ],
-    [ "JustEngagedWith", "d0/dd6/a18079.html#aa98690c2c7002915c72e68f9136a9ace", null ],
-    [ "SetData", "d0/dd6/a18079.html#ae3f9c7ef83cb3841f3081a5c8391ad85", null ],
-    [ "sGossipSelect", "d0/dd6/a18079.html#af3f71dfd8888a9d7eccdaff50315bea1", null ],
-    [ "UpdateAI", "d0/dd6/a18079.html#adf12312ee9a037b7cdbf384137a8ceb4", null ],
-    [ "_axethrowersYellCooldown", "d0/dd6/a18079.html#ad98e613c8d4625687f9ab16979d21707", null ],
-    [ "_controller", "d0/dd6/a18079.html#a259a8e82ed7a58f09d546fbcb317ea33", null ],
-    [ "_events", "d0/dd6/a18079.html#a132fc1f697d32c76c10766c71948fe01", null ],
-    [ "_firstMageCooldown", "d0/dd6/a18079.html#a984e2f3d3cf2b254717e2b4d1418216d", null ],
-    [ "_instance", "d0/dd6/a18079.html#aecb488fb2e2682c107072ea66d02ea8f", null ],
-    [ "_rocketeersYellCooldown", "d0/dd6/a18079.html#a0435dba6aff5287b1d10420a54a72d28", null ],
-    [ "checkTimer", "d0/dd6/a18079.html#a1c610a1cf0ba5a27aeb98d51dff916fa", null ]
+    [ "ExtraEffect", "d0/dd6/a18079.html#a65b5bc8d053a69325f42a7f23ae4dbdc", null ],
+    [ "PrepareAuraScript", "d0/dd6/a18079.html#a53d6013e5ec473854e1537969cb31988", null ],
+    [ "Register", "d0/dd6/a18079.html#a85be360bb15482ff34b7f1d04d949b1d", null ],
+    [ "Validate", "d0/dd6/a18079.html#ab14e7410cf542d9f4043800a3b86c664", null ]
 ];

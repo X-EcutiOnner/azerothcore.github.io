@@ -1,9 +1,7 @@
 var a29423 =
 [
-    [ "itemId", "d4/d71/a29423.html#ae125712e5569c9699b4748b6a15fbc12", null ],
-    [ "items_to_triggerspell", "d4/d71/a29423.html#a8496a2f3fa3e230def04b996fc585760", null ],
-    [ "name", "d4/d71/a29423.html#a9b62f843833d524f200782d44151503d", null ],
-    [ "required_skill_id", "d4/d71/a29423.html#ab3058ac725fb8f105b9359d5a5147942", null ],
-    [ "required_skill_value", "d4/d71/a29423.html#a58d0997a73cf48061545edbc0201f544", null ],
-    [ "spells", "d4/d71/a29423.html#a8aac032992efe1bfbba0e49693562c7f", null ]
+    [ "EmoteType", "d4/d71/a29423.html#a2d319652021081fdb02472c32a28e318", null ],
+    [ "Flags", "d4/d71/a29423.html#aa1794d3ffd7f7da82f5754e1be580fe9", null ],
+    [ "Id", "d4/d71/a29423.html#a3b3b641fbdb8dc88afc2421e358a75a1", null ],
+    [ "UnitStandState", "d4/d71/a29423.html#ada83e548faa01917a5db19eaa15dbbec", null ]
 ];

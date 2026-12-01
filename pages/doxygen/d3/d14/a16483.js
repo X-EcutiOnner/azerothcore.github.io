@@ -1,6 +1,6 @@
 var a16483 =
 [
-    [ "HandleApplyAura", "d3/d14/a16483.html#aeddfd61eab5aa077ca07a924ec491285", null ],
-    [ "PrepareSpellScript", "d3/d14/a16483.html#ad53341842455d98722c03318dd80fb94", null ],
-    [ "Register", "d3/d14/a16483.html#a10cb03ba6175f48b0ccaf69ec90e8f50", null ]
+    [ "npc_shadowpriest_sezzizAI", "dc/dfb/a16487.html", "dc/dfb/a16487" ],
+    [ "npc_shadowpriest_sezziz", "d3/d14/a16483.html#a1be46acc9d8f1405f925f7b7f87592ea", null ],
+    [ "GetAI", "d3/d14/a16483.html#a1513b766f18dbc290b6682582fd33b1d", null ]
 ];

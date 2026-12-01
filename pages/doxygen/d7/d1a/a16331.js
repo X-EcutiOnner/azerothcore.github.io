@@ -1,7 +1,6 @@
 var a16331 =
 [
-    [ "npc_ranshallaAI", "d9/def/a16335.html", "d9/def/a16335" ],
-    [ "npc_ranshalla", "d7/d1a/a16331.html#a0b9848c68cf955d24024071ae9beb8e5", null ],
-    [ "GetAI", "d7/d1a/a16331.html#a1a81651366cc05d3ad6e9929160fe059", null ],
-    [ "OnQuestAccept", "d7/d1a/a16331.html#a4ed77a4c0a48dc4922fa5ebb71949e28", null ]
+    [ "npc_tyrande_whisperwind", "d7/d1a/a16331.html#af716e954e59221d26ee88032e895fa18", null ],
+    [ "JustDied", "d7/d1a/a16331.html#a707f6167de4eafc6d81613d0edc29436", null ],
+    [ "UpdateAI", "d7/d1a/a16331.html#a598bd2dec22715413dcbd7ed6ca3be3c", null ]
 ];

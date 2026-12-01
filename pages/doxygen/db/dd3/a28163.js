@@ -1,5 +1,8 @@
 var a28163 =
 [
-    [ "achievement_bg_ic_mowed_down", "db/dd3/a28163.html#ab05387d1e14958e87123bd0fc2188445", null ],
-    [ "OnCheck", "db/dd3/a28163.html#a385e09c605084900f374090e5e19c24f", null ]
+    [ "HandleDummy", "db/dd3/a28163.html#ad2eec86cff225cc0bd806e31596fb127", null ],
+    [ "PrepareSpellScript", "db/dd3/a28163.html#a59a04dcfee911c70e13ea8d27b4a49c4", null ],
+    [ "Register", "db/dd3/a28163.html#a6c72b4c813368774283ae94036a43ee2", null ],
+    [ "SendMiss", "db/dd3/a28163.html#a7c6d300e60ed492c82d5c017d3e73ed1", null ],
+    [ "Validate", "db/dd3/a28163.html#a9a5014de08f73ad5dad29354812030ac", null ]
 ];

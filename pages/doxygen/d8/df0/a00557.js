@@ -1,5 +1,4 @@
 var a00557 =
 [
-    [ "FactoryHolder< T, O, Key >", "d8/d0c/a05637.html", "d8/d0c/a05637" ],
-    [ "Permissible< T >", "d5/d81/a05641.html", "d5/d81/a05641" ]
+    [ "LogMessage", "d0/d5b/a05827.html", "d0/d5b/a05827" ]
 ];

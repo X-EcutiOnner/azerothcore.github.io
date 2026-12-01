@@ -1,10 +1,10 @@
 var a08479 =
 [
-    [ "AssistDelayEvent", "d1/d05/a08479.html#a022b9cf38b8e059df2dceca38e366b7d", null ],
-    [ "AssistDelayEvent", "d1/d05/a08479.html#a5371fc2a2f9334b821058b96d0c6bc13", null ],
-    [ "AddAssistant", "d1/d05/a08479.html#a987303ec41927528e9a5abfd9ab75512", null ],
-    [ "Execute", "d1/d05/a08479.html#a5afd295abeb1295e43f48b8951b24c35", null ],
-    [ "m_assistants", "d1/d05/a08479.html#ac6de6befda582bd38f92afda01204e94", null ],
-    [ "m_owner", "d1/d05/a08479.html#aabcce364c8009e8172b9d090059ce48c", null ],
-    [ "m_victim", "d1/d05/a08479.html#a47aff9ce39f5fec3718d6564e53b799e", null ]
+    [ "LfgUpdateData", "d1/d05/a08479.html#a01326fafaa2ce562b5710d1d7ca75330", null ],
+    [ "LfgUpdateData", "d1/d05/a08479.html#a656873ea6ef9b3f23791827617a000c6", null ],
+    [ "LfgUpdateData", "d1/d05/a08479.html#a248682a712dd43b8c4601830aae4ddec", null ],
+    [ "comment", "d1/d05/a08479.html#a398f1b9ce0737d833fe4566ecea20e31", null ],
+    [ "dungeons", "d1/d05/a08479.html#a0e9b49693248b438dbc508e230a870db", null ],
+    [ "state", "d1/d05/a08479.html#ad9c270e37acaa105b9e12ec73158c7e3", null ],
+    [ "updateType", "d1/d05/a08479.html#a146e43854f66bf57f703d7089a24481e", null ]
 ];

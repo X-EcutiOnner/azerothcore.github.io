@@ -1,6 +1,7 @@
 var a27847 =
 [
-    [ "HandleAuraApply", "de/d31/a27847.html#a0c17d42095cac3d4cf304df1fc83acbf", null ],
-    [ "PrepareAuraScript", "de/d31/a27847.html#a6eedadacba366104fdca2791862be216", null ],
-    [ "Register", "de/d31/a27847.html#a5869dc6372d479d85da1118d0c9ec8e6", null ]
+    [ "HandleScriptEffect", "de/d31/a27847.html#a5bbcb05b82e0953c82f2a0d96bd79eab", null ],
+    [ "PrepareSpellScript", "de/d31/a27847.html#a7462fbeab2254046e12a262418ec0d2c", null ],
+    [ "Register", "de/d31/a27847.html#ac14625182eb0289d8536ac322500ab45", null ],
+    [ "Validate", "de/d31/a27847.html#a190b802f3b09655886e5bbb9980375af", null ]
 ];

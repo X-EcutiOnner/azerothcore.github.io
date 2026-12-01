@@ -1,12 +1,7 @@
 var a28083 =
 [
-    [ "CheckProc", "d6/d7b/a28083.html#abb43619da8154c1c9ebc9d164a2f6dc6", null ],
-    [ "HandleApply", "d6/d7b/a28083.html#aaa07858f0604965fad5c1189125a822b", null ],
-    [ "HandleProc", "d6/d7b/a28083.html#a9fd416a5f8f8a405f40c41b9ef8b734e", null ],
-    [ "HandleRemove", "d6/d7b/a28083.html#a3da984d172878110b77549b51409d7e0", null ],
-    [ "Load", "d6/d7b/a28083.html#a644aaf343b41f049f34ff7387c613bf1", null ],
-    [ "PrepareAuraScript", "d6/d7b/a28083.html#aea23ff608c74017d98edcc146d3ba35a", null ],
-    [ "Register", "d6/d7b/a28083.html#a624d09c6f1a177912a1c7cab30d89c7b", null ],
-    [ "Validate", "d6/d7b/a28083.html#a34f1b7782dbf2dcc18eb803497104a13", null ],
-    [ "_procTargetGUID", "d6/d7b/a28083.html#a88833abe90e8753336b7dc178b98f703", null ]
+    [ "HandleProc", "d6/d7b/a28083.html#a79bcdad48c19c0db70960552f6b4e2d3", null ],
+    [ "PrepareAuraScript", "d6/d7b/a28083.html#a760f228c118e9a89a3adc2767290f6f5", null ],
+    [ "Register", "d6/d7b/a28083.html#ace2673bc17210f349e47586c0e626dc5", null ],
+    [ "Validate", "d6/d7b/a28083.html#acdc499d8cae2de0edcfd2c19319e0175", null ]
 ];

@@ -1,10 +1,6 @@
 var a15991 =
 [
-    [ "npc_murkdeepAI", "db/d56/a15991.html#abe78235ecb94e4735a6f8eaad7fe6adc", null ],
-    [ "JustEngagedWith", "db/d56/a15991.html#ad33de7cb0caffcd255db38204ecfbb1c", null ],
-    [ "Reset", "db/d56/a15991.html#aa89316a0fe4f99630a4a129aed305e24", null ],
-    [ "UpdateAI", "db/d56/a15991.html#aeca85a1324791d18ac825401fb8a31e8", null ],
-    [ "events", "db/d56/a15991.html#ae3d344829aeba22ef0c5947863720390", null ],
-    [ "phase", "db/d56/a15991.html#a74a3a16cb3f2993aea9c5d6736a6914e", null ],
-    [ "spawnTimer", "db/d56/a15991.html#a6b139fb5cc0776103934f14be15c34d1", null ]
+    [ "HandleDummy", "db/d56/a15991.html#a09b21b3e5357c49d85ef01d9a5d4694f", null ],
+    [ "PrepareSpellScript", "db/d56/a15991.html#ac221d3d128265d78acc72d41ebf0fd8a", null ],
+    [ "Register", "db/d56/a15991.html#a67be525bc07ef7091d9b8148c1a01fb9", null ]
 ];

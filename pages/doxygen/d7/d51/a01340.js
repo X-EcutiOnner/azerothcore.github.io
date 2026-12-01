@@ -1,4 +1,4 @@
 var a01340 =
 [
-    [ "Movement::PacketBuilder", "d4/d28/a10617.html", "d4/d28/a10617" ]
+    [ "ScriptRegistry< TicketScript >", "d7/d51/a01340.html#a3455c8aecfa91396c5eb215ecbce5583", null ]
 ];

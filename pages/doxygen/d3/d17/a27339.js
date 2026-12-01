@@ -1,7 +1,6 @@
 var a27339 =
 [
-    [ "HandleScriptEffect", "d3/d17/a27339.html#ae7bfcdf3306fe4c8532649ff7e892c57", null ],
-    [ "PrepareSpellScript", "d3/d17/a27339.html#ad2bfab00a973366af32388e40b9d2566", null ],
-    [ "Register", "d3/d17/a27339.html#acbf74d85d9d8ce8e9ce0546c90cb7efa", null ],
-    [ "Validate", "d3/d17/a27339.html#a487fa0e6b5f2682349b22737ceeae50c", null ]
+    [ "HandleDummy", "d3/d17/a27339.html#a42f48b9d7d657da75c8a4f5b6468011e", null ],
+    [ "PrepareSpellScript", "d3/d17/a27339.html#a5efc666af2cb73c376706c20e41ace68", null ],
+    [ "Register", "d3/d17/a27339.html#a46e61697212a43532e148ccb12a7d8e5", null ]
 ];

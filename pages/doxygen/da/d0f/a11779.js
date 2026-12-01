@@ -1,11 +1,8 @@
 var a11779 =
 [
-    [ "OptionalData", "dd/dbf/a11783.html", "dd/dbf/a11783" ],
-    [ "ArrivalTicks", "da/d0f/a11779.html#a8fa635d0c8f77a0e39fd66501490f6ea", null ],
-    [ "ConnectionId", "da/d0f/a11779.html#abe8700ec99d55a66b22f8fbb28c833fa", null ],
-    [ "Direction", "da/d0f/a11779.html#a03a38a8ceed9eb1ea5585fcfb1ab29b8", null ],
-    [ "Length", "da/d0f/a11779.html#ab889533c6ebe4a8b3dbf0a2a5fef06dc", null ],
-    [ "Opcode", "da/d0f/a11779.html#a7fcc9281cd10ecf79929f9f17c855b65", null ],
-    [ "OptionalData", "da/d0f/a11779.html#aa5219ee4193cccf913dabf6db5d6f57a", null ],
-    [ "OptionalDataSize", "da/d0f/a11779.html#a03b79fe07bd5f0a1c254f2fb92a3ecba", null ]
+    [ "QuestPushResultClient", "da/d0f/a11779.html#a900078368c8626a81dc4718f5aed7b71", null ],
+    [ "Read", "da/d0f/a11779.html#a63dcedbd02a64775a60c45cb2b30eea7", null ],
+    [ "PlayerGuid", "da/d0f/a11779.html#afafc0742bc5d17222b981142fc10a9c5", null ],
+    [ "QuestId", "da/d0f/a11779.html#ada7d9d3d874403ffb3472affb40c0f2b", null ],
+    [ "QuestShareMessage", "da/d0f/a11779.html#a83d8ff8ab8c8e3e883066cc6035ec307", null ]
 ];

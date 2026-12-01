@@ -1,10 +1,8 @@
 var a12067 =
 [
-    [ "Aura", "da/dcc/a12067.html#ab87ff32c7b9d25f238245df1b646c49a", null ],
-    [ "DispelType", "da/dcc/a12067.html#a964f9e427d50b8630ef1221914adad89", null ],
-    [ "Effect", "da/dcc/a12067.html#a61a5bcfce9d99c09aa58fd99afb97e5c", null ],
-    [ "ImmuneAoE", "da/dcc/a12067.html#a2b195291886ba333efd63d0edded1bb4", null ],
-    [ "ImmuneChain", "da/dcc/a12067.html#a81a36e982f45209bfd6d1b0bad843cc1", null ],
-    [ "Mechanic", "da/dcc/a12067.html#a01290d95abdbcf391557c7d72be05ebe", null ],
-    [ "School", "da/dcc/a12067.html#a587a27eae3c94be00522b6b84521ed3c", null ]
+    [ "ReflectEvent", "da/dcc/a12067.html#a1669aec08a3a09143c57e4889c8fad08", null ],
+    [ "Execute", "da/dcc/a12067.html#a37fb766d70932e8a431dba363c603531", null ],
+    [ "_caster", "da/dcc/a12067.html#a67ec85597bb887e7b8cb31b818910d1a", null ],
+    [ "_spellInfo", "da/dcc/a12067.html#ae05fc2092226695fa22dd1e72d58bc7b", null ],
+    [ "_targetGUID", "da/dcc/a12067.html#aa9f8c7bf1e22c74f3d134df2cfc014b5", null ]
 ];

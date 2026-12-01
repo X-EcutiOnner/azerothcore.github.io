@@ -1,13 +1,67 @@
 var a05180 =
 [
-    [ "anonymous_namespace{AddonMgr.cpp}", "d1/d2b/a05181.html", [
-      [ "SavedAddonsList", "d1/d2b/a05181.html#afa468163a23ed58507a89e5724c06eac", null ],
-      [ "m_bannedAddons", "d1/d2b/a05181.html#a83195dfb437a3f713fa0ccd6c24477ed", null ],
-      [ "m_knownAddons", "d1/d2b/a05181.html#a6cd3e278f71724491a7a3b8167eab60e", null ]
+    [ "AreaAndLiquidData", "d7/dd1/a05395.html", "d7/dd1/a05395" ],
+    [ "AreaInfo", "da/d34/a05463.html", "da/d34/a05463" ],
+    [ "GModelRayCallback", "d9/d91/a05523.html", "d9/d91/a05523" ],
+    [ "GroupLocationInfo", "dc/d83/a05451.html", "dc/d83/a05451" ],
+    [ "GroupModel", "d1/d0f/a05543.html", "d1/d0f/a05543" ],
+    [ "GroupModel_Raw", "d1/d27/a05483.html", "d1/d27/a05483" ],
+    [ "IntersectionCallBack", "d2/d72/a05567.html", "d2/d72/a05567" ],
+    [ "IVMapMgr", "dc/d06/a05407.html", "dc/d06/a05407" ],
+    [ "LocationInfo", "d3/dd4/a05455.html", "d3/dd4/a05455" ],
+    [ "LocationInfoCallback", "d1/db0/a05447.html", "d1/db0/a05447" ],
+    [ "MapRayCallback", "dd/d83/a05443.html", "dd/d83/a05443" ],
+    [ "MapSpawns", "d6/d94/a05479.html", "d6/d94/a05479" ],
+    [ "MeshTriangle", "d7/dbb/a05535.html", "d7/dbb/a05535" ],
+    [ "ModelInstance", "d4/da8/a05511.html", "d4/da8/a05511" ],
+    [ "ModelPosition", "d9/dae/a05475.html", "d9/dae/a05475" ],
+    [ "ModelSpawn", "d0/d2f/a05507.html", "d0/d2f/a05507" ],
+    [ "MyCollisionDetection", "d6/d3f/a05571.html", "d6/d3f/a05571" ],
+    [ "StaticMapTree", "db/d24/a05459.html", "db/d24/a05459" ],
+    [ "TileAssembler", "df/d51/a05491.html", "df/d51/a05491" ],
+    [ "TriBoundFunc", "de/d01/a05519.html", "de/d01/a05519" ],
+    [ "VMapFactory", "df/d5a/a05423.html", "df/d5a/a05423" ],
+    [ "VMapMgr2", "d7/d41/a05427.html", "d7/d41/a05427" ],
+    [ "WModelAreaCallback", "d1/d01/a05531.html", "d1/d01/a05531" ],
+    [ "WModelRayCallBack", "d3/d68/a05527.html", "d3/d68/a05527" ],
+    [ "WmoLiquid", "d6/d15/a05539.html", "d6/d15/a05539" ],
+    [ "WMOLiquidHeader", "d5/d35/a05471.html", "d5/d35/a05471" ],
+    [ "WorldModel", "da/dfb/a05547.html", "da/dfb/a05547" ],
+    [ "WorldModel_Raw", "d6/ddb/a05487.html", "d6/ddb/a05487" ],
+    [ "MapData", "d7/d64/a05180.html#a28dc2e567f8620fed1128b6c4cf5b749", null ],
+    [ "TileMap", "d7/d64/a05180.html#abfe766a1b58bbf69ce3b17ff14d1c101", null ],
+    [ "UniqueEntryMap", "d7/d64/a05180.html#a3424b44a092b5f3d8074649ae11ee481", null ],
+    [ "DisableTypes", "d7/d64/a05180.html#ae6fa86a61cff3bac928739b18ffb8c1b", [
+      [ "VMAP_DISABLE_AREAFLAG", "d7/d64/a05180.html#ae6fa86a61cff3bac928739b18ffb8c1ba4fc4dc95e6df57c161e146d8da4b4a19", null ],
+      [ "VMAP_DISABLE_HEIGHT", "d7/d64/a05180.html#ae6fa86a61cff3bac928739b18ffb8c1ba2f9e18e9b167ecc25202f607e29af926", null ],
+      [ "VMAP_DISABLE_LOS", "d7/d64/a05180.html#ae6fa86a61cff3bac928739b18ffb8c1ba26f8933b26a6ce62d8bddafde8ebb108", null ],
+      [ "VMAP_DISABLE_LIQUIDSTATUS", "d7/d64/a05180.html#ae6fa86a61cff3bac928739b18ffb8c1ba191004652b9fbcccb26c14ce81a94cec", null ]
     ] ],
-    [ "BannedAddonList", "d7/d64/a05180.html#a2ea3deb6be3c64b7b58ed27ccf60c779", null ],
-    [ "GetAddonInfo", "d7/d64/a05180.html#a6edf9a462d4afcaff40e69da1e75cca5", null ],
-    [ "GetBannedAddons", "d7/d64/a05180.html#ad7d0938e7463238a86e8c811e1a58800", null ],
-    [ "LoadFromDB", "d7/d64/a05180.html#aaa12f5b754e6b664dbfb2428478bee03", null ],
-    [ "SaveAddon", "d7/d64/a05180.html#a85021021149b7eb4d78cbe81e43d3d45", null ]
+    [ "LoadResult", "d7/d64/a05180.html#a3ca4e45c9be5012fb1af06ea12b759c2", [
+      [ "Success", "d7/d64/a05180.html#a3ca4e45c9be5012fb1af06ea12b759c2a505a83f220c02df2f85c3810cd9ceb38", null ],
+      [ "FileNotFound", "d7/d64/a05180.html#a3ca4e45c9be5012fb1af06ea12b759c2a2767828026039e8ba7b38973cbb701f2", null ],
+      [ "VersionMismatch", "d7/d64/a05180.html#a3ca4e45c9be5012fb1af06ea12b759c2a2d50084f04994afa70d78b604a22dd31", null ]
+    ] ],
+    [ "ModelFlags", "d7/d64/a05180.html#ac540ff16efadcc07eeb9d8511b94ccce", [
+      [ "MOD_M2", "d7/d64/a05180.html#ac540ff16efadcc07eeb9d8511b94ccceadfad2b6f6278e720b00314cd5117b673", null ],
+      [ "MOD_WORLDSPAWN", "d7/d64/a05180.html#ac540ff16efadcc07eeb9d8511b94cccea3a6165ebc7b838e28ef59670dc84dc46", null ],
+      [ "MOD_HAS_BOUND", "d7/d64/a05180.html#ac540ff16efadcc07eeb9d8511b94ccceaa47940cd802c5225d2babb37d24c7f09", null ]
+    ] ],
+    [ "ModelIgnoreFlags", "d7/d64/a05180.html#a6996c44f3ac72cd9dc04515186d2da28", [
+      [ "Nothing", "d7/d64/a05180.html#a6996c44f3ac72cd9dc04515186d2da28af80a4ad87fee7c9fdc19b7769495fdb5", null ],
+      [ "M2", "d7/d64/a05180.html#a6996c44f3ac72cd9dc04515186d2da28a9d8322530b67e2366e5b1ba67081ded9", null ]
+    ] ],
+    [ "VMAP_LOAD_RESULT", "d7/d64/a05180.html#a70f18a0d29fcdc21e145ab8306987b18", [
+      [ "VMAP_LOAD_RESULT_ERROR", "d7/d64/a05180.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663", null ],
+      [ "VMAP_LOAD_RESULT_OK", "d7/d64/a05180.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b", null ],
+      [ "VMAP_LOAD_RESULT_IGNORED", "d7/d64/a05180.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165", null ]
+    ] ],
+    [ "IntersectTriangle", "d7/d64/a05180.html#a1dfba6966e499a368a393b5b52e5c6f8", null ],
+    [ "IsInsideOrAboveBound", "d7/d64/a05180.html#af71b89398ed4323940f67baaf58f2cd7", null ],
+    [ "operator&", "d7/d64/a05180.html#a3c25bdb4d30c345cd6760935e2c456f4", null ],
+    [ "readChunk", "d7/d64/a05180.html#aa923966c6cf6ce644b8335506d5f1fce", null ],
+    [ "GAMEOBJECT_MODELS", "d7/d64/a05180.html#ada4191301386f881525b3f0b0760cb60", null ],
+    [ "gVMapMgr", "d7/d64/a05180.html#a3fb33e0008bbbabc087f99a45e512784", null ],
+    [ "RAW_VMAP_MAGIC", "d7/d64/a05180.html#ab44884fb6c05cb4ae128d5882a2c4b7c", null ],
+    [ "VMAP_MAGIC", "d7/d64/a05180.html#aa7e5a571fdcb9d62ceefdcf5744746cb", null ]
 ];

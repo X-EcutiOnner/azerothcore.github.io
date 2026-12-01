@@ -1,12 +1,6 @@
 var a14091 =
 [
-    [ "npc_eastvale_peasent", "da/d08/a14091.html#a5282dac41228569d4431d84c1f160f05", null ],
-    [ "Initialize", "da/d08/a14091.html#a8b73aa30b0b4a984d8644e6d9541461d", null ],
-    [ "PathEndReached", "da/d08/a14091.html#a002ec21e0715b020aa19cd0839408033", null ],
-    [ "Reset", "da/d08/a14091.html#a7eb6cf174a46fd31c8c5241649fcebdc", null ],
-    [ "SetData", "da/d08/a14091.html#add14d9505880727e208e7ef9428f5acd", null ],
-    [ "UpdateAI", "da/d08/a14091.html#a868eb38757bf7bc02d5b3ffa66feb375", null ],
-    [ "_events", "da/d08/a14091.html#a1b310b07481366042dc45f7a27ce6408", null ],
-    [ "_path", "da/d08/a14091.html#a907db8e6148947248b5bcfdb35023e16", null ],
-    [ "_realenGUID", "da/d08/a14091.html#aad06364be8698b5ba69cd229e2a5085b", null ]
+    [ "ChangeSummonPos", "da/d08/a14091.html#ae24a7c8279a92f1018748a0e930736ac", null ],
+    [ "PrepareSpellScript", "da/d08/a14091.html#a7b6cd9464f27676f0c74224ef1b1a9cc", null ],
+    [ "Register", "da/d08/a14091.html#a03a1a1e5501452eacaceadd9725f2287", null ]
 ];

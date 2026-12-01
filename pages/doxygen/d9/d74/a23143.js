@@ -1,12 +1,8 @@
 var a23143 =
 [
-    [ "boss_shade_of_akama", "d9/d74/a23143.html#a385bf995d19652254d6ae8a447c23c37", null ],
-    [ "EnterEvadeMode", "d9/d74/a23143.html#a690f8058fb4358b98960177d76864275", null ],
-    [ "JustDied", "d9/d74/a23143.html#aa22052befeb48c0c7ec3a3cedd91daff", null ],
-    [ "MovementInform", "d9/d74/a23143.html#a345707efebd5027c01a25a563d1e6f43", null ],
-    [ "Reset", "d9/d74/a23143.html#a19a1aca1a599704612ac845001895b4f", null ],
-    [ "SpellHit", "d9/d74/a23143.html#a5a49f0dab7ce6ee81b9ed8deb5704720", null ],
-    [ "UpdateAI", "d9/d74/a23143.html#a25ffed5526b1f25eb1cf790745e2a7c7", null ],
-    [ "channelers", "d9/d74/a23143.html#a258bbeecb517a04ab8e3bac2a753a5bd", null ],
-    [ "generators", "d9/d74/a23143.html#a94a1010bce54768ee2dca72d4f6eec34", null ]
+    [ "HandleAfterCast", "d9/d74/a23143.html#ae83f0cd423597b1c1e2bc1619d24fb1e", null ],
+    [ "HandleDummy", "d9/d74/a23143.html#ae94594e337c2e0e6864f3723df8349bf", null ],
+    [ "Load", "d9/d74/a23143.html#a301008eff6b13a43070b3916925391ae", null ],
+    [ "PrepareSpellScript", "d9/d74/a23143.html#a6068412ee3d78192cc0ff735fd4e93ed", null ],
+    [ "Register", "d9/d74/a23143.html#a253f9b428351519cbd4ee5c2341ea0c4", null ]
 ];

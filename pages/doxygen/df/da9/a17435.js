@@ -1,11 +1,7 @@
 var a17435 =
 [
-    [ "npc_phantom_mage", "df/da9/a17435.html#a96702110e1bd587aaa88a076773cac72", null ],
-    [ "AttackStart", "df/da9/a17435.html#a79170c6d6aa434d291e50cd2153ee25a", null ],
-    [ "DoAction", "df/da9/a17435.html#a8adf87e600eeab3678f369ab48b73927", null ],
-    [ "EnterEvadeMode", "df/da9/a17435.html#a270f664ad9545f672405d051d1a8932a", null ],
-    [ "JustDied", "df/da9/a17435.html#a9728d3deb8c8ef6ab82b76f79de20732", null ],
-    [ "JustEngagedWith", "df/da9/a17435.html#a4cd8e7ba55317eb6ed2e0a7fbbebc80a", null ],
-    [ "Reset", "df/da9/a17435.html#a3900181fe1328a3450e2e71bf30abbd7", null ],
-    [ "UpdateAI", "df/da9/a17435.html#a919416fd6b52060e271e79afaaf14085", null ]
+    [ "npc_fos_leaderAI", "df/da9/a17435.html#ae6a80f77558e0f5a62efc3b5ef1f61d6", null ],
+    [ "DoAction", "df/da9/a17435.html#a50c224accca97c2cc261ad0dfe107666", null ],
+    [ "Reset", "df/da9/a17435.html#a33364da3af4681de9f9e21b9dcf7f16c", null ],
+    [ "UpdateAI", "df/da9/a17435.html#ac6f2aedc40e415ac0f7e8c212d4deae5", null ]
 ];

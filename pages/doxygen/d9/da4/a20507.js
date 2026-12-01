@@ -1,6 +1,6 @@
 var a20507 =
 [
-    [ "FilterTargets", "d9/da4/a20507.html#a3ebface91881b903886ea9a10041da70", null ],
-    [ "PrepareSpellScript", "d9/da4/a20507.html#a50d5f046f75c431f9323e225ed795ea3", null ],
-    [ "Register", "d9/da4/a20507.html#aa037424d0f72823d0651f84c6d2c7449", null ]
+    [ "achievement_flame_leviathan_towers", "d9/da4/a20507.html#a491d66bdd373b6044e406126719ef910", null ],
+    [ "OnCheck", "d9/da4/a20507.html#ad6e9dee3f05afaca0a355b714bf75ea6", null ],
+    [ "_towerCount", "d9/da4/a20507.html#a1099385340b30a1a75655e2e7d2ba3cc", null ]
 ];

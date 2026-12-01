@@ -1,6 +1,5 @@
 var a19859 =
 [
-    [ "HandleScript", "dc/d31/a19859.html#aaa7bd24d0b1245e0c2b04c21fa4ef85c", null ],
-    [ "PrepareSpellScript", "dc/d31/a19859.html#ad1eae4d206e9e9e48230f60a2961fddb", null ],
-    [ "Register", "dc/d31/a19859.html#ae6685e7fd80373f2fc9a37cd4065f8b6", null ]
+    [ "npc_mr_bigglesworth", "dc/d31/a19859.html#a7c27b4fa8bca0533e3f18bd540c4c36c", null ],
+    [ "JustDied", "dc/d31/a19859.html#a3d5957253ef3af4f48f5bfaf4d93ce0f", null ]
 ];

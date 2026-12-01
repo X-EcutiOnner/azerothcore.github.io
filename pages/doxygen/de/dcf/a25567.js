@@ -1,7 +1,6 @@
 var a25567 =
 [
-    [ "HandleEffectPeriodic", "de/dcf/a25567.html#a76e5aea0f1a3698e8034a1cbb08f4196", null ],
-    [ "PrepareAuraScript", "de/dcf/a25567.html#affc698127fe0656df25bd094c02a7e50", null ],
-    [ "Register", "de/dcf/a25567.html#a4707bfaeb86b3540920a6772e1726e26", null ],
-    [ "Validate", "de/dcf/a25567.html#aef839f163d7e623a54b163e1c27542cd", null ]
+    [ "HandleDummy", "de/dcf/a25567.html#a63bc85e32a1478d03b381c61a33d0dff", null ],
+    [ "PrepareSpellScript", "de/dcf/a25567.html#adae41617f38a71ccec183f419d677cfd", null ],
+    [ "Register", "de/dcf/a25567.html#a820e8b506de36a24411ae4a1c5930417", null ]
 ];

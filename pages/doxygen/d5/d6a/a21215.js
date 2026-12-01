@@ -1,6 +1,11 @@
 var a21215 =
 [
-    [ "OnEffect", "d5/d6a/a21215.html#aa24cfd6feec65f466e74c68484815c1e", null ],
-    [ "PrepareSpellScript", "d5/d6a/a21215.html#a648fb610fb1914efac7f2cb6e1bb4290", null ],
-    [ "Register", "d5/d6a/a21215.html#ac1c0076665edc6a2b3a0228340020a1e", null ]
+    [ "boss_yoggsaron_llane", "d5/d6a/a21215.html#a42e3d189cff0da5995401e4bc8dfffdd", null ],
+    [ "NextStep", "d5/d6a/a21215.html#ab8b6446fe7d424ad7d943af915cc4b8a", null ],
+    [ "Reset", "d5/d6a/a21215.html#a0df3a85717ab26ad1ac889d6fe4d8007", null ],
+    [ "Say", "d5/d6a/a21215.html#a0ae3106eac830ed9f14f17e5fa1d45ec", null ],
+    [ "UpdateAI", "d5/d6a/a21215.html#a58ec957cd59b944439fe514e728e2902", null ],
+    [ "_checkTimer", "d5/d6a/a21215.html#a3043382e2727bc78a74acaec28697045", null ],
+    [ "_running", "d5/d6a/a21215.html#ab7e1b1ed82f311b12f28f1622e6ad378", null ],
+    [ "_step", "d5/d6a/a21215.html#a91a71f85bab9e4d1234964ef534e51c2", null ]
 ];

@@ -1,163 +1,337 @@
 var a05120 =
 [
-    [ "spell_pal_seal_of_command_aura", "d6/d18/a26853.html", "d6/d18/a26853" ],
-    [ "spell_pal_seal_of_command", "d1/d03/a26857.html", "d1/d03/a26857" ],
-    [ "spell_pal_divine_intervention", "dd/d66/a26861.html", "dd/d66/a26861" ],
-    [ "spell_pal_seal_of_light", "de/dfa/a26865.html", "de/dfa/a26865" ],
-    [ "spell_pal_sacred_shield", "db/de1/a26869.html", "db/de1/a26869" ],
-    [ "spell_pal_ardent_defender", "d1/d01/a26873.html", "d1/d01/a26873" ],
-    [ "spell_pal_aura_mastery", "d0/d2b/a26877.html", "d0/d2b/a26877" ],
-    [ "spell_pal_aura_mastery_immune", "d3/d63/a26881.html", "d3/d63/a26881" ],
-    [ "spell_pal_beacon_of_light", "da/de6/a26885.html", "da/de6/a26885" ],
-    [ "spell_pal_avenging_wrath", "d5/d24/a26889.html", "d5/d24/a26889" ],
-    [ "spell_pal_blessing_of_faith", "d7/ddf/a26893.html", "d7/ddf/a26893" ],
-    [ "spell_pal_blessing_of_sanctuary", "d4/d2a/a26897.html", "d4/d2a/a26897" ],
-    [ "spell_pal_divine_sacrifice", "d2/dd8/a26901.html", "d2/dd8/a26901" ],
-    [ "spell_pal_divine_storm", "db/d1f/a26905.html", "db/d1f/a26905" ],
-    [ "spell_pal_divine_storm_dummy", "d0/da9/a26909.html", "d0/da9/a26909" ],
-    [ "spell_pal_exorcism_and_holy_wrath_damage", "db/ddd/a26913.html", "db/ddd/a26913" ],
-    [ "spell_pal_eye_for_an_eye", "da/d91/a26917.html", "da/d91/a26917" ],
-    [ "spell_pal_glyph_of_holy_light", "db/db5/a26921.html", "db/db5/a26921" ],
-    [ "spell_pal_guarded_by_the_light", "dd/d45/a26925.html", "dd/d45/a26925" ],
-    [ "spell_pal_hand_of_sacrifice_aura", "d2/d5d/a26929.html", "d2/d5d/a26929" ],
-    [ "spell_pal_hand_of_sacrifice", "d1/dc3/a26933.html", "d1/dc3/a26933" ],
-    [ "spell_pal_hand_of_salvation", "d8/d24/a26937.html", "d8/d24/a26937" ],
-    [ "spell_pal_holy_shock", "d3/dbe/a26941.html", "d3/dbe/a26941" ],
-    [ "spell_pal_judgement", "d6/d9f/a26945.html", "d6/d9f/a26945" ],
-    [ "spell_pal_judgement_of_command", "d6/d87/a26949.html", "d6/d87/a26949" ],
-    [ "spell_pal_lay_on_hands", "df/d83/a26953.html", "df/d83/a26953" ],
-    [ "spell_pal_righteous_defense", "d9/d67/a26957.html", "d9/d67/a26957" ],
-    [ "spell_pal_seal_of_righteousness", "d8/dbd/a26961.html", "d8/dbd/a26961" ],
-    [ "spell_pal_judgements_of_the_wise", "db/d6d/a26965.html", "db/d6d/a26965" ],
-    [ "spell_pal_righteous_vengeance", "df/d4c/a26969.html", "df/d4c/a26969" ],
-    [ "spell_pal_sheath_of_light", "d7/d17/a26973.html", "d7/d17/a26973" ],
-    [ "spell_pal_judgement_of_light_heal", "df/ddd/a26977.html", "df/ddd/a26977" ],
-    [ "spell_pal_judgement_of_wisdom_mana", "d0/daa/a26981.html", "d0/daa/a26981" ],
-    [ "spell_pal_spiritual_attunement", "d3/d58/a26985.html", "d3/d58/a26985" ],
-    [ "spell_pal_hand_of_protection", "da/d3b/a26989.html", "da/d3b/a26989" ],
-    [ "spell_pal_divine_purpose", "d5/dfc/a26993.html", "d5/dfc/a26993" ],
-    [ "spell_pal_infusion_of_light", "d8/dc5/a26997.html", "d8/dc5/a26997" ],
-    [ "spell_pal_item_t6_trinket", "db/d7d/a27001.html", "db/d7d/a27001" ],
-    [ "spell_pal_t3_6p_bonus", "d2/def/a27005.html", "d2/def/a27005" ],
-    [ "spell_pal_t8_2p_bonus", "d0/d97/a27009.html", "d0/d97/a27009" ],
-    [ "spell_pal_glyph_of_divinity", "df/d2b/a27013.html", "df/d2b/a27013" ],
-    [ "spell_pal_glyph_of_holy_light_dummy", "d4/d91/a27017.html", "d4/d91/a27017" ],
-    [ "spell_pal_heart_of_the_crusader", "d1/dbb/a27021.html", "d1/dbb/a27021" ],
-    [ "spell_pal_improved_lay_of_hands", "da/dd0/a27025.html", "da/dd0/a27025" ],
-    [ "spell_pal_judgements_of_the_just", "db/d2a/a27029.html", "db/d2a/a27029" ],
-    [ "spell_pal_sacred_shield_dummy", "d6/d8c/a27033.html", "d6/d8c/a27033" ],
-    [ "spell_pal_seal_of_vengeance_aura", "dd/d23/a27037.html", "dd/d23/a27037" ],
-    [ "spell_pal_illumination", "d0/dcc/a27041.html", "d0/dcc/a27041" ],
-    [ "spell_pal_immunities", "d0/da5/a27045.html", "d0/da5/a27045" ],
-    [ "spell_pal_improved_aura", "d8/d93/a27049.html", "d8/d93/a27049" ],
-    [ "spell_pal_improved_aura_effect", "d8/dd6/a27053.html", "d8/dd6/a27053" ],
-    [ "spell_pal_sanctified_retribution_effect", "d5/d79/a27057.html", "d5/d79/a27057" ],
-    [ "spell_pal_light_s_beacon", "d8/d14/a27061.html", "d8/d14/a27061" ],
-    [ "MiscSpellIcons", "d0/d7d/a05120.html#a53b6ad3fbea511f618d4a6ef88b47c8b", [
-      [ "SPELL_ICON_ID_STRENGTH_OF_WRYNN", "d0/d7d/a05120.html#a53b6ad3fbea511f618d4a6ef88b47c8baec02aee5d1ddbf18c1056beea3fdcc73", null ],
-      [ "SPELL_ICON_ID_HELLSCREAM_WARSONG", "d0/d7d/a05120.html#a53b6ad3fbea511f618d4a6ef88b47c8ba63f7bdf1bb315cf30a107d98014572cd", null ]
+    [ "spell_q5561_kodo_roundup_kodo_kombobulator", "d9/dd3/a27279.html", "d9/dd3/a27279" ],
+    [ "spell_q5561_kodo_roundup_kodo_kombobulator_despawn", "d8/d44/a27283.html", "d8/d44/a27283" ],
+    [ "spell_q11065_wrangle_some_aether_rays", "dc/d55/a27287.html", "dc/d55/a27287" ],
+    [ "spell_q11065_wrangle_some_aether_rays_aura", "dc/dbd/a27291.html", "dc/dbd/a27291" ],
+    [ "spell_image_of_drakuru_reagent_check", "de/d3b/a27295.html", "de/d3b/a27295" ],
+    [ "spell_q12014_steady_as_a_rock", "d1/de7/a27299.html", "d1/de7/a27299" ],
+    [ "spell_q11026_a11051_banish_the_demons_aura", "d3/d79/a27303.html", "d3/d79/a27303" ],
+    [ "spell_q11026_a11051_banish_the_demons", "dc/d00/a27307.html", "dc/d00/a27307" ],
+    [ "spell_q10525_vision_guide", "dd/df3/a27311.html", "dd/df3/a27311" ],
+    [ "spell_q10714_on_spirits_wings", "da/dd0/a27315.html", "da/dd0/a27315" ],
+    [ "spell_q10720_the_smallest_creature", "d9/d8e/a27319.html", "d9/d8e/a27319" ],
+    [ "spell_q13086_last_line_of_defence", "df/daa/a27323.html", "df/daa/a27323" ],
+    [ "spell_q12943_shadow_vault_decree", "d8/d05/a27327.html", "d8/d05/a27327" ],
+    [ "spell_q10769_dissension_amongst_the_ranks_aura", "dc/d3a/a27331.html", "dc/d3a/a27331" ],
+    [ "spell_q10769_dissension_amongst_the_ranks", "de/d30/a27335.html", "de/d30/a27335" ],
+    [ "spell_q11520_discovering_your_roots", "d3/d17/a27339.html", "d3/d17/a27339" ],
+    [ "spell_q11670_it_was_the_orcs_honest", "d6/d83/a27343.html", "d6/d83/a27343" ],
+    [ "spell_quest_test_flight_charging", "d4/d3e/a27347.html", "d4/d3e/a27347" ],
+    [ "spell_q12274_a_fall_from_grace_costume", "de/d56/a27351.html", "de/d56/a27351" ],
+    [ "spell_q13369_fate_up_against_your_will", "d9/d70/a27355.html", "d9/d70/a27355" ],
+    [ "spell_q11198_take_down_tethyr", "dc/ded/a27359.html", "dc/ded/a27359" ],
+    [ "spell_q11653_youre_not_so_big_now", "de/df4/a27363.html", "de/df4/a27363" ],
+    [ "spell_q10985_light_of_the_naaru", "d2/dd1/a27367.html", "d2/dd1/a27367" ],
+    [ "spell_generic_quest_update_entry_SpellScript", "d8/dce/a27371.html", "d8/dce/a27371" ],
+    [ "spell_q55_sacred_cleansing", "d6/d10/a27375.html", "d6/d10/a27375" ],
+    [ "spell_q1846_bending_shinbone", "d9/df6/a27379.html", "d9/df6/a27379" ],
+    [ "spell_q2203_thaumaturgy_channel", "de/dd7/a27383.html", "de/dd7/a27383" ],
+    [ "spell_q5206_test_fetid_skull", "d2/daf/a27387.html", "d2/daf/a27387" ],
+    [ "spell_q6124_6129_apply_salve", "db/d25/a27391.html", "db/d25/a27391" ],
+    [ "spell_q11396_11399_force_shield_arcane_purple_x3", "d4/d81/a27395.html", "d4/d81/a27395" ],
+    [ "spell_q11396_11399_scourging_crystal_controller", "d7/d4e/a27399.html", "d7/d4e/a27399" ],
+    [ "spell_q11396_11399_scourging_crystal_controller_dummy", "dc/d10/a27403.html", "dc/d10/a27403" ],
+    [ "spell_q11515_fel_siphon_dummy", "d2/da0/a27407.html", "d2/da0/a27407" ],
+    [ "spell_q11587_arcane_prisoner_rescue", "d6/d50/a27411.html", "d6/d50/a27411" ],
+    [ "spell_q11730_ultrasonic_screwdriver", "da/da0/a27415.html", "da/da0/a27415" ],
+    [ "spell_q12459_seeds_of_natures_wrath", "d9/d33/a27419.html", "d9/d33/a27419" ],
+    [ "spell_q12634_despawn_fruit_tosser", "d9/d2d/a27423.html", "d9/d2d/a27423" ],
+    [ "spell_q12683_take_sputum_sample", "d5/d2d/a27427.html", "d5/d2d/a27427" ],
+    [ "spell_q12851_going_bearback", "dd/df8/a27431.html", "dd/df8/a27431" ],
+    [ "spell_q12937_relief_for_the_fallen", "d5/de2/a27435.html", "d5/de2/a27435" ],
+    [ "spell_q10041_q10040_who_are_they", "dc/dd5/a27439.html", "dc/dd5/a27439" ],
+    [ "spell_symbol_of_life_dummy", "d0/de3/a27443.html", "d0/de3/a27443" ],
+    [ "spell_q12659_ahunaes_knife", "da/d63/a27447.html", "da/d63/a27447" ],
+    [ "spell_q9874_liquid_fire", "dd/d12/a27451.html", "dd/d12/a27451" ],
+    [ "spell_q12805_lifeblood_dummy", "d2/dc0/a27455.html", "d2/dc0/a27455" ],
+    [ "spell_q13280_13283_plant_battle_standard", "d4/d66/a27459.html", "d4/d66/a27459" ],
+    [ "spell_q14112_14145_chum_the_water", "df/dc1/a27463.html", "df/dc1/a27463" ],
+    [ "spell_q9452_cast_net", "d2/d69/a27467.html", "d2/d69/a27467" ],
+    [ "spell_q12987_read_pronouncement", "d0/db9/a27471.html", "d0/db9/a27471" ],
+    [ "spell_q12277_wintergarde_mine_explosion", "d1/dfc/a27475.html", "d1/dfc/a27475" ],
+    [ "spell_q12066_bunny_kill_credit", "d1/d94/a27479.html", "d1/d94/a27479" ],
+    [ "spell_q12735_song_of_cleansing", "d9/df4/a27483.html", "d9/df4/a27483" ],
+    [ "spell_q11010_q11102_q11023_aggro_check_aura", "d9/de2/a27487.html", "d9/de2/a27487" ],
+    [ "spell_q11010_q11102_q11023_aggro_check", "dc/de2/a27491.html", "dc/de2/a27491" ],
+    [ "spell_q11010_q11102_q11023_aggro_burst", "d1/d69/a27495.html", "d1/d69/a27495" ],
+    [ "spell_q11010_q11102_q11023_choose_loc", "da/d7f/a27499.html", "da/d7f/a27499" ],
+    [ "spell_q11010_q11102_q11023_q11008_check_fly_mount", "db/db1/a27503.html", "db/db1/a27503" ],
+    [ "spell_q12661_q12669_q12676_q12677_q12713_summon_stefan", "df/d36/a27507.html", "df/d36/a27507" ],
+    [ "spell_q12730_quenching_mist", "d6/d1e/a27511.html", "d6/d1e/a27511" ],
+    [ "spell_q13291_q13292_q13239_q13261_frostbrood_skytalon_grab_decoy", "d7/df2/a27515.html", "d7/df2/a27515" ],
+    [ "spell_q13291_q13292_q13239_q13261_armored_decoy_summon_skytalon", "d7/de5/a27519.html", "d7/de5/a27519" ],
+    [ "spell_q13011_bear_flank_master", "d7/d91/a27523.html", "d7/d91/a27523" ],
+    [ "spell_q12690_burst_at_the_seams", "dc/d86/a27527.html", "dc/d86/a27527" ],
+    [ "spell_q12308_escape_from_silverbrook", "de/db2/a27531.html", "de/db2/a27531" ],
+    [ "spell_q12308_escape_from_silverbrook_summon_worgen", "d0/dc7/a27535.html", "d0/dc7/a27535" ],
+    [ "spell_q12641_death_comes_from_on_high", "d2/dae/a27539.html", "d2/dae/a27539" ],
+    [ "spell_q12619_emblazon_runeblade", "dd/dab/a27543.html", "dd/dab/a27543" ],
+    [ "spell_q12619_emblazon_runeblade_effect", "d4/d16/a27547.html", "d4/d16/a27547" ],
+    [ "spell_q12919_gymers_grab", "d8/d06/a27551.html", "d8/d06/a27551" ],
+    [ "spell_q12919_gymers_throw", "d9/d05/a27555.html", "d9/d05/a27555" ],
+    [ "spell_q9718_crow_transform", "db/d44/a27559.html", "db/d44/a27559" ],
+    [ "spell_q5056_summon_shy_rotam", "d3/d99/a27563.html", "d3/d99/a27563" ],
+    [ "spell_q4735_collect_rookery_egg", "d0/d84/a27567.html", "d0/d84/a27567" ],
+    [ "spell_q10651_q10692_book_of_fel_names", "d1/d71/a27571.html", "d1/d71/a27571" ],
+    [ "spell_q9847_a_spirit_ally", "d2/d65/a27575.html", "d2/d65/a27575" ],
+    [ "spell_q13413_wyrmrest_skytalon_ride_periodic", "d2/d24/a27579.html", "d2/d24/a27579" ],
+    [ "spell_q12211_container_of_rats", "d8/d08/a27583.html", "d8/d08/a27583" ],
+    [ "QUEST_CROW_TRANSFORM", "d0/d7d/a05120.html#ae6cbc423a671eda57d50f99d2effdb03", null ],
+    [ "ACleansingSong", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2f", [
+      [ "SPELL_SUMMON_SPIRIT_ATAH", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2faedbe9cc518744f7b9da5346740b85098", null ],
+      [ "SPELL_SUMMON_SPIRIT_HAKHALAN", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2fa452bca2318213bcbef35e12e0daa2537", null ],
+      [ "SPELL_SUMMON_SPIRIT_KOOSU", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2fae80592a6632791898f35ddf8c8b4cc3a", null ],
+      [ "AREA_BITTERTIDELAKE", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2fa26915bf073b10f3775e4982e8420446b", null ],
+      [ "AREA_RIVERSHEART", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2fa84a7b8eeabf61348454b3a68abc7df2c", null ],
+      [ "AREA_WINTERGRASPRIVER", "d0/d7d/a05120.html#ac8ab77590b81d4f8fcd4f45eb397bb2fac10e7182cadc8a6269fa368d57f33bff", null ]
     ] ],
-    [ "PaladinProcSpells", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2", [
-      [ "SPELL_PALADIN_ILLUMINATION_ENERGIZE", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a8bde95d69ab99e5af1cbcbe7bd4fd5a8", null ],
-      [ "SPELL_PALADIN_JUDGEMENTS_OF_THE_WISE_MANA", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2aec48eee46bec4e00f93dfb5abf419af9", null ],
-      [ "SPELL_PALADIN_REPLENISHMENT", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a2c7f7fcc39e3a4bc3f726469dd6510b8", null ],
-      [ "SPELL_PALADIN_RIGHTEOUS_VENGEANCE_DOT", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a3c948847a819e5b64d663d51edb1b89e", null ],
-      [ "SPELL_PALADIN_SHEATH_OF_LIGHT_HOT", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a34277517e3e00bc12f90eb2bc54b9f90", null ],
-      [ "SPELL_PALADIN_JUDGEMENT_OF_LIGHT_HEAL", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2af793e48b9bd07e94f6d67f7adc544871", null ],
-      [ "SPELL_PALADIN_JUDGEMENT_OF_WISDOM_MANA", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a33958ef3263192164bc6d2fbf847d74b", null ],
-      [ "SPELL_PALADIN_SPIRITUAL_ATTUNEMENT_MANA", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2acbbc3d9f182d62e52b0eeb1dc0d3ffe0", null ],
-      [ "SPELL_PALADIN_BEACON_OF_LIGHT_AURA", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a99a6890219a39d114247deb27765f765", null ],
-      [ "SPELL_PALADIN_LIGHTS_BEACON", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2ae902ea39bf893dcb4d3ec2525e26efcc", null ],
-      [ "SPELL_PALADIN_BEACON_OF_LIGHT_HL", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a8142408f5810bd43a48773b07c0a173d", null ],
-      [ "SPELL_PALADIN_BEACON_OF_LIGHT_FOL", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a2b2efcffac2df52f63a9d044133d8850", null ],
-      [ "SPELL_PALADIN_BEACON_OF_LIGHT_HS", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a25417ede9d3b9e24c3545b86c4f10a1d", null ],
-      [ "SPELL_PALADIN_LAY_ON_HANDS_R1", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2aeefc6c533ac1224f1fdbb3b902089d19", null ],
-      [ "SPELL_PALADIN_HOLY_LIGHT_R1", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2ae1707f1c1171db8fe1fb39aa215536ae", null ],
-      [ "SPELL_PALADIN_FLASH_OF_LIGHT_R1", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a7f55b569ccdc11cf8d0126ccebb0baf0", null ],
-      [ "SPELL_PALADIN_GLYPH_OF_HOLY_LIGHT_HEAL", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a29938e5075a82e72dd33c868a4699d33", null ],
-      [ "SPELL_PALADIN_SACRED_SHIELD", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a97202ef9a10f6afbbc76794b2e6b0638", null ],
-      [ "SPELL_PALADIN_T9_HOLY_4P_BONUS", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a4958ba126227113bc9edac21913ff052", null ],
-      [ "SPELL_PALADIN_FLASH_OF_LIGHT_PROC", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a6360b1e3791994e84a6567943e247254", null ],
-      [ "SPELL_PALADIN_ENDURING_LIGHT", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2aa3a7ff54ec44ac0914e4b98f1f6ac2d8", null ],
-      [ "SPELL_PALADIN_ENDURING_JUDGEMENT", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2ae10f6c4d21e3bf116466a790436b2ffe", null ],
-      [ "SPELL_PALADIN_HOLY_POWER_ARMOR", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a2a728fbd36cfa237a046175daa08457f", null ],
-      [ "SPELL_PALADIN_HOLY_POWER_ATTACK_POWER", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2abba459dbd411c033d743f95a7ee50ffa", null ],
-      [ "SPELL_PALADIN_HOLY_POWER_SPELL_POWER", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a3a630b8ffb80a2e4bf348dee0e9d9487", null ],
-      [ "SPELL_PALADIN_HOLY_POWER_MP5", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a01760921e1ce9717bb061e5840bf14d6", null ],
-      [ "SPELL_PALADIN_HOLY_MENDING", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a1f2acc4593cd362743d28f0062c8556f", null ],
-      [ "SPELL_PALADIN_GLYPH_OF_DIVINITY", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2aae61f0cb04bfe858c7c382d2ed620214", null ],
-      [ "SPELL_PALADIN_GLYPH_OF_DIVINITY_PROC", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a61649b6799d14ab50dffdcc455e38d75", null ],
-      [ "SPELL_PALADIN_HEART_OF_THE_CRUSADER_EFF_R1", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a670e417587f7cfee2aeeaf0ae0c648c7", null ],
-      [ "SPELL_PALADIN_JUDGEMENTS_OF_THE_JUST_PROC", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2a70e0e24076318a420a4cad7a063ab313", null ],
-      [ "SPELL_PALADIN_SACRED_SHIELD_TRIGGER", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2ade4451053ca6d954d5c0a484c24638e8", null ],
-      [ "SPELL_PALADIN_T8_HOLY_4P_BONUS", "d0/d7d/a05120.html#aebd260fe2268d412cac39b40bbde60b2aa4c0ddb12eff62aa6a2998ab5aa98da4", null ]
+    [ "BanishTheDemons", "d0/d7d/a05120.html#aa1123bd73d3f71c469353a4b082c1428", [
+      [ "SPELL_BANISHMENT", "d0/d7d/a05120.html#aa1123bd73d3f71c469353a4b082c1428a5bfde1e1e2502ce95282e7fcbd0f323c", null ],
+      [ "SPELL_BANISH_KILL_CREDIT", "d0/d7d/a05120.html#aa1123bd73d3f71c469353a4b082c1428a448ddbd9a5b2677f28d7bb80be6e8ae5", null ],
+      [ "NPC_BANISHING_CRYSTAL_BUNNY_02", "d0/d7d/a05120.html#aa1123bd73d3f71c469353a4b082c1428abe2fc257c384ede3fc6717f4c93905ab", null ]
     ] ],
-    [ "PaladinSpellIcons", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75", [
-      [ "PALADIN_ICON_ID_RETRIBUTION_AURA", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75a4846eaf42f17564133602bfaefc563d7", null ],
-      [ "PALADIN_ICON_JUDGEMENTS_OF_THE_JUST", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75a191694723c55d979d73034d21f0c73ce", null ],
-      [ "PALADIN_ICON_JUDGEMENTS_OF_THE_WISE", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75aae189eec4e2cfeb46d16d2586f8e37dd", null ],
-      [ "PALADIN_ICON_HAMMER_OF_THE_RIGHTEOUS", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75a94cce91ab20a9b642d5964a5b3d9d11d", null ],
-      [ "PALADIN_ICON_RIGHTEOUS_VENGEANCE", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75aa8b2ac8c64000c63f5c4362f941e20a3", null ],
-      [ "PALADIN_ICON_SHEATH_OF_LIGHT", "d0/d7d/a05120.html#afcd3af8358f8e093e96dc37cd9caba75a67a09daf360e96f7c5fc1725509e84c6", null ]
+    [ "BattleStandard", "d0/d7d/a05120.html#a6bdc1122de0713077e88831c53acf115", [
+      [ "NPC_KING_OF_THE_MOUNTAINT_KC", "d0/d7d/a05120.html#a6bdc1122de0713077e88831c53acf115abbe9ca1f0aa0a428dde94a192d2f4a8b", null ]
     ] ],
-    [ "PaladinSpells", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997", [
-      [ "SPELL_PALADIN_DIVINE_PLEA", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a90b8d4b96753977c3a37a7c3f52eb930", null ],
-      [ "SPELL_PALADIN_BLESSING_OF_SANCTUARY_BUFF", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a42570eacd4fc3c86a6095f906b2ff011", null ],
-      [ "SPELL_PALADIN_BLESSING_OF_SANCTUARY_ENERGIZE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ab78c206cdfd6c33856eae4f43043c84f", null ],
-      [ "SPELL_PALADIN_HOLY_SHOCK_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997af4bfe8574c1cf0f1c342e05fea2f232a", null ],
-      [ "SPELL_PALADIN_HOLY_SHOCK_R1_DAMAGE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a025899e97617212364a7bf3174d200de", null ],
-      [ "SPELL_PALADIN_HOLY_SHOCK_R1_HEALING", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a102ddef0ca316849f71ab2776c431507", null ],
-      [ "SPELL_PALADIN_BLESSING_OF_LOWER_CITY_DRUID", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a8784d668b3811647b8d6e75527795dca", null ],
-      [ "SPELL_PALADIN_BLESSING_OF_LOWER_CITY_PALADIN", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a87098532674dfee7cbec4eb68f137c7a", null ],
-      [ "SPELL_PALADIN_BLESSING_OF_LOWER_CITY_PRIEST", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ac7ce94f95589a1fd9de8b2fd940c2554", null ],
-      [ "SPELL_PALADIN_BLESSING_OF_LOWER_CITY_SHAMAN", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a78a441de6d3c3b036bb89494d0eef94c", null ],
-      [ "SPELL_PALADIN_DIVINE_STORM", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997adeab8bca6bc061ff58205ba827f7be2a", null ],
-      [ "SPELL_PALADIN_DIVINE_STORM_DUMMY", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997abe8a72d828e14bfb019987f642bfb57b", null ],
-      [ "SPELL_PALADIN_DIVINE_STORM_HEAL", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ad4b43b320120743ea433fa50c19e321a", null ],
-      [ "SPELL_PALADIN_EYE_FOR_AN_EYE_DAMAGE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a5208edfecb44364d889b3a2077b03610", null ],
-      [ "SPELL_PALADIN_FORBEARANCE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a9e95c58cacee6e93d45b58d780f6cbc1", null ],
-      [ "SPELL_PALADIN_AVENGING_WRATH_MARKER", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a3edca6d5e38d251f2304f57452f20db6", null ],
-      [ "SPELL_PALADIN_IMMUNE_SHIELD_MARKER", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ab186496ea740e2f5f7a43e8cb9ad3332", null ],
-      [ "SPELL_PALADIN_HAND_OF_SACRIFICE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997aa7f1722c04bf111b33fd255860eb28ee", null ],
-      [ "SPELL_PALADIN_DIVINE_SACRIFICE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a1d0092615ebcf819786174669b07e310", null ],
-      [ "SPELL_PALADIN_JUDGEMENT_DAMAGE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a7996ccbd740716b0ed0638d9d6f6f2f5", null ],
-      [ "SPELL_PALADIN_JUDGEMENT_OF_JUSTICE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ac0d213e9b3f3961d0eee5bedc3cfa7b5", null ],
-      [ "SPELL_PALADIN_JUDGEMENT_OF_LIGHT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ad19416dd5cf9361a11a5e31a7db8e4ac", null ],
-      [ "SPELL_PALADIN_JUDGEMENT_OF_WISDOM", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997adf2f861d24f3b72f6b19d18448464317", null ],
-      [ "SPELL_PALADIN_GLYPH_OF_SALVATION", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ad226fe296b9beba4249f9167cb077ded", null ],
-      [ "SPELL_PALADIN_RIGHTEOUS_DEFENSE_TAUNT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a8d2e9c77e658d9208f978dd55aa92e2d", null ],
-      [ "SPELL_PALADIN_SANCTIFIED_WRATH", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a3762b7f5c61c1ea510b9f5ed982f4259", null ],
-      [ "SPELL_PALADIN_SANCTIFIED_WRATH_TALENT_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a31e4829b98bcf66572027a5a66196b50", null ],
-      [ "SPELL_PALADIN_SEAL_OF_RIGHTEOUSNESS", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a838fe12702dda38a84230bec6ce2b931", null ],
-      [ "SPELL_PALADIN_DEVOTION_AURA_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a8b2ed4ff9418b0470b57d49e83c8ba8d", null ],
-      [ "SPELL_PALADIN_RETRIBUTION_AURA_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a88c8fe7bead0ca405cfe47b6924deaca", null ],
-      [ "SPELL_PALADIN_CONCENTRACTION_AURA", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a9e68b448e59e19457cdd35ba5f94fdf5", null ],
-      [ "SPELL_PALADIN_SHADOW_RESISTANCE_AURA_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a303ac091d07cc43553b09515f251c6ac", null ],
-      [ "SPELL_PALADIN_FROST_RESISTANCE_AURA_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ad76aefe78f4704e340284a102e676ea9", null ],
-      [ "SPELL_PALADIN_FIRE_RESISTANCE_AURA_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a697a5e4a77394f256b6980c0e568794e", null ],
-      [ "SPELL_PALADIN_CRUSADER_AURA", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a84d4d85a0afb339915b83ecbe1010e2e", null ],
-      [ "SPELL_PALADIN_SANCTIFIED_RETRIBUTION_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a90a5d2b7327d3b1e72ac8b7731299938", null ],
-      [ "SPELL_PALADIN_SWIFT_RETRIBUTION_R1", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ab6aa4b3a2cb3fc10973d44b2f9cbf117", null ],
-      [ "SPELL_PALADIN_IMPROVED_CONCENTRACTION_AURA", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a627e056f1e358280c4dc2228d5ddbfb9", null ],
-      [ "SPELL_PALADIN_IMPROVED_DEVOTION_AURA", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ac019ade4907151f471f3c55bcb638814", null ],
-      [ "SPELL_PALADIN_SANCTIFIED_RETRIBUTION_AURA", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a24fa5c0890d964f26e1b616b498693f5", null ],
-      [ "SPELL_PALADIN_AURA_MASTERY_IMMUNE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a068a5d12032c28a6abdcf144964077e9", null ],
-      [ "SPELL_JUDGEMENTS_OF_THE_JUST", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ab45849c2d9dd8159716148da84cd14dd", null ],
-      [ "SPELL_JUDGEMENT_OF_VENGEANCE_EFFECT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ae0d41f174ff2a7de11777c3692560e20", null ],
-      [ "SPELL_HOLY_VENGEANCE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a3ac6f0e5ffa3f5d39ba9c6fe13cb7f37", null ],
-      [ "SPELL_JUDGEMENT_OF_CORRUPTION_EFFECT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997abfb3ebc9575cb371cb968052f029534e", null ],
-      [ "SPELL_BLOOD_CORRUPTION", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997aef13de7305034f841aaf427f32b5926b", null ],
-      [ "SPELL_GENERIC_ARENA_DAMPENING", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a60a12ecf7b0c16a82500a97110ff35f0", null ],
-      [ "SPELL_GENERIC_BATTLEGROUND_DAMPENING", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997af1c99f5067e5ef0ef1fb7f96bd317bf4", null ],
-      [ "SPELL_IMPROVED_JUDGEMENT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a8797d61ee5f61c06887d57564aa5aa1d", null ],
-      [ "SPELL_IMPROVED_JUDGEMENT_ENERGIZE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997ae18f09f0b0f9822f06e5b1f5cfb646eb", null ],
-      [ "SPELL_PALADIN_HOLY_VENGEANCE", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997aa04478bfbd9088482d32a2b9be1baf68", null ],
-      [ "SPELL_PALADIN_BLOOD_CORRUPTION", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997aab5e92129a532ae938e29dec3ac9119f", null ],
-      [ "SPELL_PALADIN_SEAL_OF_VENGEANCE_EFFECT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a17a5199969f77714058e81d1fb044dd6", null ],
-      [ "SPELL_PALADIN_SEAL_OF_CORRUPTION_EFFECT", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a5db1f4deefccd6b5e2bef81f44b801a9", null ],
-      [ "SPELL_PALADIN_SEAL_OF_COMMAND", "d0/d7d/a05120.html#a0d9fc6ef3866d56692ca47a1a36dc997a411e5e12431c6e471cfef84417376074", null ]
+    [ "BearFlankMaster", "d0/d7d/a05120.html#ad6129ea479000965e44d6a1d0469f01a", [
+      [ "SPELL_BEAR_FLANK_MASTER", "d0/d7d/a05120.html#ad6129ea479000965e44d6a1d0469f01aa4bfde263c46e50734abaf4dcab557fa4", null ],
+      [ "SPELL_CREATE_BEAR_FLANK", "d0/d7d/a05120.html#ad6129ea479000965e44d6a1d0469f01aaf04a87591d2c4b9d2b770a151625d300", null ],
+      [ "SPELL_BEAR_FLANK_FAIL", "d0/d7d/a05120.html#ad6129ea479000965e44d6a1d0469f01aa871431934696948e50a7bf8b73b3746d", null ]
     ] ],
-    [ "AddSC_paladin_spell_scripts", "d0/d7d/a05120.html#a1b3a1eb790e51c96829e92e5c922f437", null ],
-    [ "HasJudgementsOfTheJust", "d0/d7d/a05120.html#a2cd94a913b63488e2ac0619107111e5c", null ],
-    [ "IsJudgementDamageSpell", "d0/d7d/a05120.html#af4d2640cce45290deb97e0b4d1ede46d", null ]
+    [ "BendingShinbone", "d0/d7d/a05120.html#a95a2ca28961093a73b56ce09f2aa1e8a", [
+      [ "SPELL_BENDING_SHINBONE1", "d0/d7d/a05120.html#a95a2ca28961093a73b56ce09f2aa1e8aada346dbd66c5a6abfc99d70fb725624d", null ],
+      [ "SPELL_BENDING_SHINBONE2", "d0/d7d/a05120.html#a95a2ca28961093a73b56ce09f2aa1e8aa2c2b32f15271b14544b16c227d071802", null ]
+    ] ],
+    [ "BookOfFelNames", "d0/d7d/a05120.html#a4eb0f632f4c478b8360da49cf5adce9b", [
+      [ "SPELL_METAMORPHOSIS", "d0/d7d/a05120.html#a4eb0f632f4c478b8360da49cf5adce9ba137aabdca55efcd6250ae056f4dc5b97", null ]
+    ] ],
+    [ "BurstAtTheSeams", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cb", [
+      [ "NPC_DRAKKARI_CHIEFTAINK", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cba9ae18623488cc0753388e85d8f398dc0", null ],
+      [ "QUEST_BURST_AT_THE_SEAMS", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cba0ed61a11165133acca28827509178a8e", null ],
+      [ "SPELL_BURST_AT_THE_SEAMS", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cbafafba481c3d7906faea8f4fa78e899e1", null ],
+      [ "SPELL_BURST_AT_THE_SEAMS_DMG", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cba30f3904d051932e70ab18f3941faf704", null ],
+      [ "SPELL_BURST_AT_THE_SEAMS_DMG_2", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cbabecc01990c4859d1871be7c04e729e6d", null ],
+      [ "SPELL_BURST_AT_THE_SEAMS_BONE", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cba066f48a597541291b31b5c3fce0c4879", null ],
+      [ "SPELL_BURST_AT_THE_SEAMS_MEAT", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cbafda62c2955682a62bab81dea017754fb", null ],
+      [ "SPELL_BURST_AT_THE_SEAMS_BMEAT", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cba67c2e6df366c9b1fd695e3d5d3eb1d96", null ],
+      [ "SPELL_DRAKKARI_SKULLCRUSHER_CREDIT", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cbad3e74d675069405b8cdccf347a8f4668", null ],
+      [ "SPELL_SUMMON_DRAKKARI_CHIEFTAIN", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cbaac0d59cd0b79f5ecc579147c50e9b573", null ],
+      [ "SPELL_DRAKKARI_CHIEFTAINK_KILL_CREDIT", "d0/d7d/a05120.html#acc85720915b61e7392c48e48cd8a30cba06759abe331e042b9c12d87eaa394702", null ]
+    ] ],
+    [ "ChumTheWaterSummons", "d0/d7d/a05120.html#abda6ef9e8ebff6213b9c15d6afcfdb8d", [
+      [ "SUMMON_ANGRY_KVALDIR", "d0/d7d/a05120.html#abda6ef9e8ebff6213b9c15d6afcfdb8da97980b335416ab1a012800e18a1cd176", null ],
+      [ "SUMMON_NORTH_SEA_MAKO", "d0/d7d/a05120.html#abda6ef9e8ebff6213b9c15d6afcfdb8da5cf478d8e065569afd882f42012dac02", null ],
+      [ "SUMMON_NORTH_SEA_THRESHER", "d0/d7d/a05120.html#abda6ef9e8ebff6213b9c15d6afcfdb8dabf7c777a3258a5c3e5446e600dd5764f", null ],
+      [ "SUMMON_NORTH_SEA_BLUE_SHARK", "d0/d7d/a05120.html#abda6ef9e8ebff6213b9c15d6afcfdb8dad0eb945ca0b4be8812691e5294ef23f3", null ]
+    ] ],
+    [ "DeathComesFromOnHigh", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887ea", [
+      [ "SPELL_THE_EYE_OF_ACHERUS", "db/d07/a03779.html#a8d5eadbb5d71d2183b6fe75139c887eaa3ba8bf7b86ad4ae22520569c02c7c66b", null ],
+      [ "SPELL_CALL_OF_THE_DEAD", "db/d07/a03779.html#a8d5eadbb5d71d2183b6fe75139c887eaacd0a3ad4be38d369e5f72df2d231a982", null ],
+      [ "SPELL_FORGE_CREDIT", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaae3bf8440b92fce514fdeb81a4d5cbe15", null ],
+      [ "SPELL_TOWN_HALL_CREDIT", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaa51f8e22e332e2e3e0c715d547355fc82", null ],
+      [ "SPELL_SCARLET_HOLD_CREDIT", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaa7934ecc64f2c4dfbbbf853d6bb82b7d5", null ],
+      [ "SPELL_CHAPEL_CREDIT", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaaa3171e13a9b70448bd2c64b75fe23ce4", null ],
+      [ "NPC_NEW_AVALON_FORGE", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaa2f4ab59da4c1e9fe3eeb53cf20832f0e", null ],
+      [ "NPC_NEW_AVALON_TOWN_HALL", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaa2b4f620e8297fdc7167dbfc9b0394ffe", null ],
+      [ "NPC_SCARLET_HOLD", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaa745be6578f398745e5058bbc362f36d7", null ],
+      [ "NPC_CHAPEL_OF_THE_CRIMSON_FLAME", "d0/d7d/a05120.html#a8d5eadbb5d71d2183b6fe75139c887eaa65e0966966b77379f295a0601ef33dc3", null ]
+    ] ],
+    [ "eDrakuru", "d0/d7d/a05120.html#a34ecb91e4969e5150ef251a2c3b40393", [
+      [ "QUEST_SUBJECT_TO_INTERPRETATION", "d0/d7d/a05120.html#a34ecb91e4969e5150ef251a2c3b40393a5ef26e6fa3fa8fe48921e775a237bce9", null ],
+      [ "QUEST_MY_HEART_IS_IN_YOUR_HANDS", "d0/d7d/a05120.html#a34ecb91e4969e5150ef251a2c3b40393ae26e8d7ff6d76d7a16d3b6f67f679599", null ],
+      [ "NPC_DRAKURU", "d0/d7d/a05120.html#a34ecb91e4969e5150ef251a2c3b40393a5c802bb2430a03a62c19a3c5450c2a48", null ]
+    ] ],
+    [ "EscapeFromSilverbrook", "d0/d7d/a05120.html#acb9e8674aacac7b5540181b74a793116", [
+      [ "SPELL_SUMMON_WORGEN", "d0/d7d/a05120.html#acb9e8674aacac7b5540181b74a793116acda8e4e0f9701015426d661182163ce2", null ]
+    ] ],
+    [ "eShadowVaultDecree", "d0/d7d/a05120.html#adf78f1dd14ff83402ed7633de3d97455", [
+      [ "NPC_THANE_UFRANG", "d0/d7d/a05120.html#adf78f1dd14ff83402ed7633de3d97455a2730b786d98400a4db63ec9d358f9d77", null ]
+    ] ],
+    [ "eTestFlight", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212", [
+      [ "SPELL_CANNON_CHARGING_SELF", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a4a956540bf457e206223deb1ada0c15d", null ],
+      [ "SPELL_TELEPORT_VISUAL", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a73cc106ecf58fcd3a75fa23f9ff7a21c", null ],
+      [ "SPELL_CANNON_CHARGING_PORT", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a3e89fae53932e31a67bc37d7b688f2c6", null ],
+      [ "SPELL_CANNON_CHARGING_STATE2", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a18e7856b0bb2be57df1ac59f90b894f1", null ],
+      [ "SPELL_CANNON_CHARGING_STATE3", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212afab1cf99094765c03ba4c7a5a2d5b7f0", null ],
+      [ "SPELL_CANNON_CHARGING_STATE4", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a606f7af45e95db31d83434f773f49c28", null ],
+      [ "SPELL_CANNON_CHANNEL", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a4411e2f8adfa007dc7a31040237b9abe", null ],
+      [ "SPELL_ZEPHYRIUM_CHARGED", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212adcb7cd282ac86f04ca8fe5f7e18afff3", null ],
+      [ "SPELL_SOARING_10557", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a571a8811f1f5dadf97d0f2975b3c4c73", null ],
+      [ "SPELL_SOARING_10710", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a29d3bf939fd7b5bddc4fb8d38c07e62f", null ],
+      [ "SPELL_SOARING_10711", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212afc70a74b4ff83ace1c62d0a27ed8e589", null ],
+      [ "SPELL_SOARING_10712", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a6b4e4e3dbb139e67c67940b0022e1ba7", null ],
+      [ "SPELL_SOARING_10716", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a75f2bd8178978b50d3468b559443d53f", null ],
+      [ "NPC_CANNON", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a6474a07bde766d299fee1fabe61075da", null ],
+      [ "NPC_CANNON_TARGET", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a4ce3f4dd29b10b23e1529ea8cdccf0e9", null ],
+      [ "NPC_GNOME_SHOOTER", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a4fa36744d4024e3ccc322f0225e357a0", null ],
+      [ "QUEST_TF_ZEPHYRIUM_CAPACITORIUM", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212ab615aa6946f4f3296576bd7a171642a1", null ],
+      [ "QUEST_TF_SINGING_RIDGE", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a53d0e13b5246c20e54735a47681b433d", null ],
+      [ "QUEST_TF_RAZAANS_LANDING", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a6edf004590c39a20deadab7e311be4ac", null ],
+      [ "QUEST_TF_RUUAN_WEALD", "d0/d7d/a05120.html#a7260f9ceecbf798c942e3de86b158212a32f70a7fee3162d794cf8c6be89f5682", null ]
+    ] ],
+    [ "Feralfen", "d0/d7d/a05120.html#a4777649aa316adb06a6e6266d42f5421", [
+      [ "NPC_FERALFEN_TOTEM", "d0/d7d/a05120.html#a4777649aa316adb06a6e6266d42f5421a0afc759d23a72367a8995303f97b19f2", null ]
+    ] ],
+    [ "FocusOnTheBeach", "d0/d7d/a05120.html#a10bd3449695dce4f142d1cc8a0f2b19c", [
+      [ "SPELL_BUNNY_CREDIT_BEAM", "d0/d7d/a05120.html#a10bd3449695dce4f142d1cc8a0f2b19ca861f28b7c9b99ec16f18d32b0570fdc8", null ]
+    ] ],
+    [ "HodirsHelm", "d0/d7d/a05120.html#aa061c447d4bed1f11acc31746f3521b0", [
+      [ "SAY_1", "d0/d7d/a05120.html#aa061c447d4bed1f11acc31746f3521b0a307d891e05530d70a32ad2047cfe6dab", null ],
+      [ "SAY_2", "d0/d7d/a05120.html#aa061c447d4bed1f11acc31746f3521b0a73b0208d974ac93026e31ca8864dd390", null ],
+      [ "NPC_KILLCREDIT", "d0/d7d/a05120.html#aa061c447d4bed1f11acc31746f3521b0ac08f868029f6c0c348ca1a8130361792", null ],
+      [ "NPC_ICE_SPIKE_BUNNY", "d0/d7d/a05120.html#aa061c447d4bed1f11acc31746f3521b0ada26d1888bcddbd74e311cd4efbbf676", null ]
+    ] ],
+    [ "LeaveNothingToChance", "d0/d7d/a05120.html#ad4c06bbc0fb19fb36238c8aaa0325494", [
+      [ "NPC_UPPER_MINE_SHAFT", "d0/d7d/a05120.html#ad4c06bbc0fb19fb36238c8aaa0325494a238b960933fac18685127b2d414d7b33", null ],
+      [ "NPC_LOWER_MINE_SHAFT", "d0/d7d/a05120.html#ad4c06bbc0fb19fb36238c8aaa0325494a7d39259fba27b817134463c4a5aedb8b", null ],
+      [ "SPELL_UPPER_MINE_SHAFT_CREDIT", "d0/d7d/a05120.html#ad4c06bbc0fb19fb36238c8aaa0325494a9b8920b845fb15c13029868f0f52c833", null ],
+      [ "SPELL_LOWER_MINE_SHAFT_CREDIT", "d0/d7d/a05120.html#ad4c06bbc0fb19fb36238c8aaa0325494af6ae9500b310bdf0a0b9f8d1bd6f11e1", null ]
+    ] ],
+    [ "LetThemNotRise", "d0/d7d/a05120.html#a859229a9bfa280761af08ed9ac7a18d2", [
+      [ "SPELL_SKELETAL_TRANSFORM", "d0/d7d/a05120.html#a859229a9bfa280761af08ed9ac7a18d2aedc72efceb03deee081dc3ccbcba12d9", null ],
+      [ "SPELL_SUMMON_RAT", "d0/d7d/a05120.html#a859229a9bfa280761af08ed9ac7a18d2af4622ebc03e3283dc965776fbc393f83", null ],
+      [ "DATA_EATEN_BY_RATS", "d0/d7d/a05120.html#a859229a9bfa280761af08ed9ac7a18d2a65d6ef8ab885acc7d90c73af9848d355", null ],
+      [ "RAT_COUNT", "d0/d7d/a05120.html#a859229a9bfa280761af08ed9ac7a18d2a95ecef93f71c03961f9ecb7d1c9f8042", null ]
+    ] ],
+    [ "q11520Roots", "d0/d7d/a05120.html#a70245b2f84a4c764b5141a57a3798a19", [
+      [ "GO_RAZORTHORN_DIRT_MOUNT", "d0/d7d/a05120.html#a70245b2f84a4c764b5141a57a3798a19ae7872245ba055a3653b0caf7f5caf1d6", null ],
+      [ "SPELL_SUMMON_RAZORTHORN_ROOT", "d0/d7d/a05120.html#a70245b2f84a4c764b5141a57a3798a19ac9131e86f20693bd376f14a69bfa2d90", null ]
+    ] ],
+    [ "qFallFromGrace", "d0/d7d/a05120.html#a2ed708185ac0e1b74cd309bc04fe037a", [
+      [ "SPELL_SCARLET_RAVEN_PRIEST_IMAGE_MALE", "d0/d7d/a05120.html#a2ed708185ac0e1b74cd309bc04fe037aa05eb4219fa55ce288eeb0bf15fc6b735", null ],
+      [ "SPELL_SCARLET_RAVEN_PRIEST_IMAGE_FEMALE", "d0/d7d/a05120.html#a2ed708185ac0e1b74cd309bc04fe037aa9b96b3d155055bc8c275e371caeac3f6", null ]
+    ] ],
+    [ "QuenchingMist", "d0/d7d/a05120.html#a7662ed5f345e47d80a29b02f36b82525", [
+      [ "SPELL_FLICKERING_FLAMES", "d0/d7d/a05120.html#a7662ed5f345e47d80a29b02f36b82525a55634f3c6218e1e6541f9a363b6c1329", null ]
+    ] ],
+    [ "Quest11010_11102_11023Data", "d0/d7d/a05120.html#ab3509a0655e0668f2ad59704b04bcb39", [
+      [ "SPELL_FLAK_CANNON_TRIGGER", "d0/d7d/a05120.html#ab3509a0655e0668f2ad59704b04bcb39af6690d7eed5b2ccd7b72777a1aacbcd9", null ],
+      [ "SPELL_CHOOSE_LOC", "d0/d7d/a05120.html#ab3509a0655e0668f2ad59704b04bcb39a6884a489a06c09cd4e3adc7c14f0f060", null ],
+      [ "SPELL_AGGRO_CHECK", "d0/d7d/a05120.html#ab3509a0655e0668f2ad59704b04bcb39a88649bba1bcd72b97dce48686072d1ec", null ],
+      [ "NPC_FEL_CANNON2", "d0/d7d/a05120.html#ab3509a0655e0668f2ad59704b04bcb39af1a426aa8de590f0852b4d5a170905d6", null ]
+    ] ],
+    [ "Quest11396_11399Data", "d0/d7d/a05120.html#adf52d34d709391b95add43de7eedefff", [
+      [ "SPELL_FORCE_SHIELD_ARCANE_PURPLE_X3", "d0/d7d/a05120.html#adf52d34d709391b95add43de7eedefffae2da062ed53d3aacc439aad63dbbd0f8", null ],
+      [ "SPELL_SCOURGING_CRYSTAL_CONTROLLER", "d0/d7d/a05120.html#adf52d34d709391b95add43de7eedefffae95f8ec982b570e023fc7ba6cb29e31c", null ]
+    ] ],
+    [ "Quest11515Data", "d0/d7d/a05120.html#af920a88f3d940a44949381b1ee636e76", [
+      [ "NPC_FELBLOOD_INITIATE", "d0/d7d/a05120.html#af920a88f3d940a44949381b1ee636e76a98ce2c21a672877359e16debb4d78304", null ],
+      [ "NPC_EMACIATED_FELBLOOD", "d0/d7d/a05120.html#af920a88f3d940a44949381b1ee636e76a182dca1aea22740c6bbf97565396b6ee", null ]
+    ] ],
+    [ "Quest11587Data", "d0/d7d/a05120.html#aff99d8601eebe0aa83b00d4ad044c90d", [
+      [ "SPELL_SUMMON_ARCANE_PRISONER_MALE", "d0/d7d/a05120.html#aff99d8601eebe0aa83b00d4ad044c90dade1a3bebfdcf08232b4fbf12b11de8a1", null ],
+      [ "SPELL_SUMMON_ARCANE_PRISONER_FEMALE", "d0/d7d/a05120.html#aff99d8601eebe0aa83b00d4ad044c90dad9f6131e9a41f30d6544aa1332442dcc", null ],
+      [ "SPELL_ARCANE_PRISONER_KILL_CREDIT", "d0/d7d/a05120.html#aff99d8601eebe0aa83b00d4ad044c90daaa1481cbe1b1ee5ed774b64adce2e233", null ]
+    ] ],
+    [ "Quest11730Data", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934e", [
+      [ "SPELL_SUMMON_SCAVENGEBOT_004A8", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ea2d9af9b440777be0003d10d23ed0d28e", null ],
+      [ "SPELL_SUMMON_SENTRYBOT_57K", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ea24c530eacfcc86fdd4b811261ab1779d", null ],
+      [ "SPELL_SUMMON_DEFENDOTANK_66D", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934eabf693e2aea9864376828eb7923d088f9", null ],
+      [ "SPELL_SUMMON_SCAVENGEBOT_005B6", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ea70c2d25b528ea0962167f2f584c7302f", null ],
+      [ "SPELL_SUMMON_55D_COLLECTATRON", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ea5d7269a03590d2b1dce1768ee3b1a982", null ],
+      [ "SPELL_ROBOT_KILL_CREDIT", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934eac7029027a3cc15823069a37136dd14ab", null ],
+      [ "NPC_SCAVENGEBOT_004A8", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ea8a31a73da3e320aef306c1f0535b6203", null ],
+      [ "NPC_SENTRYBOT_57K", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934eab8b7ae0375e7b901ee7e2723d65dd9b4", null ],
+      [ "NPC_DEFENDOTANK_66D", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ea38daf73a2a6cc98a2e2505dedf8cc18c", null ],
+      [ "NPC_SCAVENGEBOT_005B6", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934eab613d462dc40bcf09e00adb9dc80ffb3", null ],
+      [ "NPC_55D_COLLECTATRON", "d0/d7d/a05120.html#a5a32f06ab6dd2807c1af31a7f977934ead2a014b96063b2684ebcc2c6c02fa396", null ]
+    ] ],
+    [ "Quest12459Data", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316a", [
+      [ "NPC_REANIMATED_FROSTWYRM", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316aa352928b8336b649bcc757dcc21e62010", null ],
+      [ "NPC_WEAK_REANIMATED_FROSTWYRM", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316aa839ce77c58b019d9007234e1f5757bdd", null ],
+      [ "NPC_TURGID", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316aaba524e70e6cb58c449346e74b9404faa", null ],
+      [ "NPC_WEAK_TURGID", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316aadb304b2c523fd7ab68318d2ac251bfd5", null ],
+      [ "NPC_DEATHGAZE", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316aac1a0bd0e5cba3d9ec177fd27adb4c8da", null ],
+      [ "NPC_WEAK_DEATHGAZE", "d0/d7d/a05120.html#a1b085578075f12a11a077833b608316aace77d85994d74fcf63aa22411d0f8297", null ]
+    ] ],
+    [ "Quest12634Data", "d0/d7d/a05120.html#a77f3a6f16d1de1cea169e95d9de62520", [
+      [ "SPELL_BANANAS_FALL_TO_GROUND", "d0/d7d/a05120.html#a77f3a6f16d1de1cea169e95d9de62520adc4d89aa65439148d1be8ed1dd32985c", null ],
+      [ "SPELL_ORANGE_FALLS_TO_GROUND", "d0/d7d/a05120.html#a77f3a6f16d1de1cea169e95d9de62520a3efef73d1439516f3e52e9500577e416", null ],
+      [ "SPELL_PAPAYA_FALLS_TO_GROUND", "d0/d7d/a05120.html#a77f3a6f16d1de1cea169e95d9de62520a4b2fdb17cb6b53f68fc8af741a21e239", null ],
+      [ "SPELL_SUMMON_ADVENTUROUS_DWARF", "d0/d7d/a05120.html#a77f3a6f16d1de1cea169e95d9de62520a123585b5ea7a5a0c0d270ce4a8895fa2", null ]
+    ] ],
+    [ "Quest12659Data", "d0/d7d/a05120.html#adcf71893f9ac87a85ac7a1562cdca6d3", [
+      [ "NPC_SCALPS_KC_BUNNY", "d0/d7d/a05120.html#adcf71893f9ac87a85ac7a1562cdca6d3a52cf074227bd83fb6e8f2115f2225b26", null ]
+    ] ],
+    [ "Quest12851Data", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00c", [
+      [ "NPC_FROSTGIANT", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00cad06fff397f38bc46b30d909797fa4863", null ],
+      [ "NPC_FROSTWORG", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00caf4d992482a5f96201d74988903fb4641", null ],
+      [ "SPELL_FROSTGIANT_CREDIT", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00cab191d4b8e855ae781da47adf39ca7f29", null ],
+      [ "SPELL_FROSTWORG_CREDIT", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00cab7ee868a6086c8bdfb53c77d2c0e18e3", null ],
+      [ "SPELL_IMMOLATION", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00ca13f0566b0ca3096731d7cb26218482bb", null ],
+      [ "SPELL_ABLAZE", "d0/d7d/a05120.html#a75550052580e7ef9d8782fa4b532c00ca7227e70ca8ec20f54882a8e9d470c7c7", null ]
+    ] ],
+    [ "Quest12937Data", "d0/d7d/a05120.html#ad82075160ba49d5c2642a873af2cc9dc", [
+      [ "SPELL_TRIGGER_AID_OF_THE_EARTHEN", "d0/d7d/a05120.html#ad82075160ba49d5c2642a873af2cc9dcae2bb0945c16986078d2c8b5f71272d7b", null ],
+      [ "NPC_FALLEN_EARTHEN_DEFENDER", "d0/d7d/a05120.html#ad82075160ba49d5c2642a873af2cc9dca4188ec15e3cb30e3a561d4b9e9c0e7b8", null ],
+      [ "TALK_FALLEN_EARTHEN_HEALED", "d0/d7d/a05120.html#ad82075160ba49d5c2642a873af2cc9dcafe0cf1a9db25cc05982796389558410a", null ]
+    ] ],
+    [ "Quest13291_13292_13239_13261Data", "d0/d7d/a05120.html#a1314755181866e8b8701c74f1ecfe3a3", [
+      [ "NPC_SKYTALON", "d0/d7d/a05120.html#a1314755181866e8b8701c74f1ecfe3a3ae6a8a067b9253e5914dd0db42cdf39b8", null ],
+      [ "NPC_DECOY", "d0/d7d/a05120.html#a1314755181866e8b8701c74f1ecfe3a3a89292b579c84c7bc6ef5d3dab53d27fe", null ],
+      [ "SPELL_RIDE", "d0/d7d/a05120.html#a1314755181866e8b8701c74f1ecfe3a3acb8f040f79b312883fa2a0f4d5e4b79b", null ]
+    ] ],
+    [ "Quest5206Data", "d0/d7d/a05120.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1f", [
+      [ "SPELL_CREATE_RESONATING_SKULL", "d0/d7d/a05120.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1fa867499a061ccf0010b111a84aa7fa5d7", null ],
+      [ "SPELL_CREATE_BONE_DUST", "d0/d7d/a05120.html#a359e8dd1f4c8f41dbc34d5a6a7f42f1fa62206309e5e96a80ecde664266359867", null ]
+    ] ],
+    [ "Quest55Data", "d0/d7d/a05120.html#aa9dd51906e2405e327ce4371100b2d77", [
+      [ "NPC_MORBENT", "d0/d7d/a05120.html#aa9dd51906e2405e327ce4371100b2d77a268643034cb6f453189380d76f4da940", null ],
+      [ "NPC_WEAKENED_MORBENT", "d0/d7d/a05120.html#aa9dd51906e2405e327ce4371100b2d77aa1c9ac4c6e6ae499da324fce7fa0a045", null ]
+    ] ],
+    [ "Quest_The_Storm_King", "d0/d7d/a05120.html#af07eaafa01e9bdb3e6e9365cd66be620", [
+      [ "SPELL_RIDE_GYMER", "d0/d7d/a05120.html#af07eaafa01e9bdb3e6e9365cd66be620a7689a8e53a38b12f9e8c58de3dbffdf9", null ],
+      [ "SPELL_GRABBED", "d0/d7d/a05120.html#af07eaafa01e9bdb3e6e9365cd66be620aaf2661acb7c256bdab16d272d03778ef", null ],
+      [ "SPELL_HEALING_WINDS", "d0/d7d/a05120.html#af07eaafa01e9bdb3e6e9365cd66be620ab6d0e73a3ec7ce610df1d6b620eee7ed", null ],
+      [ "NPC_STORM_CLOUD", "d0/d7d/a05120.html#af07eaafa01e9bdb3e6e9365cd66be620ab456f524958d9715467ad49b7c8c1a4c", null ]
+    ] ],
+    [ "Quest_The_Storm_King_Throw", "d0/d7d/a05120.html#a6752d00bd2ac4a9905299d952042c690", [
+      [ "SPELL_VARGUL_EXPLOSION", "d0/d7d/a05120.html#a6752d00bd2ac4a9905299d952042c690a9b11f4ed504b7b46ca98cb836d5b6dd8", null ]
+    ] ],
+    [ "Quests6124_6129Data", "d0/d7d/a05120.html#aeac2ef79da71bd8a10482ab4253e49ad", [
+      [ "NPC_SICKLY_GAZELLE", "d0/d7d/a05120.html#aeac2ef79da71bd8a10482ab4253e49ada13a3f582e9dee99ba09c84cba6b582fd", null ],
+      [ "NPC_CURED_GAZELLE", "d0/d7d/a05120.html#aeac2ef79da71bd8a10482ab4253e49ada1cc36bdca60c705833310ae2f04ac5d7", null ],
+      [ "NPC_SICKLY_DEER", "d0/d7d/a05120.html#aeac2ef79da71bd8a10482ab4253e49ada04c1a30db888636f3dbf9570bd007fb9", null ],
+      [ "NPC_CURED_DEER", "d0/d7d/a05120.html#aeac2ef79da71bd8a10482ab4253e49ada864e6ef013e29b5130f834688c072755", null ]
+    ] ],
+    [ "QuestShyRotam", "d0/d7d/a05120.html#af57af37ce3e616f0df8c97a5c520e70b", [
+      [ "NPC_SHY_ROTAM", "d0/d7d/a05120.html#af57af37ce3e616f0df8c97a5c520e70ba13a9e7c6ea9d0532a012ef19bf7719b7", null ]
+    ] ],
+    [ "RedSnapperVeryTasty", "d0/d7d/a05120.html#a703c1e617e401e25564e6e131b706ec6", [
+      [ "ITEM_RED_SNAPPER", "d0/d7d/a05120.html#a703c1e617e401e25564e6e131b706ec6ab8acd96ba4c5e67a34168b28522fd93b", null ],
+      [ "SPELL_CAST_NET", "d0/d7d/a05120.html#a703c1e617e401e25564e6e131b706ec6af2a43cffd532128fb540be9aa6f1eb9c", null ],
+      [ "SPELL_NEW_SUMMON_TEST", "d0/d7d/a05120.html#a703c1e617e401e25564e6e131b706ec6a95f7842bca464d6daf000030ebccb449", null ],
+      [ "GO_SCHOOL_OF_RED_SNAPPER", "d0/d7d/a05120.html#a703c1e617e401e25564e6e131b706ec6a0091adfedb78948eb88146dd2577f56f", null ]
+    ] ],
+    [ "RookeryEgg", "d0/d7d/a05120.html#a0f7ad4b4edacc52a9e0fa302a4e5553d", [
+      [ "ITEM_COLLECTED_DRAGON_EGG", "d0/d7d/a05120.html#a0f7ad4b4edacc52a9e0fa302a4e5553da86fb4c5da9115dc3f4413be515fb0b32", null ],
+      [ "QUEST_EGG_COLLECTION", "d0/d7d/a05120.html#a0f7ad4b4edacc52a9e0fa302a4e5553daa9cbeab69ee260c855c45a2b2b835609", null ],
+      [ "GO_ROOKERY_EGG", "d0/d7d/a05120.html#a0f7ad4b4edacc52a9e0fa302a4e5553da578c0d6c2dabcd13a1ad5073ed8f0943", null ]
+    ] ],
+    [ "SalvagingLifesStength", "d0/d7d/a05120.html#a3b72ba924b96495c99f54a2b93047839", [
+      [ "NPC_SHARD_KILL_CREDIT", "d0/d7d/a05120.html#a3b72ba924b96495c99f54a2b93047839a203aaa2cfbd01c61d9ccf8d1a782e0e8", null ]
+    ] ],
+    [ "StoppingTheSpread", "d0/d7d/a05120.html#a91f1ed3c8869dcbc7e0af14012e0844b", [
+      [ "NPC_VILLAGER_KILL_CREDIT", "d0/d7d/a05120.html#a91f1ed3c8869dcbc7e0af14012e0844bae78401d214538c5ff3813acd41b34f9a", null ],
+      [ "SPELL_FLAMES", "d0/d7d/a05120.html#a91f1ed3c8869dcbc7e0af14012e0844ba783c7b41db9c6b8418d0e3f1a7d5257f", null ]
+    ] ],
+    [ "symboloflife", "d0/d7d/a05120.html#a17a44adb4d9f4933b3f9a9009f2c6a9b", [
+      [ "SPELL_PERMANENT_FEIGN_DEATH", "d0/d7d/a05120.html#a17a44adb4d9f4933b3f9a9009f2c6a9bae088c5aedcf64c242ca695d8b31ba6a4", null ]
+    ] ],
+    [ "ThaumaturgyChannel", "d0/d7d/a05120.html#aec43b4c5f9e0916e6647d63a9dd32f53", [
+      [ "SPELL_THAUMATURGY_CHANNEL", "d0/d7d/a05120.html#aec43b4c5f9e0916e6647d63a9dd32f53a34904c06893e3f6723f157b9e081c5a4", null ]
+    ] ],
+    [ "Whoarethey", "d0/d7d/a05120.html#a2868a013693d0c5d2d3825d051b841cf", [
+      [ "SPELL_MALE_DISGUISE", "d0/d7d/a05120.html#a2868a013693d0c5d2d3825d051b841cfa02a9330a59bb21bcb5a9b07acbfeadcd", null ],
+      [ "SPELL_FEMALE_DISGUISE", "d0/d7d/a05120.html#a2868a013693d0c5d2d3825d051b841cfa972f9b13a33886bee9c952216c9b7acf", null ],
+      [ "SPELL_GENERIC_DISGUISE", "d0/d7d/a05120.html#a2868a013693d0c5d2d3825d051b841cfa10ecfcbeb3286a3292832d54efaa59fa", null ]
+    ] ],
+    [ "WyrmrestSkytalon", "d0/d7d/a05120.html#af08435084f2bb6a688b94d7b26850e44", [
+      [ "NPC_WYRMREST_SKYTALON", "d0/d7d/a05120.html#af08435084f2bb6a688b94d7b26850e44af7b8a3b895235f57b62709d3ce2215a4", null ]
+    ] ],
+    [ "AddSC_quest_spell_scripts", "d0/d7d/a05120.html#aeb9d6863ab0326c3d6f1ac2c16d9f75c", null ],
+    [ "DESPAWN_TIME", "d0/d7d/a05120.html#a625d1892e04f12a55350f01fc8abb07d", null ],
+    [ "kodoEntry", "d0/d7d/a05120.html#a26bc33fc85087584da8eb7da42abb8ea", null ],
+    [ "ShooterPos", "d0/d7d/a05120.html#a6fd831c15d53eb8662709430ed88d7a3", null ]
 ];

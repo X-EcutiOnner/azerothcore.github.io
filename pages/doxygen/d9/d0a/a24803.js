@@ -1,6 +1,6 @@
 var a24803 =
 [
-    [ "RaiseDeadCheck", "d9/d0a/a24803.html#abc6439e5b457f2f6e832f504167a392d", null ],
-    [ "operator()", "d9/d0a/a24803.html#a9647e6afd21e7397f05349e66bea4326", null ],
-    [ "_caster", "d9/d0a/a24803.html#a7b1647934c5e64de65d38b9fba2d343a", null ]
+    [ "PrepareSpellScript", "d9/d0a/a24803.html#a6c49fad4dc5d080b9a5550f8f30cae4d", null ],
+    [ "RecalculateDamage", "d9/d0a/a24803.html#ab6a781160532d7cbb3bb3304eb412514", null ],
+    [ "Register", "d9/d0a/a24803.html#a82395d00066e90abc58103b18a5ef4dc", null ]
 ];

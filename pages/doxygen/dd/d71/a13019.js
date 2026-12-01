@@ -1,7 +1,11 @@
 var a13019 =
 [
-    [ "ClassCallSelector", "dd/d71/a13019.html#a223895c97121b0727aac258c12c89e0b", null ],
-    [ "operator()", "dd/d71/a13019.html#ab0d2ab1d94d72c6a202ed0cb2900dd2e", null ],
-    [ "_me", "dd/d71/a13019.html#a5347a24609a21ae0a342682104b1dc14", null ],
-    [ "_targetClass", "dd/d71/a13019.html#a7ce861956ec8d216d2f8cba82c69ea50", null ]
+    [ "boss_solakar_flamewreath", "dd/d71/a13019.html#aff732901de1306b363e5a3d9994b3c9b", null ],
+    [ "ExecuteEvent", "dd/d71/a13019.html#a72bf587aae341ba70bd219c8d97fe9a1", null ],
+    [ "InitializeAI", "dd/d71/a13019.html#a21875946b8e9cfa8711f36f98a61a034", null ],
+    [ "JustDied", "dd/d71/a13019.html#ae4d59238a359487e44985e040ee27732", null ],
+    [ "JustEngagedWith", "dd/d71/a13019.html#a1f36f51db03003981dab8e418719d7bf", null ],
+    [ "Reset", "dd/d71/a13019.html#ae83c926a718af8ee0d90b8a9be800031", null ],
+    [ "UpdateAI", "dd/d71/a13019.html#ad211f24ce4019724060441529ceaa780", null ],
+    [ "resetTimer", "dd/d71/a13019.html#a602092d8262420bc51eef286b7c96d84", null ]
 ];

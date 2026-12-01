@@ -1,7 +1,7 @@
 var a26435 =
 [
-    [ "HandleProc", "df/df4/a26435.html#ac162e47e5334e15865a315b1a30fc645", null ],
-    [ "PrepareAuraScript", "df/df4/a26435.html#a0d30a007e3f67b78197ac0cae83e2976", null ],
-    [ "Register", "df/df4/a26435.html#aad337f75e2132940ed3cfef209e1c73b", null ],
-    [ "Validate", "df/df4/a26435.html#afc4741f952c253924de7397d991a24ac", null ]
+    [ "HandleDummy", "df/df4/a26435.html#addfcb17cbbb56bda88997b34ce3e3ddd", null ],
+    [ "PrepareSpellScript", "df/df4/a26435.html#a22614b06c6f1853f02a992dcab027a60", null ],
+    [ "Register", "df/df4/a26435.html#a9ad5691f6049078c45052d07513b35a2", null ],
+    [ "Validate", "df/df4/a26435.html#a3fab2057be5de9e2f7703b8f43a99ed5", null ]
 ];

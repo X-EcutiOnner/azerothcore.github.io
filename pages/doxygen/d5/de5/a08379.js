@@ -1,12 +1,18 @@
 var a08379 =
 [
-    [ "far_clip", "d5/de5/a08379.html#af70a06bda2dffbf2d3c49cb696beea2f", null ],
-    [ "fov", "d5/de5/a08379.html#ae553ef5e28cc3af3acd45b9efd309fbe", null ],
-    [ "near_clip", "d5/de5/a08379.html#a9426497de885b901d364c0b3ddd487d9", null ],
-    [ "position_base", "d5/de5/a08379.html#abf0892be5ecf6d1e1021e101832396f3", null ],
-    [ "positions", "d5/de5/a08379.html#a5d23816339fea0ac1e2c6fdad5fe58d8", null ],
-    [ "rolldata", "d5/de5/a08379.html#ad3428dcc0b93e509c9225fa86ea2d691", null ],
-    [ "target_position_base", "d5/de5/a08379.html#a2515ee6fa2fc41f7fca531b55cf0dc61", null ],
-    [ "target_positions", "d5/de5/a08379.html#a12132e4bcc881cab134851938c45e05a", null ],
-    [ "type", "d5/de5/a08379.html#afd67c926b538e189b036d88a9a277a2f", null ]
+    [ "CombatReference", "d5/de5/a08379.html#a6640ef9042145388483ee1b0ebba2142", null ],
+    [ "CombatReference", "d5/de5/a08379.html#a7872f44776ee0bc2716ca1406597bf58", null ],
+    [ "EndCombat", "d5/de5/a08379.html#a9cf5d802eb7e1eb51259e98fac1eb7f8", null ],
+    [ "GetOther", "d5/de5/a08379.html#a61c70264912f26b7c5af5b11c1764626", null ],
+    [ "IsSuppressedFor", "d5/de5/a08379.html#a5f0ae30ffd9015cded12c487ccaacbda", null ],
+    [ "operator=", "d5/de5/a08379.html#a51bdb6b52ff1ff0e0bd64e2aab68528e", null ],
+    [ "Refresh", "d5/de5/a08379.html#aa5b1b591d371ff34bea9ffecbf76842f", null ],
+    [ "Suppress", "d5/de5/a08379.html#a923ecc13bec9370a226d2052a8098c8d", null ],
+    [ "SuppressFor", "d5/de5/a08379.html#a3e90cc2c7cc3edddadd4d8d8a712b4be", null ],
+    [ "CombatManager", "d5/de5/a08379.html#ae013513b37e5f4a92a90f8c59f9291c1", null ],
+    [ "_isPvP", "d5/de5/a08379.html#a0c0570a2acff79babb17f20a789b6a89", null ],
+    [ "_suppressFirst", "d5/de5/a08379.html#a4be6390bcfab905aa65a925194582dd4", null ],
+    [ "_suppressSecond", "d5/de5/a08379.html#a1c327a45889405e7d92d2eb468cb36cc", null ],
+    [ "first", "d5/de5/a08379.html#a353dd1fb9729fadb3dc6f3356f27373b", null ],
+    [ "second", "d5/de5/a08379.html#a226199d73dab2ac6b939a1900b338e09", null ]
 ];

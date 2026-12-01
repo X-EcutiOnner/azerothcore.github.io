@@ -1,9 +1,7 @@
 var a26891 =
 [
-    [ "spell_pal_judgement", "d1/daf/a26891.html#a497aed8c1d8c6a2af22e9e8daae96e14", null ],
-    [ "HandleScriptEffect", "d1/daf/a26891.html#add419a824dbebdc168d2b6dc49d07913", null ],
-    [ "PrepareSpellScript", "d1/daf/a26891.html#a2cffed69c16a1a6189048ed52af35152", null ],
-    [ "Register", "d1/daf/a26891.html#ad8e65beb41a1bb41a2dd307f3b1da839", null ],
-    [ "Validate", "d1/daf/a26891.html#a3971c195a279338253771675131b4802", null ],
-    [ "_spellId", "d1/daf/a26891.html#ad49ea02800078c672747f4fdbbab1d20", null ]
+    [ "HandleProc", "d1/daf/a26891.html#a00e4e7a77373767f4a68f0ee209d4e7d", null ],
+    [ "PrepareAuraScript", "d1/daf/a26891.html#a1b93f0cedfac153c2dab9d331d9fae0f", null ],
+    [ "Register", "d1/daf/a26891.html#a6d171ec8688075496ec7d9f2325a5a1c", null ],
+    [ "Validate", "d1/daf/a26891.html#a74be985272c75fff9592927ea010a9d9", null ]
 ];

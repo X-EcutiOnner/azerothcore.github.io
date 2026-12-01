@@ -1,11 +1,12 @@
 var a12663 =
 [
-    [ "quest_commandscript", "da/d3b/a12663.html#a98804583ded14bc50d252475289dda4f", null ],
-    [ "GetCommands", "da/d3b/a12663.html#afaf8c4b169a2bc7457b8ab97d13a367c", null ],
-    [ "HandleQuestAdd", "da/d3b/a12663.html#acd1410f224a1d69bba1321999ebf25bc", null ],
-    [ "HandleQuestComplete", "da/d3b/a12663.html#a044c30fdaedd07060284bd37fd2e226c", null ],
-    [ "HandleQuestRemove", "da/d3b/a12663.html#ac0a87854f99c510c8309e9e337d1e71f", null ],
-    [ "HandleQuestReward", "da/d3b/a12663.html#ab8d38057b3630b75cf21c8e88c1ebaf0", null ],
-    [ "HandleQuestStatus", "da/d3b/a12663.html#adbba92d0cf47879e94710c971fd994ff", null ],
-    [ "QuestStatusToString", "da/d3b/a12663.html#a179c2aec0a6bf010a83841ef089134ad", null ]
+    [ "guild_commandscript", "da/d3b/a12663.html#a4394d242740505ad128e4cebf4b617f0", null ],
+    [ "GetCommands", "da/d3b/a12663.html#a6b0a700e7fa3251373c1405d245f6931", null ],
+    [ "HandleGuildCreateCommand", "da/d3b/a12663.html#a2d2c2414b9b08a5d510fccd223b34a36", null ],
+    [ "HandleGuildDeleteCommand", "da/d3b/a12663.html#a4bbef641c86de37611e7ff1c906b4048", null ],
+    [ "HandleGuildInfoCommand", "da/d3b/a12663.html#adbe43a3a362608e37dd7d6652a83adfc", null ],
+    [ "HandleGuildInviteCommand", "da/d3b/a12663.html#a67210b9845ca4475e6ab3d0d7cc0dbab", null ],
+    [ "HandleGuildRankCommand", "da/d3b/a12663.html#adbea3b610c98354866fec52a43fedda0", null ],
+    [ "HandleGuildRenameCommand", "da/d3b/a12663.html#ac946b4284c85e43b1ca29f69df9a8f27", null ],
+    [ "HandleGuildUninviteCommand", "da/d3b/a12663.html#aa7b134de9c3632cc1e147064c9ffcb5f", null ]
 ];

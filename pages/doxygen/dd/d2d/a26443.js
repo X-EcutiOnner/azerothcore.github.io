@@ -1,7 +1,8 @@
 var a26443 =
 [
-    [ "HandleProc", "dd/d2d/a26443.html#a0a0dad1c639499963a61d18fe78af1c1", null ],
-    [ "PrepareAuraScript", "dd/d2d/a26443.html#aa5e12d556fef142f96c8f03dda4a4c80", null ],
-    [ "Register", "dd/d2d/a26443.html#ac8790ac907c6aa798575e2460c272f17", null ],
-    [ "Validate", "dd/d2d/a26443.html#a4020daf9d601eb53fe84f9cdbcf96626", null ]
+    [ "HandleDummy", "dd/d2d/a26443.html#a13b4ea32e03dec26d0cdaa9537abb3b0", null ],
+    [ "Load", "dd/d2d/a26443.html#a78506404ba25b054a9ab3f7176a5d4fc", null ],
+    [ "PrepareSpellScript", "dd/d2d/a26443.html#a070e83b84feb418f02327240daebede7", null ],
+    [ "Register", "dd/d2d/a26443.html#a0c2965e62feb26ca764636fcd3a1f885", null ],
+    [ "Validate", "dd/d2d/a26443.html#a48934cde38c6f3b18087267b616ff338", null ]
 ];

@@ -1,4 +1,6 @@
 var a09351 =
 [
-    [ "Content", "df/d59/a09351.html#a1987f2c29c82d8a140bfa8cadcae53d7", null ]
+    [ "Reset", "df/d59/a09351.html#acccf504073283011dc32b05a5a87b85a", null ],
+    [ "Guid", "df/d59/a09351.html#a738a014abc8cb5df525642acc218576b", null ],
+    [ "IsUnselectable", "df/d59/a09351.html#a037411c58c414d0c5a39915b7acd578d", null ]
 ];

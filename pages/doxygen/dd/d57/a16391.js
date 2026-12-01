@@ -1,13 +1,6 @@
 var a16391 =
 [
-    [ "npc_shadowpriest_sezzizAI", "dd/d57/a16391.html#a14c5cee1c3032b8df4ad902eb273e9b0", null ],
-    [ "AttackStart", "dd/d57/a16391.html#a8278a73501ea33164cbdef8599144f4a", null ],
-    [ "Reset", "dd/d57/a16391.html#ab08cc327c4206e4526e77eea3bf17e0b", null ],
-    [ "UpdateAI", "dd/d57/a16391.html#a1c0236b52d4cd87634659991e0dfc728", null ],
-    [ "_missingHPForHealTimer", "dd/d57/a16391.html#a1171f0cd40bd3d7198bab15b12edc131", null ],
-    [ "_missingHPForRenewTimer", "dd/d57/a16391.html#a8df4e1046348599cd5d1e31e3dc4eb0c", null ],
-    [ "_physicScreemTimer", "dd/d57/a16391.html#a43de246b93f3380d5b79ffba6434aa5a", null ],
-    [ "_shadowBoltTimer", "dd/d57/a16391.html#a34a18991ff2c0aafac15694ed9667193", null ],
-    [ "_summmonAddsCount", "dd/d57/a16391.html#a8ce2b172757d1f7d188152ecc0fe30f5", null ],
-    [ "_summonAddsTimer", "dd/d57/a16391.html#aff413ce6f4106d212f35fb7abbfa047e", null ]
+    [ "HandleDummy", "dd/d57/a16391.html#a2750ae788168e7496ea2345c5535509c", null ],
+    [ "PrepareSpellScript", "dd/d57/a16391.html#a66b4187decbfb0b5623ce5630a8fa9d3", null ],
+    [ "Register", "dd/d57/a16391.html#ab6c961d89d22761402eb4f5881cbd318", null ]
 ];

@@ -1,6 +1,5 @@
 var a29415 =
 [
-    [ "Enchantment", "de/dc7/a29415.html#a480ab806214bb138d56dfd5e9e43936f", null ],
-    [ "ID", "de/dc7/a29415.html#acb673be771124b84dd3fdd5deb300de7", null ],
-    [ "Name", "de/dc7/a29415.html#a3ad3a1b693922ff8264d90232abb3e35", null ]
+    [ "Itemlvl", "de/dc7/a29415.html#a39d9dcee397a1f5984184c769f9b8b17", null ],
+    [ "multiplier", "de/dc7/a29415.html#a5c6c206a6185a546223de7501ff846f6", null ]
 ];

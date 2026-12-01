@@ -1,10 +1,9 @@
 var a17427 =
 [
-    [ "npc_hor_leaderAI", "d1/d98/a17427.html#a2072f9facbc476bb97f1a3ca9c24fcb7", null ],
-    [ "DoAction", "d1/d98/a17427.html#a610700732a6cc197a40106adef654a62", null ],
-    [ "Reset", "d1/d98/a17427.html#a40749d0294400e15bc28f6e728c6cb3c", null ],
-    [ "UpdateAI", "d1/d98/a17427.html#acb29a6ddb6d06616e79f7431b66f167a", null ],
-    [ "events", "d1/d98/a17427.html#a94128223bddd84b8a678e49f3189cb75", null ],
-    [ "instance", "d1/d98/a17427.html#aaf5ee73e8d3a52c51cbc64853843ed4e", null ],
-    [ "shortver", "d1/d98/a17427.html#a6e7b5d6f1b73bacb54d9aa1eb21fe6ee", null ]
+    [ "HandlePeriodicTick", "d1/d98/a17427.html#a8d3713d113cbcfd610938544e52fe6ec", null ],
+    [ "Load", "d1/d98/a17427.html#a6f2cb6a9dd83a887314cdd9f7741acae", null ],
+    [ "PrepareAuraScript", "d1/d98/a17427.html#a0d00fd1bbc8dfce6cbc3234865bab42b", null ],
+    [ "Register", "d1/d98/a17427.html#a75dbd486e1ccb8c12bbf8001434ae66a", null ],
+    [ "Validate", "d1/d98/a17427.html#aae7b42d8e7fa2dc76d2584534877625c", null ],
+    [ "_direction", "d1/d98/a17427.html#a4d955a97416e5a59dcb1fbc922e83732", null ]
 ];

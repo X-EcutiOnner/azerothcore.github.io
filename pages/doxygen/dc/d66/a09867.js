@@ -1,8 +1,7 @@
 var a09867 =
 [
-    [ "CallOfHelpCreatureInRangeDo", "dc/d66/a09867.html#a6ff932341f415b659d486e63cbeb5fe4", null ],
-    [ "operator()", "dc/d66/a09867.html#a06eb5dd0f8969c20ca1234e01ae15377", null ],
-    [ "i_enemy", "dc/d66/a09867.html#a8e2e259c0159fd9418777787e4c68ccd", null ],
-    [ "i_funit", "dc/d66/a09867.html#aff1768cd844e4e23821cf78f9d360e06", null ],
-    [ "i_range", "dc/d66/a09867.html#ab0544cf93f94766701b72dbb6b3b55c1", null ]
+    [ "GameObjectFocusCheck", "dc/d66/a09867.html#a4e85da5aa745128d8103c8214ae32af5", null ],
+    [ "operator()", "dc/d66/a09867.html#af5c0b63b8bfe112c9a8a43d7e49e1f7b", null ],
+    [ "i_caster", "dc/d66/a09867.html#a2cc23e9fbd7beee5314b72036cba9ebf", null ],
+    [ "i_focusId", "dc/d66/a09867.html#ace009546c2dcc6dac5de98b3c34152a5", null ]
 ];

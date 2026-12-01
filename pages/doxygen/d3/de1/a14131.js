@@ -1,7 +1,6 @@
 var a14131 =
 [
-    [ "npc_king_magni_bronzebeard", "d3/de1/a14131.html#af100ccf11c9d266be439318519280a9a", null ],
-    [ "JustDied", "d3/de1/a14131.html#a3323285cc5c4cee9df001e83584b8114", null ],
-    [ "JustEngagedWith", "d3/de1/a14131.html#a8c92169605d30c82f4699ff2b29101a6", null ],
-    [ "UpdateAI", "d3/de1/a14131.html#ad23891becf07d991c5ffc4f89719fa04", null ]
+    [ "instance_uldaman_InstanceMapScript", "d2/d07/a14135.html", "d2/d07/a14135" ],
+    [ "instance_uldaman", "d3/de1/a14131.html#a854807db729d15aa4a09aad051fe3bda", null ],
+    [ "GetInstanceScript", "d3/de1/a14131.html#a672bb8b5a16d29d25a191ab90d8007b4", null ]
 ];

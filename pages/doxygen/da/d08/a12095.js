@@ -1,7 +1,10 @@
 var a12095 =
 [
-    [ "EffectNameCheck", "da/d08/a12095.html#aa82307388bdda7864bb085a349b63f29", null ],
-    [ "Check", "da/d08/a12095.html#a729d7f07669dedec50f009a87b8f32a4", null ],
-    [ "ToString", "da/d08/a12095.html#a31e545b0ae22cad4be815ea9e3b44377", null ],
-    [ "effName", "da/d08/a12095.html#a905224fb028ea0eab350773b7230f871", null ]
+    [ "CategoryEnd", "da/d08/a12095.html#aa30d341620f7505d75019cef71f7ab0d", null ],
+    [ "CategoryId", "da/d08/a12095.html#a93b1a98a05f207d3423d35a156971fc7", null ],
+    [ "CooldownEnd", "da/d08/a12095.html#a62bbecbc1c8a685c7d2195c9286d54e4", null ],
+    [ "ItemId", "da/d08/a12095.html#abc7572a470f3e8e5518f96c8a2a5a57a", null ],
+    [ "OnHold", "da/d08/a12095.html#a2a1ec660b022b3caa07917d5965aa8b2", null ],
+    [ "SpectatorDuration", "da/d08/a12095.html#aa3ee16d4de2e1223860d644bd8bca02b", null ],
+    [ "SpellId", "da/d08/a12095.html#abfddca0b608adc7fe866f3b33dccd61e", null ]
 ];

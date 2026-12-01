@@ -1,6 +1,6 @@
 var a01274 =
 [
-    [ "AllBattlegroundScript", "d8/dce/a10793.html", "d8/dce/a10793" ],
+    [ "AllBattlegroundScript", "d2/d0b/a10827.html", "d2/d0b/a10827" ],
     [ "BGScript", "de/d33/a01274.html#ae9cb670a445a9cb3089a66cdcc822d0e", null ],
     [ "AllBattlegroundHook", "de/d33/a01274.html#a17a6e2af65c8cf024623d584c7f3a11f", [
       [ "ALLBATTLEGROUNDHOOK_ON_BATTLEGROUND_START", "de/d33/a01274.html#a17a6e2af65c8cf024623d584c7f3a11fa6d4da13cd771a0027ee68bb5a41cbef2", null ],

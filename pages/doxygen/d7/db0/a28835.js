@@ -1,6 +1,6 @@
 var a28835 =
 [
-    [ "npc_necropolis_relay", "d7/db0/a28835.html#a044958acd1449d664532aeea7d0cb2fd", null ],
-    [ "SpellHit", "d7/db0/a28835.html#a45fdef0f86f18b87b90d2b4f9c0df9cb", null ],
-    [ "SpellHitTarget", "d7/db0/a28835.html#a1968d3537de2bdb9d4786cc96d2c346c", null ]
+    [ "npc_guardianAI", "d8/db3/a28839.html", "d8/db3/a28839" ],
+    [ "npc_guardian", "d7/db0/a28835.html#aa614e73ae6a6c128c323ac275652dbf1", null ],
+    [ "GetAI", "d7/db0/a28835.html#a3e65ccc70be9d25b2d8563c23146ef4f", null ]
 ];

@@ -1,12 +1,9 @@
 var a27611 =
 [
-    [ "CalcPeriodic", "d5/dc0/a27611.html#a35d58947074659d2692877dfcf13e4bd", null ],
-    [ "CalculateAPAmount", "d5/dc0/a27611.html#ac72434a046c28a4887971cf83d574a6e", null ],
-    [ "CalculateResistanceAmount", "d5/dc0/a27611.html#a82067899470366c2cbf21bba08061ce1", null ],
-    [ "CalculateSPAmount", "d5/dc0/a27611.html#a527213b389be9b1953f423ae84eb16ee", null ],
-    [ "CalculateStatAmount", "d5/dc0/a27611.html#ad7185292820feb168565648133c9e2cc", null ],
-    [ "HandleEffectApply", "d5/dc0/a27611.html#aa333430da4cf3303822d5f048cb9d5a4", null ],
-    [ "HandlePeriodic", "d5/dc0/a27611.html#ae2bca6c841d1ba02a8a39b1a2179ac97", null ],
-    [ "PrepareAuraScript", "d5/dc0/a27611.html#a671a588ae36323c11b33a45d652290de", null ],
-    [ "Register", "d5/dc0/a27611.html#a8aae94d6d6a9ec1fa7d47f88874cce4f", null ]
+    [ "CheckCast", "d5/dc0/a27611.html#a9af89d5ffaa73747acb55e7dee681d03", null ],
+    [ "FilterTargets", "d5/dc0/a27611.html#aa33f9d87325271bb264ba190ebb5cfa0", null ],
+    [ "HandleDummy", "d5/dc0/a27611.html#a3c076ab3ccf1f0be81a7ab067327a589", null ],
+    [ "PrepareSpellScript", "d5/dc0/a27611.html#a9c992e732b525e29f684947398d20efb", null ],
+    [ "Register", "d5/dc0/a27611.html#abbea3ee39cbdf91518031c088e2e2ed9", null ],
+    [ "Validate", "d5/dc0/a27611.html#abca1e5aa46e7753588c8120090775195", null ]
 ];

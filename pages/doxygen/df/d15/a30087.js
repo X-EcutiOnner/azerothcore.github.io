@@ -1,6 +1,5 @@
 var a30087 =
 [
-    [ "SetUp", "df/d15/a30087.html#a17bb069a079f64ba78b640f29fb23b44", null ],
-    [ "_durationEntry", "df/d15/a30087.html#ae835f19ae350e48fd88e4cc776d286e4", null ],
-    [ "_frostboltInfo", "df/d15/a30087.html#adeb95c76547a934f4801bb24932b34d1", null ]
+    [ "SetUp", "df/d15/a30087.html#a01d047383a822846aac3ac06b5dfcae9", null ],
+    [ "TearDown", "df/d15/a30087.html#a0e10e5904582fcf5d6377e463a7be2fd", null ]
 ];

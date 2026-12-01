@@ -1,8 +1,7 @@
 var a22979 =
 [
-    [ "Load", "d9/d37/a22979.html#a4ff26763f05b07d882cd8d209464910e", null ],
-    [ "OnPeriodic", "d9/d37/a22979.html#a3e3bb503a6b5f90741a4df668851accf", null ],
-    [ "PrepareAuraScript", "d9/d37/a22979.html#a4126d35669859963f10ed1425a054298", null ],
-    [ "Register", "d9/d37/a22979.html#adb6a44892d80aeaaf4c15c71a47f422e", null ],
-    [ "Validate", "d9/d37/a22979.html#a22d6c338ea1f2af9be0eb02aceba42bd", null ]
+    [ "npc_voidtraveler", "d9/d37/a22979.html#a07e473c14836a0612acd52078a93f2d8", null ],
+    [ "Reset", "d9/d37/a22979.html#a6efe0725917c92657220de2b60579289", null ],
+    [ "UpdateAI", "d9/d37/a22979.html#aaa907fe2f6ef1029a23fd819af0a44c3", null ],
+    [ "_scheduler", "d9/d37/a22979.html#a1809494e7803103f6bc1698e780dcfbc", null ]
 ];

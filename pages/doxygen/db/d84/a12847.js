@@ -1,5 +1,6 @@
 var a12847 =
 [
-    [ "boss_gloomrel", "db/d84/a12847.html#a2fe4ce0ddf75725dcb388a346ee13af8", null ],
-    [ "sGossipSelect", "db/d84/a12847.html#a28b2c02b2a4195c90ce313324f056131", null ]
+    [ "boss_galvangarAI", "d9/d97/a12851.html", "d9/d97/a12851" ],
+    [ "boss_galvangar", "db/d84/a12847.html#a3949cfd3c987bdf52d313568de9379ba", null ],
+    [ "GetAI", "db/d84/a12847.html#a9fd978eb38ae3e2d8d65cf4214e673e3", null ]
 ];

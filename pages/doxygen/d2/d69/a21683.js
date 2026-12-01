@@ -1,8 +1,8 @@
 var a21683 =
 [
-    [ "npc_azure_sorceror", "d2/d69/a21683.html#afd53ae322f8387b5e5fe55e28612ce2f", null ],
-    [ "Reset", "d2/d69/a21683.html#af4bc0ff9b938302c399bff528dd06769", null ],
-    [ "UpdateAI", "d2/d69/a21683.html#a36675e89aab24a92589a33f88fbec2bd", null ],
-    [ "_arcaneStreamOnCooldown", "d2/d69/a21683.html#a462d57b8e8cd01a9ec1bd59a453f6ab5", null ],
-    [ "_events", "d2/d69/a21683.html#a3bd018057b31c90afd19ac6943d44591", null ]
+    [ "boss_lavanthor", "d2/d69/a21683.html#ad264818ef0f539c48160de9dbebeac7f", null ],
+    [ "EnterEvadeMode", "d2/d69/a21683.html#aee499fcde639aaca7131dba9cca1d4d0", null ],
+    [ "ExecuteEvent", "d2/d69/a21683.html#a16d7cd5596c20c3663d63549b33c8b4a", null ],
+    [ "JustEngagedWith", "d2/d69/a21683.html#a4bc5fa66192daab98027539efda37bdc", null ],
+    [ "MoveInLineOfSight", "d2/d69/a21683.html#a6f68cd280561b428400a08a155f83ccb", null ]
 ];

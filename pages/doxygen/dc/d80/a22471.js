@@ -1,9 +1,6 @@
 var a22471 =
 [
-    [ "HandlePeriodic", "dc/d80/a22471.html#a3d9ef90ec1ddebe2b2f3dd3a8b9eb25a", null ],
-    [ "Load", "dc/d80/a22471.html#af5ed9dda3b2a2fd208fdc32de414c28a", null ],
-    [ "PrepareAuraScript", "dc/d80/a22471.html#a1057e5262d413149a023bc904a3c3751", null ],
-    [ "Register", "dc/d80/a22471.html#a47b9665b84742fd8cbb4e422d667b2ac", null ],
-    [ "Validate", "dc/d80/a22471.html#a85d7ac258d50f690574ad7656256cd05", null ],
-    [ "_counter", "dc/d80/a22471.html#a855bb93d5d9c5d8a9d06cfbb16d8d814", null ]
+    [ "npc_bushwhackerAI", "d5/d6a/a22475.html", "d5/d6a/a22475" ],
+    [ "npc_bushwhacker", "dc/d80/a22471.html#ad87a9fdec3d5dbaef429c88905a5f6e8", null ],
+    [ "GetAI", "dc/d80/a22471.html#ab3190b66069e820abf3637bb877066a0", null ]
 ];

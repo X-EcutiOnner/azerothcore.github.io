@@ -1,17 +1,5 @@
 var a29647 =
 [
-    [ "AcceptCallback", "db/d5b/a29647.html#ae67025eb8e17fa2e21a31ef2c1126d3e", null ],
-    [ "AsyncAcceptor", "db/d5b/a29647.html#ad7f6d43d134ef97e31061c43408c4c17", null ],
-    [ "AsyncAccept", "db/d5b/a29647.html#a0d7a3371b14fa8eecbe30ff73e366398", null ],
-    [ "AsyncAcceptWithCallback", "db/d5b/a29647.html#ae2443c046b245262497e407c9a5b7b3f", null ],
-    [ "Bind", "db/d5b/a29647.html#a91c22b6aba05bc493cfaf28a9203ce84", null ],
-    [ "Close", "db/d5b/a29647.html#a0ed31d03f8cdb38b1e359f3085e7ee29", null ],
-    [ "DefaultSocketFactory", "db/d5b/a29647.html#aadf8a9dfb6c1c2acb5d3deb5ca6839e5", null ],
-    [ "SetSocketFactory", "db/d5b/a29647.html#a1c36bf67a6bf2bda36eefca9ac2eb699", null ],
-    [ "_acceptor", "db/d5b/a29647.html#acde256fa08ae9fc7b785d5b5038cb6ae", null ],
-    [ "_closed", "db/d5b/a29647.html#a27230b467efdb08dbb9b0c0198db0936", null ],
-    [ "_endpoint", "db/d5b/a29647.html#a2e120e7924841a5cc71ec57143ac47c9", null ],
-    [ "_socket", "db/d5b/a29647.html#a6059f96aa17966e2480771340d3593db", null ],
-    [ "_socketFactory", "db/d5b/a29647.html#a0384d4c9813757e0237d23ed1cca2c12", null ],
-    [ "_supportSocketActivation", "db/d5b/a29647.html#ae5e66fec6b3a21263be2b87edd5d07dd", null ]
+    [ "Flags", "db/d5b/a29647.html#a0cb97c73af91dcfdd151c38aa46828cc", null ],
+    [ "Id", "db/d5b/a29647.html#a85e0e36dbc79f309d7f50b087ebcd166", null ]
 ];

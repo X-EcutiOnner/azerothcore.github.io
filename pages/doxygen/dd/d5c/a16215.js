@@ -1,6 +1,10 @@
 var a16215 =
 [
-    [ "npc_custodian_of_timeAI", "d7/dd2/a16219.html", "d7/dd2/a16219" ],
-    [ "npc_custodian_of_time", "dd/d5c/a16215.html#a6018b30119ce819853a3c662b3d5347e", null ],
-    [ "GetAI", "dd/d5c/a16215.html#a57217b2dab1cab110f1c59526ca13c86", null ]
+    [ "npc_omenAI", "dd/d5c/a16215.html#a042c0854b4cc08861fabbd347acbb9d7", null ],
+    [ "JustDied", "dd/d5c/a16215.html#a5a5d61081c2c59d637739de0f2fe39d4", null ],
+    [ "JustEngagedWith", "dd/d5c/a16215.html#aa2dbe46d16d7059c57876e000fcf1bb5", null ],
+    [ "MovementInform", "dd/d5c/a16215.html#a92e59bde1f0da2ee537a836304a3c385", null ],
+    [ "SpellHit", "dd/d5c/a16215.html#a4e3960d506fd0435de055a365906a9c9", null ],
+    [ "UpdateAI", "dd/d5c/a16215.html#a6f114ab4bbe3e6e1fd6d74da93a36027", null ],
+    [ "events", "dd/d5c/a16215.html#aaaaff29ffd8f216eb3e09b51a67f7321", null ]
 ];

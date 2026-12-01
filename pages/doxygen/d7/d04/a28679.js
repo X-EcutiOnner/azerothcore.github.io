@@ -1,8 +1,6 @@
 var a28679 =
 [
-    [ "npc_chicken_cluckAI", "da/d77/a28683.html", "da/d77/a28683" ],
-    [ "npc_chicken_cluck", "d7/d04/a28679.html#a7bc08c81fca730886c47e0f3a3d8062c", null ],
-    [ "GetAI", "d7/d04/a28679.html#abf986f555672823477c3c17e0f59bdbe", null ],
-    [ "OnQuestAccept", "d7/d04/a28679.html#acca62c027b5b0cdff107e04cf2c276ea", null ],
-    [ "OnQuestComplete", "d7/d04/a28679.html#a8f22520166a557e066502eb16bdae774", null ]
+    [ "trigger_periodicAI", "da/d77/a28683.html", "da/d77/a28683" ],
+    [ "trigger_periodic", "d7/d04/a28679.html#a3c947c5a3092eecb7288a8a50c76bd14", null ],
+    [ "GetAI", "d7/d04/a28679.html#a179f3aa69fcd0b145f4ede9f830c1f38", null ]
 ];

@@ -1,9 +1,7 @@
 var a27623 =
 [
-    [ "Absorb", "d0/dca/a27623.html#adf0783559d4ca95bc09a5ef217291bc9", null ],
-    [ "CalculateAmount", "d0/dca/a27623.html#a820c27c2161063307a10903cbbc5c0fa", null ],
-    [ "Load", "d0/dca/a27623.html#a7b71990051faaa083110408c13b8401f", null ],
-    [ "PrepareAuraScript", "d0/dca/a27623.html#ad7a3e297fcd38fc9d020a3c3db32ace2", null ],
-    [ "Register", "d0/dca/a27623.html#aa443ab0eed74229883884fbced0426d7", null ],
-    [ "absorbPct", "d0/dca/a27623.html#a55c4409f74c86853d0bf5b157f6c194c", null ]
+    [ "HandleEffectPeriodic", "d0/dca/a27623.html#abb9ec1dd08954e80cf6dbcacbe44e2ba", null ],
+    [ "PrepareAuraScript", "d0/dca/a27623.html#ae151331af09510cc91b63b65a30bdcbf", null ],
+    [ "Register", "d0/dca/a27623.html#ac2e23fa8c9cfec9b9689512f3363a56e", null ],
+    [ "Validate", "d0/dca/a27623.html#ad5cc7a5aa1164092f267071c82752bb5", null ]
 ];

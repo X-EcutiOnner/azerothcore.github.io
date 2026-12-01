@@ -1,8 +1,8 @@
 var a08487 =
 [
-    [ "TemporaryThreatModifierEvent", "d0/d81/a08487.html#afd58a1128ac6629d7541ba1bfd4ef886", null ],
-    [ "Execute", "d0/d81/a08487.html#a2bbd75ad5e293e78e4bffe880f371d1e", null ],
-    [ "m_owner", "d0/d81/a08487.html#ab786c99d73f0048a993ce7cee8c3b875", null ],
-    [ "m_threatValue", "d0/d81/a08487.html#aacb0f6e66d22a93ff074b4cbcf12b788", null ],
-    [ "m_threatVictimGUID", "d0/d81/a08487.html#aeae82bd80c9b8b08573c6e3baf359f55", null ]
+    [ "LfgPlayerRewardData", "d0/d81/a08487.html#afe99288f8d7028a5a54317e73e3f2c01", null ],
+    [ "done", "d0/d81/a08487.html#a91ba12acf66d631af2de45513f20b702", null ],
+    [ "quest", "d0/d81/a08487.html#abd051091fec6835f63bafa98a045142b", null ],
+    [ "rdungeonEntry", "d0/d81/a08487.html#a87623ce14ef1d123d226e37e227a566d", null ],
+    [ "sdungeonEntry", "d0/d81/a08487.html#abe9c93ab7f3a421dd3c44414a0987277", null ]
 ];

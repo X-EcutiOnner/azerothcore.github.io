@@ -1,11 +1,8 @@
 var a24711 =
 [
-    [ "CalcPeriodic", "d2/d04/a24711.html#a330ab5ee4c9b16928b3fae701c80acd4", null ],
-    [ "CalculateHasteAmount", "d2/d04/a24711.html#a75d428e0b3619d53bd9436712d2e394e", null ],
-    [ "CalculateSPAmount", "d2/d04/a24711.html#a81805b43a47065281f83889d8be95c54", null ],
-    [ "CalculateStatAmount", "d2/d04/a24711.html#a763276aaa00bb6953e0b52118662e7a8", null ],
-    [ "HandleEffectApply", "d2/d04/a24711.html#ad5595d4a32336568ac143e1ee1823ab3", null ],
-    [ "HandlePeriodic", "d2/d04/a24711.html#ab3c7d479eae88ab4a59b06610af19429", null ],
-    [ "PrepareAuraScript", "d2/d04/a24711.html#a8dc2c51f3cccb640286fb081a34d90d2", null ],
-    [ "Register", "d2/d04/a24711.html#a6b3e219b03f89bf20f0d394c14cfe8cd", null ]
+    [ "npc_pet_darting_hatchling", "d2/d04/a24711.html#a7ae5973061068396bf382dc21e88cd44", null ],
+    [ "SpellHit", "d2/d04/a24711.html#a29ea5438bab7e606175c02165a607f9b", null ],
+    [ "UpdateAI", "d2/d04/a24711.html#a23196d05aebe5fa4a65455c55368820a", null ],
+    [ "checkTimer", "d2/d04/a24711.html#a3539276158abb5fd183ed1aa03a8ead8", null ],
+    [ "goFast", "d2/d04/a24711.html#aaf80b40200f2b8eb2861c69b1dbd2dde", null ]
 ];

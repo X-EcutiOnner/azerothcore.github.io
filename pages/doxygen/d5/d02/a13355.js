@@ -1,7 +1,6 @@
 var a13355 =
 [
-    [ "OnRemove", "d5/d02/a13355.html#a3fdb54a848aa81a7f4e8c2bd772ca3e5", null ],
-    [ "PrepareAuraScript", "d5/d02/a13355.html#a92a12c16381c433a946eeb1fed8ab7a9", null ],
-    [ "Register", "d5/d02/a13355.html#af26ef4eae84aa3982287fde0b4f65dcd", null ],
-    [ "Validate", "d5/d02/a13355.html#aeabc1d487afdb30b80d9a5235c306df1", null ]
+    [ "HandleTriggerSpell", "d5/d02/a13355.html#a5f30f2af73eae022b9596939b2f88c0b", null ],
+    [ "PrepareSpellScript", "d5/d02/a13355.html#a4fa2709a456e9e75f5c11b7f2e04912b", null ],
+    [ "Register", "d5/d02/a13355.html#a7e9c140aecea892ee6971bc97d385640", null ]
 ];

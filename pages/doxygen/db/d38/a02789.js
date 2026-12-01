@@ -1,12 +1,9 @@
 var a02789 =
 [
-    [ "WaypointNode", "d6/d9c/a10677.html", "d6/d9c/a10677" ],
-    [ "WaypointPath", "d5/daa/a10681.html", "d5/daa/a10681" ],
-    [ "WaypointMoveType", "db/d38/a02789.html#ac26115060a1cd0169937b206edddd863", [
-      [ "WAYPOINT_MOVE_TYPE_WALK", "db/d38/a02789.html#ac26115060a1cd0169937b206edddd863acc641c64fa11ca399fe52e963d2ad1ff", null ],
-      [ "WAYPOINT_MOVE_TYPE_RUN", "db/d38/a02789.html#ac26115060a1cd0169937b206edddd863a1a68f8f06e0a7c3d6f9b007c79630f55", null ],
-      [ "WAYPOINT_MOVE_TYPE_LAND", "db/d38/a02789.html#ac26115060a1cd0169937b206edddd863a3190ebe456b4d1effe17f57ecc3379fa", null ],
-      [ "WAYPOINT_MOVE_TYPE_TAKEOFF", "db/d38/a02789.html#ac26115060a1cd0169937b206edddd863a6c91e1f2cbadf7be7393f34b5de1b843", null ],
-      [ "WAYPOINT_MOVE_TYPE_MAX", "db/d38/a02789.html#ac26115060a1cd0169937b206edddd863a32847b8584f9ff3ce07eb01923c37188", null ]
-    ] ]
+    [ "PathMovementBase< T, P >", "de/df9/a10631.html", "de/df9/a10631" ],
+    [ "WaypointMovementGenerator< Creature >", "d3/d90/a10639.html", "d3/d90/a10639" ],
+    [ "FlightPathMovementGenerator", "d9/d89/a10643.html", "d9/d89/a10643" ],
+    [ "FlightPathMovementGenerator::TaxiNodeChangeInfo", "d0/d6d/a10647.html", "d0/d6d/a10647" ],
+    [ "FLIGHT_TRAVEL_UPDATE", "db/d38/a02789.html#af2d292bdefbb6db76ff3201ac0c0cdd6", null ],
+    [ "TIMEDIFF_NEXT_WP", "db/d38/a02789.html#afcff81f45a877feac68bf5bcae913560", null ]
 ];

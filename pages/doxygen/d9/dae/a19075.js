@@ -1,6 +1,7 @@
 var a19075 =
 [
-    [ "PeriodicTick", "d9/dae/a19075.html#ac0b2cf06027c2f658745d6a90dfc76a1", null ],
-    [ "PrepareAuraScript", "d9/dae/a19075.html#a0767ac60151517b803e871a0fcb25967", null ],
-    [ "Register", "d9/dae/a19075.html#afd1e28b224035aef5ac109f38d7e118d", null ]
+    [ "npc_valithria_portalAI", "d9/dae/a19075.html#a18c1b9d2b149fbc34a17c9e87a8c70b6", null ],
+    [ "GetData", "d9/dae/a19075.html#a598ba7930900aa211bb7e7dc12f366c0", null ],
+    [ "OnSpellClick", "d9/dae/a19075.html#a457f2725e6580d7e6f3bb0445ba796a8", null ],
+    [ "_used", "d9/dae/a19075.html#a92cc0c2aaa6add0c6c641719d6846bb3", null ]
 ];

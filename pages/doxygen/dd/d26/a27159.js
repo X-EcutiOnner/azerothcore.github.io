@@ -1,6 +1,6 @@
 var a27159 =
 [
-    [ "HandleDummyEffect", "dd/d26/a27159.html#a6340c91d8419755386cb3e138cb3c171", null ],
-    [ "PrepareSpellScript", "dd/d26/a27159.html#a67d08252c8b8deee312f17affb557df8", null ],
-    [ "Register", "dd/d26/a27159.html#a262bb06ac1d6a55e886d1226ad7bb583", null ]
+    [ "FilterTargets", "dd/d26/a27159.html#a17626abdbc4066956b76945b11b3f0c6", null ],
+    [ "PrepareSpellScript", "dd/d26/a27159.html#abfeb75060c1f930b33003dd1e458f882", null ],
+    [ "Register", "dd/d26/a27159.html#a8e5146a57f181b17280d198bcd2e216d", null ]
 ];

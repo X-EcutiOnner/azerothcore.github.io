@@ -1,6 +1,9 @@
 var a14627 =
 [
-    [ "FilterTargets", "db/d7f/a14627.html#ac29f6792f36f1b5ef4a463754c725a2e", null ],
-    [ "PrepareSpellScript", "db/d7f/a14627.html#a0a1cbde8aff10303d91a791276a865f4", null ],
-    [ "Register", "db/d7f/a14627.html#a9f7d21ab52f581ad154a242ce84d8a5d", null ]
+    [ "npc_amanishi_scout", "db/d7f/a14627.html#a74bed56c21c184e661f62c30ce6d9140", null ],
+    [ "JustEngagedWith", "db/d7f/a14627.html#a5969fadd871094e993c4d3fe0b08054c", null ],
+    [ "Reset", "db/d7f/a14627.html#ac527a3a656888f7ac3d13636a0de7aad", null ],
+    [ "ScheduleCombat", "db/d7f/a14627.html#acb736dc42c5f9afbd92c97bfa8293606", null ],
+    [ "UpdateAI", "db/d7f/a14627.html#a3740a4fde31e1e81edb34dde61403acc", null ],
+    [ "_drumGUID", "db/d7f/a14627.html#afd9a1a57c413d5857331ac90665cc1e0", null ]
 ];

@@ -1,7 +1,6 @@
 var a15247 =
 [
-    [ "PeriodicTick", "d6/d28/a15247.html#aa94e4d6a31a08959a5287b863737c2e2", null ],
-    [ "PrepareAuraScript", "d6/d28/a15247.html#a59a9c4dfe06859daac5bb69fa5d20e95", null ],
-    [ "Register", "d6/d28/a15247.html#a24058b120f4fa06b89f6d582c53a365a", null ],
-    [ "Validate", "d6/d28/a15247.html#a093b09be5abde91a1487d67a7a554d30", null ]
+    [ "HandleScriptEffect", "d6/d28/a15247.html#a074f54a4b022adc6ea34b3716dec745f", null ],
+    [ "PrepareSpellScript", "d6/d28/a15247.html#a725d5bc1f76614778b140f3061aa2e03", null ],
+    [ "Register", "d6/d28/a15247.html#a339df7ae9553fbae68ce791baef1df5e", null ]
 ];

@@ -1,8 +1,12 @@
 var a29507 =
 [
-    [ "canLink", "d1/dd5/a29507.html#aff87dafee61faf5afdf6248f6f3c9a35", null ],
-    [ "categoryId", "d1/dd5/a29507.html#abf285e69e8e2a90626a157cb0c50d158", null ],
-    [ "id", "d1/dd5/a29507.html#a7740b26f1bde19a05b002c00eded25e3", null ],
-    [ "name", "d1/dd5/a29507.html#afb5e77ab4f6faa132ca62f7664dce116", null ],
-    [ "spellIcon", "d1/dd5/a29507.html#a3a20ea7c73a6739e89bd570d6f4d4b03", null ]
+    [ "CalendarFilterType", "d1/dd5/a29507.html#a082b59a0ead8223e590cbb371f3ad122", null ],
+    [ "CalendarFlags", "d1/dd5/a29507.html#a6f9cf483200ac982bab7a66ff8bef33d", null ],
+    [ "Date", "d1/dd5/a29507.html#ac5b08b086ef0668508ea9da48642e95b", null ],
+    [ "Duration", "d1/dd5/a29507.html#a10cae1b1fbb91930209a714c545b129b", null ],
+    [ "Id", "d1/dd5/a29507.html#a1119824959b87fb312209a998a5869b1", null ],
+    [ "Looping", "d1/dd5/a29507.html#afa2d93998650f88e62bfa76807961274", null ],
+    [ "Priority", "d1/dd5/a29507.html#a6d82bc7a66d227f61c3be2260a3d03f5", null ],
+    [ "Region", "d1/dd5/a29507.html#a96a8e5ceae0f4b0d8cc6cf3aa59802a0", null ],
+    [ "TextureFilename", "d1/dd5/a29507.html#a2209ecbb78f1f467491506cc97df57e4", null ]
 ];

@@ -1,23 +1,13 @@
 var a04865 =
 [
-    [ "AddSC_achievement_scripts", "dd/d2f/a04865.html#a5091d6f933800f3313078304ad5c38ca", null ],
-    [ "AddSC_action_ip_logger", "dd/d2f/a04865.html#a530be5efb251d5ca58e97804e48ad953", null ],
-    [ "AddSC_areatrigger_scripts", "dd/d2f/a04865.html#a992f2da647f1f8748c7c9239b52079ad", null ],
-    [ "AddSC_chat_log", "dd/d2f/a04865.html#ae796ad81a78a552e5c31fcf6c5c135fa", null ],
-    [ "AddSC_emerald_dragons", "dd/d2f/a04865.html#aabef9c5c7a434027ce4d3af6e2b77430", null ],
-    [ "AddSC_generic_creature", "dd/d2f/a04865.html#a50f66c4d6429b38157e35a75a0daa31d", null ],
-    [ "AddSC_go_scripts", "dd/d2f/a04865.html#a279b19d9fff015d16fc8bbd2fbc9325a", null ],
-    [ "AddSC_guards", "dd/d2f/a04865.html#acba582cbc90c710c629dd30926acdca4", null ],
-    [ "AddSC_item_scripts", "dd/d2f/a04865.html#a3e28ebf5a580887bb117f786689a34c6", null ],
-    [ "AddSC_npc_innkeeper", "dd/d2f/a04865.html#a3ffce1ea6cca981888af85ba67364df9", null ],
-    [ "AddSC_npc_professions", "dd/d2f/a04865.html#a428ec531a2dc4e479b5c73e0d0694091", null ],
-    [ "AddSC_npc_stave_of_ancients", "dd/d2f/a04865.html#a81e200e5d045a2403cd76a0559a6fd8c", null ],
-    [ "AddSC_npc_taxi", "dd/d2f/a04865.html#a36f8a13e2844278c955f3a8155e7a11c", null ],
-    [ "AddSC_npcs_special", "dd/d2f/a04865.html#aac822f73be6c9bf1dfaa4bbaec0e5aef", null ],
-    [ "AddSC_player_scripts", "dd/d2f/a04865.html#a1f476a8466c12651b57fd55bf13b9617", null ],
-    [ "AddSC_scourge_invasion", "dd/d2f/a04865.html#a5e9656f80b8e7b4176a6271aadc2d8e7", null ],
-    [ "AddSC_server_mail", "dd/d2f/a04865.html#a8c20fa2f42eb423e39f2aaafe8fadafc", null ],
-    [ "AddSC_suns_reach_reclamation", "dd/d2f/a04865.html#ae3e186d64e39803c404f1afb2144557b", null ],
-    [ "AddSC_transport_zeppelins", "dd/d2f/a04865.html#a29051596b0a3382db98c6b72f7ff3173", null ],
-    [ "AddWorldScripts", "dd/d2f/a04865.html#a5e7b18db76511725a47c51e9ce748575", null ]
+    [ "spell_ooze_zap", "d1/d00/a16171.html", "d1/d00/a16171" ],
+    [ "spell_ooze_zap_channel_end", "dd/d94/a16175.html", "dd/d94/a16175" ],
+    [ "spell_energize_aoe", "db/def/a16179.html", "db/def/a16179" ],
+    [ "SpellScripts", "dd/d2f/a04865.html#a7da1350130e8c0e2dbb048bb6d532048", [
+      [ "SPELL_OOZE_ZAP", "dd/d2f/a04865.html#a7da1350130e8c0e2dbb048bb6d532048a1b2971d13842ea79dee4215970f1b0f8", null ],
+      [ "SPELL_OOZE_ZAP_CHANNEL_END", "dd/d2f/a04865.html#a7da1350130e8c0e2dbb048bb6d532048a02f7e373b9176afcf3033085c6cc4a1d", null ],
+      [ "SPELL_OOZE_CHANNEL_CREDIT", "dd/d2f/a04865.html#a7da1350130e8c0e2dbb048bb6d532048a5e8e7d71235ca347c586316d35c81f2b", null ],
+      [ "SPELL_ENERGIZED", "dd/d2f/a04865.html#a7da1350130e8c0e2dbb048bb6d532048a37a0a6328b9098980d1ec0596ddebbca", null ]
+    ] ],
+    [ "AddSC_dustwallow_marsh", "dd/d2f/a04865.html#a90fa5d1f62873c538b717bfbfb93251b", null ]
 ];

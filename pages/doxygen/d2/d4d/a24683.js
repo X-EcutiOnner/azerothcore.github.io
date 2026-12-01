@@ -1,7 +1,6 @@
 var a24683 =
 [
-    [ "CheckProc", "d2/d4d/a24683.html#abd74252153fc4fc9a4e561005ea58b3f", null ],
-    [ "HandleProc", "d2/d4d/a24683.html#a8ab07569658cf2fa02193691bcab14ac", null ],
-    [ "PrepareAuraScript", "d2/d4d/a24683.html#ae169eb2c0e194f8f34ee2a0d5fd973d3", null ],
-    [ "Register", "d2/d4d/a24683.html#a72d89db31c1fbd5c3b49b4c05a2d90f4", null ]
+    [ "PrepareSpellScript", "d2/d4d/a24683.html#ae915f8f6522f0a8d308b2a5f43b8884f", null ],
+    [ "RecalculateDamage", "d2/d4d/a24683.html#af01757d0968da2a096d800782ed7e66e", null ],
+    [ "Register", "d2/d4d/a24683.html#a62b6613707a2a9b78d52bffe92de604e", null ]
 ];

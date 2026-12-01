@@ -1,6 +1,7 @@
 var a17595 =
 [
-    [ "npc_pos_icicle_triggerAI", "db/d8c/a17599.html", "db/d8c/a17599" ],
-    [ "npc_pos_icicle_trigger", "d0/db2/a17595.html#ae38155ce579f50ff7de0fa5ca50a1c3e", null ],
-    [ "GetAI", "d0/db2/a17595.html#ad2f984f5b2b713b8307efdf4bcbcf8da", null ]
+    [ "HandlePeriodicTick", "d0/db2/a17595.html#a61417176afec531ca2bf6e80eb72ac6a", null ],
+    [ "PrepareAuraScript", "d0/db2/a17595.html#ad5f954d5050bded2e6a5877cb9f81df5", null ],
+    [ "Register", "d0/db2/a17595.html#a4653ccb0d93d056adf3b14056865787c", null ],
+    [ "Validate", "d0/db2/a17595.html#a675b447cf1cf0e7d92c777ae31888a8c", null ]
 ];

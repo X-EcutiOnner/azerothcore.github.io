@@ -1,5 +1,6 @@
 var a09575 =
 [
-    [ "Visit", "d2/d02/a09575.html#aa0f56809b23b117bde869576ddaa9dbd", null ],
-    [ "Visit", "d2/d02/a09575.html#afab06305b5b3568b93d07f80efd616ae", null ]
+    [ "faction", "d2/d02/a09575.html#aaad6e04ef66264f040ddd91ae7f4e04b", null ],
+    [ "faction_rank", "d2/d02/a09575.html#a1ffb9cddf950edfb17e9779691b09f07", null ],
+    [ "faction_rate", "d2/d02/a09575.html#ab86cdfcd03a47f0c48e0661c5e9c8fd4", null ]
 ];

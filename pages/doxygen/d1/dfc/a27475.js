@@ -1,10 +1,6 @@
 var a27475 =
 [
-    [ "Absorb", "d1/dfc/a27475.html#aedee311aa77597674b3665eaf74e98c8", null ],
-    [ "CalculateAmount", "d1/dfc/a27475.html#a5fdabb367ab86589d733d1da906446ab", null ],
-    [ "Load", "d1/dfc/a27475.html#a7418b17f23b9eeacceb0970df3cb1d99", null ],
-    [ "PrepareAuraScript", "d1/dfc/a27475.html#a1de52fae7a5ed3eeeb46be11eb2eac21", null ],
-    [ "Register", "d1/dfc/a27475.html#abfc540163e9eb34cbf8a48d39bede840", null ],
-    [ "Validate", "d1/dfc/a27475.html#a6cca564b6d13063ce7cd72ed8b6adf67", null ],
-    [ "absorbChance", "d1/dfc/a27475.html#a293be81af42d810126eda35b1d27e3bc", null ]
+    [ "HandleDummy", "d1/dfc/a27475.html#abac8aa528d6d83748cf4cdbdaa8313f6", null ],
+    [ "PrepareSpellScript", "d1/dfc/a27475.html#ae80dda98f66c1fbaa37741ffd52a1108", null ],
+    [ "Register", "d1/dfc/a27475.html#a90fbc5d1b22cbc59550a430a63c08032", null ]
 ];

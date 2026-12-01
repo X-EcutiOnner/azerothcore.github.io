@@ -1,7 +1,6 @@
 var a21047 =
 [
-    [ "PrepareSpellScript", "d1/d77/a21047.html#a31b503f12783ff984fcb02c7f22eb2d6", null ],
-    [ "Register", "d1/d77/a21047.html#a0d49145c159be313844cc603189a86cd", null ],
-    [ "SetDest", "d1/d77/a21047.html#a0a01b2368c64e74b8aa0aa0a4288e164", null ],
-    [ "SearchAboveHeaps", "d1/d77/a21047.html#a2303bd2cd592b747effa6b1d54c1090a", null ]
+    [ "PrepareSpellScript", "d1/d77/a21047.html#a3c8337cc17ec735fc97f5195a1e820b6", null ],
+    [ "Register", "d1/d77/a21047.html#ae0cc2794b1d2b8de442dbf30f7da8883", null ],
+    [ "SelectPillar", "d1/d77/a21047.html#a2eaa34f9f3b3d255fc5091fb5b48f60a", null ]
 ];

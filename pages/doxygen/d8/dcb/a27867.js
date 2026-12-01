@@ -1,7 +1,8 @@
 var a27867 =
 [
-    [ "HandleScriptEffect", "d8/dcb/a27867.html#a328c1ba6ccd98e25e477a3f784cb47ff", null ],
-    [ "PrepareSpellScript", "d8/dcb/a27867.html#aa211032991d8fd11d574cb364533a515", null ],
-    [ "Register", "d8/dcb/a27867.html#a13315f197f2e6975dca00b53cbc599d2", null ],
-    [ "Validate", "d8/dcb/a27867.html#a3b752f07631223199ed7ac404ed1afed", null ]
+    [ "CheckProc", "d8/dcb/a27867.html#a825ef4acafa2371f27ca8ca6465610f9", null ],
+    [ "HandleProc", "d8/dcb/a27867.html#a311916a7939ea2c4c2e23d6e4778aba4", null ],
+    [ "PrepareAuraScript", "d8/dcb/a27867.html#a89c7a57718cdb23f7235ff2379a7a192", null ],
+    [ "Register", "d8/dcb/a27867.html#abff50b0398b596898db4638fbadffa9c", null ],
+    [ "Validate", "d8/dcb/a27867.html#abedd0e9efa9c595e1142f0358d135d1b", null ]
 ];

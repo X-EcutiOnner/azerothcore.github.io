@@ -1,10 +1,9 @@
 var a12003 =
 [
-    [ "ApplyHarmfulAuraImmuneMask", "db/db5/a12003.html#afb005a71205a573357afae14481cf5a4", null ],
-    [ "AuraTypeImmune", "db/db5/a12003.html#ad585a49cd0b72b84e2146b8d6acdb2fc", null ],
-    [ "DamageSchoolMask", "db/db5/a12003.html#a0917b0bacb75c03a527e170ef08f0811", null ],
-    [ "DispelImmuneMask", "db/db5/a12003.html#a142a794d2927b25592fece914f7a40fa", null ],
-    [ "MechanicImmuneMask", "db/db5/a12003.html#ad001d68adbf9c985f26476dda31898ad", null ],
-    [ "SchoolImmuneMask", "db/db5/a12003.html#a4b4b786ef6fe3bb4247eff61416d3400", null ],
-    [ "SpellEffectImmune", "db/db5/a12003.html#afd9f307ea408ac6f88fae8bcde2f1ce7", null ]
+    [ "SpellEvent", "db/db5/a12003.html#abca64eb7d39df9788cef9df7e8634368", null ],
+    [ "~SpellEvent", "db/db5/a12003.html#a01f8ea354ef70d0a2ee7b88b8dd9f68e", null ],
+    [ "Abort", "db/db5/a12003.html#ac21656467ae71def45fd78b9d1fa1c30", null ],
+    [ "Execute", "db/db5/a12003.html#ac8158bfbe916ff6207b2f6608308ae24", null ],
+    [ "IsDeletable", "db/db5/a12003.html#a2ecd9b31bacc717cc509eb9bb69c3cb3", null ],
+    [ "m_Spell", "db/db5/a12003.html#a22cce1d722f5086932ae3e97c58d2921", null ]
 ];

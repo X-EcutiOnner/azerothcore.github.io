@@ -1,8 +1,7 @@
 var a26715 =
 [
-    [ "OnRemove", "d6/da4/a26715.html#a992c78ac4ce2a94c4f38c7a81f2a9c45", null ],
-    [ "PrepareAuraScript", "d6/da4/a26715.html#ad06dbe9207315484cbb886fcc75bb958", null ],
-    [ "PrepareProc", "d6/da4/a26715.html#a2f4b562be28420d25d09b81ad72af17f", null ],
-    [ "Register", "d6/da4/a26715.html#a04d9c48f8842392a4d318677537ac248", null ],
-    [ "Validate", "d6/da4/a26715.html#ab15a75ec708d8c683166bd73fab29701", null ]
+    [ "HandleProc", "d6/da4/a26715.html#a88510ad234c654bbe3316f6557742f77", null ],
+    [ "PrepareAuraScript", "d6/da4/a26715.html#adff2a6b6161cc6fa6a49bd55c088394c", null ],
+    [ "Register", "d6/da4/a26715.html#aeaae510592ba20f76e322701a9c30c17", null ],
+    [ "Validate", "d6/da4/a26715.html#a1d9dc752bd385ff99ee4c39094c68d8a", null ]
 ];

@@ -1,8 +1,7 @@
 var a14451 =
 [
-    [ "FilterTargets", "d4/db3/a14451.html#a43e45471ad3b8a0583aeb413d48a0f01", null ],
-    [ "OnHit", "d4/db3/a14451.html#ac25886536c353f09838188362fb8ae84", null ],
-    [ "PrepareSpellScript", "d4/db3/a14451.html#aab0e63163b8d84f20bbe0bcdc60c9a85", null ],
-    [ "Register", "d4/db3/a14451.html#afa419365236c09914f758846978e2cbb", null ],
-    [ "Validate", "d4/db3/a14451.html#ae62334ed5f46641def4a38ee178cd9d0", null ]
+    [ "HandleScript", "d4/db3/a14451.html#acd4373ab762d00d262984c36190d6f93", null ],
+    [ "PrepareSpellScript", "d4/db3/a14451.html#a113216b272d0386f248a75bfcf30c6a3", null ],
+    [ "Register", "d4/db3/a14451.html#abbf65c0cabb06141a5856210f5ce5ab8", null ],
+    [ "Validate", "d4/db3/a14451.html#a5746fd6257dd10be58a61e0e8a2403be", null ]
 ];

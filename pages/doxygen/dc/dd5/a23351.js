@@ -1,6 +1,8 @@
 var a23351 =
 [
-    [ "HandleEffectRemove", "dc/dd5/a23351.html#adfbbb75ace34ab5c0fec35e6aa88505a", null ],
-    [ "PrepareAuraScript", "dc/dd5/a23351.html#a94b91d27b9a218b5fdce91d6a6e72f62", null ],
-    [ "Register", "dc/dd5/a23351.html#a2b7fb2d6d0f92a970a45e0b9c409408d", null ]
+    [ "CalcPeriodic", "dc/dd5/a23351.html#aad87c25b9b3255a4871bec39d9787299", null ],
+    [ "PrepareAuraScript", "dc/dd5/a23351.html#a7494c41e41ffc55811c57208f80c7eb6", null ],
+    [ "Register", "dc/dd5/a23351.html#acce25abc58a29dfe5a5287a8b00242ae", null ],
+    [ "Update", "dc/dd5/a23351.html#a4e2a5a2d666419ccbb0ca71670332b8c", null ],
+    [ "Validate", "dc/dd5/a23351.html#ae4f7bfb1cd95666acada217173876352", null ]
 ];

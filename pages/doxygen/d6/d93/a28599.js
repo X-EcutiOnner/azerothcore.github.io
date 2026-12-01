@@ -1,11 +1,6 @@
 var a28599 =
 [
-    [ "npc_artoriusAI", "d6/d93/a28599.html#a71056d1f537671a9f790ebbc1c2baf9c", null ],
-    [ "DamageTaken", "d6/d93/a28599.html#acaa6f32e1cfba98ec4dd06245a41d321", null ],
-    [ "DoAction", "d6/d93/a28599.html#abbfc9ee752d97f1694dbd739719843c2", null ],
-    [ "JustEngagedWith", "d6/d93/a28599.html#ab5760ad8dc87f7ccbea615ff2eb809c8", null ],
-    [ "Reset", "d6/d93/a28599.html#a862cc52a9251e2dfe486f1152dae9500", null ],
-    [ "SpellHit", "d6/d93/a28599.html#ac6ce7235c4399a5a8f2e771f5cd652ba", null ],
-    [ "UpdateAI", "d6/d93/a28599.html#afdd2821ce916b65ed33fe7ab75ef56a5", null ],
-    [ "events", "d6/d93/a28599.html#a6c8adf35504caf0cfea9a353833d4c4e", null ]
+    [ "go_soulwellAI", "d8/d13/a28603.html", "d8/d13/a28603" ],
+    [ "go_soulwell", "d6/d93/a28599.html#a3747499bd05326ef6f7024c0ee91a4ce", null ],
+    [ "GetAI", "d6/d93/a28599.html#a0c8b8cf09c26ad08c1c6dbb1a0c57861", null ]
 ];

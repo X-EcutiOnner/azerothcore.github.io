@@ -1,7 +1,10 @@
 var a16967 =
 [
-    [ "HandleEffectPeriodic", "dd/db3/a16967.html#a7d6d15b8eecfcfb4c36d6504920bd119", null ],
-    [ "PrepareAuraScript", "dd/db3/a16967.html#a4506f7d723b85c7555296f5ade11cd29", null ],
-    [ "Register", "dd/db3/a16967.html#aeac7e6abc89209e14451439cdf1d416e", null ],
-    [ "Validate", "dd/db3/a16967.html#a9d6f9cd0495de03878ed5137542ea89d", null ]
+    [ "npc_announcer_toc5", "dd/db3/a16967.html#ad4f770946160dd3e261a7fa820b38030", null ],
+    [ "DamageTaken", "dd/db3/a16967.html#acf407e5a1bbd2733c8f087bc83acfe3f", null ],
+    [ "MovementInform", "dd/db3/a16967.html#a3d50d999f669f40fe6340641b72626f0", null ],
+    [ "Reset", "dd/db3/a16967.html#a13180d759583844d0acc0224da6db3f6", null ],
+    [ "sGossipSelect", "dd/db3/a16967.html#aecded12b382559915803800e43f39dcc", null ],
+    [ "UpdateAI", "dd/db3/a16967.html#a17b8c69a46c60d4c014afae5ffa24a4e", null ],
+    [ "_instance", "dd/db3/a16967.html#aeba42edd6952b18eeb21b763549017b2", null ]
 ];

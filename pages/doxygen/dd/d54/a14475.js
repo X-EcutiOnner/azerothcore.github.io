@@ -1,7 +1,8 @@
 var a14475 =
 [
-    [ "OnPeriodic", "dd/d54/a14475.html#aa541a8bc034517d1f5d034ac51bd8dac", null ],
-    [ "PrepareAuraScript", "dd/d54/a14475.html#abc166e4dc33e7bffd1d53c2ef8272efa", null ],
-    [ "Register", "dd/d54/a14475.html#a60313d4ba992b1dc81e7cdae942f1b3d", null ],
-    [ "Validate", "dd/d54/a14475.html#a7ed214de6769314a45540e9afdb82949", null ]
+    [ "npc_the_scourge_cauldronAI", "dd/d54/a14475.html#aa8b221cfe49b09efbfe5943489c844b8", null ],
+    [ "DoDie", "dd/d54/a14475.html#a9f720a27db2943a66b11ad6355690bf5", null ],
+    [ "JustEngagedWith", "dd/d54/a14475.html#a89954dec2f7d57d933c18822333243ac", null ],
+    [ "MoveInLineOfSight", "dd/d54/a14475.html#a256195dbe75859d72afcd0defb9ff76e", null ],
+    [ "Reset", "dd/d54/a14475.html#ab18bb2eb344f45827685786c665b1750", null ]
 ];

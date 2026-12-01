@@ -1,6 +1,6 @@
 var a16647 =
 [
-    [ "boss_general_zarithrianAI", "db/d6c/a16651.html", "db/d6c/a16651" ],
-    [ "boss_general_zarithrian", "d1/dfa/a16647.html#a030c53b6ef1d75027ddfd298d49ab330", null ],
-    [ "GetAI", "d1/dfa/a16647.html#a22ba4e0769dd9404ae043fb9c16233ff", null ]
+    [ "instance_azjol_nerub_InstanceScript", "d1/dfa/a16647.html#a886ed4c1485fdedcc176341210eee31a", null ],
+    [ "OnCreatureEvade", "d1/dfa/a16647.html#af163238686bf22f11908f64ffb5cacca", null ],
+    [ "OnUnitDeath", "d1/dfa/a16647.html#a45792f7c2d1a042d68907a0f475634d1", null ]
 ];

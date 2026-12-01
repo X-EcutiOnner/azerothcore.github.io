@@ -1,6 +1,7 @@
 var a25027 =
 [
-    [ "HandleKnockBack", "de/d7f/a25027.html#ae50d143953074b83183482770046e131", null ],
-    [ "PrepareSpellScript", "de/d7f/a25027.html#a73666b297ef8bbfd490fee6075b06b3a", null ],
-    [ "Register", "de/d7f/a25027.html#a035df6b2e29aa0d2b5558e1cfef96ead", null ]
+    [ "AfterApply", "de/d7f/a25027.html#adae232af9445638b3d54e81d414483b7", null ],
+    [ "AfterRemove", "de/d7f/a25027.html#abf458f1f1dd5abfbba88325cad044ab1", null ],
+    [ "PrepareAuraScript", "de/d7f/a25027.html#a305c532aa0e8740e8c8a87a6ba0abcff", null ],
+    [ "Register", "de/d7f/a25027.html#abff75ea597dcc017a359a5ef3ada4314", null ]
 ];

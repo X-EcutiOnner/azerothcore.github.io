@@ -1,12 +1,12 @@
 var a19987 =
 [
-    [ "npc_oculus_drakeAI", "d2/d43/a19987.html#a214d9b77a5653f1a5f60106081eaf683", null ],
-    [ "IsSummonedBy", "d2/d43/a19987.html#a151e59f7b6032d5ed62f9f0ed2923f40", null ],
-    [ "MovementInform", "d2/d43/a19987.html#a5f6de11b9cd3c0d6593d7d249cb59555", null ],
-    [ "PassengerBoarded", "d2/d43/a19987.html#a5efc6f166b5fd77fa329b17e1e143379", null ],
-    [ "SpellHitTarget", "d2/d43/a19987.html#aebb8fb75777d7fc3ddc69dc558b08f7e", null ],
-    [ "UpdateAI", "d2/d43/a19987.html#a8ecaebfcf1c1fbe8ed263be6148ccef6", null ],
-    [ "despawnTimer", "d2/d43/a19987.html#a560dc0936a78267a4036b209c6718732", null ],
-    [ "JustSummoned", "d2/d43/a19987.html#a8b656a464525e881944e72e9486b0eb9", null ],
-    [ "m_pInstance", "d2/d43/a19987.html#a4df6c06ec857086f7a2747cab2c4703c", null ]
+    [ "instance_nexus_InstanceMapScript", "d2/d43/a19987.html#a6803f233d730f33e5af7dc9d8ecd9775", null ],
+    [ "Initialize", "d2/d43/a19987.html#a2c6c42e73de2a155c04f80e37aa5d442", null ],
+    [ "KillAllFrayers", "d2/d43/a19987.html#a7c696467deba7a2f15d5175e3427bd20", null ],
+    [ "OnCreatureCreate", "d2/d43/a19987.html#a04806dc42aa0b171fa99eb1d8492ff61", null ],
+    [ "OnGameObjectCreate", "d2/d43/a19987.html#a85c3ac915970d68a192414ca4ff8ad1f", null ],
+    [ "OnGameObjectRemove", "d2/d43/a19987.html#ac148c67823484eee38ab6646dfb68530", null ],
+    [ "SetBossState", "d2/d43/a19987.html#a11ac1fbc7c699084e7da5e4bf0595651", null ],
+    [ "SetData", "d2/d43/a19987.html#a351052b1d3ea4ddb5d36ce69818c7e67", null ],
+    [ "_frayerGUIDs", "d2/d43/a19987.html#ab85b5379b6c177dc1d61ccd14106a325", null ]
 ];

@@ -1,7 +1,7 @@
 var a15619 =
 [
-    [ "boss_kurinnaxx", "d5/df2/a15619.html#aa8b471e6239080b2a5f70e50e07a9621", null ],
-    [ "InitializeAI", "d5/df2/a15619.html#a0e249007d5bf29eb0cff307045ef9eb3", null ],
-    [ "JustDied", "d5/df2/a15619.html#adb749c8737888a099ad7a3d58292a612", null ],
-    [ "JustEngagedWith", "d5/df2/a15619.html#a451cd7ee80b0428a199c33012562bdb3", null ]
+    [ "FilterFissures", "d5/df2/a15619.html#a5c88837cfdfce5cc197d63067850ce3b", null ],
+    [ "HandleActivateObject", "d5/df2/a15619.html#ac43b70df32192567486491684806332f", null ],
+    [ "PrepareSpellScript", "d5/df2/a15619.html#acb2e787b262a09ecdf9595cb51373084", null ],
+    [ "Register", "d5/df2/a15619.html#a1d44f41719e467a001468b73306d9556", null ]
 ];

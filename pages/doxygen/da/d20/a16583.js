@@ -1,8 +1,6 @@
 var a16583 =
 [
-    [ "npc_twilight_summon", "da/d20/a16583.html#a34697edd1af94814862a50a038625f93", null ],
-    [ "DoAction", "da/d20/a16583.html#a78ef5af35959e8bedbf7a23569a2f8bd", null ],
-    [ "Reset", "da/d20/a16583.html#aa909fac05e93a78d3f70222fb82a6841", null ],
-    [ "UpdateAI", "da/d20/a16583.html#afe47f7af23aa7ef5b59473579c649859", null ],
-    [ "fadeArmorTimer", "da/d20/a16583.html#a998e2efd9e25915d32b953d684352511", null ]
+    [ "HandleApplyAura", "da/d20/a16583.html#aeddfd61eab5aa077ca07a924ec491285", null ],
+    [ "PrepareSpellScript", "da/d20/a16583.html#ad53341842455d98722c03318dd80fb94", null ],
+    [ "Register", "da/d20/a16583.html#a10cb03ba6175f48b0ccaf69ec90e8f50", null ]
 ];

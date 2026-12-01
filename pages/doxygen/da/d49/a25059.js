@@ -1,7 +1,9 @@
 var a25059 =
 [
-    [ "HandleProc", "da/d49/a25059.html#a75ddeb7696c7c2fdb8a6e9a96e2a9c48", null ],
-    [ "PrepareAuraScript", "da/d49/a25059.html#a3e05e2ac9230a7db5bd6af31e5db88db", null ],
-    [ "Register", "da/d49/a25059.html#a7b066f171e0f1b1642bded97c55e73f2", null ],
-    [ "Validate", "da/d49/a25059.html#a37a1e84853948e87347b497f3d9aa675", null ]
+    [ "HandleApply", "da/d49/a25059.html#a1a612d0b35ed6e67042b4d038f8927ca", null ],
+    [ "HandleRemove", "da/d49/a25059.html#a54b5ffcf247f7385b50b401bc82f43ce", null ],
+    [ "PrepareAuraScript", "da/d49/a25059.html#af2b8e669737cd4282beb6a5035f496fc", null ],
+    [ "RecalculateBaseArmor", "da/d49/a25059.html#a693720558c7b2b22c41a49a402522014", null ],
+    [ "Register", "da/d49/a25059.html#aff9bc58342383afe5a08be696cddedf6", null ],
+    [ "Validate", "da/d49/a25059.html#ad712e1e05d94372defdfa4fe67e65716", null ]
 ];

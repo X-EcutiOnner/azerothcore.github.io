@@ -1,6 +1,7 @@
 var a26039 =
 [
-    [ "HandleScriptEffect", "db/dbc/a26039.html#a94bbfc928beab8c8f27d84d1c9ab1558", null ],
-    [ "PrepareSpellScript", "db/dbc/a26039.html#a479832175a4c77ce0c0a2f3d3f98f08c", null ],
-    [ "Register", "db/dbc/a26039.html#aff9efad03d94958c29c84ea3c0d19fdb", null ]
+    [ "HandleProc", "db/dbc/a26039.html#a8e35d9e56b5d896b23844e8075c746d7", null ],
+    [ "PrepareAuraScript", "db/dbc/a26039.html#a56c8ada8651cfd024cc7514417b986d6", null ],
+    [ "Register", "db/dbc/a26039.html#a818ed2117c52a53939df5bf4d035854f", null ],
+    [ "Validate", "db/dbc/a26039.html#ad9239fbe538bdc0019c60ef461c6c8ca", null ]
 ];

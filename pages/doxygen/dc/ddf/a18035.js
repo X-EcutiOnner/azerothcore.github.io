@@ -1,5 +1,6 @@
 var a18035 =
 [
-    [ "achievement_flu_shot_shortage", "dc/ddf/a18035.html#af448c773bcdf31cec7ae9d7c85e9e595", null ],
-    [ "OnCheck", "dc/ddf/a18035.html#a3195af1d4504ffc200c99bef84eaaa5a", null ]
+    [ "ModAuraValue", "dc/ddf/a18035.html#a359453c6253beb6f729209c6d3d79af7", null ],
+    [ "PrepareSpellScript", "dc/ddf/a18035.html#a4f916abef69782be10cc6be9ba0124f5", null ],
+    [ "Register", "dc/ddf/a18035.html#a4a387df07c88144288c4327ce86b730a", null ]
 ];

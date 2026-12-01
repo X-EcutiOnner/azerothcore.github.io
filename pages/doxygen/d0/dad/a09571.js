@@ -1,10 +1,12 @@
 var a09571 =
 [
-    [ "GridObjectLoader", "d0/dad/a09571.html#a57cd46fee6f747221761aa3114c40ba6", null ],
-    [ "AddObjectHelper", "d0/dad/a09571.html#a4e857363f544e91918b22df7fb6b1fe8", null ],
-    [ "LoadAllCellsInGrid", "d0/dad/a09571.html#a2f4aac240f93354a4a1cd22a7144fb91", null ],
-    [ "LoadCreatures", "d0/dad/a09571.html#a000e7ba83cc08e6c5b34a9bff222a809", null ],
-    [ "LoadGameObjects", "d0/dad/a09571.html#ad577dbb6544e806d25b496796651ba5b", null ],
-    [ "_grid", "d0/dad/a09571.html#abe551354634514fa3998eccb10fcbefe", null ],
-    [ "_map", "d0/dad/a09571.html#a1d3ca2b103b23a95fb208ee64fe4037b", null ]
+    [ "IsTeamAward1", "d0/dad/a09571.html#a25f928a8f8c3a19b1aa9a5c41b0ba612", null ],
+    [ "IsTeamAward2", "d0/dad/a09571.html#a053bd7825d0464ac322b449f3d243722", null ],
+    [ "RepFaction1", "d0/dad/a09571.html#a4e75bb4149f8bb0b83a5aacba47800dd", null ],
+    [ "RepFaction2", "d0/dad/a09571.html#a5934590811c666d06b68216428574d8a", null ],
+    [ "ReputationMaxCap1", "d0/dad/a09571.html#a292b78f629723c3993a796eb256dd9b8", null ],
+    [ "ReputationMaxCap2", "d0/dad/a09571.html#ac90d17e82d6c8a763d3ea868250b44a7", null ],
+    [ "RepValue1", "d0/dad/a09571.html#a4c5f965e028c45d6ad4d5875f76b2458", null ],
+    [ "RepValue2", "d0/dad/a09571.html#a74f46afc59593d7ae71ab65aa9e1f1c2", null ],
+    [ "TeamDependent", "d0/dad/a09571.html#a66e60a90f166e5fc12ea4dbe615c998f", null ]
 ];

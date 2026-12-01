@@ -1,6 +1,8 @@
 var a24647 =
 [
-    [ "FilterTargets", "dd/d65/a24647.html#a991a944f31680e4d53cc2a46d8c8b8bf", null ],
-    [ "PrepareSpellScript", "dd/d65/a24647.html#aea49df3f6b93223ed72c3a9875232b74", null ],
-    [ "Register", "dd/d65/a24647.html#a8f0e0b6363303def780d35415c88b4d6", null ]
+    [ "npc_pet_dk_army_of_the_dead", "dd/d65/a24647.html#a835f24d7b1b0b70d6345f66a8960e9cf", null ],
+    [ "CanAIAttack", "dd/d65/a24647.html#a514fe49b143f57ef87359b3060911c02", null ],
+    [ "OwnerAttacked", "dd/d65/a24647.html#ad5189df825dc917e59c9b19e4a84cded", null ],
+    [ "OwnerAttackedBy", "dd/d65/a24647.html#a01f21e7c57f4bf7f9457c72fda4e9022", null ],
+    [ "UpdateAI", "dd/d65/a24647.html#ac44836f84d172dfac90dfb3eaaeeac6a", null ]
 ];

@@ -1,7 +1,8 @@
 var a28735 =
 [
-    [ "npc_steam_tonkAI", "d1/dc0/a28735.html#a64bc74af412304d50526e5c93e01a333", null ],
-    [ "JustEngagedWith", "d1/dc0/a28735.html#a95b023adf0a2e62788e0d5646b17b319", null ],
-    [ "OnPossess", "d1/dc0/a28735.html#a954208c1a9826ae84a7402f59e1d7055", null ],
-    [ "Reset", "d1/dc0/a28735.html#a5c76625843b30302b2af0a4ae8b85bd2", null ]
+    [ "npc_nelsonAI", "dc/da7/a28739.html", "dc/da7/a28739" ],
+    [ "npc_nelson", "d1/dc0/a28735.html#ada597926a6db1aa7823ddabc19945b11", null ],
+    [ "GetAI", "d1/dc0/a28735.html#a75fea281fb49249345c48236bf44b1c8", null ],
+    [ "OnGossipHello", "d1/dc0/a28735.html#aa693b365a15d4617f214f9c3c229bf89", null ],
+    [ "OnGossipSelect", "d1/dc0/a28735.html#aff8e412cfcabd7b653cd30d29878be6a", null ]
 ];

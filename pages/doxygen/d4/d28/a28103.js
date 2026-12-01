@@ -1,8 +1,10 @@
 var a28103 =
 [
-    [ "CheckProc", "d4/d28/a28103.html#ab9b2a87dc91e2c6031a02043e6ce4f50", null ],
-    [ "HandleEffectProc", "d4/d28/a28103.html#af01d160cb2a55124361a2dd113acd0a7", null ],
-    [ "PrepareAuraScript", "d4/d28/a28103.html#aeffb8490a7208ae6e32a505283afbc03", null ],
-    [ "Register", "d4/d28/a28103.html#a5436413d098dde4b0fa1ed2259a47779", null ],
-    [ "Validate", "d4/d28/a28103.html#ae786a8c97e9f66152b8d0b55624a4eac", null ]
+    [ "CalculateBuffer", "d4/d28/a28103.html#a3fa1917fc77575531e485cd0228bcc00", null ],
+    [ "Detonate", "d4/d28/a28103.html#aa005ef9fba06c26dec9998153119c90f", null ],
+    [ "HandleProc", "d4/d28/a28103.html#a35edcf5f57dee1bbb63321cd67b200db", null ],
+    [ "OnRemove", "d4/d28/a28103.html#ae5ea7f0286f7e4c45611874b5ef79750", null ],
+    [ "PrepareAuraScript", "d4/d28/a28103.html#a325ad66cd69a15260e274562250c8e32", null ],
+    [ "Register", "d4/d28/a28103.html#a2d107c9db0b3b1859cb284b741a77ef8", null ],
+    [ "Validate", "d4/d28/a28103.html#ae7de3e43a47e6b35d0dead23ac51325e", null ]
 ];

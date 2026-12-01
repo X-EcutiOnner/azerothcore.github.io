@@ -1,13 +1,6 @@
 var a12223 =
 [
-    [ "ToCloud9GroupHooks", "d2/deb/a12223.html#a56b706ee7923e004bc1097887d645793", null ],
-    [ "~ToCloud9GroupHooks", "d2/deb/a12223.html#a05fc2da0da6f565a0bc4bc234a92046f", null ],
-    [ "OnGroupConvertedToRaid", "d2/deb/a12223.html#a104b63c83abe82809e16bc86b9649011", null ],
-    [ "OnGroupCreated", "d2/deb/a12223.html#a7fa6a2d72e6891d9ab41fc113c1a27dd", null ],
-    [ "OnGroupDisbanded", "d2/deb/a12223.html#ae47dee5f18aea4827a1b320c3ba9f607", null ],
-    [ "OnGroupDungeonDifficultyChanged", "d2/deb/a12223.html#a829c7d428363bf0720f0e27e84747b88", null ],
-    [ "OnGroupLootTypeChanged", "d2/deb/a12223.html#adad70b61a54071c25a9e1950f4b656bf", null ],
-    [ "OnGroupMemberAdded", "d2/deb/a12223.html#ad001911251ec8d9f280d5aa1ab291b7e", null ],
-    [ "OnGroupMemberRemoved", "d2/deb/a12223.html#a0c63904979beb754131797a163000ec5", null ],
-    [ "OnGroupRaidDifficultyChanged", "d2/deb/a12223.html#a0c066c39c344d750164735a4f549cf69", null ]
+    [ "BeforeHitHandler", "d2/deb/a12223.html#a0c2f048fc10f408a299a8b537ad7551d", null ],
+    [ "Call", "d2/deb/a12223.html#a393057cca72c41e193508bf150ed0b1f", null ],
+    [ "_pBeforeHitHandlerScript", "d2/deb/a12223.html#acecb7a8844155ff6eeb3f09582d7a475", null ]
 ];

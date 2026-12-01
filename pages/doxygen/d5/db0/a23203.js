@@ -1,7 +1,6 @@
 var a23203 =
 [
-    [ "HandleEffectApply", "d5/db0/a23203.html#aff0dbed165d0e751db725f7eaaf76a11", null ],
-    [ "Load", "d5/db0/a23203.html#a1dfb5b2004041e7165cc9f5deb4b1e82", null ],
-    [ "PrepareAuraScript", "d5/db0/a23203.html#a3dbd01e52ed2a630f0c014f941fc1b5e", null ],
-    [ "Register", "d5/db0/a23203.html#a647f21e79e3fef72cf84439fc84e708f", null ]
+    [ "boss_essence_of_sufferingAI", "dc/dca/a23207.html", "dc/dca/a23207" ],
+    [ "boss_essence_of_suffering", "d5/db0/a23203.html#a1237f428657f0e9a0218695264358384", null ],
+    [ "GetAI", "d5/db0/a23203.html#adb54519bdf220cb3e30c81627c1ba11a", null ]
 ];

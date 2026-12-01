@@ -1,6 +1,8 @@
 var a28711 =
 [
-    [ "npc_garments_of_questsAI", "d5/ddf/a28715.html", "d5/ddf/a28715" ],
-    [ "npc_garments_of_quests", "d8/dd1/a28711.html#a7e4ad68e0187c0a392ed93097b2bf0ce", null ],
-    [ "GetAI", "d8/dd1/a28711.html#aa8ad1c654f00e054f9b424f61716eafd", null ]
+    [ "npc_artoriusAI", "d5/ddf/a28715.html", "d5/ddf/a28715" ],
+    [ "npc_artorius", "d8/dd1/a28711.html#a832831aa19ef3694eee5bbae4d1d39e1", null ],
+    [ "GetAI", "d8/dd1/a28711.html#a2563f90fe1fd35c6bcf3f2296652981d", null ],
+    [ "OnGossipHello", "d8/dd1/a28711.html#a2c91fcd777d0e0e7ab4927290ca04359", null ],
+    [ "OnGossipSelect", "d8/dd1/a28711.html#ae0d8b09e4f7ad830cac9d82ef2d2fe57", null ]
 ];

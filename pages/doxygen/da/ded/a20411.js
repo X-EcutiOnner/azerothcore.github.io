@@ -1,6 +1,9 @@
 var a20411 =
 [
-    [ "OnPeriodic", "da/ded/a20411.html#a379c55df994c58932fef7e7a59fd8426", null ],
-    [ "PrepareAuraScript", "da/ded/a20411.html#ab180f54264f0c90376587d1b4c4dfd40", null ],
-    [ "Register", "da/ded/a20411.html#aacfaa385ca4cbe64217ef191a32936e2", null ]
+    [ "npc_freya_ward_summon", "da/ded/a20411.html#ad88b954bbbb68988915ec165ccb0a3dd", null ],
+    [ "CanAIAttack", "da/ded/a20411.html#a6b91ab899f11e3d6f9907b73476fa61f", null ],
+    [ "IsSummonedBy", "da/ded/a20411.html#ab6c7cab698470dafd14a0ed2ddd94eca", null ],
+    [ "JustEngagedWith", "da/ded/a20411.html#a52ca4242be249900f94d918dbc4df6c3", null ],
+    [ "Reset", "da/ded/a20411.html#ae2e600ad8cae543bdb4b7f7b9c4c626a", null ],
+    [ "UpdateAI", "da/ded/a20411.html#a175d2ca7a28ab998860fdce324c48c7e", null ]
 ];

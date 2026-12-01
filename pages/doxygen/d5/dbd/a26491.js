@@ -1,6 +1,6 @@
 var a26491 =
 [
-    [ "PrepareSpellScript", "d5/dbd/a26491.html#a8127429829afd4b82395a821a4bea19c", null ],
-    [ "Register", "d5/dbd/a26491.html#a73717914aa23764fa16c8a2965798a6a", null ],
-    [ "SecondaryEffect", "d5/dbd/a26491.html#a6150d8615c7f579aadd50e28aba0d569", null ]
+    [ "CheckProc", "d5/dbd/a26491.html#a1da9fe2fa918a8f92a53de8eee9d1830", null ],
+    [ "PrepareAuraScript", "d5/dbd/a26491.html#a3fa05a39b003805f405d814214f4366e", null ],
+    [ "Register", "d5/dbd/a26491.html#a9b7f633b60dd7798b8f2f85d14c26ca2", null ]
 ];

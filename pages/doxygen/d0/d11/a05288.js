@@ -1,9 +1,12 @@
 var a05288 =
 [
-    [ "MMapMgr", "d0/d11/a05288.html#abd4bd2ef84d57be5000ab37ed36ded8c", null ],
-    [ "~MMapMgr", "d0/d11/a05288.html#a0891f2313f7c78182334b43e304bafd0", null ],
-    [ "CreateNavMeshQuery", "d0/d11/a05288.html#affca526b45b63f9c827a52baa212f02c", null ],
-    [ "LoadNavMesh", "d0/d11/a05288.html#aead5607e8f61161464c388c889ca9938", null ],
-    [ "LoadTile", "d0/d11/a05288.html#a2b1efdb836189224a7ac1247b6c397e5", null ],
-    [ "packTileID", "d0/d11/a05288.html#ace3265c248ccf2a34ca4b7c43f294e43", null ]
+    [ "FrostboltPvPTest", "d5/d4d/a30247.html", "d5/d4d/a30247" ],
+    [ "TEST_F", "d0/d11/a05288.html#a505e9af595a807914a390aa3fe2b5a3f", null ],
+    [ "TEST_F", "d0/d11/a05288.html#a3a2bcf2a861c5ae0aa63621f4768abd6", null ],
+    [ "TEST_F", "d0/d11/a05288.html#ac1d8ca954bc5412a7a494f77aae4ed64", null ],
+    [ "TEST_F", "d0/d11/a05288.html#a1baefe138ddf5a4c83ade03ad1e71835", null ],
+    [ "FROSTBOLT_BASE_DAMAGE", "d0/d11/a05288.html#a620444164ecdf992df4d10b61454d3cf", null ],
+    [ "FROSTBOLT_DURATION_MS", "d0/d11/a05288.html#a6d55f8f70ec9e5652a08520d2533600f", null ],
+    [ "FROSTBOLT_SLOW_PCT", "d0/d11/a05288.html#a21ce900035aa8f72aef05d123f52ee4a", null ],
+    [ "FROSTBOLT_SPELL_ID", "d0/d11/a05288.html#a896c09069ad88a91db2f3b2182109078", null ]
 ];

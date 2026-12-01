@@ -1,7 +1,13 @@
 var a21375 =
 [
-    [ "HandleOnEffectRemove", "dc/d39/a21375.html#acccd790c53f567f93e64afa7b7d1fe6f", null ],
-    [ "PrepareAuraScript", "dc/d39/a21375.html#a72e6468602d40eb479a80c611d60eb2e", null ],
-    [ "Register", "dc/d39/a21375.html#a213b50ebb7ce248a36dd78167d1190bb", null ],
-    [ "Validate", "dc/d39/a21375.html#a8f3ec40c0c2e38dc32db30ce36129684", null ]
+    [ "npc_ulduar_arachnopod_destroyer", "dc/d39/a21375.html#a13422abe59c4aa11bee16225d689c054", null ],
+    [ "AttackStart", "dc/d39/a21375.html#ac634717023bd5827e2b8b1f4c79c6084", null ],
+    [ "DamageTaken", "dc/d39/a21375.html#a80a63823a5ffb19fd84fe3da5e9e4659", null ],
+    [ "EnterEvadeMode", "dc/d39/a21375.html#acb089a5226af27005ac2356e84e976aa", null ],
+    [ "OnCharmed", "dc/d39/a21375.html#a3d24ff7efa6a822b5d5c6c762b026d75", null ],
+    [ "PassengerBoarded", "dc/d39/a21375.html#a1b15edb1527095dcac5f9c0ef183fb55", null ],
+    [ "Reset", "dc/d39/a21375.html#a7fa3aa16e4764b5ce4a93eef855010f8", null ],
+    [ "UpdateAI", "dc/d39/a21375.html#a87d4086066ac53697793152fdcebf841", null ],
+    [ "_spawnedMechanic", "dc/d39/a21375.html#ae781e2c258ac3ce268821b98ae310a0f", null ],
+    [ "events", "dc/d39/a21375.html#a7cb0d83e8b94808fa16539ea098e1a2f", null ]
 ];

@@ -1,9 +1,15 @@
 var a14623 =
 [
-    [ "boss_hazzarah", "d9/db9/a14623.html#a73ba49b91addc9c03e1692587fe66a52", null ],
-    [ "CanAIAttack", "d9/db9/a14623.html#a9038a5b4276fda8a6865217a7c494eec", null ],
-    [ "JustEngagedWith", "d9/db9/a14623.html#a18e382c03ff923bb851a9cd8e2541788", null ],
-    [ "JustSummoned", "d9/db9/a14623.html#a1c3969fbc027f054598ec4123abd6fa4", null ],
-    [ "SummonedCreatureDies", "d9/db9/a14623.html#aac0c990013edf1968d33aeb59d4f05b0", null ],
-    [ "UpdateAI", "d9/db9/a14623.html#a61d92f1650a84ed9684d33879e54bd09", null ]
+    [ "npc_amanishi_tempest", "d9/db9/a14623.html#a8e15b39501998e9f8c45baef0963d160", null ],
+    [ "DoAction", "d9/db9/a14623.html#a50963cc0aac2560f6ddbf81000943ac3", null ],
+    [ "EnterEvadeMode", "d9/db9/a14623.html#a66c787bd318fdcad83b7b5008b4979f9", null ],
+    [ "JustDied", "d9/db9/a14623.html#aadda903d17a5f4560ce2db896bd7b257", null ],
+    [ "JustEngagedWith", "d9/db9/a14623.html#af277f5d1f73cf79ea8cfcb1e4fc744e3", null ],
+    [ "JustSummoned", "d9/db9/a14623.html#aac72fdc33051370c3cffa388f466b6be", null ],
+    [ "Reset", "d9/db9/a14623.html#aa921f85142f9103bea839bdc0330e1cc", null ],
+    [ "ScheduleEvents", "d9/db9/a14623.html#a09ba0ce51ad981578adcc1950c89d5ae", null ],
+    [ "SummonedCreatureEvade", "d9/db9/a14623.html#a61eebb122c9288c826cdf352c17e0590", null ],
+    [ "UpdateAI", "d9/db9/a14623.html#ad8f6b32c3f08eb2a4ac36a8d91434a4d", null ],
+    [ "_instance", "d9/db9/a14623.html#ab88e1d1ad979192f0519045d8ed2e14f", null ],
+    [ "_summons", "d9/db9/a14623.html#a4337b2bc417d8dafc4a6d5d10bbd0db9", null ]
 ];

@@ -1,9 +1,12 @@
 var a26771 =
 [
-    [ "AllowT10Proc", "d8/d5d/a26771.html#a0d058542d9175f0ad2a3110f05e4f7c4", null ],
-    [ "OnRemove", "d8/d5d/a26771.html#a52807f94eba44a9b574577a0b27acb22", null ],
-    [ "PrepareAuraScript", "d8/d5d/a26771.html#a430303b7df445d38da9316324359c2d6", null ],
-    [ "Register", "d8/d5d/a26771.html#aa2f2d9175c4429f5743ad6cc54b1634a", null ],
-    [ "Validate", "d8/d5d/a26771.html#aabfc9dd5bd171c0b4d2166c8d671e6cf", null ],
-    [ "_canProcT10", "d8/d5d/a26771.html#a26d723ef58e5df2852ce0ef20e1c1bdf", null ]
+    [ "CalcPeriodic", "d8/d5d/a26771.html#a5b57273e0d9fc39a000c7bf4e232acb4", null ],
+    [ "CalculateAPAmount", "d8/d5d/a26771.html#a65b6f1a2b322c928fd9a5992380d2e95", null ],
+    [ "CalculateResistanceAmount", "d8/d5d/a26771.html#a3860e12ea334cb61a437941b6f9b81e0", null ],
+    [ "CalculateSPAmount", "d8/d5d/a26771.html#abf0d76c220911d88990f3071f14a9d5a", null ],
+    [ "CalculateStatAmount", "d8/d5d/a26771.html#a56489b52592e63dd00640de388926512", null ],
+    [ "HandleEffectApply", "d8/d5d/a26771.html#a5180cc8beb5244bd0b957dfc89dc9cf4", null ],
+    [ "HandlePeriodic", "d8/d5d/a26771.html#a67cb7b817f29dd41aa7d0dc8c87dc820", null ],
+    [ "PrepareAuraScript", "d8/d5d/a26771.html#a5b65221c67283a29cbeb63cafe64457a", null ],
+    [ "Register", "d8/d5d/a26771.html#acc22795ea812f31b0b9e21e6494c2d19", null ]
 ];

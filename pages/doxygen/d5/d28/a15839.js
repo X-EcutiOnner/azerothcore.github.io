@@ -1,6 +1,9 @@
 var a15839 =
 [
-    [ "HandleOnHit", "d5/d28/a15839.html#abf5a21f1c88241024e6d3b3c5bffe449", null ],
-    [ "PrepareSpellScript", "d5/d28/a15839.html#aa78fc03dacb373c5108e6a5d92e035c6", null ],
-    [ "Register", "d5/d28/a15839.html#a1e608d67914c0071a913d96d70c625d6", null ]
+    [ "npc_giant_eye_tentacle", "d5/d28/a15839.html#a1adebf586a8a4413bb048936b90ddd3c", null ],
+    [ "JustDied", "d5/d28/a15839.html#a72cac50a711868256a41c543d0cef3da", null ],
+    [ "JustEngagedWith", "d5/d28/a15839.html#ac26b16e709e62c429b7ca88815bbc4cd", null ],
+    [ "Reset", "d5/d28/a15839.html#a4e605a585099d136d8f6bd42b6450f1d", null ],
+    [ "UpdateAI", "d5/d28/a15839.html#aacae6ea2616af2ad9515167fc1bab61d", null ],
+    [ "_portalGUID", "d5/d28/a15839.html#af9784b6d00e50ec28ed27361aaf3442f", null ]
 ];

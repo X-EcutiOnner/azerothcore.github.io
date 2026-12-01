@@ -1,6 +1,5 @@
 var a12723 =
 [
-    [ "npc_av_marshal_or_warmasterAI", "d2/dca/a12727.html", "d2/dca/a12727" ],
-    [ "npc_av_marshal_or_warmaster", "df/d32/a12723.html#a7ffc93248d66d50d5d75d1fcf1f907ee", null ],
-    [ "GetAI", "df/d32/a12723.html#a295eee4baef6a53cf291fdf155cfdf4a", null ]
+    [ "flag", "df/d32/a12723.html#a4ea67fc10eedfaa2e5e029e242e1c32f", null ],
+    [ "text", "df/d32/a12723.html#a492e5e3c2373adba005034514b0a5a1e", null ]
 ];

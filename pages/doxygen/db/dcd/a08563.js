@@ -1,10 +1,8 @@
 var a08563 =
 [
-    [ "BoxMessage", "db/dcd/a08563.html#a450f6063a89db2d152370bc997c844a3", null ],
-    [ "BoxMoney", "db/dcd/a08563.html#a52a12645b55f5757cc61e9a014a71f32", null ],
-    [ "IsCoded", "db/dcd/a08563.html#accca334730f578bd28c0e9a7fe7ec0ab", null ],
-    [ "MenuItemIcon", "db/dcd/a08563.html#a987724c4673be20f5386f44245267bc9", null ],
-    [ "Message", "db/dcd/a08563.html#af130b33294cd49261b3c093cf6f9542c", null ],
-    [ "OptionType", "db/dcd/a08563.html#a3df0c5fedb028b4fcce8ad5884cc0e6f", null ],
-    [ "Sender", "db/dcd/a08563.html#aacc07cb5c755d698fe4cb2e228185e34", null ]
+    [ "TemporaryThreatModifierEvent", "db/dcd/a08563.html#afd58a1128ac6629d7541ba1bfd4ef886", null ],
+    [ "Execute", "db/dcd/a08563.html#a2bbd75ad5e293e78e4bffe880f371d1e", null ],
+    [ "m_owner", "db/dcd/a08563.html#ab786c99d73f0048a993ce7cee8c3b875", null ],
+    [ "m_threatValue", "db/dcd/a08563.html#aacb0f6e66d22a93ff074b4cbcf12b788", null ],
+    [ "m_threatVictimGUID", "db/dcd/a08563.html#aeae82bd80c9b8b08573c6e3baf359f55", null ]
 ];

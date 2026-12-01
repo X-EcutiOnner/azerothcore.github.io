@@ -1,8 +1,6 @@
 var a23711 =
 [
-    [ "boss_broggok", "d6/df7/a23711.html#ae20c04793116d3e8eab62d2ee27010df", null ],
-    [ "DoAction", "d6/df7/a23711.html#af5de5a1747c502f72af015c09d050354", null ],
-    [ "JustEngagedWith", "d6/df7/a23711.html#a084e3c37a0218d47c8e39b196fc6746a", null ],
-    [ "JustSummoned", "d6/df7/a23711.html#a0bf2d75f7889542a9e48689b8d080a1e", null ],
-    [ "Reset", "d6/df7/a23711.html#af11b4dc2aee8064a1eaad334d93e6de0", null ]
+    [ "HandlePeriodic", "d6/df7/a23711.html#af6c30bb292a69d5eaaaf75c8a76111ea", null ],
+    [ "PrepareAuraScript", "d6/df7/a23711.html#a75515896f3d94d227963a3c5258e2d0d", null ],
+    [ "Register", "d6/df7/a23711.html#aeacb1ffc287cc7128366ee0484c2994b", null ]
 ];

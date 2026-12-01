@@ -1,7 +1,9 @@
 var a24203 =
 [
-    [ "HandleDummy", "da/db2/a24203.html#a08f2f0aef00ce075572ff84643905a0a", null ],
-    [ "PrepareSpellScript", "da/db2/a24203.html#ac1aacfbd71224d80eaed0b9a76ff673f", null ],
-    [ "Register", "da/db2/a24203.html#a2046ac7f24989ff0bf50a3ee66dda104", null ],
-    [ "Validate", "da/db2/a24203.html#aded9f2e46cc3bf46f5699ce6fdf154ba", null ]
+    [ "instance_the_eye_InstanceMapScript", "da/db2/a24203.html#a0c2b90c0f155e279aece7cd36d9de6d7", null ],
+    [ "GetGuidData", "da/db2/a24203.html#a882432d126cc9e90322eaa16f5ef15c8", null ],
+    [ "OnGameObjectCreate", "da/db2/a24203.html#a56c6933c2c231c228ca147107fbfc930", null ],
+    [ "BridgeWindowGUID", "da/db2/a24203.html#a1fa987352d6c4c5f11d5415d4b886aaa", null ],
+    [ "KaelStateLeftGUID", "da/db2/a24203.html#ab2ca710f119fbfc1a7b57a88462d145b", null ],
+    [ "KaelStateRightGUID", "da/db2/a24203.html#a25ba703325800d2976eff860437f3d57", null ]
 ];

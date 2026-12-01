@@ -1,9 +1,6 @@
 var a24431 =
 [
-    [ "npc_korkron_or_wildhammer", "df/d96/a24431.html#a3d2252865e0e540dd76aaf87ff62a83c", null ],
-    [ "IsSummonedBy", "df/d96/a24431.html#aa63e935c2d64716f22f4e74e43e6b639", null ],
-    [ "JustDied", "df/d96/a24431.html#a2b216f372b3681b4c96a711568c2a93b", null ],
-    [ "MovementInform", "df/d96/a24431.html#a598dada110aff99a3c36f3037dcf8bf4", null ],
-    [ "Reset", "df/d96/a24431.html#a67d5cf4a8418ab3f07a387f1021080df", null ],
-    [ "_playerGUID", "df/d96/a24431.html#a5f1a79c10b5363ee24b3941c54ff10d7", null ]
+    [ "CheckCast", "df/d96/a24431.html#ae13cc2d3da1c9911c88402d05679d447", null ],
+    [ "PrepareSpellScript", "df/d96/a24431.html#afbed81273aa23d355c64579c71e9761d", null ],
+    [ "Register", "df/d96/a24431.html#a7157d04dfc534aa3cb88e8dff169c676", null ]
 ];

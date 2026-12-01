@@ -1,5 +1,5 @@
 var a14559 =
 [
-    [ "go_gong_of_bethekk", "de/d11/a14559.html#ae261467be63f1a744eb20f81473c2239", null ],
-    [ "OnGossipHello", "de/d11/a14559.html#a82072ff8c030aec1a5ed447865680788", null ]
+    [ "entry", "de/d11/a14559.html#ad7431eb64907aed0a03205a37c65a735", null ],
+    [ "pos", "de/d11/a14559.html#ab60283e91e81c141f3b31218aa4442a3", null ]
 ];

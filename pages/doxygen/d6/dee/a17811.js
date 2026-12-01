@@ -1,6 +1,7 @@
 var a17811 =
 [
-    [ "npc_dark_nucleusAI", "df/d2a/a17815.html", "df/d2a/a17815" ],
-    [ "npc_dark_nucleus", "d6/dee/a17811.html#a14459f4f41ef568decbc952fdcd4ffd5", null ],
-    [ "GetAI", "d6/dee/a17811.html#a1f59ae45c1a84a6faca5a8bb62fc16fc", null ]
+    [ "HandlePeriodic", "d6/dee/a17811.html#a2087e4de62f7aabb72315e92c28c7bd6", null ],
+    [ "PrepareAuraScript", "d6/dee/a17811.html#ab71db011b1cc1f3a2e85cd6b6f115242", null ],
+    [ "Register", "d6/dee/a17811.html#ad8a16d599a11fa4409d132f66e37e04e", null ],
+    [ "Validate", "d6/dee/a17811.html#afe821a7eb4eaf959d803c7c846f3bdf0", null ]
 ];

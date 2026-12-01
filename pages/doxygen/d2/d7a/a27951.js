@@ -1,8 +1,7 @@
 var a27951 =
 [
-    [ "ApplyEffect", "d2/d7a/a27951.html#ad29ed182a00516e736bb8d1381f4ac84", null ],
-    [ "HandleEffectPeriodicUpdate", "d2/d7a/a27951.html#ad5319328c018dbb3ddbd58bfc08589c4", null ],
-    [ "PrepareAuraScript", "d2/d7a/a27951.html#a7673ff384e88fa76efa52ecb60b97d9b", null ],
-    [ "Register", "d2/d7a/a27951.html#ade5af0ec82bc43d89919ceaaa31bce20", null ],
-    [ "_tick_amount", "d2/d7a/a27951.html#a33d9f114efa50a2fdfe7a17852a474f7", null ]
+    [ "HandleAuraApply", "d2/d7a/a27951.html#afb8eb7fcc0797c3e19a9bfc5eebb5fb2", null ],
+    [ "HandleAuraRemove", "d2/d7a/a27951.html#a9029865b5e06c4a9aa7f155f371c9125", null ],
+    [ "PrepareAuraScript", "d2/d7a/a27951.html#a5c7d7c0b8880128121d66d39094f1965", null ],
+    [ "Register", "d2/d7a/a27951.html#ae15d5175671c60a55e4a77848bc9fe1b", null ]
 ];

@@ -1,17 +1,16 @@
 var a04154 =
 [
-    [ "instance_zulgurub", "d5/d12/a14797.html", "d5/d12/a14797" ],
-    [ "instance_zulgurub::instance_zulgurub_InstanceMapScript", "db/d67/a14801.html", "db/d67/a14801" ],
-    [ "go_brazier_of_madness", "d6/d15/a14805.html", "d6/d15/a14805" ],
-    [ "EdgeOfMadnessEnum", "d6/d07/a04154.html#a45822838f1310b1a812eba191cb3d416", [
-      [ "EVENT_EDGE_OF_MADNESS_GRILEK", "d6/d07/a04154.html#a45822838f1310b1a812eba191cb3d416ad02945634d7affb86fe4a6fa1baee9e7", null ],
-      [ "EVENT_EDGE_OF_MADNESS_HAZZARAH", "d6/d07/a04154.html#a45822838f1310b1a812eba191cb3d416a8ec0daec449beba98b500943bcacc8e4", null ],
-      [ "EVENT_EDGE_OF_MADNESS_RENATAKI", "d6/d07/a04154.html#a45822838f1310b1a812eba191cb3d416a4d7aeb529f52ed41b6c933726f9e2e1d", null ],
-      [ "EVENT_EDGE_OF_MADNESS_WUSHOOLAY", "d6/d07/a04154.html#a45822838f1310b1a812eba191cb3d416ac13476b6183a6ba6aad91191ef3c1073", null ]
+    [ "npc_corporal_keeshan", "d7/d41/a14263.html", "d7/d41/a14263" ],
+    [ "npc_corporal_keeshan::npc_corporal_keeshanAI", "d0/d66/a14267.html", "d0/d66/a14267" ],
+    [ "CorporalKeeshan", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45", [
+      [ "QUEST_MISSING_IN_ACTION", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45a5671553041dd72c404603a8d8306d210", null ],
+      [ "SAY_CORPORAL_1", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45ac38c6d842f842737e2ce32328ac9f364", null ],
+      [ "SAY_CORPORAL_2", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45a0f3bc1435df322537b377cf731568c3f", null ],
+      [ "SAY_CORPORAL_3", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45ac9f16a476377703de75fca38efc30445", null ],
+      [ "SAY_CORPORAL_4", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45af4b07584ff68de1c2cb9c2ffc72b0dbe", null ],
+      [ "SAY_CORPORAL_5", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45a6b6a9b8fdd7d72951451c7ae86adc8bf", null ],
+      [ "SPELL_MOCKING_BLOW", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45a187756168a83876d24db61f38ff5ec5e", null ],
+      [ "SPELL_SHIELD_BASH", "d6/d07/a04154.html#aeff5ef215a48fcd7bb6837e1d77e4b45a0d74cfe7662c959a043f01770a2c7bf4", null ]
     ] ],
-    [ "AddSC_instance_zulgurub", "d6/d07/a04154.html#a224e147b1990c0996e0ac61a1865e34c", null ],
-    [ "BrazierOfMadnessContainer", "d6/d07/a04154.html#a808ff75d7f4ab6555cdc154544ef727f", null ],
-    [ "creatureData", "d6/d07/a04154.html#a412286b689bd324fedd65ddd8dde8afb", null ],
-    [ "doorData", "d6/d07/a04154.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ],
-    [ "edgeOfMagnessSummonPos", "d6/d07/a04154.html#a352683729da59da9923d0f67d510f73c", null ]
+    [ "AddSC_redridge_mountains", "d6/d07/a04154.html#a0e7af4a9a0f1dcec20ae3d284f9721c5", null ]
 ];

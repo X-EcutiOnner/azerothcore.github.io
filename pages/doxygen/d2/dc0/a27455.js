@@ -1,6 +1,7 @@
 var a27455 =
 [
-    [ "HandlePeriodic", "d2/dc0/a27455.html#a6fdf93580d860712943bbff07e273fef", null ],
-    [ "PrepareAuraScript", "d2/dc0/a27455.html#ac64daca8467814398251ec8e590f8281", null ],
-    [ "Register", "d2/dc0/a27455.html#ad0e68442f3d12cb58781e5e2d39b49ec", null ]
+    [ "HandleScript", "d2/dc0/a27455.html#aa00117e677af1e236962c59b688d8a98", null ],
+    [ "Load", "d2/dc0/a27455.html#ad05b65848e35d87fb9ef1ae413de6256", null ],
+    [ "PrepareSpellScript", "d2/dc0/a27455.html#afbffeadede1cc7f08a0a52f4a7bee680", null ],
+    [ "Register", "d2/dc0/a27455.html#a52d4828ccd5430a622a32b1279943f9b", null ]
 ];

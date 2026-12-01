@@ -1,7 +1,6 @@
 var a08415 =
 [
-    [ "LfgReward", "de/d5d/a08415.html#afe2ea037fa24064c2bf04cfc6303d903", null ],
-    [ "firstQuest", "de/d5d/a08415.html#a28162b1e43a5309ab01ca99b45d29799", null ],
-    [ "maxLevel", "de/d5d/a08415.html#aae6e46155dc790ed7c63f5f0b8e08395", null ],
-    [ "otherQuest", "de/d5d/a08415.html#a96de83c64efc3009d7d5cd04a61e71b2", null ]
+    [ "ConditionSourceInfo", "de/d5d/a08415.html#adc6441ec52fab3ab8d2b58a146a3fef3", null ],
+    [ "mConditionTargets", "de/d5d/a08415.html#acb67deba44021698a447e8288bca0bd4", null ],
+    [ "mLastFailedCondition", "de/d5d/a08415.html#a099d3457a0a15d8feeacc0dc8c32d439", null ]
 ];

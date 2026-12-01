@@ -1,7 +1,8 @@
 var a15975 =
 [
-    [ "npc_prophet_velen", "d9/d13/a15975.html#a6f35fa9af478e1bb8fbbdda97845d067", null ],
-    [ "JustDied", "d9/d13/a15975.html#a8f1e689b5597bc1c8c810bafe2ad0330", null ],
-    [ "Reset", "d9/d13/a15975.html#a5beec39fd545129d0f124bb19524f95c", null ],
-    [ "UpdateAI", "d9/d13/a15975.html#a2d016ecfedc5c7e886e7412081b54792", null ]
+    [ "npc_obsidian_eradicator", "d9/d13/a15975.html#a84a6c414b3d74468143984e57f83e383", null ],
+    [ "JustEngagedWith", "d9/d13/a15975.html#ab03b7138306a04a00938bf1cdb9a7966", null ],
+    [ "Reset", "d9/d13/a15975.html#a7c76c7d3a69e464c0dcb6a96226baa61", null ],
+    [ "UpdateAI", "d9/d13/a15975.html#a1697d83e89559f047d5bab652007bb61", null ],
+    [ "_targetGUIDs", "d9/d13/a15975.html#abd83775d1eab5ab2a3aadd7fd925c3ae", null ]
 ];

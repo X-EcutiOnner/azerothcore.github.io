@@ -1,10 +1,9 @@
 var a09811 =
 [
-    [ "MostHPPercentMissingInRange", "d3/d74/a09811.html#aaef0deb21e2470b45cafc22a8c4d18a5", null ],
-    [ "operator()", "d3/d74/a09811.html#ab1734490a3db95ad715756e85ecfaf77", null ],
-    [ "i_hpPct", "d3/d74/a09811.html#a41a3b1c4d1f27a2d727e7a18e2e30a7d", null ],
-    [ "i_maxHpPct", "d3/d74/a09811.html#afd12795ef0cd99e05e4e21f869582416", null ],
-    [ "i_minHpPct", "d3/d74/a09811.html#a11c197d3eea1a8ded0b20f707e6ed5d0", null ],
-    [ "i_obj", "d3/d74/a09811.html#a724cf058a6bcf02864a49bb288e32ce6", null ],
-    [ "i_range", "d3/d74/a09811.html#a021acff6bdb6aef9ab24c19d8798884f", null ]
+    [ "UnitListSearcher", "d3/d74/a09811.html#a24c0de32dc3baa927962626421a343ae", null ],
+    [ "Visit", "d3/d74/a09811.html#a83d86364ef2f9f9ed55b9bf9aa9bea0d", null ],
+    [ "Visit", "d3/d74/a09811.html#a92f9b0407e609b6c61f10d93aa49912f", null ],
+    [ "Visit", "d3/d74/a09811.html#a5fddd281a9f9cd10cf3948d4bf7b626f", null ],
+    [ "i_check", "d3/d74/a09811.html#a508a47e6261e7ae6e5669aee853ff99e", null ],
+    [ "i_phaseMask", "d3/d74/a09811.html#a43c863350bea423cf4a720c4c680fd4c", null ]
 ];

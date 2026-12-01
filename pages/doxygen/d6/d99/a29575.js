@@ -1,5 +1,4 @@
 var a29575 =
 [
-    [ "Price", "d6/d99/a29575.html#a9cf01cf0d41d49613b4ceaf1eeb1716b", null ],
-    [ "Slot", "d6/d99/a29575.html#aa53247914bda0ceca015b8b9ca117379", null ]
+    [ "Pattern", "d6/d99/a29575.html#a6a13e445a1c894f95105f6dd4f0f24ba", null ]
 ];

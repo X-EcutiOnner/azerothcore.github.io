@@ -1,13 +1,7 @@
 var a06667 =
 [
-    [ "HealthCheckEventData", "da/d9e/a06667.html#a2610f9688b27212eb3470f55718c61f0", null ],
-    [ "GetDelay", "da/d9e/a06667.html#a9bab6c9834517c4260f814f258d52d5c", null ],
-    [ "HasBeenProcessed", "da/d9e/a06667.html#abe8549b1e96fc3ea7e4154cd30ff5389", null ],
-    [ "IsPending", "da/d9e/a06667.html#a367c865eb488a2a95ce7e98536ccb311", null ],
-    [ "UpdateStatus", "da/d9e/a06667.html#aae2283a58be68424fbe01c37a29e1c5e", null ],
-    [ "_allowedWhileCasting", "da/d9e/a06667.html#aff327c455fbd912579725956c99c3a2d", null ],
-    [ "_delay", "da/d9e/a06667.html#ad23fcf00ca53ef2772185b2008a84de5", null ],
-    [ "_exec", "da/d9e/a06667.html#a66c38460690d77fb021c91fa676c3a12", null ],
-    [ "_healthPct", "da/d9e/a06667.html#a420edc39ff982d55ae82207a0cfe7689", null ],
-    [ "_status", "da/d9e/a06667.html#a787509d0963c134539e4dec7525b5608", null ]
+    [ "NonTankTargetSelector", "da/d9e/a06667.html#ac8d9ecc1fa9a29dc54e33eae9c1fb8ce", null ],
+    [ "operator()", "da/d9e/a06667.html#a3a4cf85033650b1d31e9f93ec8e74b22", null ],
+    [ "_playerOnly", "da/d9e/a06667.html#a59a14629522e0a3850991b1852d368ee", null ],
+    [ "_source", "da/d9e/a06667.html#a54f9bf9a14d2b39f5ef038675cfcc30f", null ]
 ];

@@ -1,4 +1,4 @@
 var a08051 =
 [
-    [ "TryConsume", "d1/d5e/a08051.html#a3868b3d4e55cdcd1c1591d8bd09bae5d", null ]
+    [ "HordeChannelMgr", "d1/d5e/a08051.html#a9354a4b4122500bba602254d0c9f3b98", null ]
 ];

@@ -1,8 +1,13 @@
 var a20947 =
 [
-    [ "boss_thorim_pillar", "df/d6d/a20947.html#aec2fc6e420499c9ce991753b912bef1e", null ],
-    [ "Reset", "df/d6d/a20947.html#aea862be4cb7e7456d7ddfbe4fef81181", null ],
-    [ "SpellHit", "df/d6d/a20947.html#ae8b1877ac425c340410c7ca6a05d2d8a", null ],
-    [ "UpdateAI", "df/d6d/a20947.html#a3d4b4c2ae9ab4d541510e2026d1500c0", null ],
-    [ "_resetTimer", "df/d6d/a20947.html#ac9c8ef8622496593b5f91611d22120b3", null ]
+    [ "npc_razorscale_dark_rune_guardian", "df/d6d/a20947.html#a539b905da508869adcc7bad601490c9f", null ],
+    [ "CanAIAttack", "df/d6d/a20947.html#a096058710ee0d02583c4402081da9f18", null ],
+    [ "GetData", "df/d6d/a20947.html#ac1bb7e2ac921fa542ec414a204117f98", null ],
+    [ "JustEngagedWith", "df/d6d/a20947.html#ac7fb0480f94e0e8ca0061947ec7fdebb", null ],
+    [ "Reset", "df/d6d/a20947.html#afd7fcb578ea65c7a060215257bcc5589", null ],
+    [ "SetData", "df/d6d/a20947.html#a7adbb5b9fa95e7ab73ac5acf81ffefdc", null ],
+    [ "UpdateAI", "df/d6d/a20947.html#ab4ab3b501994c55ce6c2a7b01b8ca70b", null ],
+    [ "_events", "df/d6d/a20947.html#a6faba05e56bdbd4453ee44f9de7dca2d", null ],
+    [ "_instance", "df/d6d/a20947.html#aa392619b8e14ec4092e78cfdfe367858", null ],
+    [ "_killed", "df/d6d/a20947.html#af9dafde2780d5be7a6e22025299dc013", null ]
 ];

@@ -1,6 +1,6 @@
 var a24539 =
 [
-    [ "HandleDamageCalc", "d1/d2d/a24539.html#a9e0f6fe8bb10950c2130fb7d1f07017a", null ],
-    [ "PrepareSpellScript", "d1/d2d/a24539.html#a183477b6269dbc705a10e60ab36c13b1", null ],
-    [ "Register", "d1/d2d/a24539.html#ae93d958a3a439e3401685b0d2a570f0e", null ]
+    [ "npc_shadowmoon_tuber_nodeAI", "de/d55/a24543.html", "de/d55/a24543" ],
+    [ "npc_shadowmoon_tuber_node", "d1/d2d/a24539.html#a98e8c7a84789457900fa342cca209d41", null ],
+    [ "GetAI", "d1/d2d/a24539.html#a5f641af77e2fd78fe67b34fa18bf6b73", null ]
 ];

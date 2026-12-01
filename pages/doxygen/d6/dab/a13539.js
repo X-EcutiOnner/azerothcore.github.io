@@ -1,5 +1,8 @@
 var a13539 =
 [
-    [ "boss_yazzai", "d6/dab/a13539.html#a6c92ffeff3e56f98cb1bd08f1835fe10", null ],
-    [ "JustEngagedWith", "d6/dab/a13539.html#ab504de0e51a3715485eb65e006352a6f", null ]
+    [ "npc_cyclone", "d6/dab/a13539.html#afdc4f98b031f832702929c6a7f192ab5", null ],
+    [ "JustEngagedWith", "d6/dab/a13539.html#a61d0710868c91f707643a436c0d79485", null ],
+    [ "Reset", "d6/dab/a13539.html#a60b74a96fccc12333b9dc3ed67a54637", null ],
+    [ "UpdateAI", "d6/dab/a13539.html#a224795b4ea46fc2c9346e361410f0c0f", null ],
+    [ "_scheduler", "d6/dab/a13539.html#a77f4d42ff45e0565f2d9ee5b27787ffd", null ]
 ];

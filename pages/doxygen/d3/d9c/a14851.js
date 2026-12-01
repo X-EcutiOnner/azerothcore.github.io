@@ -1,6 +1,6 @@
 var a14851 =
 [
-    [ "npc_direbrew_antagonist", "d3/d9c/a14851.html#a30fed4e6888d98af576dea8e13c510d3", null ],
-    [ "DoAction", "d3/d9c/a14851.html#a924891e5d4e3f30d78186bedf76cf7d1", null ],
-    [ "JustEngagedWith", "d3/d9c/a14851.html#aaf54b03d66d726901c289ff28d362787", null ]
+    [ "boss_wushoolayAI", "d3/d9c/a14851.html#a2ea62154c0932e5cd34bd4b858829ffe", null ],
+    [ "JustEngagedWith", "d3/d9c/a14851.html#a568a5c512ca7e8bed02b36f863b0aaa0", null ],
+    [ "UpdateAI", "d3/d9c/a14851.html#acfaacee2a97212eb15056c1552b9e06b", null ]
 ];

@@ -1,6 +1,6 @@
 var a20279 =
 [
-    [ "achievement_assembly_of_iron", "d4/de1/a20279.html#ae90d193b039d88ce38108b6617b5b8e9", null ],
-    [ "OnCheck", "d4/de1/a20279.html#ae66b3e708b38bfe685f9d28c14c2d3f5", null ],
-    [ "_targetEntry", "d4/de1/a20279.html#a20e8938ff30b18737fb96cf0277b5680", null ]
+    [ "HandlePeriodic", "d4/de1/a20279.html#a0a77c0b232e24e5cb8b3392ac8adbd3a", null ],
+    [ "PrepareAuraScript", "d4/de1/a20279.html#a7c6b6839da4a93f656800c9ae174c832", null ],
+    [ "Register", "d4/de1/a20279.html#ae28e67baa12488e248efd46ef5a7cb11", null ]
 ];

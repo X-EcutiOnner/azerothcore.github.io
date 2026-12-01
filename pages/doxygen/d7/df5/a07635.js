@@ -1,7 +1,8 @@
 var a07635 =
 [
-    [ "BfGraveyardWG", "d7/df5/a07635.html#a040af569e6633e4ed4c7513b55d034ac", null ],
-    [ "GetTextId", "d7/df5/a07635.html#a618b778d8bed11627150a88e2f4e349b", null ],
-    [ "SetTextId", "d7/df5/a07635.html#a367d525e84d8634f47fb6679c2ee3d42", null ],
-    [ "GossipTextId", "d7/df5/a07635.html#af197f40de908ed650229bbf033836778", null ]
+    [ "faction", "d7/df5/a07635.html#acb80e9b49dda9771679b871cf862d876", null ],
+    [ "loc_idx", "d7/df5/a07635.html#ac88c2c37d92c9e4a8502a870a580fa01", null ],
+    [ "locdbc_idx", "d7/df5/a07635.html#a572c98b3437aff883f68d0eea4b26eb6", null ],
+    [ "playerGuid", "d7/df5/a07635.html#a6aaee409b729275b9089d7db5145ba58", null ],
+    [ "usablePlayerInfo", "d7/df5/a07635.html#a0a2be15a1a7c4d84fe53930c15571157", null ]
 ];

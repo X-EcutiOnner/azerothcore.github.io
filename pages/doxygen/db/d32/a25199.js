@@ -1,6 +1,7 @@
 var a25199 =
 [
-    [ "CheckAreaTarget", "db/d32/a25199.html#a545323b9964ee4cb3c8d054fac4e2d55", null ],
-    [ "PrepareAuraScript", "db/d32/a25199.html#a2b6dbd33e34357917f662000a1cd932f", null ],
-    [ "Register", "db/d32/a25199.html#a7b4a2301b3a608ea5b2dd2504e02741d", null ]
+    [ "HandleProc", "db/d32/a25199.html#affff04bf12559312333c70672dc8407f", null ],
+    [ "PrepareAuraScript", "db/d32/a25199.html#aa604bb8cc1fd9d94ee494c7bc96c5a5b", null ],
+    [ "Register", "db/d32/a25199.html#ae2ee810101bd32c061c3e06dea99d7cb", null ],
+    [ "Validate", "db/d32/a25199.html#afc60c67af40f55b7a0017e5143bb52f7", null ]
 ];

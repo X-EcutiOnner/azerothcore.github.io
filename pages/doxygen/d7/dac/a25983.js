@@ -1,6 +1,7 @@
 var a25983 =
 [
-    [ "HandleDummyTick", "d7/dac/a25983.html#a000f8fd84e7292ac759b64a8a25d3ca2", null ],
-    [ "PrepareAuraScript", "d7/dac/a25983.html#a2848e44f1520cc32af916a8e6578c3ea", null ],
-    [ "Register", "d7/dac/a25983.html#a4a13827baeb7ed4f2681ab114d44eb37", null ]
+    [ "HandleProc", "d7/dac/a25983.html#a68f17c864f8b2138c73a2fea42b8a252", null ],
+    [ "PrepareAuraScript", "d7/dac/a25983.html#a3722c927cf522685c08886338433964d", null ],
+    [ "Register", "d7/dac/a25983.html#a38985baeb0c24c948747492bf1d1f546", null ],
+    [ "Validate", "d7/dac/a25983.html#ac8bdbf36f0ccfa77de664d630540957d", null ]
 ];

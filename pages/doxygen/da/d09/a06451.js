@@ -1,6 +1,6 @@
 var a06451 =
 [
-    [ "SavedAddon", "da/d09/a06451.html#a6252c2ac491d0ebd9e84556f26cfa8cd", null ],
-    [ "CRC", "da/d09/a06451.html#a7d04d21a29aa589429aab0d95172ca95", null ],
-    [ "Name", "da/d09/a06451.html#a075de88ce6e643cffb7c5bb55f7b1095", null ]
+    [ "changed", "da/d09/a06451.html#af0cf916cd514f64f53f98c108ff63591", null ],
+    [ "counter", "da/d09/a06451.html#a5ba0b1002e0bfd61ad17b2130a207cb1", null ],
+    [ "date", "da/d09/a06451.html#a9a6769cf4ca7ba55752adc8cdeba71f5", null ]
 ];

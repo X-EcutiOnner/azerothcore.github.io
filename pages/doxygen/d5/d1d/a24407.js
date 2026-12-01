@@ -1,13 +1,18 @@
 var a24407 =
 [
-    [ "npc_illidari_spawnAI", "d5/d1d/a24407.html#a704c1d3e07d028b04e2bddee37039941", null ],
-    [ "JustDied", "d5/d1d/a24407.html#a27277d90d4a58a89386a39f4affbaee8", null ],
-    [ "JustEngagedWith", "d5/d1d/a24407.html#add4ea6366614e9fb86e85613bfb910ba", null ],
-    [ "Reset", "d5/d1d/a24407.html#a5347858d5da4f0718479b1d702125366", null ],
-    [ "UpdateAI", "d5/d1d/a24407.html#af392a545b3dccb7a7c89780d2818a7a7", null ],
-    [ "LordIllidanGUID", "d5/d1d/a24407.html#a11b411dd0b5a32a7bdd0c44242a42372", null ],
-    [ "SpellTimer1", "d5/d1d/a24407.html#afbf1b352275c0fd16fdf252eac9e0c4a", null ],
-    [ "SpellTimer2", "d5/d1d/a24407.html#a644616bab96e1bd9bbe2500bf1b14988", null ],
-    [ "SpellTimer3", "d5/d1d/a24407.html#a9889f9673292613dc46387862f3e8849", null ],
-    [ "Timers", "d5/d1d/a24407.html#a1e48e4dea7bc1ba0f3d6be2f03b6813e", null ]
+    [ "npc_commander_dawnforgeAI", "d5/d1d/a24407.html#a70ff1a69374b62bf6aadf1bfabe8bdb3", null ],
+    [ "CanStartEvent", "d5/d1d/a24407.html#afb3eb981fe7e7cdcd0caca8f7d7c14f9", null ],
+    [ "JustEngagedWith", "d5/d1d/a24407.html#affa24c62af088b4b216aaa4789f6a40e", null ],
+    [ "JustSummoned", "d5/d1d/a24407.html#a76bfbed03ad9f83b953da5f53aa45b73", null ],
+    [ "Reset", "d5/d1d/a24407.html#af57a218b98606c273ee3eba5d661d5d1", null ],
+    [ "Turn_to_eachother", "d5/d1d/a24407.html#a7442d526cc09f98a3cd53749e09fb6f0", null ],
+    [ "Turn_to_Pathaleons_Image", "d5/d1d/a24407.html#a88cca74225a0099c85bb661c7f2ad382", null ],
+    [ "UpdateAI", "d5/d1d/a24407.html#ae4ca305e3067cbdb2771d6a9e858f191", null ],
+    [ "ardonisGUID", "d5/d1d/a24407.html#ad0f1b869b85c8a94e84be5714a191cab", null ],
+    [ "isEvent", "d5/d1d/a24407.html#a93cf7cfcf3197543c3878278d99ff980", null ],
+    [ "pathaleonGUID", "d5/d1d/a24407.html#a9b20a0ad46dc0be2fe1a65072eb3477a", null ],
+    [ "Phase", "d5/d1d/a24407.html#a1a440773676ab7e2cd416eba70c90d74", null ],
+    [ "Phase_Timer", "d5/d1d/a24407.html#a798cf4bf43df377f764dac07c13bc676", null ],
+    [ "PhaseSubphase", "d5/d1d/a24407.html#ae8f5216936ce3a3b5aa9d5b773521523", null ],
+    [ "PlayerGUID", "d5/d1d/a24407.html#ab6c0afdc952c048efeea9d665075c54f", null ]
 ];

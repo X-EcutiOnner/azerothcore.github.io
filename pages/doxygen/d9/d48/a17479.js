@@ -1,8 +1,10 @@
 var a17479 =
 [
-    [ "npc_hor_raging_ghoul", "d9/d48/a17479.html#a733d4ad92566a13ace3427aae6696bac", null ],
-    [ "JustDied", "d9/d48/a17479.html#a14c0937fdd3c25df74f0a09efc1c5122", null ],
-    [ "Reset", "d9/d48/a17479.html#aad6424be7dd53b59016963cefffe40e5", null ],
-    [ "UpdateAI", "d9/d48/a17479.html#af4024393b318ca702c6652e042036b26", null ],
-    [ "leaped", "d9/d48/a17479.html#a69dea538a87ae47de221768b6de42315", null ]
+    [ "npc_hor_leaderAI", "d9/d48/a17479.html#a2072f9facbc476bb97f1a3ca9c24fcb7", null ],
+    [ "DoAction", "d9/d48/a17479.html#a610700732a6cc197a40106adef654a62", null ],
+    [ "Reset", "d9/d48/a17479.html#a40749d0294400e15bc28f6e728c6cb3c", null ],
+    [ "UpdateAI", "d9/d48/a17479.html#acb29a6ddb6d06616e79f7431b66f167a", null ],
+    [ "events", "d9/d48/a17479.html#a94128223bddd84b8a678e49f3189cb75", null ],
+    [ "instance", "d9/d48/a17479.html#aaf5ee73e8d3a52c51cbc64853843ed4e", null ],
+    [ "shortver", "d9/d48/a17479.html#a6e7b5d6f1b73bacb54d9aa1eb21fe6ee", null ]
 ];

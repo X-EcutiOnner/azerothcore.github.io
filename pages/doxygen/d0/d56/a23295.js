@@ -1,8 +1,5 @@
 var a23295 =
 [
-    [ "CalculateAmount", "d0/d56/a23295.html#a13d44c0d5f9b0111ae3b0d3d089e3e13", null ],
-    [ "OnPeriodic", "d0/d56/a23295.html#ab4d3f69d50fa320886f454ddfe1076f4", null ],
-    [ "PrepareAuraScript", "d0/d56/a23295.html#a1278420b279449c1c6a53b1a7b53f539", null ],
-    [ "Register", "d0/d56/a23295.html#a4795011faa2f68b1068d37b81f8c1cf2", null ],
-    [ "Validate", "d0/d56/a23295.html#a601c2db3a8e47d48b956ed102cbca104", null ]
+    [ "npc_vengeful_spirit", "d0/d56/a23295.html#a06bd2b08a7719ae35dd6ad844ce3b3bd", null ],
+    [ "OnCharmed", "d0/d56/a23295.html#a8aec87a3e6a7af96253035dbd9e813ad", null ]
 ];

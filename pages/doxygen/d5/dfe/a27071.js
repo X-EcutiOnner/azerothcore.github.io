@@ -1,6 +1,9 @@
 var a27071 =
 [
-    [ "CheckCast", "d5/dfe/a27071.html#a2edd0bcaa3b026cc70f9f6b58f53f486", null ],
-    [ "PrepareSpellScript", "d5/dfe/a27071.html#aaf1e16dbc8d33aadcbf74dc4cebe715b", null ],
-    [ "Register", "d5/dfe/a27071.html#a32aaab12105c9b1c09edfa8a444ced9c", null ]
+    [ "CheckProc", "d5/dfe/a27071.html#a1ea48d77c2bb5b26c12384e4e11411ff", null ],
+    [ "HandleProc", "d5/dfe/a27071.html#afe1282b6df7593066469f3ddf7ff8a33", null ],
+    [ "PrepareAuraScript", "d5/dfe/a27071.html#a9585ecde57ccfa26f59174732e3132fc", null ],
+    [ "Register", "d5/dfe/a27071.html#aff856108cd0b92c3a4eaeb4c354ee56f", null ],
+    [ "Validate", "d5/dfe/a27071.html#a65e88419d625dc6e8033b573ce7f18ee", null ],
+    [ "_triggeredSpellId", "d5/dfe/a27071.html#a560ade778e046213f60f48364ea3800c", null ]
 ];

@@ -1,8 +1,6 @@
 var a27967 =
 [
-    [ "CheckProc", "df/d50/a27967.html#a4713f3cdce1ee793a8f2232202314ff7", null ],
-    [ "HandleProc", "df/d50/a27967.html#ab892bc268feccba594a5b4b0be3e86f7", null ],
-    [ "PrepareAuraScript", "df/d50/a27967.html#a92a141fcf24f63bc41f6f828f72bf277", null ],
-    [ "Register", "df/d50/a27967.html#a93806efcc1e5976cca2eab57c9e55a7e", null ],
-    [ "Validate", "df/d50/a27967.html#a28801b99335380a7e366e766b6aaea2c", null ]
+    [ "CheckCast", "df/d50/a27967.html#acdb69e605c4e3b5eb3e48f400957db28", null ],
+    [ "PrepareSpellScript", "df/d50/a27967.html#a1fb9a924ddba358d6d67943c5b2ffa24", null ],
+    [ "Register", "df/d50/a27967.html#a703b21a93ba41211ac6e6ee182eecb8b", null ]
 ];

@@ -1,6 +1,7 @@
 var a12919 =
 [
-    [ "OrcMoveEvent", "d0/d06/a12919.html#a71f7fe243741a1629bdd846fc97f0112", null ],
-    [ "Execute", "d0/d06/a12919.html#a58a3c88ed3c6b534016179949b85ff9e", null ],
-    [ "_me", "d0/d06/a12919.html#ad8d09bbb659d44e9f4b9171cea7ef7e8", null ]
+    [ "boss_gorosh_the_dervish", "d0/d06/a12919.html#a49b79326e3eae3f42be4955f30982ffe", null ],
+    [ "JustEngagedWith", "d0/d06/a12919.html#a7b38319d0fecf3af51d2f5eb9e13203b", null ],
+    [ "UpdateAI", "d0/d06/a12919.html#adf24561c335f1023f44f76709e66bc83", null ],
+    [ "nextWhirlwindTime", "d0/d06/a12919.html#a61b57a2db3d097a0da74a502fb272339", null ]
 ];

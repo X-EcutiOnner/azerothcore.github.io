@@ -1,4 +1,6 @@
 var a00473 =
 [
-    [ "isnan", "dc/d8e/a00473.html#a075c8459d7e501109174c1a2fdc5cd7e", null ]
+    [ "Acore::Impl::GenericHMAC< HashCreator, DigestLength >", "d7/d9a/a05639.html", "d7/d9a/a05639" ],
+    [ "HMAC_SHA1", "dc/d8e/a00473.html#a5186a2a02e2301ec3ea7b37d8b41097f", null ],
+    [ "HMAC_SHA256", "dc/d8e/a00473.html#a80d906d20826d6c963f50eba5f7c4c2a", null ]
 ];

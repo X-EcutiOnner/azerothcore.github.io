@@ -1,9 +1,7 @@
 var a13103 =
 [
-    [ "HandleAfterApply", "d8/d77/a13103.html#ab5dea2b9154ea73e9f159f6899f71d1d", null ],
-    [ "HandleAfterRemove", "d8/d77/a13103.html#a07bfb9395c738a197bafbaa0a43b9d48", null ],
-    [ "PeriodicTick", "d8/d77/a13103.html#a1ea9275cf310f95e9f8351892dce0a21", null ],
-    [ "PrepareAuraScript", "d8/d77/a13103.html#a8f13734ec4eb2dfda64be4ed3410e9a7", null ],
-    [ "Register", "d8/d77/a13103.html#a778da1e0ae7d5cab576b55bff93c923f", null ],
-    [ "Validate", "d8/d77/a13103.html#a205b4cc0f5c513680573b41a786a0b5e", null ]
+    [ "HandleScript", "d8/d77/a13103.html#a0d244cc1785b136bae0960d697dc761d", null ],
+    [ "PrepareSpellScript", "d8/d77/a13103.html#a13f3ebef30c315c02090ee3a19a156e4", null ],
+    [ "Register", "d8/d77/a13103.html#a3871fb036ec6e0ea006f869c21e88c8f", null ],
+    [ "Validate", "d8/d77/a13103.html#a1413754f3a79caf8ec57d394c68f3499", null ]
 ];

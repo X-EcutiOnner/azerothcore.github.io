@@ -1,6 +1,7 @@
 var a25023 =
 [
-    [ "OnHit", "d6/dab/a25023.html#a56ecd2ea05f48b874b2890d7f15cc362", null ],
-    [ "PrepareSpellScript", "d6/dab/a25023.html#a0d74ce7c43f0cb7329ca990f1b0eecdf", null ],
-    [ "Register", "d6/dab/a25023.html#a7cd2cc858eeb7805a3efb72b081c284e", null ]
+    [ "AfterApply", "d6/dab/a25023.html#aee69eceead7e31cce2638ff252f6653d", null ],
+    [ "AfterRemove", "d6/dab/a25023.html#ad53d25cc04f1b6cc1f3d0a8d9fc69a89", null ],
+    [ "PrepareAuraScript", "d6/dab/a25023.html#a0ccde960cb328cd1c72b2504376e92b4", null ],
+    [ "Register", "d6/dab/a25023.html#ab5f8afbfa688ebd548a5508543498b55", null ]
 ];

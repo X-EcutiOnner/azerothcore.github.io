@@ -1,6 +1,6 @@
 var a25663 =
 [
-    [ "HandleDamageCalc", "d9/dff/a25663.html#a1d0c86e476e4ef75f4e8f2ff27fdd395", null ],
-    [ "PrepareSpellScript", "d9/dff/a25663.html#a4271f026fd9cddeb109761e9b864c381", null ],
-    [ "Register", "d9/dff/a25663.html#a03bb4cf19328efa783600273663b609a", null ]
+    [ "CalculateAmount", "d9/dff/a25663.html#a0522f4bf54b4a71df4e09f97a28fda45", null ],
+    [ "PrepareAuraScript", "d9/dff/a25663.html#acf699e467734499dd992f401da38cf88", null ],
+    [ "Register", "d9/dff/a25663.html#a6e6396a162a532ff25b9bd7c551f05d8", null ]
 ];

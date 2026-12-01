@@ -1,6 +1,9 @@
 var a11975 =
 [
-    [ "WorldObjectSpellConeTargetCheck", "db/dd1/a11975.html#a2fc41ec89b1887f33b0e3932807e7159", null ],
-    [ "operator()", "db/dd1/a11975.html#ac66207a4d1dbc9f59269127ee91f0657", null ],
-    [ "_coneAngle", "db/dd1/a11975.html#a8f946789292320ea8b205dec5d1e1975", null ]
+    [ "PreDeathAuraTickScope", "db/dd1/a11975.html#afdeb33f30b342a8136fa6f957cd83d7d", null ],
+    [ "~PreDeathAuraTickScope", "db/dd1/a11975.html#ad81f72ee399164959b6b5255f98ae7ff", null ],
+    [ "PreDeathAuraTickScope", "db/dd1/a11975.html#ae9e4cdb7224ab88142806e592c09055c", null ],
+    [ "operator=", "db/dd1/a11975.html#a0b847c45a08c8310d8244b03e3abcabe", null ],
+    [ "_caster", "db/dd1/a11975.html#a15bc270162fe815d64e31dd8e930ee8b", null ],
+    [ "_wasInTick", "db/dd1/a11975.html#ae7a69389a1ac8a7ac1c3ae073047ba03", null ]
 ];

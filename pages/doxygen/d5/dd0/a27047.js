@@ -1,6 +1,7 @@
 var a27047 =
 [
-    [ "HandleAfterHit", "d5/dd0/a27047.html#a6f0ec02c8b1429a6be76465dd9badd1c", null ],
-    [ "PrepareSpellScript", "d5/dd0/a27047.html#af2e6c3bfc233ee86fa2c9186cdd6b5a4", null ],
-    [ "Register", "d5/dd0/a27047.html#a2a780069022e62b14992a7b69626ac3d", null ]
+    [ "HandleProc", "d5/dd0/a27047.html#a1964ad50011e459ca449d6ff9baec189", null ],
+    [ "PrepareAuraScript", "d5/dd0/a27047.html#a1362df471c29d59087b6dba6007ef7a1", null ],
+    [ "Register", "d5/dd0/a27047.html#a15d6a692e8e856c2108bdf810a8f6f50", null ],
+    [ "Validate", "d5/dd0/a27047.html#af3bce711681865628f2ee69f5e7d48a7", null ]
 ];

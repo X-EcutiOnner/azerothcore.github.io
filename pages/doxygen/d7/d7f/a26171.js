@@ -1,7 +1,6 @@
 var a26171 =
 [
-    [ "HandleDummy", "d7/d7f/a26171.html#ae1321cc7d119e1f2c8c2029f8ada60a3", null ],
-    [ "PrepareSpellScript", "d7/d7f/a26171.html#a527f606fd6e583eab56146a689f73e69", null ],
-    [ "Register", "d7/d7f/a26171.html#ac34b3d95ea2888a164deaa3db6671e8b", null ],
-    [ "Validate", "d7/d7f/a26171.html#a2a414ce6309b0bbbdb3fb4612215ca03", null ]
+    [ "PrepareSpellScript", "d7/d7f/a26171.html#a72e57e8a4bdb9a4fcd73e3519b6025ea", null ],
+    [ "Register", "d7/d7f/a26171.html#aac4d3c8ecde3652c65c05abad5c8eaeb", null ],
+    [ "SelectTarget", "d7/d7f/a26171.html#a3153b6c6814922cd7220e19b06f2a602", null ]
 ];

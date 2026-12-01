@@ -1,6 +1,6 @@
 var a11023 =
 [
-    [ "GetEvent", "df/d2c/a11023.html#aabf338a9824038abbd0934a3bef0a269", null ],
-    [ "Read", "df/d2c/a11023.html#a344db9b28e7247dc0285a3468a789721", null ],
-    [ "EventId", "df/d2c/a11023.html#a31de21c2af87d174d139eef870cbb5fd", null ]
+    [ "WeatherScript", "df/d2c/a11023.html#af0b38389d1e149a332186e10358ba74e", null ],
+    [ "IsDatabaseBound", "df/d2c/a11023.html#a2547902149ce080711ccacb709b10e8a", null ],
+    [ "OnChange", "df/d2c/a11023.html#a10c105f1e1bff1e9fe484e98b00cf76c", null ]
 ];

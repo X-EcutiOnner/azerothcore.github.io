@@ -1,6 +1,9 @@
 var a24351 =
 [
-    [ "npc_mature_netherwing_drakeAI", "d5/d06/a24355.html", "d5/d06/a24355" ],
-    [ "npc_mature_netherwing_drake", "d2/daf/a24351.html#a3369bd143ff9e46a4ad4c44b6d8c0ec5", null ],
-    [ "GetAI", "d2/daf/a24351.html#ac5a1dad24920396156f22ab02bfab84b", null ]
+    [ "npc_fel_guard_houndAI", "d2/daf/a24351.html#af8b3a9b56e4bdf8d8b654ecccd096651", null ],
+    [ "MovementInform", "d2/daf/a24351.html#a127a0d7b61fde64c0ced52192f438f12", null ],
+    [ "Reset", "d2/daf/a24351.html#ab979c3602897b1148ffd5d4a81941197", null ],
+    [ "UpdateAI", "d2/daf/a24351.html#a97a59eec672d7dfe36264d34b922d0c8", null ],
+    [ "checkTimer", "d2/daf/a24351.html#ad22bb6efafb4396cd0137c1384240029", null ],
+    [ "helboarGUID", "d2/daf/a24351.html#aadcf9b51dbcaa1e62b6619b89d865814", null ]
 ];

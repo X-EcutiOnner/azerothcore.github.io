@@ -1,8 +1,5 @@
 var a28659 =
 [
-    [ "npc_training_dummy", "d7/db0/a28659.html#a7cf3b633e444d67dfaea6308e3ed2dc1", null ],
-    [ "DamageTaken", "d7/db0/a28659.html#accd7c39cd7b22b30e654288b034f1319", null ],
-    [ "JustEnteredCombat", "d7/db0/a28659.html#a2dad51de23663e7b0bf6bcd2ce86a290", null ],
-    [ "UpdateAI", "d7/db0/a28659.html#abd6941fcfd3bdff557b38017bc74e83c", null ],
-    [ "_combatTimer", "d7/db0/a28659.html#a6e2ed26a35fecc3fe6e1957c3ed47124", null ]
+    [ "item_mysterious_egg", "d7/db0/a28659.html#ac32e296dcb700f32f6d0296f2921e6c7", null ],
+    [ "OnExpire", "d7/db0/a28659.html#a5ea72284626826b75819f89b3b91c540", null ]
 ];

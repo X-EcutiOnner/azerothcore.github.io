@@ -1,11 +1,17 @@
 var a18167 =
 [
-    [ "CountTargets", "d6/d46/a18167.html#a54f6526359fba124a988ba35c2876fd1", null ],
-    [ "Load", "d6/d46/a18167.html#a32a76ca53528bbfabfcefd2dc6aef4cc", null ],
-    [ "PrepareSpellScript", "d6/d46/a18167.html#a4991d88429ea951c55ef08a90f364d31", null ],
-    [ "Register", "d6/d46/a18167.html#a8bac27d885c8ea0c659c22599c4e97b4", null ],
-    [ "TeleportPlayer", "d6/d46/a18167.html#ac886eae598b55ed4aa9ddbf9ce3a01bd", null ],
-    [ "TriggerWipe", "d6/d46/a18167.html#a0f79722e00e6255d1ed1bf5846d5c839", null ],
-    [ "Validate", "d6/d46/a18167.html#ad2e586d688b413f9ef9a5688d203106a", null ],
-    [ "_playerCount", "d6/d46/a18167.html#a7c116e74c485ca44e5e6e710cfeb5bba", null ]
+    [ "npc_gunship_boarding_addAI", "d6/d46/a18167.html#accf0e65592983cc0199cb445aea55f99", null ],
+    [ "CanAIAttack", "d6/d46/a18167.html#a7d30e525342d1cb13103a4d7ebe1bb39", null ],
+    [ "DamageTaken", "d6/d46/a18167.html#a3b4eac0143e3c9eb2730c9bcf54f90b0", null ],
+    [ "EnterEvadeMode", "d6/d46/a18167.html#a5350433e352e0302d03c750a143880cf", null ],
+    [ "MovementInform", "d6/d46/a18167.html#aa2bd88e4539ddc99f888d41fcb78c383", null ],
+    [ "SetData", "d6/d46/a18167.html#a4fd0655356a2f9b5820e0f42f267715e", null ],
+    [ "SetSlotInfo", "d6/d46/a18167.html#adb50c92c76763733dbec025769d62a40", null ],
+    [ "UpdateAI", "d6/d46/a18167.html#af25bee85b38d70d1b792d7c1752e45f5", null ],
+    [ "_usedDesperateResolve", "d6/d46/a18167.html#aaf154d9774154e868d563b3c47916746", null ],
+    [ "anyValid", "d6/d46/a18167.html#a7fafebb9c6076dbe7fc621788910f63b", null ],
+    [ "checkTimer", "d6/d46/a18167.html#a9a6b6d68743b1e1e993fa32435ba6722", null ],
+    [ "Index", "d6/d46/a18167.html#a18b570e7bae0e2c4d0dcfc788d9deec3", null ],
+    [ "Instance", "d6/d46/a18167.html#a07eeeedf7c1315a41c073cfc83361c9f", null ],
+    [ "Slot", "d6/d46/a18167.html#a1aef6abcddaca26da2d09d3d2e6e1152", null ]
 ];

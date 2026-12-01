@@ -1,10 +1,8 @@
 var a11691 =
 [
-    [ "QuestUpdateAddKill", "dc/dd7/a11691.html#ac6e44b351690b0a24565a13cad87ec89", null ],
-    [ "Write", "dc/dd7/a11691.html#a6f2392423f15178d7a07665a808e6e64", null ],
-    [ "CreatureEntry", "dc/dd7/a11691.html#abc41116b77ad21277dbf88b7c904bfe7", null ],
-    [ "CurrentCount", "dc/dd7/a11691.html#a6427713c318210153964d9ee29df155b", null ],
-    [ "ObjectiveGuid", "dc/dd7/a11691.html#a00e241b298e0351d26c59ac59df3ad62", null ],
-    [ "QuestId", "dc/dd7/a11691.html#a9f7eccb75e106acd2d8a1372aa85fd4f", null ],
-    [ "RequiredCount", "dc/dd7/a11691.html#a0a1a4435755f778bb263ad65d305a5e9", null ]
+    [ "PetSpellAutocast", "dc/dd7/a11691.html#ab858647d14031a2a6109d1e923402d08", null ],
+    [ "Read", "dc/dd7/a11691.html#a5c94e7acc04efbb2a50695ed4fdf7036", null ],
+    [ "AutocastEnabled", "dc/dd7/a11691.html#a3c04543dcd5382682654b3860b84c6a3", null ],
+    [ "PetGUID", "dc/dd7/a11691.html#aeed828abebf683078ee61204c91e28c9", null ],
+    [ "SpellID", "dc/dd7/a11691.html#a9afcd8b8bbd2e2fd07bc59219b1a80da", null ]
 ];

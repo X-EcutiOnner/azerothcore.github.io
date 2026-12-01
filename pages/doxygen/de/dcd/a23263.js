@@ -1,8 +1,5 @@
 var a23263 =
 [
-    [ "Absorb", "de/dcd/a23263.html#a1c054ce067a620e16611cbb9e784cee1", null ],
-    [ "CalculateAmount", "de/dcd/a23263.html#abd828dd3493339db9c0613e960792941", null ],
-    [ "PrepareAuraScript", "de/dcd/a23263.html#a1075139fc82cd8e1b30d4bc0f89fbfe0", null ],
-    [ "Register", "de/dcd/a23263.html#a85840e7d27a7ed256c45de87f4486d45", null ],
-    [ "Update", "de/dcd/a23263.html#afbf28fd4eb66899a424e0b542d561656", null ]
+    [ "npc_ashtongue_sorcerer", "de/dcd/a23263.html#a0045af5cfbfcd2f26bcde2e2dffd04a6", null ],
+    [ "MovementInform", "de/dcd/a23263.html#a56fa93f83e8a536b13667c8f780961b7", null ]
 ];

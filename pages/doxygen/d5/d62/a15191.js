@@ -1,6 +1,5 @@
 var a15191 =
 [
-    [ "HandleScriptEffect", "d5/d62/a15191.html#a2acaaf3716237f147429cb07779ae49e", null ],
-    [ "PrepareSpellScript", "d5/d62/a15191.html#a55df717ede47b17a32ae33ecd64617cd", null ],
-    [ "Register", "d5/d62/a15191.html#ac515af62f7e42cafecc4afdf7ba15ddf", null ]
+    [ "PrepareSpellScript", "d5/d62/a15191.html#aa5593d0da0fe9cb1cb22cb2ccab18e05", null ],
+    [ "Register", "d5/d62/a15191.html#a99f7d0be5668d5b005400140fc9865a4", null ]
 ];

@@ -1,12 +1,12 @@
 var a29887 =
 [
-    [ "SetUp", "d2/da3/a29887.html#a15e54f4d79771affa21c8728d4a70a35", null ],
-    [ "TearDown", "d2/da3/a29887.html#a86941b0a70e73299beb5d68fd9d8d68b", null ],
-    [ "PERM_BAN", "d2/da3/a29887.html#a309db6b83865b1f8afc92983ed4991fc", null ],
-    [ "PERM_KICK", "d2/da3/a29887.html#ab224c843e5dac2fe11f8165ed37c325a", null ],
-    [ "PERM_SHUTDOWN", "d2/da3/a29887.html#a385552a15b063d426557e5f87f6ba6b6", null ],
-    [ "PERM_TELEPORT", "d2/da3/a29887.html#a61c556021598bc970927b3abe49cd68d", null ],
-    [ "rbacData", "d2/da3/a29887.html#aa0772fd125f832a546a4a39305ec77c4", null ],
-    [ "ROLE_ADMIN", "d2/da3/a29887.html#abfcb781ea0fdaf44b5e9d688c3b52abc", null ],
-    [ "ROLE_GM", "d2/da3/a29887.html#a158724ae6a0c8c2f262f8de6b0e9b4dc", null ]
+    [ "HealInfoStubBuilder", "d2/da3/a29887.html#a57945de96ad065451cadb47edba287c8", null ],
+    [ "Build", "d2/da3/a29887.html#a291565d223df00ce9d09c0315e803448", null ],
+    [ "WithAbsorb", "d2/da3/a29887.html#aa09160afe48114a7a3566be328f64658", null ],
+    [ "WithEffectiveHeal", "d2/da3/a29887.html#a34a359322b018cffc5f54ca999c11b11", null ],
+    [ "WithHeal", "d2/da3/a29887.html#a812e06b07eeb18c1d379409b77a80b89", null ],
+    [ "WithHitMask", "d2/da3/a29887.html#ab788ddcc209140ed3c10b02785471dcb", null ],
+    [ "WithOverheal", "d2/da3/a29887.html#a89c12c30725eb2bdc3889005a38d54eb", null ],
+    [ "WithSpellInfo", "d2/da3/a29887.html#a4dc784241fbe998437cceb953fb83e1f", null ],
+    [ "_stub", "d2/da3/a29887.html#ad0da544c651e387d8c6e9b272aa3db7b", null ]
 ];

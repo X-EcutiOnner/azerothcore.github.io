@@ -1,7 +1,6 @@
 var a24763 =
 [
-    [ "CheckCast", "df/db6/a24763.html#ab215bbeea333d250ecbff0482f4f0966", null ],
-    [ "FilterTargets", "df/db6/a24763.html#a6ee8387c7fed3fd3042852a2f542c5bd", null ],
-    [ "PrepareSpellScript", "df/db6/a24763.html#a83447d184bb2299987d0c54d5af4c910", null ],
-    [ "Register", "df/db6/a24763.html#a6107ba00471dd346c363db80fe81b698", null ]
+    [ "FilterTargets", "df/db6/a24763.html#a991a944f31680e4d53cc2a46d8c8b8bf", null ],
+    [ "PrepareSpellScript", "df/db6/a24763.html#aea49df3f6b93223ed72c3a9875232b74", null ],
+    [ "Register", "df/db6/a24763.html#a8f0e0b6363303def780d35415c88b4d6", null ]
 ];

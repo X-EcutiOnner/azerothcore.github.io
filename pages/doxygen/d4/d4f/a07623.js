@@ -1,17 +1,16 @@
 var a07623 =
 [
-    [ "BfGraveyard", "d4/d4f/a07623.html#a47eb2f535fdce943de03d8daca7f0fd8", null ],
-    [ "~BfGraveyard", "d4/d4f/a07623.html#a18171fd6fbfe7529bb61fd444e762f36", null ],
-    [ "GetControlTeamId", "d4/d4f/a07623.html#ac417eb4b9ff8f7c6f19e2148eb81131c", null ],
-    [ "GetDistance", "d4/d4f/a07623.html#ae290db2a83278c27803d62267aebfb71", null ],
-    [ "GetGraveyardId", "d4/d4f/a07623.html#ac7944db0403c37282ca90550f8ca4118", null ],
-    [ "GetSpiritGuide", "d4/d4f/a07623.html#a30536791ab71cc2a0a73cdf0993ca2d3", null ],
-    [ "GiveControlTo", "d4/d4f/a07623.html#a9fe22d9ebbe1b652322b9a8e5f18ee91", null ],
-    [ "HasNpc", "d4/d4f/a07623.html#a5f02be27972ae3f9aa8213ddb8c8b8d2", null ],
-    [ "Initialize", "d4/d4f/a07623.html#a348c0a492efab96df8855f94969c7300", null ],
-    [ "SetSpirit", "d4/d4f/a07623.html#ab4385a55321e8cf90e91bd10a04f1ddf", null ],
-    [ "Bf", "d4/d4f/a07623.html#a30abf6abb0dc36c9376f6f405a0a9f4e", null ],
-    [ "ControlTeam", "d4/d4f/a07623.html#a4d97eae10ede29d7e617b237e2c3fe20", null ],
-    [ "GraveyardId", "d4/d4f/a07623.html#a06d1c713e7180a9b4c32882835122212", null ],
-    [ "SpiritGuide", "d4/d4f/a07623.html#a528a36fbd481cb5173d742ac125a2f62", null ]
+    [ "BuildAuctionInfo", "d4/d4f/a07623.html#ae220020b8cbb4e751bfa5798ea95d594", null ],
+    [ "CompareAuctionEntry", "d4/d4f/a07623.html#a7daa9aa634bf2b589ef1906dfc0704d0", null ],
+    [ "SetItemNames", "d4/d4f/a07623.html#a7d56d87bcd100bcb470bc7710c59bf9e", null ],
+    [ "bid", "d4/d4f/a07623.html#a0b2c836d635d9a170b2d70b763c4907b", null ],
+    [ "bidderGuid", "d4/d4f/a07623.html#ada14d168bde5da2b39c93a240941a80a", null ],
+    [ "buyout", "d4/d4f/a07623.html#a978fea69d5c823f71e681903a432ec51", null ],
+    [ "expire_time", "d4/d4f/a07623.html#aa3556fd353c58fda259c7dec52bb3b90", null ],
+    [ "Id", "d4/d4f/a07623.html#aa52368fdef3baed1aed4af459f764b8b", null ],
+    [ "item", "d4/d4f/a07623.html#a05df9a39681c0014a1c398b9bca1cbfe", null ],
+    [ "listFaction", "d4/d4f/a07623.html#a988bdc1b8ae87c3797b24534e853213f", null ],
+    [ "ownerGuid", "d4/d4f/a07623.html#a75e8c535be797d015ed970d896a56c29", null ],
+    [ "ownerName", "d4/d4f/a07623.html#aaca6e4de9cfbc62eb1815c2cf79be123", null ],
+    [ "startbid", "d4/d4f/a07623.html#ae3459d9794539591ae3727bdd6de3e2b", null ]
 ];

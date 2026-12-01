@@ -1,7 +1,9 @@
 var a21195 =
 [
-    [ "OnPeriodic", "dd/d11/a21195.html#a529e89c1ae0074370da174defc086719", null ],
-    [ "PrepareAuraScript", "dd/d11/a21195.html#a587652095a5dfae229787a0c0ceacfbe", null ],
-    [ "Register", "dd/d11/a21195.html#acd5551b09882d720608bdec6036dee9a", null ],
-    [ "Validate", "dd/d11/a21195.html#aaed6604e39dd977f4e7c671052d718e8", null ]
+    [ "boss_yoggsaron_keeper", "dd/d11/a21195.html#ad2098933656371b1bf80ec3ea859c418", null ],
+    [ "Activate", "dd/d11/a21195.html#a54edd78e856dbf519a0e2d76ae781ab8", null ],
+    [ "DoAction", "dd/d11/a21195.html#a9e3d251810b55072458003356213ae15", null ],
+    [ "JustSummoned", "dd/d11/a21195.html#a272a77cb6f147f38825cd68d54f56a9a", null ],
+    [ "UpdateAI", "dd/d11/a21195.html#afe9c18d91443f2ba3b2fd2a2fdd7dca5", null ],
+    [ "_summons", "dd/d11/a21195.html#aa840eff5f3d8b24225046113737936b4", null ]
 ];

@@ -1,6 +1,6 @@
 var a23959 =
 [
-    [ "instance_the_botanica_InstanceMapScript", "d2/d53/a23963.html", "d2/d53/a23963" ],
-    [ "instance_the_botanica", "dd/d92/a23959.html#a8f8acda65f37e45e2439707f3979cf7c", null ],
-    [ "GetInstanceScript", "dd/d92/a23959.html#a335f671443ca0fb9db5956cefdf37182", null ]
+    [ "Delay", "dd/d92/a23959.html#a21f8ee2697067566aa868f35e88168b2", null ],
+    [ "Speaker", "dd/d92/a23959.html#ac5264fbff24751425b0da39de04a111b", null ],
+    [ "Text", "dd/d92/a23959.html#a20de07779a98d1a3fd61c4939d9feed6", null ]
 ];

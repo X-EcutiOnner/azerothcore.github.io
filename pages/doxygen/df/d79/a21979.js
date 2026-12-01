@@ -1,6 +1,8 @@
 var a21979 =
 [
-    [ "SACActivateEvent", "df/d79/a21979.html#a7e5ba22c5500337f14ae067e2b404c5a", null ],
-    [ "Execute", "df/d79/a21979.html#ad3e4092941e8cd8953fdc251e97c458a", null ],
-    [ "_owner", "df/d79/a21979.html#ae930bd1f603ea296c5ccabd6fbd299f8", null ]
+    [ "npc_future_youAI", "df/d79/a21979.html#a7608c050dd198e3133050e222b42f62b", null ],
+    [ "EnterEvadeMode", "df/d79/a21979.html#a0b15c8af6075e323e56b2170ce4eefc0", null ],
+    [ "MoveInLineOfSight", "df/d79/a21979.html#a35b67f9e948f5ffbde8a423190ece603", null ],
+    [ "Reset", "df/d79/a21979.html#a01a8cd8f94dd614de2ffefdb19cd9f29", null ],
+    [ "UpdateAI", "df/d79/a21979.html#ac110daa6b4cf6bf26d9e9f9829577fa6", null ]
 ];

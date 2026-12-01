@@ -1,6 +1,5 @@
 var a17251 =
 [
-    [ "boss_dredAI", "db/d99/a17255.html", "db/d99/a17255" ],
-    [ "boss_dred", "df/d98/a17251.html#a60a913f53c63f95680c29c72f48f9a1a", null ],
-    [ "GetAI", "df/d98/a17251.html#ab8276b185f80a92a54327ea28b19c704", null ]
+    [ "boss_eydisAI", "df/d98/a17251.html#a0e97e184b2a2f610730cd3d455702955", null ],
+    [ "JustSummoned", "df/d98/a17251.html#aa5ae64cfe003a25859364a12cb871199", null ]
 ];

@@ -1,6 +1,8 @@
 var a17531 =
 [
-    [ "boss_krickAI", "db/dc0/a17535.html", "db/dc0/a17535" ],
-    [ "boss_krick", "d1/da7/a17531.html#a8921ff79c0af7db7f7910634239bcd0c", null ],
-    [ "GetAI", "d1/da7/a17531.html#a9aa994da7c667b20c00b1bd1e994fed1", null ]
+    [ "npc_hor_raging_ghoul", "d1/da7/a17531.html#a733d4ad92566a13ace3427aae6696bac", null ],
+    [ "JustDied", "d1/da7/a17531.html#a14c0937fdd3c25df74f0a09efc1c5122", null ],
+    [ "Reset", "d1/da7/a17531.html#aad6424be7dd53b59016963cefffe40e5", null ],
+    [ "UpdateAI", "d1/da7/a17531.html#af4024393b318ca702c6652e042036b26", null ],
+    [ "leaped", "d1/da7/a17531.html#a69dea538a87ae47de221768b6de42315", null ]
 ];

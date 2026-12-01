@@ -1,6 +1,8 @@
 var a21403 =
 [
-    [ "npc_ravenous_furbolgAI", "d5/d7c/a21407.html", "d5/d7c/a21407" ],
-    [ "npc_ravenous_furbolg", "d6/d2b/a21403.html#a1d7adf8eb055cb6ba82db2f173256fe9", null ],
-    [ "GetAI", "d6/d2b/a21403.html#a284c366e6f5bd024d9627a83dd966669", null ]
+    [ "boss_keleseth", "d6/d2b/a21403.html#ad2f0f020b0c92852dedadea5730e4e80", null ],
+    [ "AttackStart", "d6/d2b/a21403.html#a731ebf8e9ff4f64582a8f9373ce08a39", null ],
+    [ "JustDied", "d6/d2b/a21403.html#ad23ede5c869ab12dc1c2f6a783e9b539", null ],
+    [ "JustEngagedWith", "d6/d2b/a21403.html#a7c015c91f51d9e4d90b05b54f096b4d7", null ],
+    [ "KilledUnit", "d6/d2b/a21403.html#a64d14f1b8f169128bbbc507730f4f1eb", null ]
 ];

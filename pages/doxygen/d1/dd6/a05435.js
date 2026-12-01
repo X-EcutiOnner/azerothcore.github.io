@@ -1,15 +1,16 @@
 var a05435 =
 [
-    [ "GetBounds", "d1/dd6/a05435.html#a74182e3f2b6cd6eb1ec9a09a76749537", null ],
-    [ "operator==", "d1/dd6/a05435.html#aa32a53f51fd441bb19c4e3f6a269f33e", null ],
-    [ "readFromFile", "d1/dd6/a05435.html#a35d7880eb3e295ed3148ca05a2f4520e", null ],
-    [ "writeToFile", "d1/dd6/a05435.html#af7ab85f7ab03ed4c9eadde9bba1a1857", null ],
-    [ "adtId", "d1/dd6/a05435.html#a4ebcfe8326eff028e722c9972a16200b", null ],
-    [ "flags", "d1/dd6/a05435.html#acfc7a76db09013abfad8e42aaae59f52", null ],
-    [ "iBound", "d1/dd6/a05435.html#ae1dac1aa360c4d49b61a0cd8af92399c", null ],
-    [ "ID", "d1/dd6/a05435.html#ab2fdb441870d6ac7ddc05640ec1d0598", null ],
-    [ "iPos", "d1/dd6/a05435.html#abb5966f87710bc6a1f5da766c99b3e12", null ],
-    [ "iRot", "d1/dd6/a05435.html#a6d0b4f6bde1a20b246e4b22cc43e25af", null ],
-    [ "iScale", "d1/dd6/a05435.html#aad355d0fb09ff0360ed19610bef92d8e", null ],
-    [ "name", "d1/dd6/a05435.html#a66e19a4a28f8fc0c537f1315d9bddcfb", null ]
+    [ "operator==", "d1/dd6/a05435.html#a74f960a358074ddb87d4e1de48e11e53", null ],
+    [ "baseUnitDim", "d1/dd6/a05435.html#a49b023bc34148196590dfd5c42fe49f6", null ],
+    [ "cellSizeHorizontal", "d1/dd6/a05435.html#a37b48fdf0ff629ff18e262cf1b74604a", null ],
+    [ "cellSizeVertical", "d1/dd6/a05435.html#aa3fa9b9705e7a0b4e514f9a900ed4dcd", null ],
+    [ "maxSimplificationError", "d1/dd6/a05435.html#afbd14408be8abc7887e79b766d3fe7a5", null ],
+    [ "padding0", "d1/dd6/a05435.html#a756affcba9ba67923634b050be35e2b7", null ],
+    [ "tilesPerMapEdge", "d1/dd6/a05435.html#a620f2c8f7dae449054a0c9f7fdbb7bdd", null ],
+    [ "vertexPerMapEdge", "d1/dd6/a05435.html#a6a95c1c214c3102d2618eaf3df850232", null ],
+    [ "vertexPerTileEdge", "d1/dd6/a05435.html#a88fd7166e3555df1307ad0e1a7dfc8f6", null ],
+    [ "walkableClimb", "d1/dd6/a05435.html#a6d1d6f164c716e71d0dff034c9e8042a", null ],
+    [ "walkableHeight", "d1/dd6/a05435.html#aaaf165b5e3b8361d37837e6b93609557", null ],
+    [ "walkableRadius", "d1/dd6/a05435.html#a16440d4ea4533b065cfa8aac216c275a", null ],
+    [ "walkableSlopeAngle", "d1/dd6/a05435.html#af825b2f1f457e551a58f343864e3c100", null ]
 ];

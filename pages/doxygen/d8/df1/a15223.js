@@ -1,6 +1,8 @@
 var a15223 =
 [
-    [ "FilterTargets", "d8/df1/a15223.html#ae2d33bee9d8d8c29f07ed60bbaf3e7b0", null ],
-    [ "PrepareSpellScript", "d8/df1/a15223.html#a2b7ec1db13418f2e369faab6ec8422b4", null ],
-    [ "Register", "d8/df1/a15223.html#a6375482bd9d1fc6c6941607273c506dc", null ]
+    [ "CheckCast", "d8/df1/a15223.html#a1e63e7798ab5e55415eb0277f3160fa3", null ],
+    [ "HandleDummy", "d8/df1/a15223.html#ad39da0510c21855dd74abd93f33621c9", null ],
+    [ "PrepareSpellScript", "d8/df1/a15223.html#a727093fec8cc8422cbbaa79d821338c8", null ],
+    [ "Register", "d8/df1/a15223.html#a8cc68fadf4ae20a9de24c75d2f61301f", null ],
+    [ "Validate", "d8/df1/a15223.html#aacd60538c8410fc313a09b1044ad6c7a", null ]
 ];

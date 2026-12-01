@@ -1,6 +1,7 @@
 var a23095 =
 [
-    [ "boss_essence_of_sufferingAI", "d6/d90/a23099.html", "d6/d90/a23099" ],
-    [ "boss_essence_of_suffering", "df/db0/a23095.html#a1237f428657f0e9a0218695264358384", null ],
-    [ "GetAI", "df/db0/a23095.html#adb54519bdf220cb3e30c81627c1ba11a", null ]
+    [ "HandleDummy", "df/db0/a23095.html#adb4e8218eb498d430ececfa357bc1d8a", null ],
+    [ "PrepareSpellScript", "df/db0/a23095.html#a85f582794bf8ca2c80add8d9fe35f9f5", null ],
+    [ "Register", "df/db0/a23095.html#af5926d8570de13e66aa1870184620b94", null ],
+    [ "Validate", "df/db0/a23095.html#aa2839c6dba3d0c6ecfeb19f5ff3a39d2", null ]
 ];

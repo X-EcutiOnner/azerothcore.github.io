@@ -1,7 +1,7 @@
 var a26951 =
 [
-    [ "HandleProc", "d3/dec/a26951.html#acec80390545c0ae674aeed8155333e6b", null ],
-    [ "PrepareAuraScript", "d3/dec/a26951.html#a84a503ad6d4848333640ddd347a7476a", null ],
-    [ "Register", "d3/dec/a26951.html#ae79f1ce6dc1d6c0823c8da8b6086efab", null ],
-    [ "Validate", "d3/dec/a26951.html#a11a4d6e297251b5611e3faa1c3c33e13", null ]
+    [ "CheckAreaTarget", "d3/dec/a26951.html#a2d240518259d2452d263fc436de5056e", null ],
+    [ "PrepareAuraScript", "d3/dec/a26951.html#a0b97b273f13805f027e5f5113d4a8e40", null ],
+    [ "Register", "d3/dec/a26951.html#a50406feea1b2cf34ad101a3b1fd25d7c", null ],
+    [ "Validate", "d3/dec/a26951.html#adfd1ccae4029680415409df737aa2533", null ]
 ];

@@ -1,5 +1,9 @@
 var a20923 =
 [
-    [ "achievement_iron_dwarf_medium_rare", "d9/d60/a20923.html#afb3716aab7693ba0493db24999e4b1ee", null ],
-    [ "OnCheck", "d9/d60/a20923.html#aabef3a345057265ac70c6cc0c98d552d", null ]
+    [ "npc_expedition_trapper", "d9/d60/a20923.html#ac924a9b9e23624de1460b0cdfe8c8a1b", null ],
+    [ "DoAction", "d9/d60/a20923.html#a094ecbf1a719223d50c7d070989aa782", null ],
+    [ "MovementInform", "d9/d60/a20923.html#ae2a0c15b4a7d59f4222e818d0fcf303b", null ],
+    [ "SetData", "d9/d60/a20923.html#a11241b1513209a9964569ab29eb5dc64", null ],
+    [ "UpdateAI", "d9/d60/a20923.html#a16a39f855263ebde21ddb03d4fe60460", null ],
+    [ "_idx", "d9/d60/a20923.html#ae24ec016a0f29f7bcb41935e1991f9fa", null ]
 ];

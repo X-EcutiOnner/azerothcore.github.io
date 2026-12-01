@@ -1,7 +1,11 @@
 var a13819 =
 [
-    [ "CorruptTriggers", "d5/d7d/a13819.html#a225cafcce56db7d4aefd3fb75ed2533f", null ],
-    [ "Execute", "d5/d7d/a13819.html#a9929f3518f307e0b753782967f06c6c1", null ],
-    [ "_caster", "d5/d7d/a13819.html#a2b9e4c3d292b7e3deea57e1542b3ba12", null ],
-    [ "_currentLane", "d5/d7d/a13819.html#a53e4c60e29f59aa91e059d50e470a22a", null ]
+    [ "boss_baroness_anastariAI", "d5/d7d/a13819.html#acf180bbe881ba1f6e49c075254759c00", null ],
+    [ "JustDied", "d5/d7d/a13819.html#a1a7bf1e6c39b0b61e95390e7ee1c5e6b", null ],
+    [ "JustEngagedWith", "d5/d7d/a13819.html#a7329455d99045e7002abffe09112a4ea", null ],
+    [ "Reset", "d5/d7d/a13819.html#a80c99c59486d2a7850a3a54ffebe998b", null ],
+    [ "SchedulePossession", "d5/d7d/a13819.html#afbf2d4e9c3e8e50815c398b97afb3970", null ],
+    [ "UpdateAI", "d5/d7d/a13819.html#a962e4e3091d126682825c326af5f6922", null ],
+    [ "_possessedTargetGuid", "d5/d7d/a13819.html#a36e386b847c7032b5ce95a01070518ad", null ],
+    [ "_scheduler", "d5/d7d/a13819.html#aa59518627a5e64e371dbbb45cfced75f", null ]
 ];

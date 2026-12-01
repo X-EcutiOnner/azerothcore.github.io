@@ -1,6 +1,7 @@
 var a22351 =
 [
-    [ "npc_still_at_it_triggerAI", "d8/d1d/a22355.html", "d8/d1d/a22355" ],
-    [ "npc_still_at_it_trigger", "dd/dfd/a22351.html#a23366d00bd3b8217bdca7f0fca05d9bd", null ],
-    [ "GetAI", "dd/dfd/a22351.html#ae273ea6295f50248d303983d4b4137df", null ]
+    [ "Absorb", "dd/dfd/a22351.html#a784b48553696734abac77545df2fc045", null ],
+    [ "CalculateAmount", "dd/dfd/a22351.html#a456ee99a71062f6217bda7561e4e7766", null ],
+    [ "PrepareAuraScript", "dd/dfd/a22351.html#a456b1b70fd6d9b6642ec959677fe08ff", null ],
+    [ "Register", "dd/dfd/a22351.html#aa3260fa9a1a918e13ccfc9cd57f59d19", null ]
 ];

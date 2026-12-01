@@ -1,6 +1,7 @@
 var a21243 =
 [
-    [ "OnRemove", "dc/d0d/a21243.html#a3cac25c6136b5dce491b24b7fb0ed33a", null ],
-    [ "PrepareAuraScript", "dc/d0d/a21243.html#a2afc759693aa4dfbd0ac33b1b770e995", null ],
-    [ "Register", "dc/d0d/a21243.html#a8fbcf904caf526f37d4a7984791d9fd0", null ]
+    [ "OnApply", "dc/d0d/a21243.html#a7dd5b6217db77373dfba5958a2376ff1", null ],
+    [ "OnRemove", "dc/d0d/a21243.html#a39510971a0e1dbd800efc37c2e09c74f", null ],
+    [ "PrepareAuraScript", "dc/d0d/a21243.html#a35c1e8f81229565e5d333ec42aa2e92c", null ],
+    [ "Register", "dc/d0d/a21243.html#a27fdfe00e5201b6472a282f4589a66cc", null ]
 ];

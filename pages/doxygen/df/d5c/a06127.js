@@ -1,11 +1,9 @@
 var a06127 =
 [
-    [ "DatabaseWorker", "df/d5c/a06127.html#a64450680e7b6e31bb42ce4f79788eb27", null ],
-    [ "~DatabaseWorker", "df/d5c/a06127.html#a170c873cbc917ece6a87591450dbe5a9", null ],
-    [ "DatabaseWorker", "df/d5c/a06127.html#aa43f1d875400b0ba6c031e0811397ed3", null ],
-    [ "operator=", "df/d5c/a06127.html#a15e753c757da609b55a66380f526091a", null ],
-    [ "WorkerThread", "df/d5c/a06127.html#ab74cbccbb68bfbbab58550eced982d1a", null ],
-    [ "_connection", "df/d5c/a06127.html#a2f21d73b584d9e5f17afc7a0ac78f129", null ],
-    [ "_queue", "df/d5c/a06127.html#a9c47ad6c0d4dca85a63be45c4e678a70", null ],
-    [ "_workerThread", "df/d5c/a06127.html#ad02a90f600f1996c053f36e186edf292", null ]
+    [ "A", "df/d5c/a06127.html#ab94666c9208b481061cd81382ce94a5a", null ],
+    [ "clientM", "df/d5c/a06127.html#a65b25700c577d338e902dc47b4712433", null ],
+    [ "cmd", "df/d5c/a06127.html#a51b29f49e940bffa67988d9bc2b16aa4", null ],
+    [ "crc_hash", "df/d5c/a06127.html#af2ce94f814a0008c953229fb9cdff454", null ],
+    [ "number_of_keys", "df/d5c/a06127.html#ad8f9f53d462f1abd5c81413e0ed8b0a7", null ],
+    [ "securityFlags", "df/d5c/a06127.html#ae2ab466af9513c15cbcea7a20e97ddc5", null ]
 ];

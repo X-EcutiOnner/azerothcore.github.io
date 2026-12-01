@@ -1,10 +1,7 @@
 var a20467 =
 [
-    [ "boss_freya_elder_ironbranch", "d7/d78/a20467.html#ae488bddfe330ca5e0bab0c37c001c217", null ],
-    [ "JustDied", "d7/d78/a20467.html#a0e76b663697086ddaeb804f6fe9ce9cf", null ],
-    [ "JustEngagedWith", "d7/d78/a20467.html#a34d87135b8dac114a8783941dba69559", null ],
-    [ "KilledUnit", "d7/d78/a20467.html#a20b5a622ac233d1280169f54942c894f", null ],
-    [ "Reset", "d7/d78/a20467.html#ad2c65b696a63a63b3443fe1c436bbac1", null ],
-    [ "UpdateAI", "d7/d78/a20467.html#a00dade8af24a2240187fb4e52138c0d1", null ],
-    [ "events", "d7/d78/a20467.html#a8693a800da6890004f3ae82fd9898480", null ]
+    [ "HandleScript", "d7/d78/a20467.html#a84a4d92a5dff57f612d3e45db41010d3", null ],
+    [ "PrepareSpellScript", "d7/d78/a20467.html#adc3bb6bd763905857d84ccaf456b3a2f", null ],
+    [ "Register", "d7/d78/a20467.html#a04a5b3a4f768200d74f4641508633d35", null ],
+    [ "Validate", "d7/d78/a20467.html#a78074b5b64b1ee5dfaab812f6c72bb9b", null ]
 ];

@@ -1,8 +1,6 @@
 var a25051 =
 [
-    [ "CheckProc", "dd/dfb/a25051.html#a465402287949b12e5f4a4fe5405c32ce", null ],
-    [ "HandleProc", "dd/dfb/a25051.html#a11329d2093e30e91d7582c5eb34228ab", null ],
-    [ "PrepareAuraScript", "dd/dfb/a25051.html#a0c17de6a23adf74e32cf7c50b09762fc", null ],
-    [ "Register", "dd/dfb/a25051.html#ade6720401687c7ad102e51572351705c", null ],
-    [ "Validate", "dd/dfb/a25051.html#a71c224e13289673e5d2ed700cde6cd6a", null ]
+    [ "CheckCast", "dd/dfb/a25051.html#a583e19667a83ada4cd793fbf391f9e93", null ],
+    [ "PrepareSpellScript", "dd/dfb/a25051.html#ac6adda0dbe544cf2457060647c01de0f", null ],
+    [ "Register", "dd/dfb/a25051.html#a50d1284f1113bfdd0b39690efabe6b9b", null ]
 ];

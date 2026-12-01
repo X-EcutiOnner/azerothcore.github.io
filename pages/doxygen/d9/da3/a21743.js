@@ -1,6 +1,7 @@
 var a21743 =
 [
-    [ "npc_imprisoned_beryl_sorcererAI", "d6/daa/a21747.html", "d6/daa/a21747" ],
-    [ "npc_imprisoned_beryl_sorcerer", "d9/da3/a21743.html#a6317eb89406cf6b99f63ecfa7f9999d1", null ],
-    [ "GetAI", "d9/da3/a21743.html#aedb301f6da8460f3ed1d81d4b5f2f63c", null ]
+    [ "npc_azure_spellbreaker", "d9/da3/a21743.html#ae884adc9619d3458d81a2029bd490893", null ],
+    [ "Reset", "d9/da3/a21743.html#a32e4674bac67f1a259c68c32ef0d1358", null ],
+    [ "UpdateAI", "d9/da3/a21743.html#a938a93a71490bb42158e2215d125509f", null ],
+    [ "_events", "d9/da3/a21743.html#a9f526cff54cb949cc68046e7816c3c89", null ]
 ];

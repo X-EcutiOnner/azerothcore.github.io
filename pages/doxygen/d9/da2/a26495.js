@@ -1,6 +1,6 @@
 var a26495 =
 [
-    [ "PrepareSpellScript", "d9/da2/a26495.html#ad77d816c82714fe2cafb4dbf48691937", null ],
-    [ "Register", "d9/da2/a26495.html#a313abe6367e5494bd81a557ab42f9f50", null ],
-    [ "SecondaryEffect", "d9/da2/a26495.html#ac12d466f3aeb86a30dc498f10082aab1", null ]
+    [ "HandleEffect", "d9/da2/a26495.html#a41b46d8918b59a1617f383b3eedfe343", null ],
+    [ "PrepareSpellScript", "d9/da2/a26495.html#acfc69e6323292e6c64fbe8d2e10efcdc", null ],
+    [ "Register", "d9/da2/a26495.html#a78f1476ed28eb1e80356dbf3d32918f5", null ]
 ];

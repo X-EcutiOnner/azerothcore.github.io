@@ -1,8 +1,6 @@
 var a11699 =
 [
-    [ "QuestPushResultClient", "d5/d88/a11699.html#a900078368c8626a81dc4718f5aed7b71", null ],
-    [ "Read", "d5/d88/a11699.html#a63dcedbd02a64775a60c45cb2b30eea7", null ],
-    [ "PlayerGuid", "d5/d88/a11699.html#afafc0742bc5d17222b981142fc10a9c5", null ],
-    [ "QuestId", "d5/d88/a11699.html#ada7d9d3d874403ffb3472affb40c0f2b", null ],
-    [ "QuestShareMessage", "d5/d88/a11699.html#a83d8ff8ab8c8e3e883066cc6035ec307", null ]
+    [ "PetUnlearnedSpell", "d5/d88/a11699.html#aa2b125a271228aee0d942a207de170b7", null ],
+    [ "Write", "d5/d88/a11699.html#a11cf7780eba530026a0898bfafd27109", null ],
+    [ "SpellID", "d5/d88/a11699.html#adfca5feb5be2408e489edc44e9cd215b", null ]
 ];

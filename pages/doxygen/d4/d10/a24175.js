@@ -1,6 +1,6 @@
 var a24175 =
 [
-    [ "npc_simon_bunnyAI", "d1/dce/a24179.html", "d1/dce/a24179" ],
-    [ "npc_simon_bunny", "d4/d10/a24175.html#afd3f3a24450bc8b748c0ff5b05b10da1", null ],
-    [ "GetAI", "d4/d10/a24175.html#ac0c97609916321a1599c0722803a050f", null ]
+    [ "HandleScriptEffect", "d4/d10/a24175.html#a32c5e4743adeb3085a6eac062b8f6226", null ],
+    [ "PrepareSpellScript", "d4/d10/a24175.html#a0c51d5a108d8225387ce8a149a0a0c86", null ],
+    [ "Register", "d4/d10/a24175.html#a4b940caf98f1164be5e2f4e748811fc6", null ]
 ];

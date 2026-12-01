@@ -1,8 +1,6 @@
 var a22091 =
 [
-    [ "npc_ravenous_worgAI", "db/d95/a22091.html#a5404516869e171c84b774f2a7b8be15d", null ],
-    [ "AttackStart", "db/d95/a22091.html#a593d218d8cb083a7e37f81d3952c6d4c", null ],
-    [ "UpdateAI", "db/d95/a22091.html#aeb64d5bde5ef9d8c2a62662bb72d3049", null ],
-    [ "_attack", "db/d95/a22091.html#a3df5c98821ba33a40e25e7b050858b96", null ],
-    [ "_pacified", "db/d95/a22091.html#a0da1f59a6fc9cdf39c9cced1eb52acba", null ]
+    [ "npc_spiritual_insightAI", "db/d95/a22091.html#ab173cd8b623fcf8c36406155c91bc4db", null ],
+    [ "GetSpeachId", "db/d95/a22091.html#ad2dd22651470f47e7a7ba6f687ba54e9", null ],
+    [ "IsSummonedBy", "db/d95/a22091.html#ab6b39190d1195915ea0b4b191d864da6", null ]
 ];

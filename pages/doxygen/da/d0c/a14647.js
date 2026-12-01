@@ -1,9 +1,15 @@
 var a14647 =
 [
-    [ "npc_healing_ward", "da/d0c/a14647.html#a3d3c35f61502d3a83cb2581119e08903", null ],
-    [ "JustEngagedWith", "da/d0c/a14647.html#a5faf7c5633c44ec1fa70b60b2071b97b", null ],
-    [ "Reset", "da/d0c/a14647.html#a756d27a43d86c7ecde859df255c6bd62", null ],
-    [ "UpdateAI", "da/d0c/a14647.html#a8b8635af33ce814602206064e0815520", null ],
-    [ "_instance", "da/d0c/a14647.html#a65f227041ad4bdc7240637dd6cb680ec", null ],
-    [ "_scheduler", "da/d0c/a14647.html#a0c62fe945b491cab76175217a7d10c06", null ]
+    [ "boss_arlokkAI", "da/d0c/a14647.html#adb598bf47620cd077fb689fb8f9a4ad8", null ],
+    [ "EnterEvadeMode", "da/d0c/a14647.html#a8553c4d173e7c39315f022f69587c6c0", null ],
+    [ "JustDied", "da/d0c/a14647.html#ac03a6599a5b41e01bd4ed9ebd55cc0ba", null ],
+    [ "JustEngagedWith", "da/d0c/a14647.html#a0b58e9d277576bfe952f16c398f53be9", null ],
+    [ "JustReachedHome", "da/d0c/a14647.html#ab0499a80ea8406457e6bfaac96eae975", null ],
+    [ "Reset", "da/d0c/a14647.html#a3ea2c720ac5c4b1fa6ea4d2eb8bf163f", null ],
+    [ "SetData", "da/d0c/a14647.html#a7eedf1d1b55740698c314d4afbb2b0b2", null ],
+    [ "UpdateAI", "da/d0c/a14647.html#a3a2d07d42be88244c0c72b998792dd28", null ],
+    [ "_summonCountA", "da/d0c/a14647.html#a77f83909fca59d1c5d72dc583d7ec22e", null ],
+    [ "_summonCountB", "da/d0c/a14647.html#a7e7d091ea00fb42e7f97cb79168e0dc3", null ],
+    [ "_triggersSideAGUID", "da/d0c/a14647.html#aedc8dda728ed849f33dc83396da51bce", null ],
+    [ "_triggersSideBGUID", "da/d0c/a14647.html#a0fc797fd56c4f12272b647087492670a", null ]
 ];

@@ -1,6 +1,6 @@
 var a22119 =
 [
-    [ "npc_lake_frogAI", "d9/d5e/a22123.html", "d9/d5e/a22123" ],
-    [ "npc_lake_frog", "d6/dbb/a22119.html#ac7c56b2a6443356523b468c05c36bc6c", null ],
-    [ "GetAI", "d6/dbb/a22119.html#a9730da684a81fced304f10b2806c10e5", null ]
+    [ "HandleScriptEffect", "d6/dbb/a22119.html#aab68c7fac277f4da5a6cf8bf8e6256ea", null ],
+    [ "PrepareSpellScript", "d6/dbb/a22119.html#a6b7f628a138ac395a8cc122902ec38b4", null ],
+    [ "Register", "d6/dbb/a22119.html#aacf2bbf7b8396fd7cfbfaf34a66f9b61", null ]
 ];

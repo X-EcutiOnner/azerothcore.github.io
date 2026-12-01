@@ -1,13 +1,12 @@
 var a09255 =
 [
-    [ "BuildValuesCachePosPointers", "d2/d40/a09255.html#ae84124e042e8ba50d755ccef3c02fdd8", null ],
-    [ "ApplyOffset", "d2/d40/a09255.html#a31a13ea07b3eb9e3d045996e8a6074b2", null ],
-    [ "other", "d2/d40/a09255.html#ad56ddc5f2d7ea4937b49a61d80b8b138", null ],
-    [ "UnitDynamicFlagsPos", "d2/d40/a09255.html#a230385a8646ebce01faaadce648b1a61", null ],
-    [ "UnitFieldAuraStatePos", "d2/d40/a09255.html#a69592cf42c5f6663c8ada3468fcbe658", null ],
-    [ "UnitFieldBytes2Pos", "d2/d40/a09255.html#aa1df8492f0a3c576b067469ee3552796", null ],
-    [ "UnitFieldDisplayPos", "d2/d40/a09255.html#a1058d1650d656498f7dcd5139363a315", null ],
-    [ "UnitFieldFactionTemplatePos", "d2/d40/a09255.html#a9b8eae9da685231956dca3e92b845cbb", null ],
-    [ "UnitFieldFlagsPos", "d2/d40/a09255.html#a04e607123d1d1dde24611b573d25fedb", null ],
-    [ "UnitNPCFlagsPos", "d2/d40/a09255.html#aa9412413e1a867d1f3857d18f4d52906", null ]
+    [ "AuraMunchingQueue", "d2/d40/a09255.html#ab8b5c02c36c4cecd1e1e917d6af2e4de", null ],
+    [ "Execute", "d2/d40/a09255.html#a8f025a0ea1db81fb283db563402d1c40", null ],
+    [ "_auraType", "d2/d40/a09255.html#add694e24c38d585784f236acf9118b76", null ],
+    [ "_aurEff", "d2/d40/a09255.html#a8ac00964608170d5375242c1b19c4be3", null ],
+    [ "_basePoints", "d2/d40/a09255.html#a9cf03046c9595e81bf119b7aacb1a81a", null ],
+    [ "_owner", "d2/d40/a09255.html#a472aaf46c2f167a10ce38267ace0b8bb", null ],
+    [ "_spellId", "d2/d40/a09255.html#a6674c43b906e45e2ad29100a7ff06f44", null ],
+    [ "_targetGUID", "d2/d40/a09255.html#a441b328296f0b7a75bdaee06d2cb94f1", null ],
+    [ "_triggerFlags", "d2/d40/a09255.html#adbbda614f5c18ed3880bfd94b81a4240", null ]
 ];

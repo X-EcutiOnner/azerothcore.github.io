@@ -1,7 +1,6 @@
 var a26515 =
 [
-    [ "HandleDummy", "d1/d09/a26515.html#aa510199edee85bfcf6314559e9c72928", null ],
-    [ "PrepareSpellScript", "d1/d09/a26515.html#a8d2dce1e15f87bb3f744f89b7a531c72", null ],
-    [ "Register", "d1/d09/a26515.html#a1da7830a42eabcccba81000b7094b205", null ],
-    [ "Validate", "d1/d09/a26515.html#ad5f88629afe87669a18a7424b8b34ba0", null ]
+    [ "OnPeriodic", "d1/d09/a26515.html#a889285ef034aaa7eaaa8e86fb5380cf0", null ],
+    [ "PrepareAuraScript", "d1/d09/a26515.html#a3fd2da3d7b1b8a78916515b7e3e188cf", null ],
+    [ "Register", "d1/d09/a26515.html#a62e5ab81f9548e4d983d0c4dde14eaad", null ]
 ];

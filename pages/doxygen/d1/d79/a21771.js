@@ -1,9 +1,6 @@
 var a21771 =
 [
-    [ "npc_warmage_coldarraAI", "d1/d79/a21771.html#a9a8c2afff61ad8457aab8a9c23a4b755", null ],
-    [ "AttackStart", "d1/d79/a21771.html#a41277824ae3f6bd9a099894b6dfc7537", null ],
-    [ "JustEngagedWith", "d1/d79/a21771.html#a23a8999e34142201c6ceadc64a3df6c2", null ],
-    [ "Reset", "d1/d79/a21771.html#adf5094ba2bee34ec793124e798d5af8f", null ],
-    [ "UpdateAI", "d1/d79/a21771.html#a14b221265cc38b4061c52b687274a398", null ],
-    [ "m_uiTimer", "d1/d79/a21771.html#a338ad26d40d395dfc6ed7e8fedcc6d60", null ]
+    [ "npc_sinkhole_kill_creditAI", "dd/d08/a21775.html", "dd/d08/a21775" ],
+    [ "npc_sinkhole_kill_credit", "d1/d79/a21771.html#a627d01aaaa3408986f2b4d171624e680", null ],
+    [ "GetAI", "d1/d79/a21771.html#a4d734432f132bea2c4525d049fbcfa67", null ]
 ];

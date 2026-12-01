@@ -1,6 +1,6 @@
 var a21887 =
 [
-    [ "npc_conversing_with_the_depths_triggerAI", "d5/dfc/a21891.html", "d5/dfc/a21891" ],
-    [ "npc_conversing_with_the_depths_trigger", "d9/d23/a21887.html#a55ba213da86650d44ea1493b26fdb7f2", null ],
-    [ "GetAI", "d9/d23/a21887.html#a61c337bfe1efb3589cf0df91d9082236", null ]
+    [ "HandleScriptEffect", "d9/d23/a21887.html#a6ba170146e6b66e00b98bb63baf3d710", null ],
+    [ "PrepareSpellScript", "d9/d23/a21887.html#a29f6a1a5057f1e071db855292500b99c", null ],
+    [ "Register", "d9/d23/a21887.html#a88b70634327bf5c66555149822a2e504", null ]
 ];

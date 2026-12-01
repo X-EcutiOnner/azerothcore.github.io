@@ -1,7 +1,6 @@
 var a26615 =
 [
-    [ "HandleProc", "df/de5/a26615.html#a19c34d190abeab629f48cbbaaa066cf8", null ],
-    [ "PrepareAuraScript", "df/de5/a26615.html#aaf5c649ef33b57ac964613308d3357d1", null ],
-    [ "Register", "df/de5/a26615.html#aed9d3ef3406aea2656b34230229241de", null ],
-    [ "Validate", "df/de5/a26615.html#a7f0074e18ffddba1383b01ce774ecff5", null ]
+    [ "PrepareSpellScript", "df/de5/a26615.html#ad77d816c82714fe2cafb4dbf48691937", null ],
+    [ "Register", "df/de5/a26615.html#a313abe6367e5494bd81a557ab42f9f50", null ],
+    [ "SecondaryEffect", "df/de5/a26615.html#ac12d466f3aeb86a30dc498f10082aab1", null ]
 ];

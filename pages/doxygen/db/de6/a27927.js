@@ -1,8 +1,7 @@
 var a27927 =
 [
-    [ "ApplyEffect", "db/de6/a27927.html#a0c303c58064236969e17d1f2df3e0556", null ],
-    [ "PrepareAuraScript", "db/de6/a27927.html#a716a483282946f840ac15d73c6e21a94", null ],
-    [ "Register", "db/de6/a27927.html#ad72816bc73bdb1cf578f3c4599ec1682", null ],
-    [ "RemoveEffect", "db/de6/a27927.html#a571b1b19f4d5b13e54288aa89ab1e9b6", null ],
-    [ "Validate", "db/de6/a27927.html#a99eb27ead6f5c8c8f569626600f2daf9", null ]
+    [ "HandleProc", "db/de6/a27927.html#a4dbe9fedd6aabfd75f80c7ed6ab1d324", null ],
+    [ "PrepareAuraScript", "db/de6/a27927.html#ae1ac0e47e529c729f04fb2e37ae4c1f9", null ],
+    [ "Register", "db/de6/a27927.html#affb8d0a167e6f1bef1aaabd5eb99fe38", null ],
+    [ "Validate", "db/de6/a27927.html#ae068298d60cdf9623748a8b6c77faabd", null ]
 ];

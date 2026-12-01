@@ -1,8 +1,6 @@
 var a22667 =
 [
-    [ "HandleApply", "d4/d28/a22667.html#ad8ee9a50314c900b1507e25eaa70ece7", null ],
-    [ "HandleRemove", "d4/d28/a22667.html#a06c7c65d973fcf348f5c929503902520", null ],
-    [ "PrepareAuraScript", "d4/d28/a22667.html#a48b20c0f1997acd0f9f0800bf4b63bd0", null ],
-    [ "Register", "d4/d28/a22667.html#a7018a16262b94a573405e1bdc9fbdd10", null ],
-    [ "Validate", "d4/d28/a22667.html#a8135c492638557eec71189282e7f78a2", null ]
+    [ "npc_wg_queueAI", "d4/d28/a22667.html#a3760738d61b6148042fc30bd96b88fdc", null ],
+    [ "UpdateAI", "d4/d28/a22667.html#a2e5f19a0f01eeb3d1585c7b02f2073b2", null ],
+    [ "events", "d4/d28/a22667.html#ab0eb949272e48120cff1c3df27ad8e92", null ]
 ];

@@ -1,7 +1,7 @@
 var a22703 =
 [
-    [ "OutdoorPvPGH", "d8/d34/a22703.html#a619492e0a1fdf75f37554a2f19268660", null ],
-    [ "HandleKill", "d8/d34/a22703.html#a78cf572faf727c302f9be496d91004e0", null ],
-    [ "SendRemoveWorldStates", "d8/d34/a22703.html#a92c7e489717072ddc34f707fbe462cb2", null ],
-    [ "SetupOutdoorPvP", "d8/d34/a22703.html#a3d62cb27cfa415c9ba7fe5c18384a75d", null ]
+    [ "HandleScript", "d8/d34/a22703.html#a1811115f1732912bdfaeeb8272db2304", null ],
+    [ "PrepareSpellScript", "d8/d34/a22703.html#a50c24464dd88717bf78971d679715d7b", null ],
+    [ "Register", "d8/d34/a22703.html#ab48b37db40865d60d7cda3260ec15ba8", null ],
+    [ "Validate", "d8/d34/a22703.html#a0f0e4621965ea7ed7a108bca6d232ad0", null ]
 ];

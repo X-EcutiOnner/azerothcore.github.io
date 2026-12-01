@@ -1,7 +1,6 @@
 var a27955 =
 [
-    [ "HandleProc", "d3/d87/a27955.html#a864e976a61091512a7eab904e5390234", null ],
-    [ "PrepareAuraScript", "d3/d87/a27955.html#a8cd8814aa7c53aa28399b4ff51f0fa41", null ],
-    [ "Register", "d3/d87/a27955.html#a8509759360e3443ceca9a9fcbd729996", null ],
-    [ "Validate", "d3/d87/a27955.html#a7687471989fc9595e36201dba74b8689", null ]
+    [ "HandleSchoolDMG", "d3/d87/a27955.html#a8f3ff0a48d5de4dcd33831400de0ba28", null ],
+    [ "PrepareSpellScript", "d3/d87/a27955.html#a42bb397aa53fb43ba1b1799a7f162d9b", null ],
+    [ "Register", "d3/d87/a27955.html#ac1271959fe8de3c11403b1e76acdbf15", null ]
 ];

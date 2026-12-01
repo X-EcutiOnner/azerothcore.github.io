@@ -1,6 +1,6 @@
 var a26935 =
 [
-    [ "CheckCast", "d9/dc7/a26935.html#a5f4979e1d164bee9e5a411e7d023810b", null ],
-    [ "PrepareSpellScript", "d9/dc7/a26935.html#a33e86d770e926247c58c00143b55c418", null ],
-    [ "Register", "d9/dc7/a26935.html#a453c7fa25baf458c9a319053ca726621", null ]
+    [ "CheckProc", "d9/dc7/a26935.html#a0f1461140b08deac3f044142067368e7", null ],
+    [ "PrepareAuraScript", "d9/dc7/a26935.html#a04e0ebe416e94912d7f1ec529da7980d", null ],
+    [ "Register", "d9/dc7/a26935.html#a05e31c2252c9054a18b4267be84895b9", null ]
 ];

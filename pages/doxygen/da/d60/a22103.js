@@ -1,9 +1,7 @@
 var a22103 =
 [
-    [ "npc_wounded_skirmisher", "da/d60/a22103.html#a30fe2d901df0cfd9b66f3dbd6a1e6aea", null ],
-    [ "Initialize", "da/d60/a22103.html#ae5fab920fcb16b57e0ed53a1177d319b", null ],
-    [ "JustEngagedWith", "da/d60/a22103.html#a80357b71a1eccdcdce8c8bea87de1b66", null ],
-    [ "Reset", "da/d60/a22103.html#acca266640c099718d2a0fd4f6a3c47ab", null ],
-    [ "SpellHit", "da/d60/a22103.html#a891e879af5da1f181c94e528c59a81f1", null ],
-    [ "UpdateAI", "da/d60/a22103.html#a52f8e7f8df05504cad4b4438c50814a4", null ]
+    [ "HandleDummy", "da/d60/a22103.html#ae180aea347e73fcce44e9ac3ff33d0ce", null ],
+    [ "PrepareSpellScript", "da/d60/a22103.html#a9d863ad1d44a9d5dc2b212ef0c414626", null ],
+    [ "Register", "da/d60/a22103.html#a45f80e0436f93a597deb4653852df6a1", null ],
+    [ "Validate", "da/d60/a22103.html#ad13fdade1fb7455485bfd68687de53c5", null ]
 ];

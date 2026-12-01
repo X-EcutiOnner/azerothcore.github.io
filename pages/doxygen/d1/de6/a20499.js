@@ -1,6 +1,9 @@
 var a20499 =
 [
-    [ "HandleScript", "d1/de6/a20499.html#a269167ff78ae3110193f7cfe4b4c0ef4", null ],
-    [ "PrepareSpellScript", "d1/de6/a20499.html#a79975a7f3e523c0feb87d3e084f98808", null ],
-    [ "Register", "d1/de6/a20499.html#aec017333dfc19701472dad3987538e69", null ]
+    [ "Absorb", "d1/de6/a20499.html#a16c2e931950102fc0ae5c88ef14587c1", null ],
+    [ "CalculateAmount", "d1/de6/a20499.html#a9166627cbaa536405975444c4ef601de", null ],
+    [ "Load", "d1/de6/a20499.html#abe7c08d2f26cef3603cf1b1f243f9e38", null ],
+    [ "PrepareAuraScript", "d1/de6/a20499.html#aa5793741c2f8179db68a9fb1222a9085", null ],
+    [ "Register", "d1/de6/a20499.html#a17fed57aed8953c7a7e401d1ac925e67", null ],
+    [ "_absorbPct", "d1/de6/a20499.html#ad9e1dcfd8ce7038173ac5b71d448d80a", null ]
 ];

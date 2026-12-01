@@ -1,13 +1,15 @@
 var a19931 =
 [
-    [ "boss_drakosAI", "d0/dd2/a19931.html#a75d771095897081457353be898b332c3", null ],
-    [ "JustDied", "d0/dd2/a19931.html#a7235760bd407f49802bc9e26e8f3f22c", null ],
-    [ "JustEngagedWith", "d0/dd2/a19931.html#a4bc15075d9e9a913783da482a7a167c7", null ],
-    [ "JustSummoned", "d0/dd2/a19931.html#a06e21c4e5bd1a882ada074b9595d4088", null ],
-    [ "KilledUnit", "d0/dd2/a19931.html#a4bd3e45b45660311d7510f58a1850648", null ],
-    [ "MoveInLineOfSight", "d0/dd2/a19931.html#a10b2ca39887e906e6e1e33df82afc1da", null ],
-    [ "Reset", "d0/dd2/a19931.html#a6fd78f4f45b9f2104acc481fb0f2763f", null ],
-    [ "UpdateAI", "d0/dd2/a19931.html#abf761c7cda4031c31354d8c8d42963e0", null ],
-    [ "events", "d0/dd2/a19931.html#ae86ad4fcc57cc1137411c881355f2f51", null ],
-    [ "pInstance", "d0/dd2/a19931.html#adc9461ae5334634a9140f338547688b4", null ]
+    [ "instance_eye_of_eternity", "d0/dd2/a19931.html#a8b8bccd4969d18cf0c56742c65150ef1", null ],
+    [ "CheckAchievementCriteriaMeet", "d0/dd2/a19931.html#ae2cbbc353f1dfcb24346fb707b15e19d", null ],
+    [ "GetGuidData", "d0/dd2/a19931.html#a9a8a000c1f3a4139e280c7b20711dbcc", null ],
+    [ "OnCreatureCreate", "d0/dd2/a19931.html#a72ede46385cd3f4d36e360ed67d5634f", null ],
+    [ "OnGameObjectCreate", "d0/dd2/a19931.html#a276b14a880ac762439213f85b17c5b8b", null ],
+    [ "OnPlayerEnter", "d0/dd2/a19931.html#a1f525d686ec2447a0aa9c2b9631b2e2f", null ],
+    [ "ProcessEvent", "d0/dd2/a19931.html#a1408e66a14a7af228d7dfa40d09133f7", null ],
+    [ "SetBossState", "d0/dd2/a19931.html#a1d4ea255b6f65abd63a69e04ec43ab90", null ],
+    [ "SetData", "d0/dd2/a19931.html#a361bf36921e723ff38005d43be1c900b", null ],
+    [ "VortexHandling", "d0/dd2/a19931.html#aa413a00eeba3fa864c104b6475b72d7c", null ],
+    [ "_pokeAchievementValid", "d0/dd2/a19931.html#ab2d2e6d8f1117cf91646dd2634dc6014", null ],
+    [ "_vortexTriggers", "d0/dd2/a19931.html#a21b0f26e2bf09d875b3708c594e652bc", null ]
 ];

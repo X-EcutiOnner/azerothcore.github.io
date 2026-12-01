@@ -1,8 +1,6 @@
 var a15483 =
 [
-    [ "Load", "dd/d3b/a15483.html#a59e8723d8b73f45075db47e1e09e15fb", null ],
-    [ "PeriodicTick", "dd/d3b/a15483.html#ae4761ac3bce02903a7266511d80503f9", null ],
-    [ "PrepareAuraScript", "dd/d3b/a15483.html#a7bacc1ebd4b98e5e43b74e13471b2063", null ],
-    [ "Register", "dd/d3b/a15483.html#acc4db638e0d858085dc3fb2d6b45f7ec", null ],
-    [ "_ticks", "dd/d3b/a15483.html#ab858e9f6505fa32cc7325087d29fee8b", null ]
+    [ "npc_cos_chromie_start", "dd/d3b/a15483.html#ae8f810af1e593ad16958049f6ad19616", null ],
+    [ "OnGossipSelect", "dd/d3b/a15483.html#a80db05062f24dd2d5bc0bb6996cf8a30", null ],
+    [ "OnQuestAccept", "dd/d3b/a15483.html#a81ff4586ca64f198748aa84e1ffd9018", null ]
 ];

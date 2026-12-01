@@ -1,6 +1,6 @@
 var a22227 =
 [
-    [ "npc_black_knight_graveyardAI", "da/da1/a22231.html", "da/da1/a22231" ],
-    [ "npc_black_knight_graveyard", "dc/d51/a22227.html#a2ce61ba254916f1f8b7a7658f96b67d5", null ],
-    [ "GetAI", "dc/d51/a22227.html#aab382cd1b7561c0db9c9f4c81247e540", null ]
+    [ "npc_attracted_reef_bullAI", "da/da1/a22231.html", "da/da1/a22231" ],
+    [ "npc_attracted_reef_bull", "dc/d51/a22227.html#acd0ade9e7ce5492c11be0b3f2696418e", null ],
+    [ "GetAI", "dc/d51/a22227.html#af705e2768cd41c955af7f944c670ac85", null ]
 ];

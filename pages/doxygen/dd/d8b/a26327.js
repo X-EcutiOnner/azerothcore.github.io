@@ -1,6 +1,6 @@
 var a26327 =
 [
-    [ "HandleDummy", "dd/d8b/a26327.html#aeda7eba9ab0b80b549976a4db6e9712c", null ],
-    [ "PrepareSpellScript", "dd/d8b/a26327.html#a251e93768ff684d1586286ce040a611b", null ],
-    [ "Register", "dd/d8b/a26327.html#ad1d4fa3d7bda8f4354325cc4df623b65", null ]
+    [ "HandleProc", "dd/d8b/a26327.html#aa333d52d905e722554d8d61c4b9cb656", null ],
+    [ "PrepareAuraScript", "dd/d8b/a26327.html#aac4320b061d627e4ffef737d2e858ef3", null ],
+    [ "Register", "dd/d8b/a26327.html#ad58fea9afa6a3596437a324ec525982e", null ]
 ];

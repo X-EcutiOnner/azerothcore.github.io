@@ -1,5 +1,4 @@
 var a30231 =
 [
-    [ "height", "d1/dae/a30231.html#a9ee8f132a89d37d9b202c7f49d2c3a49", null ],
-    [ "light", "d1/dae/a30231.html#a53c2edf09fb56334d1c3621d3630de5d", null ]
+    [ "MakeConfig", "d1/dae/a30231.html#a4497365ace6ba22681024b5d3cb745c8", null ]
 ];

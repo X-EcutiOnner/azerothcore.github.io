@@ -1,5 +1,6 @@
 var a23283 =
 [
-    [ "PrepareSpellScript", "d1/d0d/a23283.html#a0482d714ce0b4cfd81b2fc7fa8c87f0d", null ],
-    [ "Register", "d1/d0d/a23283.html#a7aa83bfd512ee0ff839f61bafe6dd27b", null ]
+    [ "npc_supremus_punch_invisible_stalker", "d1/d0d/a23283.html#add7d0e711ef02a16ef58d90cfc8ee733", null ],
+    [ "IsSummonedBy", "d1/d0d/a23283.html#a2220bc31f2ef91a154a9a4eae38aa14b", null ],
+    [ "UpdateAI", "d1/d0d/a23283.html#a90ecfe4257ef77a6d6a200a2f017c51a", null ]
 ];

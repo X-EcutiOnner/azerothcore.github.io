@@ -1,11 +1,10 @@
 var a29707 =
 [
-    [ "IsAvailable", "d6/d7f/a29707.html#adfebd7a162ebae8396669de031c768a6", null ],
-    [ "operator bool", "d6/d7f/a29707.html#ac25d4bb270c805b8ea2a6e0b4b6b2e74", null ],
-    [ "operator*", "d6/d7f/a29707.html#a24733bf06b4a91abcf4945aa5303a275", null ],
-    [ "operator->", "d6/d7f/a29707.html#ad0ddd6fe7451f2b968db3a7d7a93b342", null ],
-    [ "SecretMgr", "d6/d7f/a29707.html#af098c138ad828545a3dfb1870ad4c2fb", null ],
-    [ "lock", "d6/d7f/a29707.html#aff5ea87e5a7dbfdf5bd38400997f2c40", null ],
-    [ "state", "d6/d7f/a29707.html#a8738c28fd3c71a08c8ef3fb02b4c455b", null ],
-    [ "value", "d6/d7f/a29707.html#a16b48eb9b384f6ab8c6996b38f559825", null ]
+    [ "ID", "d6/d7f/a29707.html#a090069d13cbbcc5762ecca600c506492", null ],
+    [ "map_id", "d6/d7f/a29707.html#a685931e2a361f9e0fc81c004c7467d19", null ],
+    [ "MountCreatureID", "d6/d7f/a29707.html#ab59ab7e8b302ac8858bfd67bc10d803f", null ],
+    [ "name", "d6/d7f/a29707.html#ae00db3ea736c3a470f6f0690c178e758", null ],
+    [ "x", "d6/d7f/a29707.html#a7cbd40848094fa367862d653b0f7170d", null ],
+    [ "y", "d6/d7f/a29707.html#a9380befd45cab3104003b2487464bd71", null ],
+    [ "z", "d6/d7f/a29707.html#a2e6ce98f7c96ba1469fca8ff3946404a", null ]
 ];

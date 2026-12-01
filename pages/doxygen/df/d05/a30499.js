@@ -1,11 +1,20 @@
 var a30499 =
 [
-    [ "material", "df/d05/a30499.html#a7079e8817a9684602084eb224f2540fc", null ],
-    [ "pos_x", "df/d05/a30499.html#ac4d971cc46506be14716124afbb5ad9c", null ],
-    [ "pos_y", "df/d05/a30499.html#a6cd85f2a674d732e88371ffce5e46077", null ],
-    [ "pos_z", "df/d05/a30499.html#a183ec8ec2d8d30726494c6b3d3b8606a", null ],
-    [ "xtiles", "df/d05/a30499.html#aca34dfa64624cfe04c314c13bbed0062", null ],
-    [ "xverts", "df/d05/a30499.html#aa5ad7ff660f7f0b5ddfd2d186496d928", null ],
-    [ "ytiles", "df/d05/a30499.html#a9901a7e9828ac840bc290b0768831d66", null ],
-    [ "yverts", "df/d05/a30499.html#abf24042b85692cd0df05d65d734dd99e", null ]
+    [ "Record", "df/d05/a30499.html#a51a9cc006bb8530fe76452c1bbe7985c", null ],
+    [ "Record", "df/d05/a30499.html#a51a9cc006bb8530fe76452c1bbe7985c", null ],
+    [ "getByte", "df/d05/a30499.html#ab1897952fa01e930caffa262519645c5", null ],
+    [ "getFloat", "df/d05/a30499.html#a3e6402dcebb5adc1becccdc2bbf39758", null ],
+    [ "getFloat", "df/d05/a30499.html#a3e6402dcebb5adc1becccdc2bbf39758", null ],
+    [ "getInt", "df/d05/a30499.html#a80c4d8d3ae4a5a42ed1dc9a9edcd6747", null ],
+    [ "getInt", "df/d05/a30499.html#a80c4d8d3ae4a5a42ed1dc9a9edcd6747", null ],
+    [ "getString", "df/d05/a30499.html#a268ecb804f3a4c852a898a928a846f0a", null ],
+    [ "getString", "df/d05/a30499.html#a268ecb804f3a4c852a898a928a846f0a", null ],
+    [ "getUInt", "df/d05/a30499.html#ace0215b88ffbaf83c69a82cde51cd45f", null ],
+    [ "getUInt", "df/d05/a30499.html#ace0215b88ffbaf83c69a82cde51cd45f", null ],
+    [ "operator=", "df/d05/a30499.html#a1f7968eeee027251427a7f41dc7f948e", null ],
+    [ "DBCFile", "df/d05/a30499.html#a6c4f02b14caa99337bbe77b30e5615ab", null ],
+    [ "DBCFile::Iterator", "df/d05/a30499.html#a56d48f82a62e25038bf9cf339e608083", null ],
+    [ "Iterator", "df/d05/a30499.html#a9830fc407400559db7e7783cc10a9394", null ],
+    [ "file", "df/d05/a30499.html#adffc3b9545883356dd9bed0a0613a1fe", null ],
+    [ "offset", "df/d05/a30499.html#ae76eb8b329fb6d580aa42484de46c95e", null ]
 ];

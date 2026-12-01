@@ -1,19 +1,10 @@
 var a20047 =
 [
-    [ "boss_bjarngrim", "da/d00/a20047.html#a1bf90864479939ba3f251c38b173e23a", null ],
-    [ "InitializeWaypoints", "da/d00/a20047.html#a87eab2b27b48d98b94a030936722781e", null ],
-    [ "JustDied", "da/d00/a20047.html#a5a1ea3f7825d5a90feabc2b18865e75f", null ],
-    [ "JustEngagedWith", "da/d00/a20047.html#ad150ab7d9837861e8c4673a78978bb11", null ],
-    [ "JustRespawned", "da/d00/a20047.html#ab698e8ea0de311b167d95c01ef1bee69", null ],
-    [ "KilledUnit", "da/d00/a20047.html#abd4d83ebc59cac8cf97fa495d42675f8", null ],
-    [ "RemoveStanceAura", "da/d00/a20047.html#a55a695e27192313c6cbe263a739e669e", null ],
-    [ "Reset", "da/d00/a20047.html#a1f61ac153bb78129c89e6caba7dc7522", null ],
-    [ "RollStance", "da/d00/a20047.html#acd511435f9d77aa4839e1c856382ea51", null ],
-    [ "UpdateEscortAI", "da/d00/a20047.html#ab0c5aea43ef8c40c0af6a336dccd2b97", null ],
-    [ "WaypointReached", "da/d00/a20047.html#a9706ccb196a09fe5f16efb20578f83f0", null ],
-    [ "WaypointReached", "da/d00/a20047.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "events", "da/d00/a20047.html#ac72b38eced65a3246b4c83a82caf44cb", null ],
-    [ "m_pInstance", "da/d00/a20047.html#ad72abbd2eaa7d56fd1b409ffd2980d87", null ],
-    [ "m_uiStance", "da/d00/a20047.html#aec11755c71f056c8294a8af1c1084353", null ],
-    [ "summons", "da/d00/a20047.html#a9cacb3d985fb9e4b2501ab4b4334cdab", null ]
+    [ "npc_oculus_drakegiverAI", "da/d00/a20047.html#a4bba380256a0ede70b8d90611249b444", null ],
+    [ "MovementInform", "da/d00/a20047.html#adc86ecd4ed7b4b7b42968a0e09fa29a0", null ],
+    [ "UpdateAI", "da/d00/a20047.html#a652a8c364687d51de62356964f6f33f9", null ],
+    [ "m_pInstance", "da/d00/a20047.html#a04e43a623d16b4cf8d80552d649d90ca", null ],
+    [ "moved", "da/d00/a20047.html#a069e202a84d99cd757862bd1a43b5562", null ],
+    [ "resetPosition", "da/d00/a20047.html#a8ef6c480846d08d8a6225a7124320cbf", null ],
+    [ "timer", "da/d00/a20047.html#a461b45ab959e71699cf1543ecbcbd91f", null ]
 ];

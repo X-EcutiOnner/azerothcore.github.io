@@ -1,6 +1,6 @@
 var a22155 =
 [
-    [ "HandleScriptEffect", "d0/d54/a22155.html#a0d6a2eda99d95b1ee3403d8c63415800", null ],
-    [ "PrepareSpellScript", "d0/d54/a22155.html#a68920ab07d955763e8a627e6cb35638c", null ],
-    [ "Register", "d0/d54/a22155.html#a918cf6968f6eec5a4025324bd7f78747", null ]
+    [ "npc_ravenous_worgAI", "da/d6e/a22159.html", "da/d6e/a22159" ],
+    [ "npc_ravenous_worg", "d0/d54/a22155.html#ad7f8da1c82072367fe4a537620df9ac0", null ],
+    [ "GetAI", "d0/d54/a22155.html#ac966ae31d3a86c9435b14d9f50a5f4cb", null ]
 ];

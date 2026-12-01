@@ -1,6 +1,7 @@
 var a18375 =
 [
-    [ "npc_volatile_oozeAI", "da/deb/a18379.html", "da/deb/a18379" ],
-    [ "npc_volatile_ooze", "db/d68/a18375.html#a22847e44812a0b13b92cfcca3a70204e", null ],
-    [ "GetAI", "db/d68/a18375.html#a66b4918c14d90d5550ddc8dbe90c2e01", null ]
+    [ "npc_coldflameAI", "db/d68/a18375.html#a2a8420b79357f7a2167dddbd68ec8bc0", null ],
+    [ "IsSummonedBy", "db/d68/a18375.html#a1a330428ac8f17dc673fb1ae4d57035a", null ],
+    [ "UpdateAI", "db/d68/a18375.html#a5a847ae7c15b309cb1393b6d16a6e220", null ],
+    [ "events", "db/d68/a18375.html#af3b7d4ca1b268fe0d786eee83c0a3596", null ]
 ];

@@ -1,6 +1,5 @@
 var a15267 =
 [
-    [ "FilterTargets", "d4/d25/a15267.html#a45b0713b2942199bf0e19752fe765aac", null ],
-    [ "PrepareSpellScript", "d4/d25/a15267.html#a7f7177d7754a99743202f69a0342f587", null ],
-    [ "Register", "d4/d25/a15267.html#a27b432d8571d48c3f5fb025bbbd29271", null ]
+    [ "achievement_pb_terokkar_turkey_time", "d4/d25/a15267.html#a68e536379b04e060f44819c9831766c2", null ],
+    [ "OnCheck", "d4/d25/a15267.html#a8e6b82b95974ec27fd578481a1a23ae0", null ]
 ];

@@ -1,6 +1,8 @@
 var a27243 =
 [
-    [ "CheckProc", "d1/d25/a27243.html#aa9cf64a1965bd7924ce5a9c639d85fb3", null ],
-    [ "PrepareAuraScript", "d1/d25/a27243.html#a87d2959523a306f85c69aa5a7a5b3de5", null ],
-    [ "Register", "d1/d25/a27243.html#a9dee4c4568f36f82b82148cb847d50ca", null ]
+    [ "CheckProc", "d1/d25/a27243.html#a0c649a70d0413fd24f29d3f2a03d3b4b", null ],
+    [ "HandleProc", "d1/d25/a27243.html#ae9e9ef38c6cdf57eccbeafb9f8c5cac0", null ],
+    [ "PrepareAuraScript", "d1/d25/a27243.html#adc8f29fd41def510195365f40fd5340b", null ],
+    [ "Register", "d1/d25/a27243.html#add7ed115ee403870f46e25614fac3840", null ],
+    [ "Validate", "d1/d25/a27243.html#aa9e341cbf35a4a6c2f42f55a216241b8", null ]
 ];

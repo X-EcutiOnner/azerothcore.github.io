@@ -1,8 +1,6 @@
 var a06415 =
 [
-    [ "ArcherAI", "dc/d32/a06415.html#a113c138958054716182c15ee9f2b47da", null ],
-    [ "AttackStart", "dc/d32/a06415.html#adc79f7ead63ecaf8fed9ea4f81d27f76", null ],
-    [ "Permissible", "dc/d32/a06415.html#ac5b3d144b0d71a5e527d53f33c3d31cc", null ],
-    [ "UpdateAI", "dc/d32/a06415.html#aa6e072e239549d337de61670a05eb6f8", null ],
-    [ "m_minRange", "dc/d32/a06415.html#ab449efcd81769888ff8d8bc5f348cbe7", null ]
+    [ "DirectoryEntry", "dc/d32/a06415.html#a02538aefc1b014b60957d4c67793000f", null ],
+    [ "path", "dc/d32/a06415.html#aca34dff6659f2da63f31e12bb41cf3d0", null ],
+    [ "state", "dc/d32/a06415.html#aeddd31e8fbb23e54549e985f09c4ea96", null ]
 ];

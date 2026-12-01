@@ -1,9 +1,8 @@
 var a27895 =
 [
-    [ "CheckCast", "dd/db5/a27895.html#a846862b62f5750801cd804133f290d5d", null ],
-    [ "HandleDummy", "dd/db5/a27895.html#aa56609d3c75a69fb62e302622fd11c3c", null ],
-    [ "Load", "dd/db5/a27895.html#acec7437ba80e4ae491020448a36e4559", null ],
-    [ "PrepareSpellScript", "dd/db5/a27895.html#ab5e281028c009a4b317111de9a0a17e3", null ],
-    [ "Register", "dd/db5/a27895.html#a865fa526f2131703a668e113ba0d7849", null ],
-    [ "Validate", "dd/db5/a27895.html#a6c6dee3de2c54536765cfdd97f4fd0c0", null ]
+    [ "CheckProc", "dd/db5/a27895.html#addcb648b62f4503f090c248b8d97eb4e", null ],
+    [ "HandleProc", "dd/db5/a27895.html#ad37f40743c1435df6e89187e2677a3f8", null ],
+    [ "PrepareAuraScript", "dd/db5/a27895.html#ac1f447ca57dd6410d9c8686c7c2b7b2a", null ],
+    [ "Register", "dd/db5/a27895.html#a9b8c97a29af60ec4a72d2ea85f5c08c4", null ],
+    [ "Validate", "dd/db5/a27895.html#afec1afc80df1793d98371609e31b1401", null ]
 ];

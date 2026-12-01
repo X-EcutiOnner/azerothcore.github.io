@@ -1,5 +1,6 @@
 var a11119 =
 [
-    [ "GuildGetInfo", "df/d51/a11119.html#a585a6a49fe9747d5044ac185f1236cf5", null ],
-    [ "Read", "df/d51/a11119.html#aa2b107f35fcf348fb7f84c2971c5fa00", null ]
+    [ "ShowingCloak", "df/d51/a11119.html#ac8fcfe92c148787a07b77d0b9ebb45cb", null ],
+    [ "Read", "df/d51/a11119.html#ad72ae43efc070655aa078d9985369442", null ],
+    [ "ShowCloak", "df/d51/a11119.html#aa9eda46557031d67b4a675bd998e5b7d", null ]
 ];

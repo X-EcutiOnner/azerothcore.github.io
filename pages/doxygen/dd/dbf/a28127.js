@@ -1,6 +1,6 @@
 var a28127 =
 [
-    [ "HandleProc", "dd/dbf/a28127.html#a72d56ccc2c6f0337fa68c2759d90c5d6", null ],
-    [ "PrepareAuraScript", "dd/dbf/a28127.html#a49a96d3aa0220b4ec77fb1a384826614", null ],
-    [ "Register", "dd/dbf/a28127.html#adf0852d1aad8097143df205a66a49f2f", null ]
+    [ "HandleOnHit", "dd/dbf/a28127.html#a94893e6dd048f0028540e5ce15ed7b1d", null ],
+    [ "PrepareSpellScript", "dd/dbf/a28127.html#a999b019665dec9b0690a1019be428072", null ],
+    [ "Register", "dd/dbf/a28127.html#ab21c47d1918a9e29ebe7b041421deaf7", null ]
 ];

@@ -1,5 +1,7 @@
 var a29711 =
 [
-    [ "type", "d2/d1e/a29711.html#af749459df7757d1bab17a54be813f6b6", null ],
-    [ "_type", "d2/d1e/a29711.html#ab0344571616786baef4511c647a3abea", null ]
+    [ "from", "d2/d1e/a29711.html#a8e87b02059c2c1e4b1dd2760c99cb004", null ],
+    [ "ID", "d2/d1e/a29711.html#a4375feed48ce5ac7291dced992c9bbf4", null ],
+    [ "price", "d2/d1e/a29711.html#a44fc4c13d3426fcbc7b1108e513973de", null ],
+    [ "to", "d2/d1e/a29711.html#a6b24cdac137b2b8d9472b5d1aca4178f", null ]
 ];

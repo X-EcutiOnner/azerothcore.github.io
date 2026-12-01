@@ -1,7 +1,10 @@
 var a09975 =
 [
-    [ "RaidCheck", "d7/d52/a09975.html#ad8c3717b9a645c7806c8c027a8d90ef5", null ],
-    [ "operator()", "d7/d52/a09975.html#a0c076b737e8e1eacb9aab0981ff66f51", null ],
-    [ "_compare", "d7/d52/a09975.html#a5fffdd5901fb03c5e9a9adfb58e3d759", null ],
-    [ "_equals", "d7/d52/a09975.html#a7d253c94403bd50012722a9a9b113c3a", null ]
+    [ "NearestCreatureEntryWithLiveStateInObjectRangeCheck", "d7/d52/a09975.html#aa9f15d071efe7ca7bb975489fec2afbd", null ],
+    [ "NearestCreatureEntryWithLiveStateInObjectRangeCheck", "d7/d52/a09975.html#a1e25384d08beeee84d83e401f5a5a565", null ],
+    [ "operator()", "d7/d52/a09975.html#abc2ab6f33a6a58a6e692cc32e8139839", null ],
+    [ "i_alive", "d7/d52/a09975.html#a7a01388f86d25fa0728d94c6e1a7f752", null ],
+    [ "i_entry", "d7/d52/a09975.html#ae2bf2c0a0f431f5de445fbee26b60a57", null ],
+    [ "i_obj", "d7/d52/a09975.html#aa0340c79c37f3494b01c52f034705aa4", null ],
+    [ "i_range", "d7/d52/a09975.html#a695af00612b17e0182ad76a5c3be2356", null ]
 ];

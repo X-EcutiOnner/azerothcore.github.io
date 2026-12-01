@@ -1,11 +1,10 @@
 var a08875 =
 [
-    [ "MovableMapObject", "d3/d35/a08875.html#ad9f4cb74c55993cfdfc5895aefc33cfb", null ],
-    [ "GetCurrentCell", "d3/d35/a08875.html#a6d7d87cff5f00f3b370584675caf7870", null ],
-    [ "SetCurrentCell", "d3/d35/a08875.html#a4caa8c9e50452bff413dec06bf80b84c", null ],
-    [ "Map", "d3/d35/a08875.html#ad2f32e921244459f7cc6d50355429cc6", null ],
-    [ "ObjectGridLoader", "d3/d35/a08875.html#a9551c85ae0e43e4d212225c643da2262", null ],
-    [ "RandomMovementGenerator", "d3/d35/a08875.html#a260ebfc53c9406bc0356c553822d8ab2", null ],
-    [ "_currentCell", "d3/d35/a08875.html#a529db8859c0c9713bcc2f62459bbcc9f", null ],
-    [ "_moveState", "d3/d35/a08875.html#a6782d8e3dc7de58ef83a83cf0a355e43", null ]
+    [ "GameObjectData", "d3/d35/a08875.html#aaef16c60fee2c9c6a309cfe14f02c0fe", null ],
+    [ "animprogress", "d3/d35/a08875.html#aadec9e3088063532fd879fdaad3c3d74", null ],
+    [ "artKit", "d3/d35/a08875.html#a4e5d0f2b99f1bd87aa22c943594ce355", null ],
+    [ "go_state", "d3/d35/a08875.html#ae8c523cb24a55fcde5d8caac3f82dfd5", null ],
+    [ "id", "d3/d35/a08875.html#ae12c8c5e7b3c848a57960e4c51d76e84", null ],
+    [ "rotation", "d3/d35/a08875.html#a81da3cac2ac1a3cf71579b1da6873fe9", null ],
+    [ "spawntimesecs", "d3/d35/a08875.html#a6afeb167bb136c3ddabcc350007788db", null ]
 ];

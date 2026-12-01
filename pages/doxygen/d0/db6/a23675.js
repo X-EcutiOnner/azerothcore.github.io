@@ -1,7 +1,10 @@
 var a23675 =
 [
-    [ "HandleScriptEffect", "d0/db6/a23675.html#a534bf39998813f06c48bc920e4666692", null ],
-    [ "PrepareSpellScript", "d0/db6/a23675.html#a5892f20a0704596cb70a995a73846368", null ],
-    [ "Register", "d0/db6/a23675.html#a1176b4e4ad488a3b6b38ff4b8c955d64", null ],
-    [ "Validate", "d0/db6/a23675.html#af618314a13013eaf9f36b30047de0878", null ]
+    [ "boss_warlord_kalithresh", "d0/db6/a23675.html#afcf2288fbea2d5010c41344ce0247559", null ],
+    [ "JustDied", "d0/db6/a23675.html#a1947562aa9dafea371e2f2da824a3f65", null ],
+    [ "JustEngagedWith", "d0/db6/a23675.html#a787da418ddfd03e10766fdbbe19e42c8", null ],
+    [ "KilledUnit", "d0/db6/a23675.html#a06855288497f5335a236867ef681d3f8", null ],
+    [ "MoveInLineOfSight", "d0/db6/a23675.html#a544da19b6c3a6f159ed6b1639def1071", null ],
+    [ "Reset", "d0/db6/a23675.html#a89e3bac7eeb3a77e0a7a22d8de9f1024", null ],
+    [ "_introDone", "d0/db6/a23675.html#a8e07118bb6fa249178cc081e2b393d2d", null ]
 ];

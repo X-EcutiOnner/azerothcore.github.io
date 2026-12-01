@@ -1,8 +1,9 @@
 var a09819 =
 [
-    [ "FriendlyMissingBuffInRange", "d6/d42/a09819.html#a628fe94ce054a868977ef2a981bc5d6c", null ],
-    [ "operator()", "d6/d42/a09819.html#a6dce8a1248ebb4f3e57cd12a3d94b7b9", null ],
-    [ "i_obj", "d6/d42/a09819.html#aba43edf48b2b0184b52143707c3531f4", null ],
-    [ "i_range", "d6/d42/a09819.html#a54ba98f393a8bdf710f6bd65abee526c", null ],
-    [ "i_spell", "d6/d42/a09819.html#a7f34521e8789a1e1dabb867ed82ff438", null ]
+    [ "CreatureLastSearcher", "d6/d42/a09819.html#a422c7a5a2cd4e93f7b0ad31cc4c6555d", null ],
+    [ "Visit", "d6/d42/a09819.html#ae6774df4ffff18cd4f3b4c07724db4f4", null ],
+    [ "Visit", "d6/d42/a09819.html#a08635cefbba5dca34734569816d2edb8", null ],
+    [ "i_check", "d6/d42/a09819.html#a2b9afe2c43af6e68f7fa5ba661790ef9", null ],
+    [ "i_object", "d6/d42/a09819.html#ab8a14acb8d0fc9835d1325430fa1a367", null ],
+    [ "i_phaseMask", "d6/d42/a09819.html#a9dd25e3437e1c1e5e4c8d68ab3548500", null ]
 ];

@@ -1,6 +1,8 @@
 var a14427 =
 [
-    [ "cooldown", "db/d6e/a14427.html#aaf4772a0ac55280355e61d8c50198b3f", null ],
-    [ "spell", "db/d6e/a14427.html#a00ee3238030686e1cc66562f7cefb27a", null ],
-    [ "target", "db/d6e/a14427.html#a16e54dbd059baac1b6e7229621339d83", null ]
+    [ "npc_varian_wrynnAI", "d0/df5/a14431.html", "d0/df5/a14431" ],
+    [ "npc_varian_wrynn", "db/d6e/a14427.html#a1dd8e4664da693f3e4ecdd4581b96c87", null ],
+    [ "GetAI", "db/d6e/a14427.html#aa5aa46f24a128e84ac2a837c012b2e02", null ],
+    [ "OnGossipHello", "db/d6e/a14427.html#a95f6ff3f2a7db807b278d019e187ddec", null ],
+    [ "OnGossipSelect", "db/d6e/a14427.html#a65d02bafebe9c5a45d707f8990d680a3", null ]
 ];

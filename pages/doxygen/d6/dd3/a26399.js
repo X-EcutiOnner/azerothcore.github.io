@@ -1,6 +1,7 @@
 var a26399 =
 [
-    [ "OnPeriodic", "d6/dd3/a26399.html#a3368e8fad4a5ecd242056da38ad8f23a", null ],
-    [ "PrepareAuraScript", "d6/dd3/a26399.html#ad3d091510685ebc2d87aadb658cacf58", null ],
-    [ "Register", "d6/dd3/a26399.html#a9552ba0f4c18623b6b00ababa034942c", null ]
+    [ "HandleDummy", "d6/dd3/a26399.html#aec0b2ad3b10f2ccbc755cf7278a5ed46", null ],
+    [ "PrepareSpellScript", "d6/dd3/a26399.html#ac1ba0d23cbf805c234ac9d898f6bab85", null ],
+    [ "Register", "d6/dd3/a26399.html#afd1588dc55730c52a922f37e60ec134a", null ],
+    [ "Validate", "d6/dd3/a26399.html#aaed3ba3d986173b5941e048370d5ebe2", null ]
 ];

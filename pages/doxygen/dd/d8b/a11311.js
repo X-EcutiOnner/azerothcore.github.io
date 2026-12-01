@@ -1,6 +1,5 @@
 var a11311 =
 [
-    [ "GuildSetGuildMaster", "dd/d8b/a11311.html#ae6ca07252de719cc506042c8d3e8285e", null ],
-    [ "Read", "dd/d8b/a11311.html#a94f16e55a840c7cba991a119af5d8263", null ],
-    [ "NewMasterName", "dd/d8b/a11311.html#a02f37610492c75373266bb93000adcbf", null ]
+    [ "GuildLeave", "dd/d8b/a11311.html#a6a09ab5c50b7185a91e76f428e28f402", null ],
+    [ "Read", "dd/d8b/a11311.html#a0ea07ca846a92b5357276b5868d98e5f", null ]
 ];

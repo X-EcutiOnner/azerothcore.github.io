@@ -1,9 +1,18 @@
 var a12683 =
 [
-    [ "send_commandscript", "d7/d81/a12683.html#a3aa5d7cc0b5dcd4875e99dfd6f3dbdde", null ],
-    [ "GetCommands", "d7/d81/a12683.html#a2dc60c8c414c9131b4cda1ff82f7beed", null ],
-    [ "HandleSendItemsCommand", "d7/d81/a12683.html#a7ffcd07e0ad08be2eb8a1ebac0fec717", null ],
-    [ "HandleSendMailCommand", "d7/d81/a12683.html#a5ad6f9387c6fb00bf536629c760ba374", null ],
-    [ "HandleSendMessageCommand", "d7/d81/a12683.html#a91017e6171ac9e4dfff6c2036228de47", null ],
-    [ "HandleSendMoneyCommand", "d7/d81/a12683.html#a1b1e995a2854e338866527ee9634d544", null ]
+    [ "learn_commandscript", "d7/d81/a12683.html#a7ef51367ab7ab1c360390ff5552c0f51", null ],
+    [ "GetCommands", "d7/d81/a12683.html#a8c8f73f3c1d5dbddd5a3d2e89ea326d8", null ],
+    [ "HandleLearnAllCraftsCommand", "d7/d81/a12683.html#ae25064fa03d022277a368f52a17e5b70", null ],
+    [ "HandleLearnAllDefaultCommand", "d7/d81/a12683.html#a985d2a10f01808c4bff2922b1530e911", null ],
+    [ "HandleLearnAllGMCommand", "d7/d81/a12683.html#a88e28ec43968c5a8b0bfd1f190d89a98", null ],
+    [ "HandleLearnAllLangCommand", "d7/d81/a12683.html#aaf4d779b47511db72727fe44fb1bbd2d", null ],
+    [ "HandleLearnAllMyClassCommand", "d7/d81/a12683.html#a956716b7743dfc6de922b0badf40aeda", null ],
+    [ "HandleLearnAllMyPetTalentsCommand", "d7/d81/a12683.html#a2a7cc02eb4417907b50d49bab39110cf", null ],
+    [ "HandleLearnAllMyQuestSpells", "d7/d81/a12683.html#af7393dfd87f9742cfc7220896c4eeb1b", null ],
+    [ "HandleLearnAllMyTalentsCommand", "d7/d81/a12683.html#aaa19e92798ac56355a95e625ead56556", null ],
+    [ "HandleLearnAllMyTrainerSpellsCommand", "d7/d81/a12683.html#a1e08e9289a6dccde021f3712db106c64", null ],
+    [ "HandleLearnAllRecipesCommand", "d7/d81/a12683.html#a44b538a1031ad69bec762f1a791cf11f", null ],
+    [ "HandleLearnCommand", "d7/d81/a12683.html#ab59da6873596596ee84509cb0060e760", null ],
+    [ "HandleLearnSkillRecipesHelper", "d7/d81/a12683.html#ae8bd0389415fdeb70d369b694b953619", null ],
+    [ "HandleUnLearnCommand", "d7/d81/a12683.html#a2dc980af9662b3b1c783e3603732ca01", null ]
 ];

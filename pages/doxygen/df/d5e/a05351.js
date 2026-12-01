@@ -1,5 +1,6 @@
 var a05351 =
 [
-    [ "clear", "df/d5e/a05351.html#a69bc508845bc35319a6d8c51e562a5f9", null ],
-    [ "createOrGetVMapMgr", "df/d5e/a05351.html#a80f01f24b27dd7a5a795c193d0816624", null ]
+    [ "node", "df/d5e/a05351.html#a5b76f0ea514d55ed9ba8ea6c4bdf7491", null ],
+    [ "tfar", "df/d5e/a05351.html#ad53b746617dd5a46930dae493d7488d9", null ],
+    [ "tnear", "df/d5e/a05351.html#a938ca2ace2aa498abdda93ee824b6f09", null ]
 ];

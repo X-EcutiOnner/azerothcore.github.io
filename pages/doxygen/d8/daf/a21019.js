@@ -1,7 +1,14 @@
 var a21019 =
 [
-    [ "npc_xt_void_zone", "d8/daf/a21019.html#ac392b70098ff8a486d1eb42c4dcd1551", null ],
-    [ "Reset", "d8/daf/a21019.html#a72b02a51f71370f83b58d3fdb32dccd2", null ],
-    [ "UpdateAI", "d8/daf/a21019.html#a7b49046e49cdf6b94ed6368197daeace", null ],
-    [ "_scheduler", "d8/daf/a21019.html#acfd9e9a23c88e74ad96a14f8fb560612", null ]
+    [ "boss_thorim_start_npcs", "d8/daf/a21019.html#a3ed7da48fc86ea00124181bb943a778d", null ],
+    [ "DamageTaken", "d8/daf/a21019.html#a4821ee0619dac4cdcd9434f57d83f0c9", null ],
+    [ "JustEngagedWith", "d8/daf/a21019.html#a636dd7264dd01aa5fc3c69af17425103", null ],
+    [ "JustReachedHome", "d8/daf/a21019.html#a1a297f2937ab9ca9a13de939ba6f6522", null ],
+    [ "Reset", "d8/daf/a21019.html#a37092466e579fe54a1dffe2ae0a2f689", null ],
+    [ "SetGUID", "d8/daf/a21019.html#aed0b8ed5c502b47e7274af920b9e927b", null ],
+    [ "StartMockBattle", "d8/daf/a21019.html#aa5566eb0feda227eb150ffe61fc3c67d", null ],
+    [ "UpdateAI", "d8/daf/a21019.html#a7cca60ceab19727e68fcd4a3629978c4", null ],
+    [ "_isCaster", "d8/daf/a21019.html#aa3c48c6d8d548cb39a6c7eea8f807dde", null ],
+    [ "_playerAttack", "d8/daf/a21019.html#ab1bf0c011692377fc591610c5131d5e2", null ],
+    [ "events", "d8/daf/a21019.html#affdeecbfa6bb62659c4a2f5ef1d1fafa", null ]
 ];

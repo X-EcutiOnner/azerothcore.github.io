@@ -1,6 +1,7 @@
 var a14571 =
 [
-    [ "OnEffect", "d5/dcb/a14571.html#a50c7e1c65315b5d46749b335e85e15e4", null ],
-    [ "PrepareSpellScript", "d5/dcb/a14571.html#ab99c723bb71c5fdd844898eaf21cc520", null ],
-    [ "Register", "d5/dcb/a14571.html#a892faa83f748d36c9c8638a12ac7f2aa", null ]
+    [ "npc_zuljin_vortex", "d5/dcb/a14571.html#af3af996adc0a0dba4af992234f8356fb", null ],
+    [ "ChangeToNewPlayer", "d5/dcb/a14571.html#ab353794ef978151999fdd2294783e757", null ],
+    [ "Reset", "d5/dcb/a14571.html#a1331e714c5cafdc32033e73b6f3169aa", null ],
+    [ "UpdateAI", "d5/dcb/a14571.html#a1ae6a08fe247e7bc812ed4f5ffebc519", null ]
 ];

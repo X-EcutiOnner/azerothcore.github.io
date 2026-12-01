@@ -1,6 +1,7 @@
 var a26699 =
 [
-    [ "CalculateAmount", "df/d14/a26699.html#a3491a0a1d2f00f76730ddc53a66c8179", null ],
-    [ "PrepareAuraScript", "df/d14/a26699.html#a667883298cee173af941cfc07022f318", null ],
-    [ "Register", "df/d14/a26699.html#a22514461b79f736e3ab595fa7fb48b68", null ]
+    [ "HandleProc", "df/d14/a26699.html#adb54fb9014a1a5fffae3cb67fcb924a9", null ],
+    [ "PrepareAuraScript", "df/d14/a26699.html#adfc37ee6f995323b97f75b6c17ad6379", null ],
+    [ "Register", "df/d14/a26699.html#ac30f4c2af665c6589be24e60d3f84dad", null ],
+    [ "Validate", "df/d14/a26699.html#a42b0f4c6259f7b972f600e7c28855d1d", null ]
 ];

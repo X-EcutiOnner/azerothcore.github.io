@@ -1,7 +1,6 @@
 var a15415 =
 [
-    [ "boss_epoch_hunter", "dc/d42/a15415.html#a652d14ebfced39b8164687a713780600", null ],
-    [ "JustDied", "dc/d42/a15415.html#a38d3cbed2ce8f810fd169e0004fd91dc", null ],
-    [ "JustEngagedWith", "dc/d42/a15415.html#a2571f98f36d1271f3911617e0fdfba54", null ],
-    [ "KilledUnit", "dc/d42/a15415.html#a61456e680e9108dd841e83d97536ef1b", null ]
+    [ "instance_mount_hyjal_InstanceMapScript", "de/ddd/a15419.html", "de/ddd/a15419" ],
+    [ "instance_hyjal", "dc/d42/a15415.html#ade946c0fcaa4bad790bfcb4b6ffb6420", null ],
+    [ "GetInstanceScript", "dc/d42/a15415.html#ae6e39933d7cfd6563f6d37636f1c6f68", null ]
 ];

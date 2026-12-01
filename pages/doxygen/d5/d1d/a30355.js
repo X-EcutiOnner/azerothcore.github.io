@@ -1,6 +1,5 @@
 var a30355 =
 [
-    [ "id", "d5/d1d/a30355.html#a5acc1b246a76073e1c97513251a4143d", null ],
-    [ "id", "d5/d1d/a30355.html#aaf844f570afdf7439ae7fbe0bbdc39e7", null ],
-    [ "name", "d5/d1d/a30355.html#ae5d1244981224aed1b7477caedd70175", null ]
+    [ "CalculateSpellTypeMask", "d5/d1d/a30355.html#ad4f136e69c7553ac32b1de047bf73c59", null ],
+    [ "SetUp", "d5/d1d/a30355.html#a57be47f0c3962451b527ffe247dee814", null ]
 ];

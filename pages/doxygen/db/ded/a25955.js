@@ -1,7 +1,7 @@
 var a25955 =
 [
-    [ "OnDummyEffect", "db/ded/a25955.html#a333c11c7ee2821bcc4d74d316f55bf5a", null ],
-    [ "PrepareSpellScript", "db/ded/a25955.html#aa15334f23b837a005a34a12d238fc9d5", null ],
-    [ "Register", "db/ded/a25955.html#a1b83195bdc148434f10a6c1ba3c0af0d", null ],
-    [ "Validate", "db/ded/a25955.html#a359fba1475e52b24635cc8dda51cc922", null ]
+    [ "HandleDummy", "db/ded/a25955.html#a4b23e39151d0bced8bb729435a56352d", null ],
+    [ "Load", "db/ded/a25955.html#aaa341815d71652a13f3ca449af6ac14f", null ],
+    [ "PrepareSpellScript", "db/ded/a25955.html#ac0e7d279312a59dd62d7d91eb3ef82b7", null ],
+    [ "Register", "db/ded/a25955.html#a19a2247cebd2af38a1bd30af213ad633", null ]
 ];

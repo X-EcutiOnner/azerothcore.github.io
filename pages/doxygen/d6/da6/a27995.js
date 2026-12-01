@@ -1,7 +1,9 @@
 var a27995 =
 [
-    [ "HandleProc", "d6/da6/a27995.html#a5046d3b14fcf4260da937032c043fe42", null ],
-    [ "PrepareAuraScript", "d6/da6/a27995.html#abcc31343fd53057e8116b47dd56033c1", null ],
-    [ "Register", "d6/da6/a27995.html#a9a04291ffb75010ccaa46801d06e2080", null ],
-    [ "Validate", "d6/da6/a27995.html#a13ecea64673f78b4b384a411a7aa8ca7", null ]
+    [ "CheckCast", "d6/da6/a27995.html#a441927e0d8d7304030440c19458eb34d", null ],
+    [ "HandleScriptEffect", "d6/da6/a27995.html#a10e9691aa15869c82fba79072a314d7e", null ],
+    [ "PrepareSpellScript", "d6/da6/a27995.html#a90b8ae945aeb85ad6e8a120501288979", null ],
+    [ "Register", "d6/da6/a27995.html#aac95bd6f7409e1ae9d3f9cf0c7212990", null ],
+    [ "Validate", "d6/da6/a27995.html#a00c67b65bcfdeaf56295da6a64689d58", null ],
+    [ "iTypes", "d6/da6/a27995.html#ae852b9df34612c074eab23b025c86870", null ]
 ];

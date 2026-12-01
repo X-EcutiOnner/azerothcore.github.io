@@ -1,5 +1,15 @@
 var a08707 =
 [
-    [ "Description", "df/db3/a08707.html#a4187f2b02014c83bc4f1b3d65d229311", null ],
-    [ "Name", "df/db3/a08707.html#a787ca2c05ddac7ee5c3a5c28a02b8494", null ]
+    [ "AnimationInfo", "df/db3/a08707.html#aa443028e95ae416e09f1acfef0575803", null ],
+    [ "Building", "df/db3/a08707.html#a62dd50c49d4d4cffe0273bb16fb6b7dd", null ],
+    [ "CapturePoint", "df/db3/a08707.html#ab2f5e5262f8b7c2f1ed266fba7484c0d", null ],
+    [ "FishingHole", "df/db3/a08707.html#a4e9da5f2c5b3341a1ecb3c4dfd76dd6f", null ],
+    [ "Health", "df/db3/a08707.html#af70b72663064c9c4b88c93a824f1e14b", null ],
+    [ "MaxHealth", "df/db3/a08707.html#ab606f11596c1dd3d1cf7588346338721", null ],
+    [ "MaxOpens", "df/db3/a08707.html#a07ed76d692ae0af008e2373f3f9fd3e9", null ],
+    [ "OPvPObj", "df/db3/a08707.html#a565624b690fa7fabf21b175548765652", null ],
+    [ "PathProgress", "df/db3/a08707.html#a9e07a147b2be08a78f052e0cdb817111", null ],
+    [ "TargetSearcherCheckType", "df/db3/a08707.html#a45f194976165fc840d8409a36e42175a", null ],
+    [ "Transport", "df/db3/a08707.html#a6750869ae9afe5ffa61cb6e5f1a29d60", null ],
+    [ "Trap", "df/db3/a08707.html#ab0106e6ae1560516a42de913a9129adb", null ]
 ];

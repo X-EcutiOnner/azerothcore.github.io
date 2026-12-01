@@ -1,9 +1,6 @@
 var a28819 =
 [
-    [ "npc_herald_of_the_lich_king", "dd/d90/a28819.html#a62e373796ce4e6509692e6837cdb561f", null ],
-    [ "ChangeZoneEventStatus", "dd/d90/a28819.html#a30c44f2f62badd27b105a55527d40670", null ],
-    [ "DoAction", "dd/d90/a28819.html#a0ae389e7c2b5d380cb58df1cb9453f94", null ],
-    [ "InitializeAI", "dd/d90/a28819.html#a17e1ad9a9107a71697cd9816e5694e40", null ],
-    [ "UpdateAI", "dd/d90/a28819.html#a21a5093a46959f4b69777b63de12c557", null ],
-    [ "UpdateWeather", "dd/d90/a28819.html#a3c6d076171596c9ce472cddda18a42be", null ]
+    [ "npc_injured_patientAI", "db/dec/a28823.html", "db/dec/a28823" ],
+    [ "npc_injured_patient", "dd/d90/a28819.html#a0b7ef214aa1b20df088dee0976c73783", null ],
+    [ "GetAI", "dd/d90/a28819.html#a0c042bb81e684f903d28d7879af99d4a", null ]
 ];

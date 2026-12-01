@@ -1,8 +1,6 @@
 var a26991 =
 [
-    [ "CheckCast", "dc/d10/a26991.html#a5fc226206c08aa65459c144cd5f34c6c", null ],
-    [ "PrepareSpellScript", "dc/d10/a26991.html#a1c0f324c7c2f2799990dcc116edd69cf", null ],
-    [ "Register", "dc/d10/a26991.html#a35239e58eb76c0ffe74e0feee2250fa1", null ],
-    [ "TriggerDebuffs", "dc/d10/a26991.html#a1579b28071e2194625f722a29ded39b8", null ],
-    [ "Validate", "dc/d10/a26991.html#a767853d4b05e055cb32991bfe8c6516a", null ]
+    [ "FilterTargets", "dc/d10/a26991.html#a9ee58cd4e7a0fa59bfb6ef1270d51f21", null ],
+    [ "PrepareSpellScript", "dc/d10/a26991.html#a5992d94317d3da7400d5a9ab115e621e", null ],
+    [ "Register", "dc/d10/a26991.html#a125ce6c8dfdc6419b4409c72f74fcf85", null ]
 ];

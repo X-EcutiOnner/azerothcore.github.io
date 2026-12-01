@@ -1,5 +1,7 @@
 var a27251 =
 [
-    [ "spell_q55_sacred_cleansing", "d1/dd4/a27251.html#a4aa8a16350a7a55706841471fd985ca2", null ],
-    [ "GetSpellScript", "d1/dd4/a27251.html#a50a8f2d777169aaeef88533b66b88fb2", null ]
+    [ "CheckProc", "d1/dd4/a27251.html#adc34c24521c893499c72bc0fe8a946eb", null ],
+    [ "PrepareAuraScript", "d1/dd4/a27251.html#a1e7cf41ceb818d7d234c1b998e7280be", null ],
+    [ "Register", "d1/dd4/a27251.html#a60a2902196abf3239fe6b8f7defcd609", null ],
+    [ "Validate", "d1/dd4/a27251.html#a13e108f88a07f0b46291cdc718022437", null ]
 ];

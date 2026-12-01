@@ -1,23 +1,9 @@
 var a08383 =
 [
-    [ "Lfg5Guids", "d0/dfa/a08383.html#ae3c4d14ffe3bd3824efd53d3e66a5b30", null ],
-    [ "Lfg5Guids", "d0/dfa/a08383.html#a9bb6a28de6b87b5de2de4d78c27eb345", null ],
-    [ "Lfg5Guids", "d0/dfa/a08383.html#aeb018ae41f1ab39481a103c01c96d5de", null ],
-    [ "Lfg5Guids", "d0/dfa/a08383.html#a74e7afce30fb2e2ca99b78df29e6975e", null ],
-    [ "~Lfg5Guids", "d0/dfa/a08383.html#ad956189426a61abf0d9058b5b9f7549e", null ],
-    [ "addRoles", "d0/dfa/a08383.html#a13337aa8eadfc10987ead13ea8209ea5", null ],
-    [ "clear", "d0/dfa/a08383.html#aff9d7632f888db252956bbfaa9dc2f62", null ],
-    [ "empty", "d0/dfa/a08383.html#a14538fb8efd8e177d47dae2d9fca912f", null ],
-    [ "force_insert_front", "d0/dfa/a08383.html#adcd2e3ad9803aefc477af73d6bac86a5", null ],
-    [ "front", "d0/dfa/a08383.html#a822a9a4b5d82e11d34d2c1c22266bc0c", null ],
-    [ "hasGuid", "d0/dfa/a08383.html#adddd27d8a9faefc2ad26c34770d9061c", null ],
-    [ "insert", "d0/dfa/a08383.html#a15c5ff12eba3032c08d1754cee59c850", null ],
-    [ "operator<", "d0/dfa/a08383.html#a151d368b51e6690ba015a5fa0cc4eecc", null ],
-    [ "operator=", "d0/dfa/a08383.html#a7587fc1eb2d53273da399f7120717a5a", null ],
-    [ "operator==", "d0/dfa/a08383.html#ab0ddda51a2126d4ce78235ae1e4d39c4", null ],
-    [ "remove", "d0/dfa/a08383.html#a64308b7b2387017993f4a527ea6d5d9d", null ],
-    [ "size", "d0/dfa/a08383.html#aa92daa0cdace672d751a3f10a8b8a6ff", null ],
-    [ "toString", "d0/dfa/a08383.html#a19fd7ca444d3114e0fc8c46c460e1249", null ],
-    [ "guids", "d0/dfa/a08383.html#a34c689c4c3e7f3754fa5d30cc95f524b", null ],
-    [ "roles", "d0/dfa/a08383.html#a254e125e26aa95f51bf8f226507e71c6", null ]
+    [ "PvPCombatReference", "d0/dfa/a08383.html#a1439519e8f8665e345cd1bd3d28031aa", null ],
+    [ "RefreshTimer", "d0/dfa/a08383.html#ad8d05318d995aca2196c06768695b48e", null ],
+    [ "Update", "d0/dfa/a08383.html#a88d3291f9e29fa72f610b6c2a224fa4a", null ],
+    [ "CombatManager", "d0/dfa/a08383.html#ae013513b37e5f4a92a90f8c59f9291c1", null ],
+    [ "_combatTimer", "d0/dfa/a08383.html#accd9e37fa63f110daebb0086027f8ab6", null ],
+    [ "PVP_COMBAT_TIMEOUT", "d0/dfa/a08383.html#ae7026b02e2701be7a84d6da26bd3a432", null ]
 ];

@@ -1,10 +1,10 @@
 var a13239 =
 [
-    [ "instance_gnomeregan_InstanceMapScript", "d3/dbf/a13239.html#a0080fdf557ad8159a8934dce5b39a535", null ],
-    [ "OnCreatureCreate", "d3/dbf/a13239.html#ac607601becc7fbf4ea9c64d87c93287c", null ],
-    [ "OnGameObjectCreate", "d3/dbf/a13239.html#a0c2f4d615394ef1d6e1b930ed6aff82f", null ],
-    [ "ReadSaveDataMore", "d3/dbf/a13239.html#a85d3db22430a4bac7e01dcfa1a1efb5b", null ],
-    [ "SetData", "d3/dbf/a13239.html#af800a1906c532f61f0299f8aa9359a66", null ],
-    [ "WriteSaveDataMore", "d3/dbf/a13239.html#a1b30829b3c782bb2c52e5da4fa388d5c", null ],
-    [ "_encounters", "d3/dbf/a13239.html#ae19a56e7fdcb2d0204d444cba11b7441", null ]
+    [ "npc_core_rager", "d3/dbf/a13239.html#a91aec4d96359a88ee8ac70b58353d488", null ],
+    [ "DamageTaken", "d3/dbf/a13239.html#a7ad38b40dc33a8c875f11c4143bf9786", null ],
+    [ "Reset", "d3/dbf/a13239.html#a5a565f93e2b60ee0883d740cf751c143", null ],
+    [ "UpdateAI", "d3/dbf/a13239.html#a17466612b59d94d7f2e157d2b716cfe9", null ],
+    [ "instance", "d3/dbf/a13239.html#adb63c559f01ac8da42213bb8ddaf9ce0", null ],
+    [ "mangleTimer", "d3/dbf/a13239.html#a21bb04f15b5ffbfa4ea954922cb917ab", null ],
+    [ "rangeCheckTimer", "d3/dbf/a13239.html#abac888dc4c885921540ba7107d0bd732", null ]
 ];

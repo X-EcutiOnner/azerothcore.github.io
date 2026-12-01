@@ -1,7 +1,7 @@
 var a25659 =
 [
-    [ "OnApply", "d8/d6a/a25659.html#a455a885611978a390cd4bfa76b05f82b", null ],
-    [ "PrepareAuraScript", "d8/d6a/a25659.html#ac8f269db5d77cf38bdfcbcfef75a62ff", null ],
-    [ "Register", "d8/d6a/a25659.html#a4b1a28052f11b47646dafbcd60b9dad8", null ],
-    [ "Validate", "d8/d6a/a25659.html#af1174bbbaab1d170a0dcd030d2f1e990", null ]
+    [ "HandleScript", "d8/d6a/a25659.html#a466db5b8dc15a196d67dfcbef3d810e1", null ],
+    [ "PrepareSpellScript", "d8/d6a/a25659.html#a7909f23da8385abdabb62e5196d88d38", null ],
+    [ "Register", "d8/d6a/a25659.html#aa45c1c80f137dd90b5f0e06e19f09da6", null ],
+    [ "Validate", "d8/d6a/a25659.html#a04e81472bfefb794024e9c4cc0e4d70b", null ]
 ];

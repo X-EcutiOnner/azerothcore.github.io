@@ -1,5 +1,7 @@
 var a28443 =
 [
-    [ "go_sacred_fire_of_life", "d7/d9d/a28443.html#a7f14c8397803f8b21e492ec52c6d81e8", null ],
-    [ "OnGossipHello", "d7/d9d/a28443.html#aaa078fffe5570fa532d27d1c4ea831a7", null ]
+    [ "HandlePeriodic", "d7/d9d/a28443.html#a3da4cc5322f2e34244729fe3b3876482", null ],
+    [ "PrepareAuraScript", "d7/d9d/a28443.html#aab7f5c5bdfdd2b440f59f16ab321765a", null ],
+    [ "Register", "d7/d9d/a28443.html#a53b6067f46912648413fc6d6f107b0d8", null ],
+    [ "Validate", "d7/d9d/a28443.html#aa03222717b3c06316b232a6ac0270ec0", null ]
 ];

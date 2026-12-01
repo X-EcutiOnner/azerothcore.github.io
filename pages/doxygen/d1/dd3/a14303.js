@@ -1,11 +1,9 @@
 var a14303 =
 [
-    [ "npc_valkyr_battle_maiden", "d1/dd3/a14303.html#a718f5058fd6d6f1d27b88991b91ef42e", null ],
-    [ "Reset", "d1/dd3/a14303.html#a98bdd53f82cb30908485de8834106ef8", null ],
-    [ "UpdateAI", "d1/dd3/a14303.html#a981237a3192d65117864daed0ac83197", null ],
-    [ "FlyBackTimer", "d1/dd3/a14303.html#ab6843fb900cebc4659a98837a6d678a7", null ],
-    [ "phase", "d1/dd3/a14303.html#a83cf215a2f4c8fea4c87c4dc43398298", null ],
-    [ "x", "d1/dd3/a14303.html#a26087a56f66a399c4b444a7e226d82f3", null ],
-    [ "y", "d1/dd3/a14303.html#a55eb219c646ecd63b99745792c1c8a03", null ],
-    [ "z", "d1/dd3/a14303.html#af9781f785ebde34cab533cff9cf2b8db", null ]
+    [ "npc_marzon_silent_bladeAI", "d1/dd3/a14303.html#a9f29c3b56e26421dabc2c95b8cd0407e", null ],
+    [ "EnterEvadeMode", "d1/dd3/a14303.html#a0b42596550d045f5ca0096ceee80c0ac", null ],
+    [ "JustEngagedWith", "d1/dd3/a14303.html#a116b3458f342811e378713e6a67f76a6", null ],
+    [ "MovementInform", "d1/dd3/a14303.html#a32201d45f0c19212becb6319a48366f8", null ],
+    [ "Reset", "d1/dd3/a14303.html#a51c2b16c767ce2922564dc9e4048e089", null ],
+    [ "UpdateAI", "d1/dd3/a14303.html#aa6686399b41d32429d530dcc2ec41185", null ]
 ];

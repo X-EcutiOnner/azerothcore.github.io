@@ -1,7 +1,8 @@
 var a15579 =
 [
-    [ "npc_hive_zara_larva", "d3/dc9/a15579.html#a50fb5738d7b0818689216fee0915a0de", null ],
-    [ "JustSummoned", "d3/dc9/a15579.html#a2a1d80f70ae265b1db50e3a7165fa099", null ],
-    [ "MovementInform", "d3/dc9/a15579.html#a6890c58106450d654062f548a80cb42f", null ],
-    [ "_instance", "d3/dc9/a15579.html#aa8333a25c0e184dd75db580b03ef9cb2", null ]
+    [ "Load", "d3/dc9/a15579.html#a59e8723d8b73f45075db47e1e09e15fb", null ],
+    [ "PeriodicTick", "d3/dc9/a15579.html#ae4761ac3bce02903a7266511d80503f9", null ],
+    [ "PrepareAuraScript", "d3/dc9/a15579.html#a7bacc1ebd4b98e5e43b74e13471b2063", null ],
+    [ "Register", "d3/dc9/a15579.html#acc4db638e0d858085dc3fb2d6b45f7ec", null ],
+    [ "_ticks", "d3/dc9/a15579.html#ab858e9f6505fa32cc7325087d29fee8b", null ]
 ];

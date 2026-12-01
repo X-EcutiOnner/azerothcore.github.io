@@ -1,16 +1,8 @@
 var a23147 =
 [
-    [ "npc_akama_shade", "de/dc6/a23147.html#a95e956e162cb88d2814622bc10166ca5", null ],
-    [ "DamageTaken", "de/dc6/a23147.html#a962723ebc58a2b1f813fcc0715f9f2d2", null ],
-    [ "DoAction", "de/dc6/a23147.html#a59619f193d51e3bad05044aad2d96d9a", null ],
-    [ "EnterEvadeMode", "de/dc6/a23147.html#ae2441741caf0b91196469f67a38823bc", null ],
-    [ "JustEngagedWith", "de/dc6/a23147.html#a87df13ee30423c51e50670c535fdf99d", null ],
-    [ "JustSummoned", "de/dc6/a23147.html#a2372d2e64fb36b64f638583409cf9fa8", null ],
-    [ "MovementInform", "de/dc6/a23147.html#a4f1900d16dd36fbb9e573d59cf2176a1", null ],
-    [ "Reset", "de/dc6/a23147.html#a2d8161405dbb97cc1784e3cf49679d25", null ],
-    [ "sGossipSelect", "de/dc6/a23147.html#a8a18c7195f04caed0cf93655f556ad9a", null ],
-    [ "UpdateAI", "de/dc6/a23147.html#af9091eaa02a0967cbc2acb7d0160e5f1", null ],
-    [ "_died", "de/dc6/a23147.html#a1295073fb0f2dc19baeb16ad73ceb1df", null ],
-    [ "_sayLowHealth", "de/dc6/a23147.html#ae068b44aff8c9e4e1b75afab7959fda8", null ],
-    [ "instance", "de/dc6/a23147.html#a590f6a445bcda767c2197da05fc3cb15", null ]
+    [ "HandleAfterCast", "de/dc6/a23147.html#a32928b579ef42f377e911ef27197ed61", null ],
+    [ "HandleDummy", "de/dc6/a23147.html#a2adec08f0cc42cb21e97007b5f1214bc", null ],
+    [ "Load", "de/dc6/a23147.html#ac870bd626367bdc704e63d2f3b061b1f", null ],
+    [ "PrepareSpellScript", "de/dc6/a23147.html#a1f51d5562d5caac8d7d0f71de0051989", null ],
+    [ "Register", "de/dc6/a23147.html#adf8c87e9f6a3fb36bf26ed1c8dbb722f", null ]
 ];

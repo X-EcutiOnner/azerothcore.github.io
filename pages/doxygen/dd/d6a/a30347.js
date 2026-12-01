@@ -1,13 +1,7 @@
 var a30347 =
 [
-    [ "MPQArchive", "dd/d6a/a30347.html#a01c755d82896f5eff33101151ee78fda", null ],
-    [ "~MPQArchive", "dd/d6a/a30347.html#a5bce22525ca16381fbb4729540a165e2", null ],
-    [ "MPQArchive", "dd/d6a/a30347.html#a01c755d82896f5eff33101151ee78fda", null ],
-    [ "~MPQArchive", "dd/d6a/a30347.html#a5bce22525ca16381fbb4729540a165e2", null ],
-    [ "close", "dd/d6a/a30347.html#ac40182c8e52d70aa1f53325f1b48f259", null ],
-    [ "close", "dd/d6a/a30347.html#ac40182c8e52d70aa1f53325f1b48f259", null ],
-    [ "GetFileListTo", "dd/d6a/a30347.html#ab91bd82370a1ebcf6b46fc3047188640", null ],
-    [ "GetFileListTo", "dd/d6a/a30347.html#ab91bd82370a1ebcf6b46fc3047188640", null ],
-    [ "isOpened", "dd/d6a/a30347.html#a2026335b9ede29197acfaac8513456d5", null ],
-    [ "mpq_a", "dd/d6a/a30347.html#a72b9fb96b1e3db6c7be652e426978b4a", null ]
+    [ "SetUp", "dd/d6a/a30347.html#ab58c026bc6bbcf94aaec896c654e949f", null ],
+    [ "DAGGER_SPEED", "dd/d6a/a30347.html#a2e9b2005f350f0aec0a905eef5bc0bb6", null ],
+    [ "SWORD_SPEED", "dd/d6a/a30347.html#ac960eb9c5e15274b63b684d8908ed68b", null ],
+    [ "TWO_HANDED_SPEED", "dd/d6a/a30347.html#a7dbbfc5825a36bf3950a8dff54e0ca5a", null ]
 ];

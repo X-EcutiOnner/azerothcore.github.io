@@ -1,8 +1,7 @@
 var a10147 =
 [
-    [ "BossInfo", "d6/d71/a10147.html#a455f533d647927d182176c3cceb21f42", null ],
-    [ "boundary", "d6/d71/a10147.html#aa4fb2bc78efb3393004c0f827000e4f1", null ],
-    [ "door", "d6/d71/a10147.html#a858af8825ed4fe183ee19b6f10239304", null ],
-    [ "minion", "d6/d71/a10147.html#abec1469d41f286d02c34223171373cd3", null ],
-    [ "state", "d6/d71/a10147.html#a1e4413b3a8bac20ed9e7ac878e3066f7", null ]
+    [ "AddonHandler", "d6/d71/a10147.html#a3e52b0fc5ca99a3f5d83ee6d34e16520", null ],
+    [ "~AddonHandler", "d6/d71/a10147.html#a8e4fc7c1cae505850a907e70a9febbf0", null ],
+    [ "BuildAddonPacket", "d6/d71/a10147.html#aca92dc80033c299daf8e3b42dd24ffea", null ],
+    [ "instance", "d6/d71/a10147.html#a2925b829b803dd07e96685086357ef85", null ]
 ];

@@ -1,14 +1,14 @@
 var a08407 =
 [
-    [ "LfgQueueStatusData", "d6/db9/a08407.html#af50fc3422feb137a7ccd820e2ac2fe44", null ],
-    [ "dps", "d6/db9/a08407.html#a99a0bd2b1eeb4b8f9a7ffd088232ef0a", null ],
-    [ "dungeonId", "d6/db9/a08407.html#a9a6288f9e14e593e147b4f60a1dc8991", null ],
-    [ "healers", "d6/db9/a08407.html#a61b2c2f4391022c7e4ba3972c4467a74", null ],
-    [ "queuedTime", "d6/db9/a08407.html#a398efafa1ef7faa6600d6fdb28306f49", null ],
-    [ "tanks", "d6/db9/a08407.html#a74f54d22ca9e2b6711bf363737b9ff06", null ],
-    [ "waitTime", "d6/db9/a08407.html#aa794f234bf93e66916f7eadb986f17ef", null ],
-    [ "waitTimeAvg", "d6/db9/a08407.html#af44b91dd7ddfb702662663f989f026fc", null ],
-    [ "waitTimeDps", "d6/db9/a08407.html#aa95e69bcfb84de1d37bc7ff1a4ece8bf", null ],
-    [ "waitTimeHealer", "d6/db9/a08407.html#abf57fbbaac89b08bacf0731e3a8b65e3", null ],
-    [ "waitTimeTank", "d6/db9/a08407.html#a73cdcd16181375a7d428e6b50cb1e1e6", null ]
+    [ "ThreatListIterator", "d6/db9/a08407.html#a6fd3aa74e738a871fc79292789fe8002", null ],
+    [ "operator!=", "d6/db9/a08407.html#ab048192b55edc518d7e88a16ef3fe75c", null ],
+    [ "operator!=", "d6/db9/a08407.html#adfa9c371d231a572a2ea728163e34614", null ],
+    [ "operator*", "d6/db9/a08407.html#a4d45ae04b885844bd84fc8ba13316991", null ],
+    [ "operator++", "d6/db9/a08407.html#aff62dfcc3d94c8355a42693ab1b97774", null ],
+    [ "operator->", "d6/db9/a08407.html#a78606724fb7081a2e3e579f0ce71a43f", null ],
+    [ "operator==", "d6/db9/a08407.html#ac6f2a13304c433d61d1b69bb6d649347", null ],
+    [ "operator==", "d6/db9/a08407.html#a95c5850a5ce04c18451df6c610814fc3", null ],
+    [ "_current", "d6/db9/a08407.html#a8f3e33ae4fb15668fbf5d562bfa793d7", null ],
+    [ "_generator", "d6/db9/a08407.html#ab777887451473dfe77f428d40f8359ba", null ],
+    [ "ThreatManager", "d6/db9/a08407.html#a974a09cd8ac71d4298b01f019ef7e63b", null ]
 ];

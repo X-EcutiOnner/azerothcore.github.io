@@ -1,7 +1,7 @@
 var a26219 =
 [
-    [ "HandleDummy", "db/d03/a26219.html#a02bb860f6d077d4c295ad8b82179174d", null ],
-    [ "PrepareSpellScript", "db/d03/a26219.html#ad9eeff5aa428dabff7f2181d2819681d", null ],
-    [ "Register", "db/d03/a26219.html#a2c699d4d848a01a80143d6fcc01b64a8", null ],
-    [ "Validate", "db/d03/a26219.html#a9fd765b2c48f11837dbeb4caeedc0ae1", null ]
+    [ "OnRemove", "db/d03/a26219.html#a1f4f852ef6d5b2313df20af540eee7da", null ],
+    [ "PrepareAuraScript", "db/d03/a26219.html#a8abf8084dd8bb1ac74b3884380cda809", null ],
+    [ "Register", "db/d03/a26219.html#a35a8adc4944fc2333488e72498f6d252", null ],
+    [ "Validate", "db/d03/a26219.html#aa312f28f03cc0929eb9ea8ba526ebb54", null ]
 ];

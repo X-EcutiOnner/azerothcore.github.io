@@ -1,10 +1,10 @@
 var a14735 =
 [
-    [ "npc_zealot_lorkhan", "d7/dc1/a14735.html#a7df2ab658c1fda0d130815581ffbae4e", null ],
-    [ "JustDied", "d7/dc1/a14735.html#abda06af9ccc78763e70ebf98f0a9dc03", null ],
-    [ "JustEngagedWith", "d7/dc1/a14735.html#a7cb7da94799fa1689a5f16ef33d4d874", null ],
-    [ "Reset", "d7/dc1/a14735.html#abecbd4a2ea2cf3281244933fe7484239", null ],
-    [ "UpdateAI", "d7/dc1/a14735.html#a68c35734f8886b2c241dcbc178899206", null ],
-    [ "_scheduler", "d7/dc1/a14735.html#a50ded84f7cdb698118b406c9cfab7e5c", null ],
-    [ "instance", "d7/dc1/a14735.html#aa677f42d562fa6dc90a4913eed3763c8", null ]
+    [ "npc_batrider", "d7/dc1/a14735.html#a6304a39ea92d48508a17dc059c47bc1b", null ],
+    [ "DamageTaken", "d7/dc1/a14735.html#ad4818b1363082a91223526908c38777c", null ],
+    [ "JustEngagedWith", "d7/dc1/a14735.html#a02e950fd30e4a0637d078d49c5c50d48", null ],
+    [ "Reset", "d7/dc1/a14735.html#abee249da6f3bb6c2fd859812b02d7b65", null ],
+    [ "UpdateAI", "d7/dc1/a14735.html#a828e5ab4b3ff52d7daf9a3a6a5412f52", null ],
+    [ "_mode", "d7/dc1/a14735.html#acd53ec78a754219511af1ad2f11422a9", null ],
+    [ "_scheduler", "d7/dc1/a14735.html#ad90beb6685c031a8b0ce4ec8ea3daa3f", null ]
 ];

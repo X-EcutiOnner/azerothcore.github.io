@@ -1,6 +1,6 @@
 var a18463 =
 [
-    [ "FilterTargetsInitial", "dd/d80/a18463.html#a92cc71f268793c616bed66d9a489a145", null ],
-    [ "PrepareSpellScript", "dd/d80/a18463.html#ae27e6ceab6b92e59c97307ed10f24ab2", null ],
-    [ "Register", "dd/d80/a18463.html#a91b96940a9e72e632989b49f7e475dba", null ]
+    [ "HandleScript", "dd/d80/a18463.html#aefdd306b81b44a0a5564eab5a0491e09", null ],
+    [ "PrepareSpellScript", "dd/d80/a18463.html#a68c0462bd108b04621f8288328f78b18", null ],
+    [ "Register", "dd/d80/a18463.html#aedaec0afc414800bc481a434592ffb5d", null ]
 ];

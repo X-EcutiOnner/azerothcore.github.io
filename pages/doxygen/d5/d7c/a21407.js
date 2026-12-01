@@ -1,13 +1,9 @@
 var a21407 =
 [
-    [ "npc_ravenous_furbolgAI", "d5/d7c/a21407.html#a3e2a0cac8a02d2d6105b06b5c21f1628", null ],
-    [ "DoAction", "d5/d7c/a21407.html#a837b442d7812b0c5708995d35c0d45f6", null ],
-    [ "JustDied", "d5/d7c/a21407.html#a03e5dd969fcc2e3dcebc714247e18bf2", null ],
-    [ "JustEngagedWith", "d5/d7c/a21407.html#a003eb350a11f3f5c2355a58958633f36", null ],
-    [ "JustReachedHome", "d5/d7c/a21407.html#a09fc5ba4680c1e5a7a49a81c50cee540", null ],
-    [ "MoveInLineOfSight", "d5/d7c/a21407.html#a0b4db9708b9b0288ddb1be2f2205e03a", null ],
-    [ "Reset", "d5/d7c/a21407.html#aca5ae47050590ec22e6e929f44e09276", null ],
-    [ "UpdateAI", "d5/d7c/a21407.html#ad044c04381a8d61a8fefc55129453ddf", null ],
-    [ "events", "d5/d7c/a21407.html#a8bf068c63d7ae10c6edf0af3aab1a6c3", null ],
-    [ "m_pInstance", "d5/d7c/a21407.html#aeb0a7644ada4d44e649b4ae45e0d2dc2", null ]
+    [ "npc_vrykul_skeleton", "d5/d7c/a21407.html#afda2014efb0ce63ee41c46cf2ad6c130", null ],
+    [ "DamageTaken", "d5/d7c/a21407.html#a840244c4183987e4fda533edb2ddeff2", null ],
+    [ "Reset", "d5/d7c/a21407.html#af950342b2177c84c101485736855b998", null ],
+    [ "UpdateAI", "d5/d7c/a21407.html#a80cd072eef6b0bf03a9a6a2fe22e252a", null ],
+    [ "events", "d5/d7c/a21407.html#a897bb5b5519f6f507bca49c5c5de17f6", null ],
+    [ "pInstance", "d5/d7c/a21407.html#a834f0162540683c20f9fa0f9e32eee33", null ]
 ];

@@ -1,7 +1,10 @@
 var a27135 =
 [
-    [ "HandleProc", "dd/d3e/a27135.html#a512ec25fe649e42930d64effa4f7868b", null ],
-    [ "PrepareAuraScript", "dd/d3e/a27135.html#ac1c7dcf63d7c67ec5fad424531519b58", null ],
-    [ "Register", "dd/d3e/a27135.html#a6118148ac0e641a6c3e4490c2cdd86c0", null ],
-    [ "Validate", "dd/d3e/a27135.html#a22dea9fb57d89b1d4813722968b5429f", null ]
+    [ "CalculateAPAmount", "dd/d3e/a27135.html#a611247fcbdaeeb416a8cfbaf1a0fc415", null ],
+    [ "CalculateResistanceAmount", "dd/d3e/a27135.html#aa3fd9aa18ea2afa20c7c2298a8699812", null ],
+    [ "CalculateSPAmount", "dd/d3e/a27135.html#a9ae59870127884029a938684786e67a9", null ],
+    [ "CalculateStatAmount", "dd/d3e/a27135.html#a4ac5ffabf820d73d4a92a4a0628370e9", null ],
+    [ "HandleEffectApply", "dd/d3e/a27135.html#aaca0801f75839ebd9568c4cd31011a1e", null ],
+    [ "PrepareAuraScript", "dd/d3e/a27135.html#aa90952337607986eaf7485200a32c353", null ],
+    [ "Register", "dd/d3e/a27135.html#a88520214bd87511b615965593f1b927f", null ]
 ];

@@ -1,5 +1,5 @@
 var a30271 =
 [
-    [ "Deep", "da/dda/a30271.html#a9efcd2f19d9701713666f1ad2285d992", null ],
-    [ "Fishable", "da/dda/a30271.html#a929299daf6bc46aa775b9b0fa055c9e2", null ]
+    [ "damageApplied", "da/dda/a30271.html#a69a7cfd95e3e3b43879eae37963d1e14", null ],
+    [ "slowApplied", "da/dda/a30271.html#a2d99cc2f9c6aedfeef6e18885ff2675d", null ]
 ];

@@ -1,8 +1,5 @@
 var a12063 =
 [
-    [ "first", "d8/d39/a12063.html#a49aea8bfed353c2c552f6195b8e9f60a", null ],
-    [ "last", "d8/d39/a12063.html#a05a8077c7ec39bcca66fe84aa1da7040", null ],
-    [ "next", "d8/d39/a12063.html#a0a7791b7069912a013299e7afaf4142f", null ],
-    [ "prev", "d8/d39/a12063.html#ae27b7d0aa5a2ae5cb75a7f0d397c849f", null ],
-    [ "rank", "d8/d39/a12063.html#a0b58cef8fc18f91fa59b8c7d7b9f9872", null ]
+    [ "WorldObjectSpellTrajTargetCheck", "d8/d39/a12063.html#ad6520bb9a3280271078d8b365be88acf", null ],
+    [ "operator()", "d8/d39/a12063.html#aa1f7772cdb19914cc365a325f801b5d5", null ]
 ];

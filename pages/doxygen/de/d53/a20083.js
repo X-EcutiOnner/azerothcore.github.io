@@ -1,6 +1,6 @@
 var a20083 =
 [
-    [ "instance_halls_of_lightning_InstanceMapScript", "dc/dc6/a20087.html", "dc/dc6/a20087" ],
-    [ "instance_halls_of_lightning", "de/d53/a20083.html#a24395866efe2c7d1f7727be2557a8b46", null ],
-    [ "GetInstanceScript", "de/d53/a20083.html#a5ce157aeaf2ed78e98e864059a599b36", null ]
+    [ "HandleDamageCalc", "de/d53/a20083.html#a71b88fbad5acbba47028dd1ff82b4836", null ],
+    [ "PrepareSpellScript", "de/d53/a20083.html#a754da297cd5801616e24bf2d802d0b38", null ],
+    [ "Register", "de/d53/a20083.html#a231f29ea69a354ddb2963cb4ef9a3f4e", null ]
 ];

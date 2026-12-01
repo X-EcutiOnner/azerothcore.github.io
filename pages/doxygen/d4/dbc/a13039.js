@@ -1,9 +1,5 @@
 var a13039 =
 [
-    [ "FilterTargets", "d4/dbc/a13039.html#ae1029dd58a48c099e8bbd071898f1b12", null ],
-    [ "HandleOnHitRogue", "d4/dbc/a13039.html#a57cd6d2c45a9a73bb284272db21d1fce", null ],
-    [ "HandleOnHitWarlock", "d4/dbc/a13039.html#a76f9e5e11a6f2e25868dba567d798002", null ],
-    [ "PrepareSpellScript", "d4/dbc/a13039.html#a4792a25aa6fe6126a94900784798dbee", null ],
-    [ "Register", "d4/dbc/a13039.html#a0f6146c64a86e953c042f8404bbfe683", null ],
-    [ "Validate", "d4/dbc/a13039.html#af65d372cdbb365eff73edb8cf18734c8", null ]
+    [ "at_the_beast_room", "d4/dbc/a13039.html#aed5c4aae45ee2b256eb078875c5a2c47", null ],
+    [ "OnTrigger", "d4/dbc/a13039.html#a366c5e35c4030f998404886f1526ae37", null ]
 ];

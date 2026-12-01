@@ -1,6 +1,10 @@
 var a03395 =
 [
-    [ "lfg_commandscript", "d9/dd0/a12629.html", "d9/dd0/a12629" ],
-    [ "AddSC_lfg_commandscript", "d6/d0e/a03395.html#a484938015a7f5ffa8f5b1d0e259d355b", null ],
-    [ "GetPlayerInfo", "d6/d0e/a03395.html#a1d2591add059e8c4daf04b9f706da765", null ]
+    [ "spell_utgarde_pinnacle_beast_mark", "db/d7a/a21579.html", "db/d7a/a21579" ],
+    [ "UtgardeSpells", "d6/d0e/a03395.html#ae8fa29243650c07aed99f9ee3cad321a", [
+      [ "SPELL_BEAST_MARK_NORMAL", "d6/d0e/a03395.html#ae8fa29243650c07aed99f9ee3cad321aa515971380a351ffe4dc21aefd7d9a8aa", null ],
+      [ "SPELL_BEAST_MARK_DAMAGE_N", "d6/d0e/a03395.html#ae8fa29243650c07aed99f9ee3cad321aa519ee30eba59f71f788bd5aaa9ea8a4f", null ],
+      [ "SPELL_BEAST_MARK_DAMAGE_H", "d6/d0e/a03395.html#ae8fa29243650c07aed99f9ee3cad321aa28cc83c9c8ba75d8dd51298affc35aa7", null ]
+    ] ],
+    [ "AddSC_utgarde_pinnacle", "d6/d0e/a03395.html#aa865b80ad4fb44b0c96fa45f08d06d71", null ]
 ];

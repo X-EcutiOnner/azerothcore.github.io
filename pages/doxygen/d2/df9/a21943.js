@@ -1,7 +1,6 @@
 var a21943 =
 [
-    [ "CheckRequirement", "d2/df9/a21943.html#a41beb2c890137328734d6adb14e08302", null ],
-    [ "PrepareSpellScript", "d2/df9/a21943.html#aa0b9873dbd8c75a14fa88094d91eeeaa", null ],
-    [ "Register", "d2/df9/a21943.html#aa0fad5e5a68131ebab5717ad0ce69669", null ],
-    [ "SetDest", "d2/df9/a21943.html#a431a556ab73f91ed63f5983e537834a5", null ]
+    [ "npc_dalaran_warriorAI", "d3/da7/a21947.html", "d3/da7/a21947" ],
+    [ "npc_dalaran_warrior", "d2/df9/a21943.html#a13d44b85173232ddedcc35184d50549c", null ],
+    [ "GetAI", "d2/df9/a21943.html#a1e84676d2a76bac728a1f23f5f9fc25e", null ]
 ];

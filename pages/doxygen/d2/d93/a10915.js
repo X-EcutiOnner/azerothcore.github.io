@@ -1,5 +1,13 @@
 var a10915 =
 [
-    [ "SessionScript", "d2/d93/a10915.html#abcb2b96997e16966f8cc519856fbad56", null ],
-    [ "OnSessionUpdate", "d2/d93/a10915.html#a38af0c7fcfb9187d5795d2858be668ef", null ]
+    [ "FormulaScript", "d2/d93/a10915.html#a6d945a3c85aada82cdeb86e0aea63bde", null ],
+    [ "OnAfterArenaRatingCalculation", "d2/d93/a10915.html#aa3510b1cfb4661cf6028e1b9f443c865", null ],
+    [ "OnBaseGainCalculation", "d2/d93/a10915.html#ab154eaf469d5fe3e86c364940816270a", null ],
+    [ "OnBeforeUpdatingPersonalRating", "d2/d93/a10915.html#a2208a5684c95b936aa9ca1ae863d9682", null ],
+    [ "OnColorCodeCalculation", "d2/d93/a10915.html#a83893099062d1fb7ce69fe38bf8c4699", null ],
+    [ "OnGainCalculation", "d2/d93/a10915.html#aa83fab65cc89bd03021da2805e935ffb", null ],
+    [ "OnGrayLevelCalculation", "d2/d93/a10915.html#affeb57234f961b9e01f5898c7738f38f", null ],
+    [ "OnGroupRateCalculation", "d2/d93/a10915.html#a1098d29595b4f9206cccf3c3c1dad5f3", null ],
+    [ "OnHonorCalculation", "d2/d93/a10915.html#a54a5e523ad5a9d3eb2dd061ced2d209f", null ],
+    [ "OnZeroDifferenceCalculation", "d2/d93/a10915.html#a7755c35bc56e6645e36de08c12a4847d", null ]
 ];

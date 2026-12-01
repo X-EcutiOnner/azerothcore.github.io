@@ -1,6 +1,14 @@
 var a11719 =
 [
-    [ "PushQuestToParty", "da/da2/a11719.html#a3c49c83653ef26f2dcaf5c73c29066e0", null ],
-    [ "Read", "da/da2/a11719.html#aacb4c91a7fa1cd2c7db6dd9b7825e70c", null ],
-    [ "QuestId", "da/da2/a11719.html#a0d30347159622093b52d0936d93a63bf", null ]
+    [ "NameQueryResponse", "da/da2/a11719.html#a04a03faa1ab655eb87d755b603f7b427", null ],
+    [ "Write", "da/da2/a11719.html#a8bbf006e3b84b9b47df8f1497a6c4eb8", null ],
+    [ "Class", "da/da2/a11719.html#acd3c6d5f56924fe32bb8a0bddddce13a", null ],
+    [ "Declined", "da/da2/a11719.html#abe147a5c99db99148cc3b76136eccb2b", null ],
+    [ "DeclinedNames", "da/da2/a11719.html#a4d3a2f218c8e1763889cc45adc514f0b", null ],
+    [ "Guid", "da/da2/a11719.html#ae45b2723b1b5a3313566df2d353114f9", null ],
+    [ "Name", "da/da2/a11719.html#ad2d16050d9229912105c8f2136538d91", null ],
+    [ "NameUnknown", "da/da2/a11719.html#ab15e54b3abb638a8782ce4eefa77d489", null ],
+    [ "Race", "da/da2/a11719.html#a74463c6218d56c913df7f24b7491003f", null ],
+    [ "RealmName", "da/da2/a11719.html#ab52bc81a49ff62ea23f1dd05e4826f6c", null ],
+    [ "Sex", "da/da2/a11719.html#ae3f54cab19cf94fef55ef1dcac1f1ad8", null ]
 ];

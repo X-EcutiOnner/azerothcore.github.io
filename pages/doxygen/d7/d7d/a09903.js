@@ -1,7 +1,8 @@
 var a09903 =
 [
-    [ "AnyPlayerExactPositionInGameObjectRangeCheck", "d7/d7d/a09903.html#a51100c20d5b7f795f062dfaa5aa65017", null ],
-    [ "operator()", "d7/d7d/a09903.html#a0dd7216a026b7f90b293b2adf20a0191", null ],
-    [ "_go", "d7/d7d/a09903.html#a70e0b15948cf34a7c759885949560dcd", null ],
-    [ "_range", "d7/d7d/a09903.html#ad91342e50833e3b9d75c5e548248941f", null ]
+    [ "AnyUnfriendlyUnitInObjectRangeCheck", "d7/d7d/a09903.html#a2d83b68a7991d3b3dc2355ecde1efa5d", null ],
+    [ "operator()", "d7/d7d/a09903.html#a5b02b45b937d6b2b0b141967c70f93d9", null ],
+    [ "i_funit", "d7/d7d/a09903.html#a55222acf6dbb538a213eb604f67f40ce", null ],
+    [ "i_obj", "d7/d7d/a09903.html#a5d7e5e8898bd092c1055739fae82f693", null ],
+    [ "i_range", "d7/d7d/a09903.html#aa1c728ceea2ddc2e88ea07132a3fe250", null ]
 ];

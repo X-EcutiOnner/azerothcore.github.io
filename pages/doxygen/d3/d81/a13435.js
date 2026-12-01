@@ -1,8 +1,10 @@
 var a13435 =
 [
-    [ "npc_cyclone", "d3/d81/a13435.html#afdc4f98b031f832702929c6a7f192ab5", null ],
-    [ "JustEngagedWith", "d3/d81/a13435.html#a61d0710868c91f707643a436c0d79485", null ],
-    [ "Reset", "d3/d81/a13435.html#a60b74a96fccc12333b9dc3ed67a54637", null ],
-    [ "UpdateAI", "d3/d81/a13435.html#a224795b4ea46fc2c9346e361410f0c0f", null ],
-    [ "_scheduler", "d3/d81/a13435.html#a77f4d42ff45e0565f2d9ee5b27787ffd", null ]
+    [ "npc_netherspite_infernal", "d3/d81/a13435.html#af9837d7a671533523ce323c083c4e847", null ],
+    [ "DamageTaken", "d3/d81/a13435.html#aee9b38f3590e08b16de1789576986a09", null ],
+    [ "JustEngagedWith", "d3/d81/a13435.html#a76d8944ca2d9b2f1aa5b635ce94bacfb", null ],
+    [ "KilledUnit", "d3/d81/a13435.html#a49c37fbebed2951c493962c1a3bd0339", null ],
+    [ "MoveInLineOfSight", "d3/d81/a13435.html#a7ecce97cef0adda03910e87d9fd82f71", null ],
+    [ "SpellHit", "d3/d81/a13435.html#abb6c7d0b5e231e460b069198b16106b7", null ],
+    [ "UpdateAI", "d3/d81/a13435.html#a575040456c0eb4d343e7c0c5f75159b4", null ]
 ];

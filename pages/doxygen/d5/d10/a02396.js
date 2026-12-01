@@ -1,20 +1,20 @@
 var a02396 =
 [
-    [ "WardenCheck", "d7/d32/a12409.html", "d7/d32/a12409" ],
-    [ "WardenCheckResult", "dc/d83/a12413.html", "dc/d83/a12413" ],
-    [ "WardenCheckMgr", "df/ded/a12417.html", "df/ded/a12417" ],
-    [ "sWardenCheckMgr", "d5/d10/a02396.html#a367963ecc82479f8bea3aea9e235a85c", null ],
-    [ "WardenActions", "d5/d10/a02396.html#acd25f1c729cc9c78338c6bc117dcd5e1", [
-      [ "WARDEN_ACTION_LOG", "d5/d10/a02396.html#acd25f1c729cc9c78338c6bc117dcd5e1a886d1d7fc710f19b1f98a28dd6652d81", null ],
-      [ "WARDEN_ACTION_KICK", "d5/d10/a02396.html#acd25f1c729cc9c78338c6bc117dcd5e1a3e6856d34f7e97f6cafcce4a86315d13", null ],
-      [ "WARDEN_ACTION_BAN", "d5/d10/a02396.html#acd25f1c729cc9c78338c6bc117dcd5e1a420c50c42a2e76090d4a4ab690885ae0", null ]
-    ] ],
-    [ "WardenCheckTypes", "d5/d10/a02396.html#ad353d1b1b229bf72b97440ac296da2f0", [
-      [ "WARDEN_CHECK_MEM_TYPE", "d5/d10/a02396.html#ad353d1b1b229bf72b97440ac296da2f0a3a995022793f145e1eb48b42d3aadfb3", null ],
-      [ "WARDEN_CHECK_LUA_TYPE", "d5/d10/a02396.html#ad353d1b1b229bf72b97440ac296da2f0a78405e80a7b4bf4186706d64389e96af", null ],
-      [ "WARDEN_CHECK_OTHER_TYPE", "d5/d10/a02396.html#ad353d1b1b229bf72b97440ac296da2f0ab3ea81385a6db9185a94c0715749ffe2", null ]
-    ] ],
-    [ "MAX_WARDEN_ACTION", "d5/d10/a02396.html#afa0b1cff6db4dd71ef500011182f2834", null ],
-    [ "MAX_WARDEN_CHECK_TYPES", "d5/d10/a02396.html#a80604a840828219101f07100a7a48dad", null ],
-    [ "WARDEN_MAX_LUA_CHECK_LENGTH", "d5/d10/a02396.html#a005df8388201fb598a4eedfeac422fbc", null ]
+    [ "WorldPackets::Quest::QuestLogFull", "d2/df9/a11735.html", "d2/df9/a11735" ],
+    [ "WorldPackets::Quest::QuestUpdateComplete", "d1/d7f/a11739.html", "d1/d7f/a11739" ],
+    [ "WorldPackets::Quest::QuestGiverQuestComplete", "dc/d7a/a11743.html", "dc/d7a/a11743" ],
+    [ "WorldPackets::Quest::QuestGiverQuestFailed", "df/d18/a11747.html", "df/d18/a11747" ],
+    [ "WorldPackets::Quest::QuestUpdateFailedTimer", "d0/db6/a11751.html", "d0/db6/a11751" ],
+    [ "WorldPackets::Quest::QuestGiverQuestInvalid", "d7/d70/a11755.html", "d7/d70/a11755" ],
+    [ "WorldPackets::Quest::QuestConfirmAccept", "db/d72/a11759.html", "db/d72/a11759" ],
+    [ "WorldPackets::Quest::QuestPushResult", "d2/dae/a11763.html", "d2/dae/a11763" ],
+    [ "WorldPackets::Quest::QuestUpdateAddItem", "de/d37/a11767.html", "de/d37/a11767" ],
+    [ "WorldPackets::Quest::QuestUpdateAddKill", "d3/dc0/a11771.html", "d3/dc0/a11771" ],
+    [ "WorldPackets::Quest::QuestUpdateAddPvPKill", "dc/df2/a11775.html", "dc/df2/a11775" ],
+    [ "WorldPackets::Quest::QuestPushResultClient", "da/d0f/a11779.html", "da/d0f/a11779" ],
+    [ "WorldPackets::Quest::QuestGiverQuestAutoLaunch", "dd/dbf/a11783.html", "dd/dbf/a11783" ],
+    [ "WorldPackets::Quest::QuestLogSwapQuest", "dd/d27/a11787.html", "dd/d27/a11787" ],
+    [ "WorldPackets::Quest::QuestLogRemoveQuest", "d5/d1d/a11791.html", "d5/d1d/a11791" ],
+    [ "WorldPackets::Quest::QuestConfirmAcceptClient", "de/d46/a11795.html", "de/d46/a11795" ],
+    [ "WorldPackets::Quest::PushQuestToParty", "d6/d6c/a11799.html", "d6/d6c/a11799" ]
 ];

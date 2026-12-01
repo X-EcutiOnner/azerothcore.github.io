@@ -1,6 +1,6 @@
 var a11803 =
 [
-    [ "AccountData", "d6/db1/a11803.html#a593303fb86ec3ac592ee933b8d057fe8", null ],
-    [ "Data", "d6/db1/a11803.html#aa45f3f93f643b4dd9ea4d269e3b5462d", null ],
-    [ "Time", "d6/db1/a11803.html#a38b2049e50845641cc380b6786e68ac5", null ]
+    [ "TotemDestroyed", "d6/db1/a11803.html#a3bcaa030b2c15d54617564cf0f5e4c36", null ],
+    [ "Read", "d6/db1/a11803.html#a0bc6b5a33024d4fd8bc8dd4cfa25d3e2", null ],
+    [ "Slot", "d6/db1/a11803.html#a41eebde65aa696c2dec812da0aeab633", null ]
 ];

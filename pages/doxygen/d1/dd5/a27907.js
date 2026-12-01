@@ -1,8 +1,7 @@
 var a27907 =
 [
-    [ "CheckProc", "d1/dd5/a27907.html#a610313f5085c7c0109b5936e94de00fe", null ],
-    [ "OnProc", "d1/dd5/a27907.html#ad87c4cbd332dc19be3bc8ec9982a385b", null ],
-    [ "PrepareAuraScript", "d1/dd5/a27907.html#aae4d26e262f80681811c9b50c2a63642", null ],
-    [ "Register", "d1/dd5/a27907.html#a8fdcd2b4489011294d9f58d5ff0beb3f", null ],
-    [ "Validate", "d1/dd5/a27907.html#a00ef3cd4b2ee5739f5f7288ccbd6a1c6", null ]
+    [ "HandleBonus", "d1/dd5/a27907.html#a2bf167d8561f2ef36e44fa9754f0d9a3", null ],
+    [ "PrepareAuraScript", "d1/dd5/a27907.html#aebf4afa25b50be9b99900ef830f26f04", null ],
+    [ "Register", "d1/dd5/a27907.html#ad69315b8eca4173a1e0db21cd98e9c3c", null ],
+    [ "Validate", "d1/dd5/a27907.html#aef0e4a0474718f61f89ff4c825923fc1", null ]
 ];

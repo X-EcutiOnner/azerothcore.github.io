@@ -1,6 +1,6 @@
 var a14675 =
 [
-    [ "npc_ohganAI", "d9/d93/a14679.html", "d9/d93/a14679" ],
-    [ "npc_ohgan", "d0/de8/a14675.html#ae391f2b36c68952ca5eaf773c29cbcad", null ],
-    [ "GetAI", "d0/de8/a14675.html#a129dc2fcd449850403e0dcb99725da90", null ]
+    [ "boss_grilekAI", "d9/d93/a14679.html", "d9/d93/a14679" ],
+    [ "boss_grilek", "d0/de8/a14675.html#acffe0061db18c5725c8c290822c5fed7", null ],
+    [ "GetAI", "d0/de8/a14675.html#aa346fa8807069d8fc94bd4d81a014c76", null ]
 ];

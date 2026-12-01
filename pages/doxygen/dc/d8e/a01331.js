@@ -1,15 +1,13 @@
 var a01331 =
 [
-    [ "MonsterMoveType", "dc/d8e/a01331.html#afd3f02560404659d901713e1228d9339", [
-      [ "MonsterMoveNormal", "dc/d8e/a01331.html#afd3f02560404659d901713e1228d9339aba693dab24bf78b0173914ecf339c558", null ],
-      [ "MonsterMoveStop", "dc/d8e/a01331.html#afd3f02560404659d901713e1228d9339a6520302858321c3083951d598e05a167", null ],
-      [ "MonsterMoveFacingSpot", "dc/d8e/a01331.html#afd3f02560404659d901713e1228d9339a395aabd5641c37343d08506cfc4e4323", null ],
-      [ "MonsterMoveFacingTarget", "dc/d8e/a01331.html#afd3f02560404659d901713e1228d9339a61f5156f5db570fd9f5db194179ea7f9", null ],
-      [ "MonsterMoveFacingAngle", "dc/d8e/a01331.html#afd3f02560404659d901713e1228d9339ac65e2c863bd6cadc1dc72c4720e61642", null ]
-    ] ],
-    [ "operator<<", "dc/d8e/a01331.html#a36206fc0a1fcffec4fbb7696f2fba68a", null ],
-    [ "operator>>", "dc/d8e/a01331.html#ae394b26156a3fa0d1d828d30cee475b1", null ],
-    [ "WriteCatmullRomCyclicPath", "dc/d8e/a01331.html#a512a47e7c442a3d5260ff7ec7b4d69bb", null ],
-    [ "WriteCatmullRomPath", "dc/d8e/a01331.html#a04fba7015071fbd9335a9723c694e511", null ],
-    [ "WriteLinearPath", "dc/d8e/a01331.html#a55368980761369537a648ba735e1f71f", null ]
+    [ "PetScript", "de/d56/a10983.html", "de/d56/a10983" ],
+    [ "PetHook", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404", [
+      [ "PETHOOK_ON_INIT_STATS_FOR_LEVEL", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404a1aa219c404710f806516a47fb4a2c421", null ],
+      [ "PETHOOK_ON_CALCULATE_MAX_TALENT_POINTS_FOR_LEVEL", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404af4173fac4396520c8d5f664cb15cd09a", null ],
+      [ "PETHOOK_CAN_UNLEARN_SPELL_SET", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404a73a664bf8c79a8347a66639e7f4585ed", null ],
+      [ "PETHOOK_CAN_UNLEARN_SPELL_DEFAULT", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404afd7165a69bf431cabc9b485460fde1ce", null ],
+      [ "PETHOOK_CAN_RESET_TALENTS", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404a7c81bb255968b85119ef74e3124abe11", null ],
+      [ "PETHOOK_ON_PET_ADD_TO_WORLD", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404a34b989d3a1e33e5ab31d98bf4a36ee56", null ],
+      [ "PETHOOK_END", "dc/d8e/a01331.html#a2e6398af59b176e045eece50b1a5d404aa71e862274b6066ffe8af41bccdac911", null ]
+    ] ]
 ];

@@ -1,6 +1,16 @@
 var a20419 =
 [
-    [ "CheckAreaTarget", "da/df6/a20419.html#ad1930e308f450cb84dba4f4b28b19f58", null ],
-    [ "PrepareAuraScript", "da/df6/a20419.html#a921b2f67c417244310398bd93061d61c", null ],
-    [ "Register", "da/df6/a20419.html#ab21972706bae9fdc3fc6859da2f3f63e", null ]
+    [ "npc_mimirons_inferno", "da/df6/a20419.html#aedcded9302c0cb9e29475f471bd0612e", null ],
+    [ "AttackStart", "da/df6/a20419.html#a43a03388c06ef38ab29a1b4d5bc701c6", null ],
+    [ "DoAction", "da/df6/a20419.html#ade97188bb54f7b5a15a8a596355e4170", null ],
+    [ "JustSummoned", "da/df6/a20419.html#a77ddb0fbd9f0c2334df122d91913300b", null ],
+    [ "MoveInLineOfSight", "da/df6/a20419.html#acc2e756af50ebde8300c46ec6f369760", null ],
+    [ "Reset", "da/df6/a20419.html#afbd0bcdbb24bf1dbdaacecf4b602922b", null ],
+    [ "SummonedCreatureDespawn", "da/df6/a20419.html#a9b5176d6f1712d36283b0ebeeddee5b2", null ],
+    [ "UpdateAI", "da/df6/a20419.html#afd800c3a1430fe19edf6fe21763b15d8", null ],
+    [ "WaypointReached", "da/df6/a20419.html#a13cda9fcb49493477e4a4111d9858ec1", null ],
+    [ "WaypointReached", "da/df6/a20419.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "_recastTimer", "da/df6/a20419.html#ac74ee90383d6ac140d6187c6115716ed", null ],
+    [ "_spellTimer", "da/df6/a20419.html#a0683c956325801b63e7e31b8485f35bd", null ],
+    [ "summons", "da/df6/a20419.html#a7a0be8291200404285277c3689c54106", null ]
 ];

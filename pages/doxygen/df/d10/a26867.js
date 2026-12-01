@@ -1,6 +1,6 @@
 var a26867 =
 [
-    [ "FilterTargets", "df/d10/a26867.html#a9ee58cd4e7a0fa59bfb6ef1270d51f21", null ],
-    [ "PrepareSpellScript", "df/d10/a26867.html#a5992d94317d3da7400d5a9ab115e621e", null ],
-    [ "Register", "df/d10/a26867.html#a125ce6c8dfdc6419b4409c72f74fcf85", null ]
+    [ "HandleProc", "df/d10/a26867.html#a81736c5dd5fd02181673a9f12d4d9ab2", null ],
+    [ "PrepareAuraScript", "df/d10/a26867.html#a1710a08cfe8b6f9b3890840bac97c711", null ],
+    [ "Register", "df/d10/a26867.html#a2e65cb7fa379f1330610aaa56e002ba3", null ]
 ];

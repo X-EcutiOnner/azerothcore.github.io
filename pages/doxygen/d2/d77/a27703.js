@@ -1,7 +1,6 @@
 var a27703 =
 [
-    [ "HandleDummy", "d2/d77/a27703.html#a6990bc24605167d38772f391aa2a5376", null ],
-    [ "PrepareSpellScript", "d2/d77/a27703.html#af85da0790eb36b91266ffa45888068d6", null ],
-    [ "Register", "d2/d77/a27703.html#a619dab878b3d6e332a15d772dd148e26", null ],
-    [ "Validate", "d2/d77/a27703.html#a5a39713deabac73334442e1bdeb00aad", null ]
+    [ "CheckProc", "d2/d77/a27703.html#ae8f06d0b6738c92a2e4a45fe0ca81cb9", null ],
+    [ "PrepareAuraScript", "d2/d77/a27703.html#aafd3eba8af1edb89ded08b056f9b497c", null ],
+    [ "Register", "d2/d77/a27703.html#aeb1d84b45afc05b8b9ca5cea2a50f5a4", null ]
 ];

@@ -1,11 +1,6 @@
 var a17451 =
 [
-    [ "npc_tortured_rifleman", "d0/db7/a17451.html#a5ab42b048c14838b6992716f62200c57", null ],
-    [ "AttackStart", "d0/db7/a17451.html#a82f84e5b66d8cbcb25267e0eeb5ce65c", null ],
-    [ "DoAction", "d0/db7/a17451.html#aafd02b19ba0280db3eacc21b24d3ceaa", null ],
-    [ "EnterEvadeMode", "d0/db7/a17451.html#a1eddbbfa45174c05a24ad01f200983e3", null ],
-    [ "JustDied", "d0/db7/a17451.html#abb8349f4f1c19a60c7566f1801ae3087", null ],
-    [ "JustEngagedWith", "d0/db7/a17451.html#ab60cf1d4e6a58613a032b25b043aceea", null ],
-    [ "Reset", "d0/db7/a17451.html#a04210cb211db92a1be6de7bc28953953", null ],
-    [ "UpdateAI", "d0/db7/a17451.html#aa794584f9a842f9725f1f926b4099181", null ]
+    [ "Entry", "d0/db7/a17451.html#a1335059dec2f6d549c1b1de94d141f12", null ],
+    [ "PathId", "d0/db7/a17451.html#aa2ed33017efc1ea5b4853a5c24522d83", null ],
+    [ "StartPosition", "d0/db7/a17451.html#a2bff353214d2796330a4b07dd9957b7e", null ]
 ];

@@ -1,6 +1,11 @@
 var a23579 =
 [
-    [ "instance_steam_vault_InstanceMapScript", "dc/ddf/a23583.html", "dc/ddf/a23583" ],
-    [ "instance_steam_vault", "d7/d36/a23579.html#aa3417083841ccb50c8a2f29ba343e115", null ],
-    [ "GetInstanceScript", "d7/d36/a23579.html#a3a2edb84cc7067d3c8fa2151b4763c5a", null ]
+    [ "boss_ahune", "d7/d36/a23579.html#aa3d15e1ab37843761d9f7c56d2e5a319", null ],
+    [ "DoAction", "d7/d36/a23579.html#a9e197e8a5ecbad8487c7bad7647e6d2c", null ],
+    [ "Emerge", "d7/d36/a23579.html#a6404a8255566f2eaa061a89025e2bdcd", null ],
+    [ "EnterEvadeMode", "d7/d36/a23579.html#a2b906881621e59143a916c588beb70e7", null ],
+    [ "ExecuteEvent", "d7/d36/a23579.html#a46b477aef635de1d3ec88baa2465089f", null ],
+    [ "JustDied", "d7/d36/a23579.html#af2fc7c071321653a644ee569ead67d63", null ],
+    [ "JustEngagedWith", "d7/d36/a23579.html#aaffc4f54544c8aa4529b249560ddeeec", null ],
+    [ "Submerge", "d7/d36/a23579.html#aad68758720cc1cb703f8f2dc72c09af2", null ]
 ];

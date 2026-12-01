@@ -1,6 +1,7 @@
 var a23755 =
 [
-    [ "HandleScriptEffect", "d9/d92/a23755.html#adf350bccc5862252f6928faa4ae3a001", null ],
-    [ "PrepareSpellScript", "d9/d92/a23755.html#a0d1ff479da3b8f50ed698da9f9029589", null ],
-    [ "Register", "d9/d92/a23755.html#afaf23967ede6e120caa7758ff2d3c974", null ]
+    [ "OnApply", "d9/d92/a23755.html#a6189a5ea90b1951b21a7e9ef36700ed9", null ],
+    [ "PeriodicTick", "d9/d92/a23755.html#a1c79b1016361eabb5cef57a893bccfcf", null ],
+    [ "PrepareAuraScript", "d9/d92/a23755.html#acfa6b5217a0e0e2654b7fa9c4092abd5", null ],
+    [ "Register", "d9/d92/a23755.html#adddddd0689f4686a40b1db142b5d6ce2", null ]
 ];

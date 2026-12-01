@@ -1,7 +1,5 @@
 var a05575 =
 [
-    [ "Secret", "d5/da0/a05575.html#aae38427994c1f4ddf3838c4e1f3f7e03", null ],
-    [ "GenerateToken", "d5/da0/a05575.html#a44829d44e78247991d9c3dde270cab5c", null ],
-    [ "ValidateToken", "d5/da0/a05575.html#ab6b27542814e577106ad587a5807d663", null ],
-    [ "RECOMMENDED_SECRET_LENGTH", "d5/da0/a05575.html#a885fc6c1a5bda166416f161ea202eb72", null ]
+    [ "full", "d5/da0/a05575.html#a62a82e17a7803142e3fbff5b34e855b1", null ],
+    [ "shortName", "d5/da0/a05575.html#aedab6fab8d5a3ce69c65723935f51ec6", null ]
 ];

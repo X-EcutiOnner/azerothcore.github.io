@@ -1,7 +1,7 @@
 var a27819 =
 [
-    [ "HandleProc", "d1/d5f/a27819.html#a5e428ae0d1d6b54494a62ca0a77820c9", null ],
-    [ "PrepareAuraScript", "d1/d5f/a27819.html#a953eee0cd2f18703ce04b1579d698365", null ],
-    [ "Register", "d1/d5f/a27819.html#a8552c78a1d78fae17650a24c25b87ad3", null ],
-    [ "Validate", "d1/d5f/a27819.html#aadd49f63e9203d3314c5597ef72f6658", null ]
+    [ "HandleEffectProc", "d1/d5f/a27819.html#a7f2ddbf54a4932277ad91eb0036915ab", null ],
+    [ "PrepareAuraScript", "d1/d5f/a27819.html#a47d844a9700cd8add793e3f3088d1b82", null ],
+    [ "Register", "d1/d5f/a27819.html#ad40dfc164ab98fc9734e1ed15ea14c17", null ],
+    [ "Validate", "d1/d5f/a27819.html#a97f5239399e7135b02000722eaf837ad", null ]
 ];

@@ -1,7 +1,7 @@
 var a28851 =
 [
-    [ "npc_flameshocker", "dd/d8a/a28851.html#ac1631ee1802a4014d71bd86567f5d5dd", null ],
-    [ "JustDied", "dd/d8a/a28851.html#aba94a5bcec75c649049d5816a53ace58", null ],
-    [ "Reset", "dd/d8a/a28851.html#a13cb88e2b33df2d910fb73053684b420", null ],
-    [ "UpdateAI", "dd/d8a/a28851.html#adca7cd4e6ac78c0425d4377d66669f40", null ]
+    [ "npc_steam_tonkAI", "dd/d8a/a28851.html#a64bc74af412304d50526e5c93e01a333", null ],
+    [ "JustEngagedWith", "dd/d8a/a28851.html#a95b023adf0a2e62788e0d5646b17b319", null ],
+    [ "OnPossess", "dd/d8a/a28851.html#a954208c1a9826ae84a7402f59e1d7055", null ],
+    [ "Reset", "dd/d8a/a28851.html#a5c76625843b30302b2af0a4ae8b85bd2", null ]
 ];

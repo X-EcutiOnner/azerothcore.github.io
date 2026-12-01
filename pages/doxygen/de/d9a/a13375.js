@@ -1,6 +1,4 @@
 var a13375 =
 [
-    [ "HandleCast", "de/d9a/a13375.html#aefe0621647cd9e25f19063eb5ce4dd69", null ],
-    [ "PrepareSpellScript", "de/d9a/a13375.html#afb4d3414a0da5e2701ee114349cf64ce", null ],
-    [ "Register", "de/d9a/a13375.html#a261a63e366c22c6bf2d1d7dfec97c6e2", null ]
+    [ "PrepareAuraScript", "de/d9a/a13375.html#aae5dc71af1a0fade2da9ee88875896a5", null ]
 ];

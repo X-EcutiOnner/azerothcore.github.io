@@ -1,5 +1,9 @@
 var a15707 =
 [
-    [ "boss_yauj", "d5/d9b/a15707.html#a15ab7b6b35d29fb1552b11586163320e", null ],
-    [ "JustEngagedWith", "d5/d9b/a15707.html#a94a2fa960e6924bde9ba6934a56ed684", null ]
+    [ "npc_buru_egg", "d5/d9b/a15707.html#a6aa2896342b802caecde1c1dffcf4907", null ],
+    [ "JustDied", "d5/d9b/a15707.html#a3de169b252374f0b2daed3ecb5a11502", null ],
+    [ "JustEngagedWith", "d5/d9b/a15707.html#a8cde6848569671876a17b00d75228ebe", null ],
+    [ "JustSummoned", "d5/d9b/a15707.html#abebb96dcb3d653bddd4210da6567fb87", null ],
+    [ "UpdateAI", "d5/d9b/a15707.html#a4d77f8b40ea8e936c9388aeff4927420", null ],
+    [ "_instance", "d5/d9b/a15707.html#a5b168226755a57368f17827e3457a0ca", null ]
 ];

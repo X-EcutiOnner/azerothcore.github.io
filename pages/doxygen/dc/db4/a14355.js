@@ -1,9 +1,7 @@
 var a14355 =
 [
-    [ "npc_thrall_bfuAI", "dc/de3/a14359.html", "dc/de3/a14359" ],
-    [ "npc_thrall_bfu", "dc/db4/a14355.html#a43eb37b9a0cf06be0e2cb6180730b09f", null ],
-    [ "GetAI", "dc/db4/a14355.html#a28b4030d189e4d967a1b16f3464c14ba", null ],
-    [ "OnGossipHello", "dc/db4/a14355.html#a71a7108464de9245879c8a1c08932e2a", null ],
-    [ "OnGossipSelect", "dc/db4/a14355.html#aea62ed8489bea23772a52ddefbf9c60e", null ],
-    [ "OnQuestReward", "dc/db4/a14355.html#aee56e54615e2696dcd0e7299e4f416b5", null ]
+    [ "HandleEffectApply", "dc/db4/a14355.html#a8d52c4ea09e1d58d2dc44ff73d71faf5", null ],
+    [ "PrepareAuraScript", "dc/db4/a14355.html#a9829789fe5544429454e29d228ce0daf", null ],
+    [ "Register", "dc/db4/a14355.html#a7f5a26d10f48d863477ec902e6f5ff1e", null ],
+    [ "Validate", "dc/db4/a14355.html#ae81a441757ab9f10c29a7b313b99cf5f", null ]
 ];

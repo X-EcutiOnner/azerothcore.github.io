@@ -1,9 +1,7 @@
 var a24983 =
 [
-    [ "Absorb", "d4/d07/a24983.html#af7df70d0bd68d12032b5b57faa789a87", null ],
-    [ "CalculateAmount", "d4/d07/a24983.html#a40f7cfe30b7bf2237d61665b167476fb", null ],
-    [ "Load", "d4/d07/a24983.html#a1b3e5da38a6aba7cc163bf34848ed950", null ],
-    [ "PrepareAuraScript", "d4/d07/a24983.html#ae63ad15db90ebe73d73e77e232f4d695", null ],
-    [ "Register", "d4/d07/a24983.html#ac7316995b7682a6fafe47ff2547956b0", null ],
-    [ "absorbPct", "d4/d07/a24983.html#ab5b59d975e71e0e12bf41e8d173b9491", null ]
+    [ "CheckProc", "d4/d07/a24983.html#a841b1a19cafcbf3b3bf82867cbb23384", null ],
+    [ "HandleProc", "d4/d07/a24983.html#a1d2e356b47d793bf9193b03f635ce579", null ],
+    [ "PrepareAuraScript", "d4/d07/a24983.html#addfa11cf74409b4bb369c2bbf583c13c", null ],
+    [ "Register", "d4/d07/a24983.html#a180fbfc09087cb2cd919734c447fef10", null ]
 ];

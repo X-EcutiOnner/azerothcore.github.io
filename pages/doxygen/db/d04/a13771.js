@@ -1,6 +1,8 @@
 var a13771 =
 [
-    [ "HandleActivateObject", "db/d04/a13771.html#aedcb4513b7c53b9a9e972b9051da0e0f", null ],
-    [ "PrepareSpellScript", "db/d04/a13771.html#afc844250ea7ba48330edfda305fa856c", null ],
-    [ "Register", "db/d04/a13771.html#a6d77f6848397724e61c1db7a80de7139", null ]
+    [ "npc_apothecary_baxter", "db/d04/a13771.html#a4a41816ff4f857a15a4665b8da1aec99", null ],
+    [ "JustDied", "db/d04/a13771.html#a9bf2362ba1b1e3a290ca12f1ceb54ab9", null ],
+    [ "Reset", "db/d04/a13771.html#afee5103029bd761c48cbf6a11655c44a", null ],
+    [ "UpdateAI", "db/d04/a13771.html#ad06090f599d0fda3a88f3182c990a49f", null ],
+    [ "_scheduler", "db/d04/a13771.html#a6d813041e055f3c2b28be7cba3acde13", null ]
 ];

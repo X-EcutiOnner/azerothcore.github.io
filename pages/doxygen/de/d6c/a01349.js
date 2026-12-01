@@ -1,4 +1,4 @@
 var a01349 =
 [
-    [ "ModuleScript", "d2/df8/a10937.html", "d2/df8/a10937" ]
+    [ "ScriptRegistry< AllBattlegroundScript >", "de/d6c/a01349.html#a4a1c5c34c42d3aaca9edc12feb3f7575", null ]
 ];

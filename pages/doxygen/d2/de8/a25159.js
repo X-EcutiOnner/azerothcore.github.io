@@ -1,6 +1,6 @@
 var a25159 =
 [
-    [ "CalculateAmount", "d2/de8/a25159.html#af913c896771e238ef62898f67af61cc4", null ],
-    [ "PrepareAuraScript", "d2/de8/a25159.html#a4be139ae22c20468be1930195097d98a", null ],
-    [ "Register", "d2/de8/a25159.html#a90d6446ed05f9dfedb43d689e8de0614", null ]
+    [ "CheckProc", "d2/de8/a25159.html#a67f31710f6a3e843b9d3539710100898", null ],
+    [ "PrepareAuraScript", "d2/de8/a25159.html#ad59ef816bd24f6215cc853386859dbb4", null ],
+    [ "Register", "d2/de8/a25159.html#af499437b1af535488792f44c18ad9bf7", null ]
 ];

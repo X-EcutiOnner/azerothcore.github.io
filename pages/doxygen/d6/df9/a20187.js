@@ -1,6 +1,6 @@
 var a20187 =
 [
-    [ "npc_collapsing_star", "d6/df9/a20187.html#a6660bd7f397d7a3cd7ee5d3580b6bb78", null ],
-    [ "DamageTaken", "d6/df9/a20187.html#ad19c1a3c033b0d97fe42c492634f9cd4", null ],
-    [ "JustSummoned", "d6/df9/a20187.html#a56e0bb55d903b6e7e5c493292512bebe", null ]
+    [ "boss_sjonnirAI", "dc/d25/a20191.html", "dc/d25/a20191" ],
+    [ "boss_sjonnir", "d6/df9/a20187.html#a8bb9b10778a2dedcde3d4ced44bc13f1", null ],
+    [ "GetAI", "d6/df9/a20187.html#a0bb79667d9d80f0c49e30fa0547c6062", null ]
 ];

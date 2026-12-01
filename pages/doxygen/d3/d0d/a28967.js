@@ -1,6 +1,7 @@
 var a28967 =
 [
-    [ "Enchantment", "d3/d0d/a28967.html#a480ab806214bb138d56dfd5e9e43936f", null ],
-    [ "ID", "d3/d0d/a28967.html#acb673be771124b84dd3fdd5deb300de7", null ],
-    [ "Name", "d3/d0d/a28967.html#a3ad3a1b693922ff8264d90232abb3e35", null ]
+    [ "npc_flameshocker", "d3/d0d/a28967.html#ac1631ee1802a4014d71bd86567f5d5dd", null ],
+    [ "JustDied", "d3/d0d/a28967.html#aba94a5bcec75c649049d5816a53ace58", null ],
+    [ "Reset", "d3/d0d/a28967.html#a13cb88e2b33df2d910fb73053684b420", null ],
+    [ "UpdateAI", "d3/d0d/a28967.html#adca7cd4e6ac78c0425d4377d66669f40", null ]
 ];

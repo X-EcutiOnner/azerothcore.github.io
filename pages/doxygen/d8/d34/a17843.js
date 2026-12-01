@@ -1,6 +1,6 @@
 var a17843 =
 [
-    [ "HandleScript", "d8/d34/a17843.html#ace45b0d9ce3815046e842d462fdcc9b6", null ],
-    [ "PrepareSpellScript", "d8/d34/a17843.html#a0257968b3a4d9ef3241420bbc5abb63a", null ],
-    [ "Register", "d8/d34/a17843.html#aed524436eacc6f1dddcc2f3cb6f502fc", null ]
+    [ "boss_prince_taldaramAI", "d6/ddf/a17847.html", "d6/ddf/a17847" ],
+    [ "boss_prince_taldaram_icc", "d8/d34/a17843.html#abe14f754e1daf597aa2b7d401f337c8d", null ],
+    [ "GetAI", "d8/d34/a17843.html#a2a8c89206ab72afc68260f41a246da3b", null ]
 ];

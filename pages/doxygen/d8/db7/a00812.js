@@ -1,4 +1,5 @@
 var a00812 =
 [
-    [ "B64Impl", "df/d85/a05745.html", "df/d85/a05745" ]
+    [ "getOutOfWater", "d8/db7/a00812.html#a92646d631d9334b64b0b487ebf87d769", null ],
+    [ "getWeight", "d8/db7/a00812.html#a44526122378fe7ee8622f1ffc822dc20", null ]
 ];

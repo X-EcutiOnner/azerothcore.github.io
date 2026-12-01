@@ -1,12 +1,8 @@
 var a00380 =
 [
-    [ "EnumFlag< T >", "dd/d35/a05897.html", "dd/d35/a05897" ],
-    [ "DEFINE_ENUM_FLAG", "d8/ddd/a00380.html#a9f556f9c539f21ae6fd639abe4c39c75", null ],
-    [ "IsFlag", "d8/ddd/a00380.html#a7294b75cb336d554d5ce2b75b05c37d6", null ],
-    [ "IsEnumFlag", "d8/ddd/a00380.html#ae0992e010612850442fc56bcf2d44b47", null ],
-    [ "operator&", "d8/ddd/a00380.html#a27ef39aed098304d7387af8257f7cee3", null ],
-    [ "operator&=", "d8/ddd/a00380.html#a24a78ca9e9dcd1b92829560e580c3134", null ],
-    [ "operator|", "d8/ddd/a00380.html#ac8aaa198de31cb5a3b217d0968f30a3b", null ],
-    [ "operator|=", "d8/ddd/a00380.html#a7808a2b72bed2b70553d802ed11e27c4", null ],
-    [ "operator~", "d8/ddd/a00380.html#abe3f4d2eafbceebe9ec46ffcd15cfa76", null ]
+    [ "LIQUID_TILE_SIZE", "d8/ddd/a00380.html#a1596e8a465c0638086c77467a2dde3a6", null ],
+    [ "readChunk", "d8/ddd/a00380.html#aa923966c6cf6ce644b8335506d5f1fce", null ],
+    [ "GAMEOBJECT_MODELS", "d8/ddd/a00380.html#ada4191301386f881525b3f0b0760cb60", null ],
+    [ "RAW_VMAP_MAGIC", "d8/ddd/a00380.html#ab44884fb6c05cb4ae128d5882a2c4b7c", null ],
+    [ "VMAP_MAGIC", "d8/ddd/a00380.html#aa7e5a571fdcb9d62ceefdcf5744746cb", null ]
 ];

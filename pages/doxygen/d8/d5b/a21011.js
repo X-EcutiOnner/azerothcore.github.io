@@ -1,10 +1,11 @@
 var a21011 =
 [
-    [ "npc_boombot", "d8/d5b/a21011.html#a6747aef56fd6710020c8aa5b4d96e0a1", null ],
-    [ "DamageTaken", "d8/d5b/a21011.html#a9f657c3f979b1f35f1cd5129474b33f1", null ],
-    [ "Reset", "d8/d5b/a21011.html#af47d7810bfe4f4ad7185ec7167cd49bf", null ],
-    [ "UpdateAI", "d8/d5b/a21011.html#a11b997bea629230932a1e01e89a556f2", null ],
-    [ "_boomed", "d8/d5b/a21011.html#a3e08d47064301a42e71fa33f9d58a5a3", null ],
-    [ "_instance", "d8/d5b/a21011.html#aeacd93855b35591fbfc54a8c1f622621", null ],
-    [ "_scheduler", "d8/d5b/a21011.html#af45ea755ec5c6a16b2b1fde7ef0e93f8", null ]
+    [ "boss_thorim_sif_blizzard", "d8/d5b/a21011.html#a7d4054eb43079fe13e5a7a6c85b461ec", null ],
+    [ "AttackStart", "d8/d5b/a21011.html#ab41c744d8573b1f8ce5e82e798c9bd4f", null ],
+    [ "InitWaypoint", "d8/d5b/a21011.html#a55424c77633aaa62e12581a818736441", null ],
+    [ "JustEngagedWith", "d8/d5b/a21011.html#a019b50cc265dff0e92417482b85ccf64", null ],
+    [ "MoveInLineOfSight", "d8/d5b/a21011.html#a6e5333d6a87956d2052c2212a3dcb0fa", null ],
+    [ "Reset", "d8/d5b/a21011.html#a347fcc28a0bc660b9fa93fe7fc54eea0", null ],
+    [ "WaypointReached", "d8/d5b/a21011.html#af69dfd0ec232c7e45d13b117988ba924", null ],
+    [ "WaypointReached", "d8/d5b/a21011.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

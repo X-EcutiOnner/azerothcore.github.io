@@ -1,7 +1,10 @@
 var a05915 =
 [
-    [ "Count", "d1/d77/a05915.html#aeeb13e953eff5fde8c9edff41ee17806", null ],
-    [ "FromIndex", "d1/d77/a05915.html#a8c6cb9f0a8d3488956904e2141405cf7", null ],
-    [ "ToIndex", "d1/d77/a05915.html#a25cc4ea08020adcf6deac42e2912b1f9", null ],
-    [ "ToString", "d1/d77/a05915.html#a8d3379c79f103655dd49d993402b741d", null ]
+    [ "AsyncCallbackProcessor", "d1/d77/a05915.html#aee6f273ab86fad749de85cd12ea32a98", null ],
+    [ "~AsyncCallbackProcessor", "d1/d77/a05915.html#a0a1b8fb7112485c9461387b6effcd56b", null ],
+    [ "AsyncCallbackProcessor", "d1/d77/a05915.html#af575ef04d5b2440ad3a787348e5baf9a", null ],
+    [ "AddCallback", "d1/d77/a05915.html#a47ef165fe4c31f46998f69e8e16625f1", null ],
+    [ "operator=", "d1/d77/a05915.html#ae95508c8bd67d6246279f37cbe6ca8d3", null ],
+    [ "ProcessReadyCallbacks", "d1/d77/a05915.html#a4fce127f587a9da913a9e9061ba538e7", null ],
+    [ "_callbacks", "d1/d77/a05915.html#a372d9496b9a1b3e3f718cefe50164209", null ]
 ];

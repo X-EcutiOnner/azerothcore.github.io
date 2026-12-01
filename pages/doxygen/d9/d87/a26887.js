@@ -1,8 +1,8 @@
 var a26887 =
 [
-    [ "CheckCast", "d9/d87/a26887.html#a0d7910cd2b9d9f4174575532502d40f9", null ],
-    [ "HandleDummy", "d9/d87/a26887.html#a1eac1eb5f39093ff48942e82728478dd", null ],
-    [ "PrepareSpellScript", "d9/d87/a26887.html#adbb58b75232560d101b291c0d99a2a20", null ],
-    [ "Register", "d9/d87/a26887.html#a6acb46e81171e13f50ac1f01bf83013b", null ],
-    [ "Validate", "d9/d87/a26887.html#a4b67c348685a8094668e4ed2f0c78446", null ]
+    [ "CheckProc", "d9/d87/a26887.html#a180edf3dd9f3abd42ae6cd43353451fe", null ],
+    [ "HandleProc", "d9/d87/a26887.html#a9d6daf153d86cf93e35c43d05dda2459", null ],
+    [ "PrepareAuraScript", "d9/d87/a26887.html#a874672016641a737a197588ea980c2c3", null ],
+    [ "Register", "d9/d87/a26887.html#a3578470f10bb4c10868d02d62cafceac", null ],
+    [ "Validate", "d9/d87/a26887.html#a4f496a310941e40c9c841772be3e6414", null ]
 ];

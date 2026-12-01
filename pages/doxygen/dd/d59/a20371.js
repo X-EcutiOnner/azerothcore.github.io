@@ -1,6 +1,6 @@
 var a20371 =
 [
-    [ "npc_salvaged_chopper", "dd/d59/a20371.html#ad2d875ba3e7de8e44213cd8fdf383df0", null ],
-    [ "PassengerBoarded", "dd/d59/a20371.html#a12e63e4a2ce543293a398bfe3e9635ad", null ],
-    [ "SwapActionButton", "dd/d59/a20371.html#afe67864f4315ad1fa876572c840cc190", null ]
+    [ "FilterTargets", "dd/d59/a20371.html#a38c693dd3d8fb7e04fc1e26359f12399", null ],
+    [ "PrepareSpellScript", "dd/d59/a20371.html#a86c4bb91547d8ea7eebb8e4d7bfd592e", null ],
+    [ "Register", "dd/d59/a20371.html#a4e803984a3eded2736825f631786c204", null ]
 ];

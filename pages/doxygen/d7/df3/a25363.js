@@ -1,7 +1,6 @@
 var a25363 =
 [
-    [ "HandleEffectApply", "d7/df3/a25363.html#a65ad32ded4246c3469f15b6ab167830e", null ],
-    [ "HandleEffectRemove", "d7/df3/a25363.html#a8aab4a5dab173bd0296843a0c2991142", null ],
-    [ "PrepareAuraScript", "d7/df3/a25363.html#a4925868cc5b61b7f35d59fdb27af27b6", null ],
-    [ "Register", "d7/df3/a25363.html#a0635d5e34bfc62df1ec006b7818bffb2", null ]
+    [ "CheckLevel", "d7/df3/a25363.html#a9c0f4404275b274bd8af7be621eaa5b9", null ],
+    [ "PrepareSpellScript", "d7/df3/a25363.html#abc2bcce83810661ab462f56594066df3", null ],
+    [ "Register", "d7/df3/a25363.html#add6731563bd9a26d8f286bd29ffc8709", null ]
 ];

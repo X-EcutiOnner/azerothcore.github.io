@@ -1,8 +1,7 @@
 var a27587 =
 [
-    [ "CheckProc", "d9/dab/a27587.html#a1ab8a38c4d78bd53a4dc3c1452c309a2", null ],
-    [ "PrepareAuraScript", "d9/dab/a27587.html#a14e5c6cd509f8c9f93e185c8ca9d6001", null ],
-    [ "Register", "d9/dab/a27587.html#a79a79a3d7d45eb6bf0a284aadb4cb0d0", null ],
-    [ "WasUsedByMutilate", "d9/dab/a27587.html#a58924c10a44b57f1b64d4b06955749b0", null ],
-    [ "_usedByMutilate", "d9/dab/a27587.html#a9ad38f8799f3e8ae82421e51e97bfbb6", null ]
+    [ "CalcPeriodic", "d9/dab/a27587.html#af787d0c8738284e757f808e7d138bdc6", null ],
+    [ "PrepareAuraScript", "d9/dab/a27587.html#a383db196133bbecee06fe443fdb1bc24", null ],
+    [ "Register", "d9/dab/a27587.html#a1c617b5b26805b0feb468c55337f9d4c", null ],
+    [ "Update", "d9/dab/a27587.html#af3f4a7b82e099313d609df7f85f02d00", null ]
 ];

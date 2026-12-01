@@ -1,6 +1,6 @@
 var a14335 =
 [
-    [ "npc_jaina_proudmoore_bfuAI", "d9/da1/a14339.html", "d9/da1/a14339" ],
-    [ "npc_jaina_proudmoore_bfu", "dd/d3a/a14335.html#af96c4fac318f44cf6e70817b6960999f", null ],
-    [ "GetAI", "dd/d3a/a14335.html#a4ed6349a5ebdd90053f9d67d24ab6991", null ]
+    [ "CheckRequirement", "dd/d3a/a14335.html#a31d69034f463d552afa4063bf89271da", null ],
+    [ "PrepareSpellScript", "dd/d3a/a14335.html#adc2176d25d25167b8a1fa9517e2ab945", null ],
+    [ "Register", "dd/d3a/a14335.html#a5bb1eff829db1f7ecd3dbf61b821c328", null ]
 ];

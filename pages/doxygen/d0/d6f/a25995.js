@@ -1,6 +1,6 @@
 var a25995 =
 [
-    [ "OnBaseRemove", "d0/d6f/a25995.html#aa6d10399bba721ff7a3651508fcdf449", null ],
-    [ "PrepareAuraScript", "d0/d6f/a25995.html#a34ad4890c7ce30427537e36980057e57", null ],
-    [ "Register", "d0/d6f/a25995.html#a713e694cad6f1cf533d45f5d633da36e", null ]
+    [ "CheckCast", "d0/d6f/a25995.html#a7fa12be149f0cb2202142d7f44cde0a6", null ],
+    [ "PrepareSpellScript", "d0/d6f/a25995.html#ad6867dad8bda358bd1479935c80b82e7", null ],
+    [ "Register", "d0/d6f/a25995.html#a0ab2f1f2a87db93e54dc883c4e53d7ba", null ]
 ];

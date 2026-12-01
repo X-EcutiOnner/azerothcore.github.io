@@ -1,7 +1,5 @@
 var a14659 =
 [
-    [ "HandleOnHit", "d1/d5a/a14659.html#a561799e6241b1fe17cd09f17c447107b", null ],
-    [ "PrepareSpellScript", "d1/d5a/a14659.html#ad98ba2831e93bd601b51a5c6a7e8441d", null ],
-    [ "Register", "d1/d5a/a14659.html#ad9b601b73631285cb5a79e30dfe4a8cc", null ],
-    [ "Validate", "d1/d5a/a14659.html#adb339686c5e9dcb298712455dc8435bf", null ]
+    [ "go_gong_of_bethekk", "d1/d5a/a14659.html#ae261467be63f1a744eb20f81473c2239", null ],
+    [ "OnGossipHello", "d1/d5a/a14659.html#a82072ff8c030aec1a5ed447865680788", null ]
 ];

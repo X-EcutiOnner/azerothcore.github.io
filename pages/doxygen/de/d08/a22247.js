@@ -1,8 +1,7 @@
 var a22247 =
 [
-    [ "npc_llod_genericAI", "de/d08/a22247.html#ac75d85ae4b59416952788102cd1db132", null ],
-    [ "Reset", "de/d08/a22247.html#a15bd7442fef36a551cc8797f7919f57c", null ],
-    [ "UpdateAI", "de/d08/a22247.html#aa7dce553fb699127f63281b2c47a2f02", null ],
-    [ "attackTimer", "de/d08/a22247.html#a28a6e700d24995e477e7e7c4cc8b5d68", null ],
-    [ "summonTimer", "de/d08/a22247.html#aeeeef545aee565c14d86d8587923c677", null ]
+    [ "HandleScriptEffect", "de/d08/a22247.html#a7b0fca053f225beda41942d8fee86383", null ],
+    [ "PrepareSpellScript", "de/d08/a22247.html#a1312914fef2c12d8c88f7fe3d3bc0dd4", null ],
+    [ "Register", "de/d08/a22247.html#a43ca6b9d0d23d0bce2c1bb2fc6e7b76c", null ],
+    [ "Validate", "de/d08/a22247.html#a5ca06a91aa921b4cc90a960fcb4cdb67", null ]
 ];

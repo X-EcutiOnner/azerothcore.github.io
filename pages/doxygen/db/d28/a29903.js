@@ -1,10 +1,6 @@
 var a29903 =
 [
-    [ "SetUp", "db/d28/a29903.html#a781aff1ceb2f4e26bcf801e9ab81bf3e", null ],
-    [ "TearDown", "db/d28/a29903.html#a4554349a2712a018d16de6a8ae9f50ff", null ],
-    [ "PERM_A", "db/d28/a29903.html#a4cf88cb08e4248c973e96009b7c5e225", null ],
-    [ "PERM_B", "db/d28/a29903.html#a358884a8d08637d7358803127c87c808", null ],
-    [ "PERM_C", "db/d28/a29903.html#a34fc88e7d7566ed4d64005535d0a3122", null ],
-    [ "rbacData", "db/d28/a29903.html#af35ce1e4fa3d4123358a098cb5afb2af", null ],
-    [ "ROLE_R", "db/d28/a29903.html#abe95477afdf283e406df55eac7f146cf", null ]
+    [ "lastExtraAttackSpell", "db/d28/a29903.html#a0b7c47a0c1a328703648936a1da3245f", null ],
+    [ "triggeredSpellHasExtraAttacks", "db/d28/a29903.html#ad58a8f2f91c6a32371feab14e51e8e29", null ],
+    [ "triggerSpellId", "db/d28/a29903.html#a01a4d76e7e2bf15a3ae06926fa1189c9", null ]
 ];

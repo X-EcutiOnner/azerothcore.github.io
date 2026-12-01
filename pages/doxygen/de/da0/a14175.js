@@ -1,15 +1,21 @@
 var a14175 =
 [
-    [ "npc_deathstalker_fearleia", "de/da0/a14175.html#a92c6d31e801164dc0c4ddc8c47f134b6", null ],
-    [ "JustDied", "de/da0/a14175.html#a378f59a926e1be299b6e5ddf0cc83d30", null ],
-    [ "JustEngagedWith", "de/da0/a14175.html#a248f13c2fff27a9ec8075d5b1429fec8", null ],
-    [ "JustSummoned", "de/da0/a14175.html#a8ef363de7292d366eea128b55b1acaeb", null ],
-    [ "Reset", "de/da0/a14175.html#a5f7f40e2d702fae5242cfc347d44a1fe", null ],
-    [ "sQuestAccept", "de/da0/a14175.html#a5da116182685dfac72139b40266f2884", null ],
-    [ "SummonCreatureWithRandomTarget", "de/da0/a14175.html#a884be2e1aa730c310de24cb865fc7aa5", null ],
-    [ "SummonedCreatureDespawn", "de/da0/a14175.html#a36415976d5ae2034578581bdec183f33", null ],
-    [ "UpdateAI", "de/da0/a14175.html#a45f4823e2a131fda3c4e03de13ec0c5e", null ],
-    [ "_playerGUID", "de/da0/a14175.html#a7135b977e1d7ef47c62f4dace25908fd", null ],
-    [ "_questInProgress", "de/da0/a14175.html#a899a4a0c3c70236be66ee2028f3423c7", null ],
-    [ "_summons", "de/da0/a14175.html#a79dc171af9ef5057039f9a6b87c49bd1", null ]
+    [ "npc_eris_hevenfireAI", "de/da0/a14175.html#a07d91015d64f5d6ac5b78a6082e0280d", null ],
+    [ "CanBeSeen", "de/da0/a14175.html#a16293cab0ff15d13675dcadc3050365f", null ],
+    [ "DoAction", "de/da0/a14175.html#a982f2efef39ac47d2df6579676b25862", null ],
+    [ "JustSummoned", "de/da0/a14175.html#a21f91de064bec6943aae5d710e6ec485", null ],
+    [ "Reset", "de/da0/a14175.html#a0b328182914ca26786808b6fd2491619", null ],
+    [ "SetData", "de/da0/a14175.html#a8c012a9c083921770980fb8c037d6ccc", null ],
+    [ "SetGUID", "de/da0/a14175.html#a09db4a9cf9ccab011271cc671187c9be", null ],
+    [ "SummonArchers", "de/da0/a14175.html#aa415baa9bff7c93c57f327b661689ac3", null ],
+    [ "SummonPeasants", "de/da0/a14175.html#ab5a69679bad85ed42b2f408231781da9", null ],
+    [ "UpdateAI", "de/da0/a14175.html#a3f3da888c1076f4f728157f7ba9edf1c", null ],
+    [ "_counter", "de/da0/a14175.html#aa5f1374bbf98a613db266994b6640031", null ],
+    [ "_deathCount", "de/da0/a14175.html#a258d870137c02dd74ff23b94cb3f90d1", null ],
+    [ "_faction", "de/da0/a14175.html#a2b11d54ff39f568cf26845251a38a612", null ],
+    [ "_playerGUID", "de/da0/a14175.html#a8ba92ce2b32b70e1275f551871d640fe", null ],
+    [ "_savedCount", "de/da0/a14175.html#aef83dfb3c6c737af77b63b650fdf5749", null ],
+    [ "_spoken", "de/da0/a14175.html#abe9dbd5111b73ac6c7bf336da98d06d1", null ],
+    [ "events", "de/da0/a14175.html#a62dee89eca10f43af3051800e4a69c74", null ],
+    [ "summons", "de/da0/a14175.html#a8d30f6f513ee7e195dbef56071f136fc", null ]
 ];

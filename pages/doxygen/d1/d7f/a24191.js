@@ -1,6 +1,6 @@
 var a24191 =
 [
-    [ "npc_oscillating_frequency_scanner_master_bunnyAI", "db/d3c/a24195.html", "db/d3c/a24195" ],
-    [ "npc_oscillating_frequency_scanner_master_bunny", "d1/d7f/a24191.html#a8ae11cadbd5e883bf12f8f5201700b4e", null ],
-    [ "GetAI", "d1/d7f/a24191.html#a60d55e2eda4484ceea4e475ac8653977", null ]
+    [ "HandleScriptEffect", "d1/d7f/a24191.html#a9a7f29cde26344fb9af222a69ddbd4fa", null ],
+    [ "PrepareSpellScript", "d1/d7f/a24191.html#af475c0968aabaf56e8ca38950ad651f0", null ],
+    [ "Register", "d1/d7f/a24191.html#a86cd62582cc8b7c7fa10e0cd2da63822", null ]
 ];

@@ -1,12 +1,11 @@
 var a10615 =
 [
-    [ "FacingInfo", "d4/d7b/a10615.html#a1ac825c359704924c66e46eada64e34e", null ],
-    [ "FacingInfo", "d4/d7b/a10615.html#a7820b3ce134dcca05b9b15299eb3b33f", null ],
-    [ "FacingInfo", "d4/d7b/a10615.html#add6411db27c1d313d2f133adf0c35755", null ],
-    [ "angle", "d4/d7b/a10615.html#ac56b304c2c5df7ab72c6fcbd2f845b02", null ],
-    [ "f", "d4/d7b/a10615.html#af41097f42424a48c36a0fde07bd13d4a", null ],
-    [ "target", "d4/d7b/a10615.html#a064b5265b4bb2a0053908bf6031b8f65", null ],
-    [ "x", "d4/d7b/a10615.html#ac08687158cc0bcfbc9814b1cbbe95684", null ],
-    [ "y", "d4/d7b/a10615.html#ad7fcfb6b1c5402a0570748d343eadfcc", null ],
-    [ "z", "d4/d7b/a10615.html#a5ff017b732d47684f675041e44227754", null ]
+    [ "EffectMovementGenerator", "d4/d7b/a10615.html#a5b00ae06964d5c572bf2c6d14c82147e", null ],
+    [ "Finalize", "d4/d7b/a10615.html#a50cad77c4261bea67428b9dcd5a37ea1", null ],
+    [ "GetMovementGeneratorType", "d4/d7b/a10615.html#a42c56bc35cf3d752e24ccc36adcd2e82", null ],
+    [ "Initialize", "d4/d7b/a10615.html#a376f554231bc5dc4c95790e6c85dcb01", null ],
+    [ "Reset", "d4/d7b/a10615.html#a9627573a7206e12ff469e8e6e076862b", null ],
+    [ "Update", "d4/d7b/a10615.html#adff45ee4ce3cc72b6cc88e626c3bd0a5", null ],
+    [ "i_spline", "d4/d7b/a10615.html#a35b92e440aa2af623f62d4fe8ecf216e", null ],
+    [ "m_Id", "d4/d7b/a10615.html#a56f483336fe5c86c6d186ec4d7772d4b", null ]
 ];

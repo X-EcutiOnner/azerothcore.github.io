@@ -1,8 +1,6 @@
 var a20195 =
 [
-    [ "npc_algalon_worm_hole", "de/de0/a20195.html#a546bd0ede2586fcbe3812698b68528d4", null ],
-    [ "JustSummoned", "de/de0/a20195.html#a077425b35d86c007daa93fc8b1fd9717", null ],
-    [ "Reset", "de/de0/a20195.html#a363814abdee714faddfd966b11a4fddc", null ],
-    [ "UpdateAI", "de/de0/a20195.html#a16f644be53169adc67fc971bdeaa7263", null ],
-    [ "_summonTimer", "de/de0/a20195.html#a033382dbd57714e815eed8ef6e4adfaf", null ]
+    [ "boss_sjonnir_dwarfAI", "d2/d86/a20199.html", "d2/d86/a20199" ],
+    [ "boss_sjonnir_dwarf", "de/de0/a20195.html#a3589ae3bef1bbfe0fc5381e341c0995b", null ],
+    [ "GetAI", "de/de0/a20195.html#a945d8e753e1a54dc348848b9c2dd6cce", null ]
 ];

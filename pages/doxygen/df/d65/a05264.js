@@ -1,8 +1,8 @@
 var a05264 =
 [
-    [ "AreaInfo", "d9/d33/a05268.html", "d9/d33/a05268" ],
-    [ "LiquidInfo", "d1/d54/a05272.html", "d1/d54/a05272" ],
-    [ "areaInfo", "df/d65/a05264.html#a0d30ac3fa0cefd6eafc1690c75f46f0f", null ],
-    [ "floorZ", "df/d65/a05264.html#af7c8710b5d296c1d792b4fc34302278f", null ],
-    [ "liquidInfo", "df/d65/a05264.html#ae59e1e7fdf4913c48a0d82e1d19366a7", null ]
+    [ "anonymous_namespace{WeatherMgr.cpp}", "de/daf/a05265.html", [
+      [ "_weatherData", "de/daf/a05265.html#ab7d0026c60fbd90f9833172d25e7037f", null ]
+    ] ],
+    [ "GetWeatherData", "df/daa/a05167.html#gaeca3a72d5a44b5beb019b99cf0b30aff", null ],
+    [ "LoadWeatherData", "df/daa/a05167.html#ga6c7d8a9fc5dfce0880220f4b5b8cd623", null ]
 ];

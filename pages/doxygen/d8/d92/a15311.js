@@ -1,10 +1,7 @@
 var a15311 =
 [
-    [ "npc_hyjal_gargoyle", "d8/d92/a15311.html#a35b17d008d96116b2e3cf09cceacd6fb", null ],
-    [ "AttackStart", "d8/d92/a15311.html#a0301be4d3e34f1248708fdcd3f0d5ea8", null ],
-    [ "DoAction", "d8/d92/a15311.html#ae213c71426f438dd2b27699d7de23664", null ],
-    [ "JustEngagedWith", "d8/d92/a15311.html#ae10a90c817a7df8d0d6ed18c9cdf6387", null ],
-    [ "PathEndReached", "d8/d92/a15311.html#a9ae52d3f7176045ef28713f3e1a16153", null ],
-    [ "Reset", "d8/d92/a15311.html#af314bb183bde44680eeb136d2a08c142", null ],
-    [ "UpdateAI", "d8/d92/a15311.html#ac1ca0648b08430a8bcbf99980222b684", null ]
+    [ "HandleOnHit", "d8/d92/a15311.html#a9f1d78b4a98bc76877903b79923c1634", null ],
+    [ "PrepareSpellScript", "d8/d92/a15311.html#afb0a8a16850da30b0fbdb3d10a935f21", null ],
+    [ "Register", "d8/d92/a15311.html#ab923488eb891e1f9b1f5cb8ed61f3865", null ],
+    [ "Validate", "d8/d92/a15311.html#a57d85b1702e5c89d72972505121180ed", null ]
 ];

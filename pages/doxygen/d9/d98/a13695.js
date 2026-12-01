@@ -1,6 +1,6 @@
 var a13695 =
 [
-    [ "instance_shadowfang_keep_InstanceMapScript", "dc/df9/a13699.html", "dc/df9/a13699" ],
-    [ "instance_shadowfang_keep", "d9/d98/a13695.html#aa6817df7270fbf9397c6b66b28d0f6f8", null ],
-    [ "GetInstanceScript", "d9/d98/a13695.html#a5c076ed86470247de5b4e3733b70fa25", null ]
+    [ "boss_darkmaster_gandlingAI", "dc/df9/a13699.html", "dc/df9/a13699" ],
+    [ "boss_darkmaster_gandling", "d9/d98/a13695.html#a6db73fa3c8324f6bfdcb1ae6a72ee39b", null ],
+    [ "GetAI", "d9/d98/a13695.html#a21ea53862614303af31a517a53d1fbf6", null ]
 ];

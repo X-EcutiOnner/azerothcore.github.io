@@ -1,8 +1,9 @@
 var a09919 =
 [
-    [ "AllGameObjectsMatchingOneEntryInRange", "d6/d1b/a09919.html#ad64e96c8484be1354ad4a3c0b6754d95", null ],
-    [ "operator()", "d6/d1b/a09919.html#afc81f329be9d6d8eb8bfd2ade94c5665", null ],
-    [ "m_fRange", "d6/d1b/a09919.html#aa76b1a6c8a919c1e5b37c74b33859464", null ],
-    [ "m_pObject", "d6/d1b/a09919.html#ac2bae147199d0b1b592a560017128c4e", null ],
-    [ "m_uiEntries", "d6/d1b/a09919.html#a3eb95fd72147ab8195da44a46c2cf0e6", null ]
+    [ "AnyFriendlyUnitInObjectRangeCheck", "d6/d1b/a09919.html#a4ed3a469f35cb7b64ad5f144281b7910", null ],
+    [ "operator()", "d6/d1b/a09919.html#a6e1026191fd4b1b45696a60f45b1b7b8", null ],
+    [ "i_funit", "d6/d1b/a09919.html#a9ebd1a1d9716dfda55509396947c1a83", null ],
+    [ "i_obj", "d6/d1b/a09919.html#adacade7450b0af19540ea705e1bd438b", null ],
+    [ "i_playerOnly", "d6/d1b/a09919.html#a6b0d852333ee74a20281ce7de5a45b98", null ],
+    [ "i_range", "d6/d1b/a09919.html#a2af638499152888a698b0fc1570e46ed", null ]
 ];

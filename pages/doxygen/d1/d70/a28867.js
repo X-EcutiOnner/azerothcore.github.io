@@ -1,7 +1,5 @@
 var a28867 =
 [
-    [ "HandleDummy", "d1/d70/a28867.html#ade9ff4db63fecf726776f6e4b36bb437", null ],
-    [ "PrepareSpellScript", "d1/d70/a28867.html#a0375b541f2a90e337fee61ced6d8f3ec", null ],
-    [ "Register", "d1/d70/a28867.html#a66c530b497e4952b457bbfa50a036c07", null ],
-    [ "Validate", "d1/d70/a28867.html#a968333dcfe0553ad73879f3042db5511", null ]
+    [ "npc_pet_trainerAI", "d1/d70/a28867.html#aa5c01fd7cf2b9fad15a3059b4fe38d13", null ],
+    [ "sGossipSelect", "d1/d70/a28867.html#a6768c8f8f5e37058f85cb40d35caad72", null ]
 ];

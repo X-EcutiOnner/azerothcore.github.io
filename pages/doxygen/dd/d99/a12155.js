@@ -1,6 +1,4 @@
 var a12155 =
 [
-    [ "EffectBase", "dd/d99/a12155.html#ab02f9f344e2f32ad59b35993d5c8f819", null ],
-    [ "CheckEffect", "dd/d99/a12155.html#a8c300ca68c3ff6f74b230835c566fd60", null ],
-    [ "ToString", "dd/d99/a12155.html#ab6f5b2a7ec1183206110eac9a21a7de5", null ]
+    [ "cone_degrees", "dd/d99/a12155.html#a7de6ce8a79e37a3097d6eaa5e1bf2210", null ]
 ];

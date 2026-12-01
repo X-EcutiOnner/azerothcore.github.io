@@ -1,8 +1,16 @@
 var a08431 =
 [
-    [ "cancelTime", "da/dd0/a08431.html#a5fe6d6ede54a1f1228e29fc7ef55a413", null ],
-    [ "inProgress", "da/dd0/a08431.html#a8f3eddc8fbca950f184b6fb8b400344e", null ],
-    [ "reason", "da/dd0/a08431.html#a279a5575ca0956266ae81b7a165874cf", null ],
-    [ "victim", "da/dd0/a08431.html#a949262b4b3cbe0f813aae4fab704e7d2", null ],
-    [ "votes", "da/dd0/a08431.html#a7619305fea30cc7fdc47f0a7ee365304", null ]
+    [ "DisableMap", "da/dd0/a08431.html#adf2cad99fa4b2b3ddbff05931928c1c5", null ],
+    [ "DisableTypeMap", "da/dd0/a08431.html#a70c68e93cdd77f5e54bae1b96c66da13", null ],
+    [ "DisableMgr", "da/dd0/a08431.html#afadb62b96ab43f983f8a8c3077cbe205", null ],
+    [ "~DisableMgr", "da/dd0/a08431.html#ae1483ae3fdeeb98cceb29905f7181b1a", null ],
+    [ "AddDisable", "da/dd0/a08431.html#a343955ca73dabce8e7b81bf2803992fc", null ],
+    [ "CheckQuestDisables", "da/dd0/a08431.html#a2f9fa5dadf6f2da5f01651d37d996377", null ],
+    [ "HandleDisableType", "da/dd0/a08431.html#a203bb85bc7ecb9be3cf09b5d093b90fa", null ],
+    [ "instance", "da/dd0/a08431.html#ac3787801d677b0ed6592476d648743db", null ],
+    [ "IsDisabledFor", "da/dd0/a08431.html#accac4f17d8411544e22ba2231b04f36f", null ],
+    [ "IsPathfindingEnabled", "da/dd0/a08431.html#a8dce4846886ded6ec2b882820abdc517", null ],
+    [ "IsVMAPDisabledFor", "da/dd0/a08431.html#a38b182e1836b2197303b2809006f5148", null ],
+    [ "LoadDisables", "da/dd0/a08431.html#adb464165caf6cd436499fa84969eeaf8", null ],
+    [ "m_DisableMap", "da/dd0/a08431.html#a7a299346248eb6dc692f9e56ae9efffd", null ]
 ];

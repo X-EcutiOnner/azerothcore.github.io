@@ -1,6 +1,6 @@
 var a19023 =
 [
-    [ "npc_valithria_cloudAI", "d9/da5/a19027.html", "d9/da5/a19027" ],
-    [ "npc_valithria_cloud", "df/dd6/a19023.html#a11d1bdc4c6e8210e2d0706f33d369dde", null ],
-    [ "GetAI", "df/dd6/a19023.html#afeff905cec1245dbac6fa59673aef015", null ]
+    [ "ManaVoidSelector", "df/dd6/a19023.html#aa57a0960e7ce90b8de23f01ae72a1fff", null ],
+    [ "operator()", "df/dd6/a19023.html#a464d63f2cf8cfe7d0c6bb5293e788a28", null ],
+    [ "_source", "df/dd6/a19023.html#ae45c999db51bc153bba7f2fdfb99f6ba", null ]
 ];

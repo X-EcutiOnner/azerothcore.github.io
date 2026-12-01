@@ -1,6 +1,5 @@
 var a28563 =
 [
-    [ "trigger_periodicAI", "da/d4d/a28567.html", "da/d4d/a28567" ],
-    [ "trigger_periodic", "d0/dff/a28563.html#a3c947c5a3092eecb7288a8a50c76bd14", null ],
-    [ "GetAI", "d0/dff/a28563.html#a179f3aa69fcd0b145f4ede9f830c1f38", null ]
+    [ "go_southfury_moonstone", "d0/dff/a28563.html#aed27e57e8232e156177c293ad0c0b4bb", null ],
+    [ "OnGossipHello", "d0/dff/a28563.html#a9d9708da940c1ee37f9eb4558ed97737", null ]
 ];

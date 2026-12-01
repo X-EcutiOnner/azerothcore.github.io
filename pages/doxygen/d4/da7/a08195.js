@@ -1,5 +1,4 @@
 var a08195 =
 [
-    [ "IsColorValid", "d4/da7/a08195.html#a6fca3f0ea620fbef8ed532ddb26875a0", null ],
-    [ "IsTextValid", "d4/da7/a08195.html#aef8ebbb11dc11311ba7152732a1ace58", null ]
+    [ "value", "d4/da7/a08195.html#ab8bf92ecae8a3a118570d31adcb08db7", null ]
 ];

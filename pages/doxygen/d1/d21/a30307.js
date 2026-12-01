@@ -1,8 +1,9 @@
 var a30307 =
 [
-    [ "ADT_file", "d1/d21/a30307.html#ac7d3b65a1377d0c7358fe5e2d20dbe5e", null ],
-    [ "~ADT_file", "d1/d21/a30307.html#a79fe542f34b0e7bf668e7e5ff94a7ded", null ],
-    [ "free", "d1/d21/a30307.html#a8fc207b8cc83596577166a0008965dc6", null ],
-    [ "prepareLoadedData", "d1/d21/a30307.html#ac9f498cb9c8e21a1947be87904e3760b", null ],
-    [ "a_grid", "d1/d21/a30307.html#aad5263c4df4ab9d072f217ec8c19441c", null ]
+    [ "defaultHitMask", "d1/d21/a30307.html#a1b72ebb54d9b7e2543dd41779978fa70", null ],
+    [ "defaultSpellPhaseMask", "d1/d21/a30307.html#af927bd441959e8e122648de610398c65", null ],
+    [ "defaultSpellTypeMask", "d1/d21/a30307.html#aa64e6ad192c41998b368b908c499574d", null ],
+    [ "name", "d1/d21/a30307.html#a3916a9a0f1cb0b599b35619c1a89f6eb", null ],
+    [ "procFlag", "d1/d21/a30307.html#ab9d59a0be623f0d7e732ed2974178d88", null ],
+    [ "requiresSpellPhase", "d1/d21/a30307.html#a37a3ef1c3b19cf7a7ff70a0ca09bfcd9", null ]
 ];

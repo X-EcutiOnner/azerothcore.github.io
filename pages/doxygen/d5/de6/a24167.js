@@ -1,6 +1,6 @@
 var a24167 =
 [
-    [ "npc_daranelleAI", "d8/df2/a24171.html", "d8/df2/a24171" ],
-    [ "npc_daranelle", "d5/de6/a24167.html#a0a6e26b95d6d97821bc9e0c00b205704", null ],
-    [ "GetAI", "d5/de6/a24167.html#ad2ba5e4dfded886acaf2f9821e15738d", null ]
+    [ "lapseTeleport", "d5/de6/a24167.html#a55c4330397214bf3a43628b3067d4634", null ],
+    [ "Execute", "d5/de6/a24167.html#a122023ed13fce2f5bb3721e459964443", null ],
+    [ "_owner", "d5/de6/a24167.html#a0e678c5cdb862390ea50c8d6057b7093", null ]
 ];

@@ -1,8 +1,7 @@
 var a23783 =
 [
-    [ "npc_target_trigger", "d4/d80/a23783.html#a238058ba80130c6239b7267db3247196", null ],
-    [ "Reset", "d4/d80/a23783.html#ad23d465bfd78ede0a1556f2ce1742349", null ],
-    [ "UpdateAI", "d4/d80/a23783.html#ab5f482e209d2d8aa5c27666d3e1934f3", null ],
-    [ "_cast", "d4/d80/a23783.html#a4ec89ca960323f7ad135d5a425a82416", null ],
-    [ "_scheduler", "d4/d80/a23783.html#a9b418b09e25c8f96692b4e2626339c96", null ]
+    [ "HandleScriptEffect", "d4/d80/a23783.html#a534bf39998813f06c48bc920e4666692", null ],
+    [ "PrepareSpellScript", "d4/d80/a23783.html#a5892f20a0704596cb70a995a73846368", null ],
+    [ "Register", "d4/d80/a23783.html#a1176b4e4ad488a3b6b38ff4b8c955d64", null ],
+    [ "Validate", "d4/d80/a23783.html#af618314a13013eaf9f36b30047de0878", null ]
 ];

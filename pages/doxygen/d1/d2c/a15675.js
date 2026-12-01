@@ -1,6 +1,7 @@
 var a15675 =
 [
-    [ "instance_ruins_of_ahnqiraj_InstanceMapScript", "de/d11/a15679.html", "de/d11/a15679" ],
-    [ "instance_ruins_of_ahnqiraj", "d1/d2c/a15675.html#adeacb1c68e4b12995a335d1bedde075a", null ],
-    [ "GetInstanceScript", "d1/d2c/a15675.html#a6a661e961c2599498de0ccd41c0763b4", null ]
+    [ "npc_hive_zara_larva", "d1/d2c/a15675.html#a50fb5738d7b0818689216fee0915a0de", null ],
+    [ "JustSummoned", "d1/d2c/a15675.html#a2a1d80f70ae265b1db50e3a7165fa099", null ],
+    [ "MovementInform", "d1/d2c/a15675.html#a6890c58106450d654062f548a80cb42f", null ],
+    [ "_instance", "d1/d2c/a15675.html#aa8333a25c0e184dd75db580b03ef9cb2", null ]
 ];

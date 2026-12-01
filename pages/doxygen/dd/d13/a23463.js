@@ -1,10 +1,6 @@
 var a23463 =
 [
-    [ "Spells", "dd/d13/a23463.html#a70ca1841fb1db54e6f76b96331e05cf1", [
-      [ "SPELL_GROW", "dd/d13/a23463.html#a70ca1841fb1db54e6f76b96331e05cf1a287a03bdb61355baf071dd8aa5802ccd", null ],
-      [ "SPELL_SPORE_CLOUD", "dd/d13/a23463.html#a70ca1841fb1db54e6f76b96331e05cf1afae99ec87dcd6bdf3631b9f273fecbd5", null ]
-    ] ],
-    [ "npc_rancid_mushroom", "dd/d13/a23463.html#a15896957b94de57de9eda5a199a05d4c", null ],
-    [ "InitializeAI", "dd/d13/a23463.html#afff169ff9d7a8411cf6d21f4f9be2545", null ],
-    [ "UpdateAI", "dd/d13/a23463.html#a13bfd343bdf54c829b3fcb0a775c0852", null ]
+    [ "HandleScriptEffect", "dd/d13/a23463.html#a6489e3a58421da7c448a24d6673564c5", null ],
+    [ "PrepareSpellScript", "dd/d13/a23463.html#a5afd50fdc8393a12cd39a56c342f9179", null ],
+    [ "Register", "dd/d13/a23463.html#a274d65aa393a65e19bbb67a5d07c7428", null ]
 ];

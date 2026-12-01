@@ -1,12 +1,12 @@
 var a10991 =
 [
-    [ "Packet", "d9/d45/a10991.html#a316af2b7ce1ac7189fb1e57f534bad11", null ],
-    [ "~Packet", "d9/d45/a10991.html#a2ca1e6377bb2fb10bf042311e72eb5d4", null ],
-    [ "Packet", "d9/d45/a10991.html#a00213b64110a99004b3d9a6b38876cd4", null ],
-    [ "GetRawPacket", "d9/d45/a10991.html#a9d8649e1b035fe7387dcee3e0b062a5e", null ],
-    [ "GetSize", "d9/d45/a10991.html#a08eb4c40f49c0d4e7f17a6dc1df2fe6a", null ],
-    [ "operator=", "d9/d45/a10991.html#a6d2afd0d4b0d7daff11868854b7c4715", null ],
-    [ "Read", "d9/d45/a10991.html#a94afc4d66c2b5bced3063bab5a666bfd", null ],
-    [ "Write", "d9/d45/a10991.html#af7c79156d7b6cfe3142fc530f9ed262a", null ],
-    [ "_worldPacket", "d9/d45/a10991.html#ab85f1c9f20117bc5015180165c7b458a", null ]
+    [ "ServerScript", "d9/d45/a10991.html#aba875505244ddfcea9db09dd79574128", null ],
+    [ "CanPacketReceive", "d9/d45/a10991.html#ada6045c5dcd48a011d66bd2998000d27", null ],
+    [ "CanPacketSend", "d9/d45/a10991.html#ae7d02121a95adcc53263d006bc14da2f", null ],
+    [ "OnNetworkStart", "d9/d45/a10991.html#ab51ce520816236687820d1f72bae0ed6", null ],
+    [ "OnNetworkStart", "d9/d45/a10991.html#a22b726d849ee171482ca7d6e0e1e4527", null ],
+    [ "OnNetworkStop", "d9/d45/a10991.html#a1f2e87caed202bbcde98e2cb0c8f19c6", null ],
+    [ "OnPacketSent", "d9/d45/a10991.html#ad08d62dc05666261820ab9a358eb82fb", null ],
+    [ "OnSocketClose", "d9/d45/a10991.html#a8386aef9c139f06732a5f36eadccec6c", null ],
+    [ "OnSocketOpen", "d9/d45/a10991.html#a22e84aee366a0010a753b7ed3403172f", null ]
 ];

@@ -1,6 +1,7 @@
 var a11619 =
 [
-    [ "PetUnlearnedSpell", "d2/ddf/a11619.html#aa2b125a271228aee0d942a207de170b7", null ],
-    [ "Write", "d2/ddf/a11619.html#a11cf7780eba530026a0898bfafd27109", null ],
-    [ "SpellID", "d2/ddf/a11619.html#adfca5feb5be2408e489edc44e9cd215b", null ]
+    [ "TrainerBuySucceeded", "d2/ddf/a11619.html#ae00367a55429030c107fc8f6bb7db288", null ],
+    [ "Write", "d2/ddf/a11619.html#a76c6af8b27ad75cb1f4944f8f44ba5d7", null ],
+    [ "SpellID", "d2/ddf/a11619.html#acb2b774859531ccf04fe6ba1d013e85d", null ],
+    [ "TrainerGUID", "d2/ddf/a11619.html#a4354c559764d2aa6b5d98bb51ee076fe", null ]
 ];

@@ -1,9 +1,7 @@
 var a09751 =
 [
-    [ "PlayerSearcher", "d0/d67/a09751.html#a7247fcab3841996ed5d699696fb21557", null ],
-    [ "Visit", "d0/d67/a09751.html#ab2544b79869ba4de9772b1bff7c40704", null ],
-    [ "Visit", "d0/d67/a09751.html#abdb4dfeb80101e9e4bf0e46cab5a1f7b", null ],
-    [ "i_check", "d0/d67/a09751.html#a58c24b81eec33c9ba8fe8145ee3679b4", null ],
-    [ "i_object", "d0/d67/a09751.html#a70b071a2fccb4ff29fd614d1447e87ad", null ],
-    [ "i_phaseMask", "d0/d67/a09751.html#a6dd83612b7f0d00035a7efb8d970afc6", null ]
+    [ "CreatureRelocationNotifier", "d0/d67/a09751.html#aa144cd2c5b69351afd312084c0e97f0d", null ],
+    [ "Visit", "d0/d67/a09751.html#aa69e9bd551895ca3497d1bfbe5fa79ba", null ],
+    [ "Visit", "d0/d67/a09751.html#a8b346c55d80a8ed92afa2e1f591f5807", null ],
+    [ "i_creature", "d0/d67/a09751.html#a3116f6245816ba8fb9edb5995faa9927", null ]
 ];

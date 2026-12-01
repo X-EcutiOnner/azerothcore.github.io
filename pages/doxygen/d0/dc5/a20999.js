@@ -1,8 +1,12 @@
 var a20999 =
 [
-    [ "npc_xt002_heart", "d0/dc5/a20999.html#aa4a3c9e4a66f1d6adab07282961685e9", null ],
-    [ "DoAction", "d0/dc5/a20999.html#a3150ab74ea50c9de6d937b3271e782de", null ],
-    [ "JustDied", "d0/dc5/a20999.html#a4f62cabc74ad43cf53f2257902982dff", null ],
-    [ "Reset", "d0/dc5/a20999.html#a0b60b84d9fc0abcb44d3f432420a7865", null ],
-    [ "_instance", "d0/dc5/a20999.html#a90edf95809c2d8a25b3f75526d2d3db7", null ]
+    [ "boss_thorim_sif", "d0/dc5/a20999.html#a9762a5d386897bcd6d42b3c36d9fc18f", null ],
+    [ "AttackStart", "d0/dc5/a20999.html#a3da2809c4e7aa0c051647be354ade759", null ],
+    [ "DoAction", "d0/dc5/a20999.html#a61fec6c7b91d5f34339ebabd18b94e5d", null ],
+    [ "IsSummonedBy", "d0/dc5/a20999.html#a126b546655d4438bf25d0870f5c550b8", null ],
+    [ "MoveInLineOfSight", "d0/dc5/a20999.html#a5c1dfc697a84d4eb3ea6074514034343", null ],
+    [ "Reset", "d0/dc5/a20999.html#a3f747b6da8db72fd61c50a24096834c2", null ],
+    [ "UpdateAI", "d0/dc5/a20999.html#adbe7effa0bab5046f26f8d7df0f82a04", null ],
+    [ "_allowCast", "d0/dc5/a20999.html#a6081345415b9ae3892d4f150a195908c", null ],
+    [ "events", "d0/dc5/a20999.html#a5d64d273a6aefdd9359b71963271b4ee", null ]
 ];

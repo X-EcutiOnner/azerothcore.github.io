@@ -1,5 +1,7 @@
 var a20659 =
 [
-    [ "achievement_staying_buffed_all_winter_25", "d9/d3e/a20659.html#a91f0ab3bada837cff6414350b98a27a3", null ],
-    [ "OnCheck", "d9/d3e/a20659.html#a36591082184bc8466e124bad9a910545", null ]
+    [ "HandleEffectPeriodic", "d9/d3e/a20659.html#acddafc5100d667e8fcc034815204f8ce", null ],
+    [ "PrepareAuraScript", "d9/d3e/a20659.html#aeee4eeb0d55d084630bf850c0af165a9", null ],
+    [ "Register", "d9/d3e/a20659.html#acc96d2a38e4da19e6cd6c72037a24202", null ],
+    [ "Validate", "d9/d3e/a20659.html#acacf8df2d00899bed640c1be0d4287f2", null ]
 ];

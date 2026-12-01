@@ -1,7 +1,8 @@
 var a10319 =
 [
-    [ "operator<", "d9/d1d/a10319.html#adb62060523d8d5b11f16f3202a157f26", null ],
-    [ "respawnTime", "d9/d1d/a10319.html#aaed69c7c6f9f78ecb365e233f1ff6dab", null ],
-    [ "spawnId", "d9/d1d/a10319.html#a6faeab5132f3e539848ebe29cee5a5a4", null ],
-    [ "type", "d9/d1d/a10319.html#a1400b212e0889c54047225ba57e95c94", null ]
+    [ "ServerMailCondition", "d9/d1d/a10319.html#a2ee7d2f3587159c95883fe32674cb586", null ],
+    [ "CheckCondition", "d9/d1d/a10319.html#a3c223658629357f05d8879555717f624", null ],
+    [ "state", "d9/d1d/a10319.html#a309f739872afaf644331335b27649561", null ],
+    [ "type", "d9/d1d/a10319.html#a3b318e7743ca48fcf8ba849398a06968", null ],
+    [ "value", "d9/d1d/a10319.html#af709199aed99633cc70d9118ee4fd4fc", null ]
 ];

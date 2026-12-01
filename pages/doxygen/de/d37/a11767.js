@@ -1,4 +1,5 @@
 var a11767 =
 [
-    [ "ServerOpcodeHandler", "df/d84/a05115.html#ga15d54f5e037e138c90bd0c9bf9628ac9", null ]
+    [ "QuestUpdateAddItem", "de/d37/a11767.html#a9b4b63df9e35135e17df5d87fb7e24df", null ],
+    [ "Write", "de/d37/a11767.html#af60dccc05c2033f9cf855977d7f827e0", null ]
 ];

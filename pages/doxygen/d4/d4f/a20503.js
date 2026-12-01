@@ -1,6 +1,6 @@
 var a20503 =
 [
-    [ "HandleSurge", "d4/d4f/a20503.html#a669a46f3583518664462b4ee915be2da", null ],
-    [ "PrepareSpellScript", "d4/d4f/a20503.html#adead1c7e506e9dc8d6b9cc04f2331a58", null ],
-    [ "Register", "d4/d4f/a20503.html#a7f29f72897e2e175044a49b05d2994d7", null ]
+    [ "CheckCast", "d4/d4f/a20503.html#a866fd47d51b5fc4c07c3733739d07c02", null ],
+    [ "PrepareSpellScript", "d4/d4f/a20503.html#a09cbe962ae1f18811db8c1d32b856c0d", null ],
+    [ "Register", "d4/d4f/a20503.html#a240989af43e5ad6eb81d600a2f1d4769", null ]
 ];

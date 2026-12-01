@@ -1,6 +1,10 @@
 var a24343 =
 [
-    [ "npc_infernal_attackerAI", "d0/db6/a24347.html", "d0/db6/a24347" ],
-    [ "npc_infernal_attacker", "df/d7c/a24343.html#ac6fbfcf8fc918b48d6b9416a71cfe3fa", null ],
-    [ "GetAI", "df/d7c/a24343.html#ad1d9186c186de36efbe102a07fe89de4", null ]
+    [ "npc_wounded_blood_elfAI", "df/d7c/a24343.html#a2dfcd5fa17b56c44f4056ecf4861af6e", null ],
+    [ "JustEngagedWith", "df/d7c/a24343.html#aba950ba77ff71508263cc54b28c7725b", null ],
+    [ "JustSummoned", "df/d7c/a24343.html#aa97f5294981c44b530efca1411458a97", null ],
+    [ "Reset", "df/d7c/a24343.html#a8e6be35a3079998f3bab829f5d963c71", null ],
+    [ "sQuestAccept", "df/d7c/a24343.html#a56c157928c24daae6edacd5a126ef171", null ],
+    [ "WaypointReached", "df/d7c/a24343.html#a5affcb00e28a582f8926ab2226001cd0", null ],
+    [ "WaypointReached", "df/d7c/a24343.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

@@ -1,7 +1,6 @@
 var a15287 =
 [
-    [ "hyjalThrallAI", "db/d98/a15291.html", "db/d98/a15291" ],
-    [ "npc_hyjal_thrall", "d2/dc1/a15287.html#a232f085f208a47f7fae08128de1d06b8", null ],
-    [ "GetAI", "d2/dc1/a15287.html#a699b5df19e4e84166348ecfba2dd0172", null ],
-    [ "OnGossipSelect", "d2/dc1/a15287.html#af833f26d79d34655c010aa04f984a94a", null ]
+    [ "HandleScriptEffect", "d2/dc1/a15287.html#a2acaaf3716237f147429cb07779ae49e", null ],
+    [ "PrepareSpellScript", "d2/dc1/a15287.html#a55df717ede47b17a32ae33ecd64617cd", null ],
+    [ "Register", "d2/dc1/a15287.html#ac515af62f7e42cafecc4afdf7ba15ddf", null ]
 ];

@@ -1,9 +1,12 @@
 var a10111 =
 [
-    [ "completedEncounters", "da/de4/a10111.html#acd444d68aab9efa6aace6f3964a40206", null ],
-    [ "data", "da/de4/a10111.html#a50d57b4d7d0ba162ae1cc53ee4c4462c", null ],
-    [ "difficulty", "da/de4/a10111.html#a31694740b0a3af858c12c51f0659fe3c", null ],
-    [ "instanceId", "da/de4/a10111.html#aefe57dc77cf3043b6c187fdb676d9c51", null ],
-    [ "mapId", "da/de4/a10111.html#a14cbda11b8b949fe647a6851d15d6465", null ],
-    [ "resetTime", "da/de4/a10111.html#af7c9d7b1fee85de40aade9576e8c49ff", null ]
+    [ "EventLogEntry", "da/de4/a10111.html#a31726d40f7b89077b45ffbaca8396a9d", null ],
+    [ "EventLogEntry", "da/de4/a10111.html#a96a2e3a6d565db452e7d0f1a152f63c7", null ],
+    [ "~EventLogEntry", "da/de4/a10111.html#a8d6bf0a5a53fdc8e99ad53293d96af7c", null ],
+    [ "SaveToDB", "da/de4/a10111.html#a2ca71e291a44f95bb42d51083aa84985", null ],
+    [ "WritePacket", "da/de4/a10111.html#adffe90bd0265dea0ca2fd6bc83f3056e", null ],
+    [ "m_eventType", "da/de4/a10111.html#a00216643e6856591402c21df490c1fec", null ],
+    [ "m_newRank", "da/de4/a10111.html#ab733c92f478dc36e3b5ffc61799a6ce7", null ],
+    [ "m_playerGuid1", "da/de4/a10111.html#a06a2b45d16860c711829f49f97624272", null ],
+    [ "m_playerGuid2", "da/de4/a10111.html#a1f66e71f9536e484663e437bbcbcefca", null ]
 ];

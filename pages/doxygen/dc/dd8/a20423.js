@@ -1,6 +1,9 @@
 var a20423 =
 [
-    [ "PrepareSpellScript", "dc/dd8/a20423.html#a7eeb4e2b9c3bb6e7d02d6a5acf8e1d52", null ],
-    [ "RecalculateDamage", "dc/dd8/a20423.html#a094a21cf3cf109e704d3e334ad7dbad1", null ],
-    [ "Register", "dc/dd8/a20423.html#af2b5382122be41a6b1ee4ab721b417da", null ]
+    [ "npc_thorims_hammer", "dc/dd8/a20423.html#ae22f7278bd68011dc8f593ac4ccfc5ff", null ],
+    [ "Reset", "dc/dd8/a20423.html#a6b7a294849ffd4a75e7f9e0ce3c7314b", null ],
+    [ "UpdateAI", "dc/dd8/a20423.html#a006414298b31eb0cfb964916298d66ce", null ],
+    [ "_beamTimer", "dc/dd8/a20423.html#adcd5af2b86d1d8f119514f799c42444b", null ],
+    [ "_finishTime", "dc/dd8/a20423.html#aa6366b2ba9158a8560ed7289b51e96fc", null ],
+    [ "_removeTimer", "dc/dd8/a20423.html#a7b9a2435b0953c12e693c562193d45e0", null ]
 ];

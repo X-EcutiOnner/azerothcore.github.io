@@ -1,11 +1,10 @@
 var a23115 =
 [
-    [ "boss_essence_of_angerAI", "d3/d96/a23115.html#a25eed717395b4e1ca5504d2d473e2500", null ],
-    [ "DoAction", "d3/d96/a23115.html#a81576aaf465dfc99d199aaf6a182df52", null ],
-    [ "JustDied", "d3/d96/a23115.html#a997d75ad388e790f9863e1b15fa1c899", null ],
-    [ "JustEngagedWith", "d3/d96/a23115.html#a16d2b13fcf3dfa513813669b44712c4c", null ],
-    [ "KilledUnit", "d3/d96/a23115.html#a6a900f9a9dc5509c36e5bdaaaacc197d", null ],
-    [ "Reset", "d3/d96/a23115.html#ade57a575bd84e8e095b1ab5a5c81d3f6", null ],
-    [ "UpdateAI", "d3/d96/a23115.html#a67e9f5a361894aa227f2a74f9222740d", null ],
-    [ "targetGUID", "d3/d96/a23115.html#adc3867a4446375f1217809299f3dd9bb", null ]
+    [ "boss_illidari_council", "d3/d96/a23115.html#a078c36be39b377f6d1cdbf061d70270d", null ],
+    [ "AttackStart", "d3/d96/a23115.html#a260b15ec58164f17543aa044a89875a8", null ],
+    [ "DamageTaken", "d3/d96/a23115.html#af8e88c307efaba392cc2a1d2f3862078", null ],
+    [ "DoAction", "d3/d96/a23115.html#a6c3c57523ed2775ba553af1171b46463", null ],
+    [ "EnterEvadeMode", "d3/d96/a23115.html#a7dd21784b8f9a0eac17d56215c24028e", null ],
+    [ "MoveInLineOfSight", "d3/d96/a23115.html#a19ed88ab049e1323f529e0880af0a9dd", null ],
+    [ "UpdateAI", "d3/d96/a23115.html#a8b30df956aa4ce1727756f1d19e151be", null ]
 ];

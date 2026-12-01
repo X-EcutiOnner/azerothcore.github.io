@@ -1,6 +1,7 @@
 var a27943 =
 [
-    [ "PrepareAuraScript", "d0/d6f/a27943.html#a65fa925d99065d028e328a92f2a13805", null ],
-    [ "Register", "d0/d6f/a27943.html#a95dc732286adf4327f68e23015d58c21", null ],
-    [ "RemoveEffect", "d0/d6f/a27943.html#a3f474c143f64739187b6049cac5e4b38", null ]
+    [ "HandleProc", "d0/d6f/a27943.html#a5e428ae0d1d6b54494a62ca0a77820c9", null ],
+    [ "PrepareAuraScript", "d0/d6f/a27943.html#a953eee0cd2f18703ce04b1579d698365", null ],
+    [ "Register", "d0/d6f/a27943.html#a8552c78a1d78fae17650a24c25b87ad3", null ],
+    [ "Validate", "d0/d6f/a27943.html#aadd49f63e9203d3314c5597ef72f6658", null ]
 ];

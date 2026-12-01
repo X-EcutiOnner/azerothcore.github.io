@@ -1,6 +1,6 @@
 var a27195 =
 [
-    [ "HandleScriptEffect", "d7/dd7/a27195.html#ab958c74ba8b40488751e5137eb0b6a66", null ],
-    [ "PrepareSpellScript", "d7/dd7/a27195.html#a810fcbfe27f3c6991d1c5f599609b6f7", null ],
-    [ "Register", "d7/dd7/a27195.html#a12c61c9057250f12ea50be74ba74c948", null ]
+    [ "CheckCast", "d7/dd7/a27195.html#a2edd0bcaa3b026cc70f9f6b58f53f486", null ],
+    [ "PrepareSpellScript", "d7/dd7/a27195.html#aaf1e16dbc8d33aadcbf74dc4cebe715b", null ],
+    [ "Register", "d7/dd7/a27195.html#a32aaab12105c9b1c09edfa8a444ced9c", null ]
 ];

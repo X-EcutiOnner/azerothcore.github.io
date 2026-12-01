@@ -1,7 +1,7 @@
 var a21119 =
 [
-    [ "boss_yoggsaron_corruptor_tentacle", "de/d3c/a21119.html#afc092be8079630b1214c98b8896a22c3", null ],
-    [ "DoAction", "de/d3c/a21119.html#adf9489b954cc83a26263ffffe4ef2dd5", null ],
-    [ "SelectCorruptionTarget", "de/d3c/a21119.html#a8b868941372af612e269e013594a5c14", null ],
-    [ "UpdateAI", "de/d3c/a21119.html#a2f8911a615d32689088a6c358ac80d3f", null ]
+    [ "FilterTargets", "de/d3c/a21119.html#a582691eca81b6db6d78ca925ad8fb084", null ],
+    [ "PrepareSpellScript", "de/d3c/a21119.html#a28ce9d2750c79b2b0061b00df5ae9e8b", null ],
+    [ "RecalculateDamage", "de/d3c/a21119.html#a02c1af0414de344056b2375488f23c01", null ],
+    [ "Register", "de/d3c/a21119.html#a1e030067944878000b731edf456d6bc8", null ]
 ];

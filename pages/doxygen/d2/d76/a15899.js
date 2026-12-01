@@ -1,6 +1,6 @@
 var a15899 =
 [
-    [ "HandleApply", "d2/d76/a15899.html#aefef61bc68c13b20e9b41a6f148a9599", null ],
-    [ "PrepareAuraScript", "d2/d76/a15899.html#aabe8dc8b99dc455dfcfaf58b64fa3f18", null ],
-    [ "Register", "d2/d76/a15899.html#ade5c710416516760cc69f77750aa2a1f", null ]
+    [ "FilterTargets", "d2/d76/a15899.html#a1ceb8f97a19b7c0434c430b388d0f76b", null ],
+    [ "PrepareSpellScript", "d2/d76/a15899.html#a4a376e2a30c79ee2819c695e72535c0a", null ],
+    [ "Register", "d2/d76/a15899.html#aaf7b4fba94d94331f6b35add2b836061", null ]
 ];

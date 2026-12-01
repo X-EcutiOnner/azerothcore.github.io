@@ -1,10 +1,7 @@
 var a21731 =
 [
-    [ "npc_lurgglbrAI", "d4/db8/a21731.html#a9239b85c65f9b405335d432f355637d5", null ],
-    [ "Reset", "d4/db8/a21731.html#a13b8bd8e7d85c93b0ee88c6e9f6d09ca", null ],
-    [ "UpdateAI", "d4/db8/a21731.html#aee019df9abe7ca3bf36a6de2321bedec", null ],
-    [ "WaypointReached", "d4/db8/a21731.html#a09ac2f2f21eefedd0052f727546bafb5", null ],
-    [ "WaypointReached", "d4/db8/a21731.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "IntroPhase", "d4/db8/a21731.html#a57e2c42cccf91765365e0b046446637a", null ],
-    [ "IntroTimer", "d4/db8/a21731.html#ada9762806ae0132e37197e6fb1279866", null ]
+    [ "npc_azure_mage_slayer", "d4/db8/a21731.html#a8f537bf85f7d50dda0f3e2e9cb7bd293", null ],
+    [ "Reset", "d4/db8/a21731.html#ad760e69d3246117726b2a2e066e6c5ce", null ],
+    [ "UpdateAI", "d4/db8/a21731.html#a412a23b56efad90af180dee17f9f2be3", null ],
+    [ "_events", "d4/db8/a21731.html#aadb7b09a9fbdd9ca8f04ba38e79901b3", null ]
 ];

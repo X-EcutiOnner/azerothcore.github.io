@@ -1,9 +1,12 @@
 var a12339 =
 [
-    [ "bytes", "df/de3/a12339.html#a3a2997d203c186bc3cd54a9ba4235319", null ],
-    [ "bytes", "df/de3/a12339.html#a8484412ccb13cf396a4dc28b86f65b4e", null ],
-    [ "bytes", "df/de3/a12339.html#a811f59fc775a37c7c9eaaae2f175c864", null ],
-    [ "ints", "df/de3/a12339.html#a0518eb4b0a91697500a5a370068425a8", null ],
-    [ "ints", "df/de3/a12339.html#a08efba5e78b64fef020453f689bcc5f0", null ],
-    [ "ints", "df/de3/a12339.html#a6b901fe41612a05e97dff474fbeff7f6", null ]
+    [ "BroadcastTextBuilder", "df/de3/a12339.html#adafc60b68bed31fdd87f5c71244c96f2", null ],
+    [ "operator()", "df/de3/a12339.html#a16f9719278e00013c25902846fa1be5b", null ],
+    [ "operator()", "df/de3/a12339.html#ac87701626dddffb6b09bf504b97c4d55", null ],
+    [ "_achievementId", "df/de3/a12339.html#a82de25331657b17ce0de33f2b374abda", null ],
+    [ "_gender", "df/de3/a12339.html#a71032b0749dd75f552107503528e8166", null ],
+    [ "_msgType", "df/de3/a12339.html#a232325cefa217843da5cc6db7e5d80fe", null ],
+    [ "_source", "df/de3/a12339.html#ab73315225b3aa36a309f45596f7089f4", null ],
+    [ "_target", "df/de3/a12339.html#a958b154f3c82188e9684be0f0b7dae56", null ],
+    [ "_textId", "df/de3/a12339.html#a0bbe45b38a92967f145fb1d608d647b1", null ]
 ];

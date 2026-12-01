@@ -1,7 +1,12 @@
 var a23795 =
 [
-    [ "HandleDummyApply", "d0/d60/a23795.html#a8a982bbbda94a2cf981c845161f05bdc", null ],
-    [ "HandleDummyRemove", "d0/d60/a23795.html#a5d68d9e15600119deca7179ffe00acda", null ],
-    [ "PrepareAuraScript", "d0/d60/a23795.html#a34d09e48b69d32dae6c127fa0837be4b", null ],
-    [ "Register", "d0/d60/a23795.html#a094004ccf6b4cae4d27bca639b76b899", null ]
+    [ "boss_olm_the_summoner", "d0/d60/a23795.html#aa8fe3804d4e2a1a1150975f5e9832ce6", null ],
+    [ "JustDied", "d0/d60/a23795.html#a07cde4fc7bc882db40b51426dc40ab93", null ],
+    [ "JustEngagedWith", "d0/d60/a23795.html#a68db779bb7ffffa7621caedd7f52d93f", null ],
+    [ "JustSummoned", "d0/d60/a23795.html#a546bede780b7d67b98ec251ae2e1b812", null ],
+    [ "Reset", "d0/d60/a23795.html#a8dcdc816276a1932612d554cff703a45", null ],
+    [ "UpdateAI", "d0/d60/a23795.html#a967f330966fdb29f26ab24e8f40d2152", null ],
+    [ "_scheduler", "d0/d60/a23795.html#a448ba3a88156e80eebad44585791ab21", null ],
+    [ "instance", "d0/d60/a23795.html#a8caabc31bb7a8548eb936c34c655df68", null ],
+    [ "summons", "d0/d60/a23795.html#ae9187928c74fa1cfafaea4df25a55e41", null ]
 ];

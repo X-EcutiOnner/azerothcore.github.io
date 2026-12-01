@@ -1,7 +1,6 @@
 var a26503 =
 [
-    [ "HandleProc", "d5/d4b/a26503.html#a7bf47ecb24b3427dda1980f68b41cfe8", null ],
-    [ "PrepareAuraScript", "d5/d4b/a26503.html#a92468411049bd05eda99e676edefcf6e", null ],
-    [ "Register", "d5/d4b/a26503.html#a32ca1fb3bb75fb98cb8aec38adf54325", null ],
-    [ "Validate", "d5/d4b/a26503.html#a9a531733a3e7426a3bf6aa50ab86f4d9", null ]
+    [ "PrepareSpellScript", "d5/d4b/a26503.html#a7099b8d28128cfea49288792ea02606c", null ],
+    [ "Register", "d5/d4b/a26503.html#a7622be3b736678ebeb3982a8d6a5b601", null ],
+    [ "UpdateTarget", "d5/d4b/a26503.html#a4e808b026c89d080e309a0ca8b4f57d1", null ]
 ];

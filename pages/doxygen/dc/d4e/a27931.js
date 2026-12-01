@@ -1,6 +1,6 @@
 var a27931 =
 [
-    [ "CalculateAmount", "dc/d4e/a27931.html#aa27de1a2fc517a4b796a10e780239880", null ],
-    [ "PrepareAuraScript", "dc/d4e/a27931.html#a72e68ff46f2049809f3e3b2c1814bd87", null ],
-    [ "Register", "dc/d4e/a27931.html#a5ee969ad0916a9337849c75c18f13c29", null ]
+    [ "PeriodicTick", "dc/d4e/a27931.html#a14e79a7bb4a5b11ddc74ab366e79a907", null ],
+    [ "PrepareAuraScript", "dc/d4e/a27931.html#a0448cdf379053396f8649946e52ce690", null ],
+    [ "Register", "dc/d4e/a27931.html#a2dab21ddb3c33341d560643d27042402", null ]
 ];

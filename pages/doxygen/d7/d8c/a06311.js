@@ -1,7 +1,7 @@
 var a06311 =
 [
-    [ "TransactionWithResultTask", "d7/d8c/a06311.html#a98dfb255e7be9d5cf9ed9215b0d5e0e4", null ],
-    [ "Execute", "d7/d8c/a06311.html#a2a05fb2aa69032797f2065cb46fe7dc4", null ],
-    [ "GetFuture", "d7/d8c/a06311.html#a5bc976207b1d695c8e8c052b0eacc7a6", null ],
-    [ "m_result", "d7/d8c/a06311.html#aaf4d587b83977e65089bdbf92fa09ae1", null ]
+    [ "ToString", "d7/d8c/a06311.html#a252569604d54dedfbe28b320911aa7b7", null ],
+    [ "ToString", "d7/d8c/a06311.html#ab114258f0dc260983aceea6ca63c1a5c", null ],
+    [ "ToString", "d7/d8c/a06311.html#a61c3f0b723ff92ab388b5cd27cea3151", null ],
+    [ "data", "d7/d8c/a06311.html#ac0fb35a34d9ef399f00ab0bb146afd18", null ]
 ];

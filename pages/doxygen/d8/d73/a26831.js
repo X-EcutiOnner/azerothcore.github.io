@@ -1,7 +1,8 @@
 var a26831 =
 [
-    [ "PeriodicTick", "d8/d73/a26831.html#a4fcdb073b4140311f31c5965ea7d1316", null ],
-    [ "PrepareAuraScript", "d8/d73/a26831.html#ad332660b3b30ecb7b5c949c702574879", null ],
-    [ "Register", "d8/d73/a26831.html#ad752eaecf8b0b3efcc7f61d88fb447d9", null ],
-    [ "Validate", "d8/d73/a26831.html#a426b39c9733464c5d69d707d4e931f64", null ]
+    [ "HandleDummy", "d8/d73/a26831.html#a04ff6beb930b65395ebc3df99bc53dfa", null ],
+    [ "PrepareSpellScript", "d8/d73/a26831.html#a73eabf1e68c966f31fe8d83c2fd925c1", null ],
+    [ "Register", "d8/d73/a26831.html#a6b03fbcf18612d9bb7361c3e4f022dc0", null ],
+    [ "Validate", "d8/d73/a26831.html#a9df13e3e8895854bc086fbfaccfb1b2c", null ],
+    [ "PolymorhForms", "d8/d73/a26831.html#a1443d2532a060514e697a8d5e0c21b20", null ]
 ];

@@ -1,6 +1,6 @@
 var a19691 =
 [
-    [ "boss_maexxna_webwrapAI", "de/d3f/a19695.html", "de/d3f/a19695" ],
-    [ "boss_maexxna_webwrap", "df/d15/a19691.html#afebd8c00234fe6cdd93af8ae443bb637", null ],
-    [ "GetAI", "df/d15/a19691.html#a6d86d58a86b831a219ecc598044be4f3", null ]
+    [ "HandleHit", "df/d15/a19691.html#aa6302d9372bf6ea514d49d8c8e280781", null ],
+    [ "PrepareSpellScript", "df/d15/a19691.html#a87b57541a36d711ecbca6f485915c9ab", null ],
+    [ "Register", "df/d15/a19691.html#ad7290a8d786f64fdf7b5b04a7770ff6d", null ]
 ];

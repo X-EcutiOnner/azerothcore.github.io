@@ -1,6 +1,15 @@
 var a16779 =
 [
-    [ "boss_saviana_ragefireAI", "db/d8f/a16783.html", "db/d8f/a16783" ],
-    [ "boss_saviana_ragefire", "db/d42/a16779.html#a5964bbc510355a8b1fd08bd5f9f5f8c0", null ],
-    [ "GetAI", "db/d42/a16779.html#a0a0073d8710af066d9711636f4d5b01e", null ]
+    [ "npc_halion_controllerAI", "db/d42/a16779.html#aabe03dbe5652db6687e7f2857ea33a20", null ],
+    [ "DoAction", "db/d42/a16779.html#a8d295797e21c03e7d2c3d504c40ba128", null ],
+    [ "Reset", "db/d42/a16779.html#a3004aecb50815287d5f832f2a8a0d250", null ],
+    [ "ResetCorporeality", "db/d42/a16779.html#a71eb22319adbd929001f2aa6caf460f1", null ],
+    [ "SetData", "db/d42/a16779.html#a3ce9a62d3e44b3ccc279803d5ef87a47", null ],
+    [ "UpdateAI", "db/d42/a16779.html#ac3ad9df40560ba8acfcd7fbabd303fde", null ],
+    [ "UpdateCorporeality", "db/d42/a16779.html#ac82987f2b2b069b90c509c477004bae6", null ],
+    [ "_corporeality", "db/d42/a16779.html#a4c23df1bb774ac724bdf537453592671", null ],
+    [ "_events", "db/d42/a16779.html#a92e3f116260265a2d0dbeef769eee03e", null ],
+    [ "_instance", "db/d42/a16779.html#a5cce2f56e6ef0b4baeb6f2f7dbfd2f73", null ],
+    [ "_materialDamage", "db/d42/a16779.html#afcc510b0d4be10ed057d1a304b803b69", null ],
+    [ "_twilightDamage", "db/d42/a16779.html#a13a9efcb11ed31725c45011508407287", null ]
 ];

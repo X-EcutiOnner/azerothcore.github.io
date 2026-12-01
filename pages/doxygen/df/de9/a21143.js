@@ -1,11 +1,5 @@
 var a21143 =
 [
-    [ "boss_yoggsaron_lich_king", "df/de9/a21143.html#a3c20d6227f0f13d46b9841369d55a43e", null ],
-    [ "NextStep", "df/de9/a21143.html#aec4b71c80d6793443145ebe3d1094d1b", null ],
-    [ "Reset", "df/de9/a21143.html#a4210fa70a3c22efa213cb6e6b6cd7d24", null ],
-    [ "Say", "df/de9/a21143.html#ac7687fe1253701c702cf2c17986727ec", null ],
-    [ "UpdateAI", "df/de9/a21143.html#a79a25a561dc2b19cdf18aa105a50ecd9", null ],
-    [ "_checkTimer", "df/de9/a21143.html#a196ffc443569494bed79f623dd9cdca3", null ],
-    [ "_running", "df/de9/a21143.html#aae9e4b456b2bca4a9b43b98419ec60e0", null ],
-    [ "_step", "df/de9/a21143.html#a97244534b8c6a69807388b620df2263f", null ]
+    [ "achievement_heartbreaker", "df/de9/a21143.html#ad81925fc32d7cf914b7be44aabe49b39", null ],
+    [ "OnCheck", "df/de9/a21143.html#ab3a2539ae5dc74743beb0dc0ea0147af", null ]
 ];

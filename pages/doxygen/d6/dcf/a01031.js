@@ -1,21 +1,17 @@
 var a01031 =
 [
-    [ "lfg::LfgQueueData", "d9/d62/a08470.html", "d9/d62/a08470" ],
-    [ "lfg::LfgWaitTime", "d0/d06/a08474.html", "d0/d06/a08474" ],
-    [ "lfg::LFGQueue", "df/d29/a08478.html", "df/d29/a08478" ],
-    [ "LfgCompatibleContainer", "d6/dcf/a01031.html#a96438cca4cead6c1fc5d31ef643129e9", null ],
-    [ "LfgQueueDataContainer", "d6/dcf/a01031.html#aa2afec59ce753c11c3d8fddf4fb33991", null ],
-    [ "LfgWaitTimesContainer", "d6/dcf/a01031.html#a58714a43cbdc03f4008681528fb20447", null ],
-    [ "LfgCompatibility", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6", [
-      [ "LFG_COMPATIBILITY_PENDING", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6a9bd6f6c66c07537c541c6cf47da9311a", null ],
-      [ "LFG_INCOMPATIBLES_WRONG_GROUP_SIZE", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6ab6f6918e09882dce7eb53394dc960123", null ],
-      [ "LFG_INCOMPATIBLES_TOO_MUCH_PLAYERS", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6aab66f0e7b36ded30473ed953e96346a1", null ],
-      [ "LFG_INCOMPATIBLES_MULTIPLE_LFG_GROUPS", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6a5c52733040385425e0b4fafbbe962c57", null ],
-      [ "LFG_INCOMPATIBLES_HAS_IGNORES", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6a232b96c8bc336a74ef0d50fe5092b21b", null ],
-      [ "LFG_INCOMPATIBLES_NO_ROLES", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6ad009d10da76a97578ce600e26e253a63", null ],
-      [ "LFG_INCOMPATIBLES_NO_DUNGEONS", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6a6db8294000b56babf9050ec1fa80bd33", null ],
-      [ "LFG_INCOMPATIBLES_REJECTED_BY_SCRIPT", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6ad9a68f4c00296cf1819fa4a4cd29a1f3", null ],
-      [ "LFG_COMPATIBLES_WITH_LESS_PLAYERS", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6a226ddd4cf32244952984c339a149c93e", null ],
-      [ "LFG_COMPATIBLES_MATCH", "d6/dcf/a01031.html#a33c5b3513de4cd3c5a525f31008618b6a9dc8d1185a27e48d0f6953fccaa49ba0", null ]
-    ] ]
+    [ "LinkValidator< T >", "d7/df3/a08259.html", "d7/df3/a08259" ],
+    [ "LinkValidator< LinkTags::achievement >", "dc/df8/a08263.html", "dc/df8/a08263" ],
+    [ "LinkValidator< LinkTags::item >", "dc/d79/a08267.html", "dc/d79/a08267" ],
+    [ "LinkValidator< LinkTags::quest >", "d2/ded/a08271.html", "d2/ded/a08271" ],
+    [ "LinkValidator< LinkTags::spell >", "d2/df4/a08275.html", "d2/df4/a08275" ],
+    [ "LinkValidator< LinkTags::enchant >", "de/d87/a08279.html", "de/d87/a08279" ],
+    [ "LinkValidator< LinkTags::glyph >", "dc/d63/a08283.html", "dc/d63/a08283" ],
+    [ "LinkValidator< LinkTags::talent >", "da/dd1/a08287.html", "da/dd1/a08287" ],
+    [ "LinkValidator< LinkTags::trade >", "db/dff/a08291.html", "db/dff/a08291" ],
+    [ "LinkValidator< LinkTags::found >", "d5/d66/a08295.html", "d5/d66/a08295" ],
+    [ "TryValidateAs", "d6/dcf/a01031.html#af1c86bff85f30ff113d5f78421c280af", null ],
+    [ "toHex", "d6/dcf/a01031.html#a0b5e4d40ad5549ddc48c127306499b6c", null ],
+    [ "ValidateAs", "d6/dcf/a01031.html#a1021653ddd2d2e78df34d8c4a2a7ed93", null ],
+    [ "ValidateLinkInfo", "d6/dcf/a01031.html#a7de61dd7d7c595063ae73f415e961cc9", null ]
 ];

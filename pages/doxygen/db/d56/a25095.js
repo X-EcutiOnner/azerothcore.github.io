@@ -1,7 +1,6 @@
 var a25095 =
 [
-    [ "HandleProc", "db/d56/a25095.html#ad47d6005c7fafce9fe5941d4c05cd6d0", null ],
-    [ "PrepareAuraScript", "db/d56/a25095.html#afdfb44a437afb1329794fe4d0e8d3874", null ],
-    [ "Register", "db/d56/a25095.html#a87e742cdb4d12b287607d8d7cb00e84b", null ],
-    [ "Validate", "db/d56/a25095.html#a92286b3f92c332165ba5d850c7f1ec9b", null ]
+    [ "PrepareAuraScript", "db/d56/a25095.html#a31bde31b6db4f71ce65c6e1a862df771", null ],
+    [ "Register", "db/d56/a25095.html#aebe64c4760d13d8afaebcf4a4b1196fa", null ],
+    [ "UpdateAmount", "db/d56/a25095.html#a621e73a09438f3f9cbaa232125df3b87", null ]
 ];

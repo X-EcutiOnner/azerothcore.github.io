@@ -1,6 +1,6 @@
 var a27419 =
 [
-    [ "HandleEffectPeriodic", "d9/d33/a27419.html#a29eb3f3dadd45ccab069222fc36cea09", null ],
-    [ "PrepareAuraScript", "d9/d33/a27419.html#aaa8296439ffe69eafdd1cece8ec346ad", null ],
-    [ "Register", "d9/d33/a27419.html#a0a62a0bcf39a781289e1467384ac82cb", null ]
+    [ "HandleDummy", "d9/d33/a27419.html#a39c913c3e3225a9b27d17d4ceadd3c70", null ],
+    [ "PrepareSpellScript", "d9/d33/a27419.html#a7936186af106ae3ddeec3bc9b39ff127", null ],
+    [ "Register", "d9/d33/a27419.html#aa8ce1f0413e19d8f6d403b220fc6749c", null ]
 ];

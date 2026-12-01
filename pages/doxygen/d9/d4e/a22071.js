@@ -1,7 +1,6 @@
 var a22071 =
 [
-    [ "npc_emilyAI", "da/d67/a22075.html", "da/d67/a22075" ],
-    [ "npc_emily", "d9/d4e/a22071.html#ab40f581fad087b3d32a7724fca97895d", null ],
-    [ "GetAI", "d9/d4e/a22071.html#a6317e4b9787c25ce119d08432cd1acf7", null ],
-    [ "OnQuestAccept", "d9/d4e/a22071.html#ad434e7bf2427b3575a8459021e792152", null ]
+    [ "npc_q24545_vegard_dummyAI", "da/d67/a22075.html", "da/d67/a22075" ],
+    [ "npc_q24545_vegard_dummy", "d9/d4e/a22071.html#a12363e26a720ae33b6cde0f44aec3adf", null ],
+    [ "GetAI", "d9/d4e/a22071.html#a201d1dec206887c26e33f795a0fd0887", null ]
 ];

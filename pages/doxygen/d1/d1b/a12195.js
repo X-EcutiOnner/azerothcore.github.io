@@ -1,6 +1,10 @@
 var a12195 =
 [
-    [ "CheckProcHandler", "d1/d1b/a12195.html#a1b5bfc85cb9a81a64ebd4b769e3d3651", null ],
-    [ "Call", "d1/d1b/a12195.html#a977558dc8838a05259effc268235696a", null ],
-    [ "_HandlerScript", "d1/d1b/a12195.html#abcb28d1a2f32402511c1e659b2f3b443", null ]
+    [ "EffectHook", "d1/d1b/a12195.html#a4a197e061d918dfba2bc486f3393b00d", null ],
+    [ "~EffectHook", "d1/d1b/a12195.html#aa234f63b530764d12064acbe3f5c9299", null ],
+    [ "CheckEffect", "d1/d1b/a12195.html#ae8823c5d649d182f572818bf3db72902", null ],
+    [ "EffIndexToString", "d1/d1b/a12195.html#ab818ed274cfd66ecc565b8535b751517", null ],
+    [ "GetAffectedEffectsMask", "d1/d1b/a12195.html#a31faa86590e22f5ab3ca518f4df02840", null ],
+    [ "IsEffectAffected", "d1/d1b/a12195.html#a697041ffa562bb6fff792beb159c7af2", null ],
+    [ "effIndex", "d1/d1b/a12195.html#ab5eb48ef7ac903938f92db0e856e0295", null ]
 ];

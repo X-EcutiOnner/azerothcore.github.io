@@ -1,6 +1,16 @@
 var a12131 =
 [
-    [ "ObjectAreaTargetSelectHandler", "df/da4/a12131.html#a89b86436bb1de38223165e7ef60f2b61", null ],
-    [ "Call", "df/da4/a12131.html#a11d2070610d178006231bac274d1f311", null ],
-    [ "pObjectAreaTargetSelectHandlerScript", "df/da4/a12131.html#a118ca963c6319802806913762c4d1fec", null ]
+    [ "AttributesMask", "df/da4/a12131.html#a7cc9dfa91e034f5052ebd3bf8eaea42a", null ],
+    [ "Chance", "df/da4/a12131.html#aea5ca609c75ea7b314aec8ae0246297e", null ],
+    [ "Charges", "df/da4/a12131.html#a75f0484dad60eec59b399a188fd9908f", null ],
+    [ "Cooldown", "df/da4/a12131.html#a4e6185aea35599a3efc2e806145cb1d2", null ],
+    [ "DisableEffectsMask", "df/da4/a12131.html#adc34c0ba25af2e1b1fc3b0fc7c45c019", null ],
+    [ "HitMask", "df/da4/a12131.html#a8ac3331576b4eb761157fa3d0d622bea", null ],
+    [ "ProcFlags", "df/da4/a12131.html#a9e5de790c4f61537397a1ce2bce8a9b0", null ],
+    [ "ProcsPerMinute", "df/da4/a12131.html#a3815765c08f6b95cae6efb93fa98623b", null ],
+    [ "SchoolMask", "df/da4/a12131.html#acf72c4a783235770bbff952bdc002324", null ],
+    [ "SpellFamilyMask", "df/da4/a12131.html#a8688e9282cb78d4f24b310cc2521c22b", null ],
+    [ "SpellFamilyName", "df/da4/a12131.html#a2cb738b0d4579503fcb9bca7988f7e36", null ],
+    [ "SpellPhaseMask", "df/da4/a12131.html#ab4c4bfa1493a7a5924d3cd094127f973", null ],
+    [ "SpellTypeMask", "df/da4/a12131.html#a99e20d3979a532e1ca90ee83edcff3eb", null ]
 ];

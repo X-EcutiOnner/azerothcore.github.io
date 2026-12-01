@@ -1,6 +1,8 @@
 var a28339 =
 [
-    [ "go_witherbark_totem_bundleAI", "de/d94/a28339.html#a955625e2315008a2e36936d44f825060", null ],
-    [ "UpdateAI", "de/d94/a28339.html#af688bab2dc3d938951adb303e8b8d88b", null ],
-    [ "_timer", "de/d94/a28339.html#a509e6d8401380c326a0f565a6b903d7a", null ]
+    [ "CharacterActionIpLogger", "de/d94/a28339.html#a39861f7348a79031a8215b435ba81059", null ],
+    [ "CharacterIPLogAction", "de/d94/a28339.html#abf461fe7e7d89057aeb122abbd27e30e", null ],
+    [ "OnPlayerCreate", "de/d94/a28339.html#a48844efac9d9af9c6415ad49d2473688", null ],
+    [ "OnPlayerLogin", "de/d94/a28339.html#a753ed387ea50eaf4c56846eab33cdfc0", null ],
+    [ "OnPlayerLogout", "de/d94/a28339.html#a3a4bcaf033e71e2dbeddc2ee6528494e", null ]
 ];

@@ -1,5 +1,6 @@
 var a21479 =
 [
-    [ "npc_ritual_channelerAI", "d7/d0f/a21479.html#aa770f8f2b9dd5fca86f9e63de7b4000f", null ],
-    [ "AttackStart", "d7/d0f/a21479.html#aff09fbdc1e701853c9953882ca73ce2a", null ]
+    [ "npc_frenzied_worgenAI", "d5/d36/a21483.html", "d5/d36/a21483" ],
+    [ "npc_frenzied_worgen", "d7/d0f/a21479.html#ad46eb89ab86876950652f6dd6b7dc91a", null ],
+    [ "GetAI", "d7/d0f/a21479.html#a1ed46e8e6bd001f8f35492f340ab1d56", null ]
 ];

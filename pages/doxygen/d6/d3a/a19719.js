@@ -1,6 +1,7 @@
 var a19719 =
 [
-    [ "boss_razuviousAI", "d1/d60/a19723.html", "d1/d60/a19723" ],
-    [ "boss_razuvious", "d6/d3a/a19719.html#ac1a2942f4a7957c671b075df7bf20215", null ],
-    [ "GetAI", "d6/d3a/a19719.html#a350a7cf0c3e21e29c3c28155d63dcb87", null ]
+    [ "HandleScript", "d6/d3a/a19719.html#a66db3976fe6ec7ee8712c5788ce5f3ec", null ],
+    [ "PrepareAuraScript", "d6/d3a/a19719.html#aa3053519be0101f55450d76b1291f0f7", null ],
+    [ "Register", "d6/d3a/a19719.html#ada596a7f19115c7178fd07fb9e956f58", null ],
+    [ "Validate", "d6/d3a/a19719.html#a768dec18bc0e879c457a64135ec27ad9", null ]
 ];

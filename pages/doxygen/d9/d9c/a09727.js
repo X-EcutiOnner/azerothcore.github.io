@@ -1,10 +1,12 @@
 var a09727 =
 [
-    [ "UnitLastSearcher", "d9/d9c/a09727.html#a7924240df139cf0814282eaff8a898b6", null ],
-    [ "Visit", "d9/d9c/a09727.html#a95a5148e040daf44ed19e3118621a4ca", null ],
-    [ "Visit", "d9/d9c/a09727.html#ae9992afc09771d4f1e1517642075f17e", null ],
-    [ "Visit", "d9/d9c/a09727.html#aadfcfdd95a9f2b61cb9ff4c7db43a014", null ],
-    [ "i_check", "d9/d9c/a09727.html#a6cf23e7ed9198798da03e6ec3526ee97", null ],
-    [ "i_object", "d9/d9c/a09727.html#a7bd2407800c461de70b217a4b48f9921", null ],
-    [ "i_phaseMask", "d9/d9c/a09727.html#aee39e2b567813e1e7420de07b3fe9b08", null ]
+    [ "GridTerrainLoader", "d9/d9c/a09727.html#a9f5094ad19163dc8ac3f3c4bada48ee9", null ],
+    [ "ExistMap", "d9/d9c/a09727.html#a980cb9f6537642db8ae0825d14b6bb68", null ],
+    [ "ExistVMap", "d9/d9c/a09727.html#a17bdde445c48738ade280bd1cdda0619", null ],
+    [ "LoadMap", "d9/d9c/a09727.html#ac220ce61dd0c3e514dcff2465c61af0f", null ],
+    [ "LoadMMap", "d9/d9c/a09727.html#a8b3be4eb509393af8a2a927bc15947c9", null ],
+    [ "LoadTerrain", "d9/d9c/a09727.html#a097556a8a778efa22ab9d50cbda2649a", null ],
+    [ "LoadVMap", "d9/d9c/a09727.html#ac4e66140ef37fb3dc0f990cc196d106f", null ],
+    [ "_grid", "d9/d9c/a09727.html#a1ec8202457f9df4fdc3b356e30f1a15d", null ],
+    [ "_map", "d9/d9c/a09727.html#a2547ac0b9ee6ae7b760227d5051dea85", null ]
 ];

@@ -1,7 +1,8 @@
 var a29547 =
 [
-    [ "Flags", "d6/d59/a29547.html#a12b3cb0e28ed0f47ff5ccea09fc8b860", null ],
-    [ "ID", "d6/d59/a29547.html#ab6ccf4a64672a6ade01f59cdeeeb85cb", null ],
-    [ "RangeMax", "d6/d59/a29547.html#a9691134e5cb1e15e3c93ea05a653975d", null ],
-    [ "RangeMin", "d6/d59/a29547.html#a127a46f2382edea750ca567d5ea3d304", null ]
+    [ "Id", "d6/d59/a29547.html#a6943bf760d15b3f8af4109d131652d72", null ],
+    [ "MapId", "d6/d59/a29547.html#ab0cccd760636a3b42af693d6c483bed9", null ],
+    [ "X", "d6/d59/a29547.html#a91183890254546efeb3162173cc60dad", null ],
+    [ "Y", "d6/d59/a29547.html#a19ab4d026b45d74f006479641afbc4d3", null ],
+    [ "Z", "d6/d59/a29547.html#aaa23c59f20fc96aec148b82516f30036", null ]
 ];

@@ -1,7 +1,6 @@
 var a25911 =
 [
-    [ "HandleProc", "dc/d3a/a25911.html#a202ed9cca388b984f0dfebb64a512c47", null ],
-    [ "PrepareAuraScript", "dc/d3a/a25911.html#a133ff30c99bd6521d83e2de2361a5123", null ],
-    [ "Register", "dc/d3a/a25911.html#a6cab1853296da43b4a4cb39bedb20ffa", null ],
-    [ "Validate", "dc/d3a/a25911.html#a39b41d1560869ef9a1231fd39d0a652f", null ]
+    [ "PrepareAuraScript", "dc/d3a/a25911.html#a1a06aa5d8254f0d33ecb38df72d97d20", null ],
+    [ "Register", "dc/d3a/a25911.html#abb54f08b1932e3638537656360d3aad8", null ],
+    [ "AuraEffectHandleModes", "dc/d3a/a25911.html#a9f02f6b1287d320fee15fec18b61cfe7", null ]
 ];

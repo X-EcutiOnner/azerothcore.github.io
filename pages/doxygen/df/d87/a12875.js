@@ -1,8 +1,5 @@
 var a12875 =
 [
-    [ "boss_halycon", "df/d87/a12875.html#a8a88f0d26b4702fd1b4f015cc1366362", null ],
-    [ "JustDied", "df/d87/a12875.html#a48bd1245ac5b76dac543a4389a8b37be", null ],
-    [ "JustEngagedWith", "df/d87/a12875.html#a3f6ca689777e1aa43a214e8082897db1", null ],
-    [ "Reset", "df/d87/a12875.html#a3b972bfcac3498c921978eab1d8fec4f", null ],
-    [ "UpdateAI", "df/d87/a12875.html#acc375743131ce5643d04ae355b6d68b4", null ]
+    [ "at_ring_of_law", "df/d87/a12875.html#ad9bb44e898f90fb489b50cad0a711976", null ],
+    [ "OnTrigger", "df/d87/a12875.html#a650536f556e248944921a09a110ef414", null ]
 ];

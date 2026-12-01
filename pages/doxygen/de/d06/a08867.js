@@ -1,7 +1,12 @@
 var a08867 =
 [
-    [ "AddToGrid", "de/d06/a08867.html#a178e3cc30d983d739e1f3f98d9eefbf0", null ],
-    [ "IsInGrid", "de/d06/a08867.html#a996724d21d62e478f50031faa7637cd5", null ],
-    [ "RemoveFromGrid", "de/d06/a08867.html#a29740a98fea7db66cdffd824940a2ec2", null ],
-    [ "_gridRef", "de/d06/a08867.html#aa44ba47734267ac07b733f218623f3c5", null ]
+    [ "QuaternionData", "de/d06/a08867.html#a8a582c133d5fba901470a776c7144432", null ],
+    [ "QuaternionData", "de/d06/a08867.html#a7f68a7bf3da861de017168eef5b8c6a0", null ],
+    [ "FromEulerAnglesZYX", "de/d06/a08867.html#a4c5f4bc5c0bd4fff3f3ad77e6fd74c09", null ],
+    [ "IsUnit", "de/d06/a08867.html#ab0330c115f97ff6368d8e8ab9820191e", null ],
+    [ "ToEulerAnglesZYX", "de/d06/a08867.html#a65c564f6ae82c8f1bfb8f7786b5f0b90", null ],
+    [ "w", "de/d06/a08867.html#a1f5567b478ebb94161786c85a29ad66a", null ],
+    [ "x", "de/d06/a08867.html#aca37b701a67eefbf72922a5e7bf98cb2", null ],
+    [ "y", "de/d06/a08867.html#ac222999cbb4681893fe591a5afc3587d", null ],
+    [ "z", "de/d06/a08867.html#a7418b0e143cc32169864d77870db5ad7", null ]
 ];

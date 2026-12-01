@@ -1,6 +1,6 @@
 var a25583 =
 [
-    [ "HandleCast", "d8/ddf/a25583.html#ac6f7b9650d0a55834dafb09555692243", null ],
-    [ "PrepareSpellScript", "d8/ddf/a25583.html#ab3dc21aa63f0fb9202233603106eef87", null ],
-    [ "Register", "d8/ddf/a25583.html#ad6c2dc91d0973c0b8d57151dff3d9499", null ]
+    [ "HandleScriptEffect", "d8/ddf/a25583.html#a884d0f5f8bf0f3515b4fedd54dd20ebf", null ],
+    [ "PrepareSpellScript", "d8/ddf/a25583.html#a45151bb2eacdd642e8f11564d4ef0d65", null ],
+    [ "Register", "d8/ddf/a25583.html#ae01695fd336fca36a7d2569ca741fba5", null ]
 ];

@@ -1,6 +1,7 @@
 var a18083 =
 [
-    [ "npc_muradin_bronzebeard_igbAI", "dc/dcb/a18087.html", "dc/dcb/a18087" ],
-    [ "npc_muradin_bronzebeard_igb", "d9/d77/a18083.html#a1e6abc18a192b3acfa29bf03dd4eeed9", null ],
-    [ "GetAI", "d9/d77/a18083.html#af9b149e0780308f26d5adb1e6607a3ce", null ]
+    [ "HandleScript", "d9/d77/a18083.html#a101e5e995dd27dcc6b6a4b475eed0989", null ],
+    [ "PrepareSpellScript", "d9/d77/a18083.html#a8f668b88a41585cabeace574b30b4f85", null ],
+    [ "Register", "d9/d77/a18083.html#a8fae161a91fae297b99079bde218ced8", null ],
+    [ "Validate", "d9/d77/a18083.html#a4d1a8c28eefff22afdbf15ab57a6a7fd", null ]
 ];

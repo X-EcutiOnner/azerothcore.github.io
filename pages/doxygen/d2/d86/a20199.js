@@ -1,6 +1,5 @@
 var a20199 =
 [
-    [ "go_celestial_planetarium_accessAI", "df/d6c/a20203.html", "df/d6c/a20203" ],
-    [ "go_celestial_planetarium_access", "d2/d86/a20199.html#a20b7c895dd0fc2cb37bf3c113bf91278", null ],
-    [ "GetAI", "d2/d86/a20199.html#a4fc9ac64f7dceefbdda02297f7dfc42b", null ]
+    [ "boss_sjonnir_dwarfAI", "d2/d86/a20199.html#aee7608282bef500a7eb3e0d3130fa01c", null ],
+    [ "UpdateAI", "d2/d86/a20199.html#afef50cec19e4cb2018c7c8a9e36ef41c", null ]
 ];

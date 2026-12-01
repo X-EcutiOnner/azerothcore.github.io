@@ -1,11 +1,11 @@
 var a00152 =
 [
-    [ "anonymous_namespace{AuraLoadedStateTest.cpp}::AuraLoadedStateTest", "d8/d8f/a30137.html", "d8/d8f/a30137" ],
-    [ "TEST_F", "d7/d9a/a00152.html#a3c2cf023118b4939342706355b5e3e23", null ],
-    [ "TEST_F", "d7/d9a/a00152.html#a895af5f48da5209f7d733deb9891ed14", null ],
-    [ "TEST_F", "d7/d9a/a00152.html#a548b1d31d026d08300cee3bdae2fd6d6", null ],
-    [ "AURA_DURATION", "d7/d9a/a00152.html#a3518f795a6c55dbdde7cc0ece4a705e1", null ],
-    [ "BASE_AMOUNT", "d7/d9a/a00152.html#ad5f15dfa412737c696115d53ae943a5e", null ],
-    [ "SAVED_AMOUNT", "d7/d9a/a00152.html#ae35607bfd8bc471969f34f8f743ff210", null ],
-    [ "TEST_AURA_SPELL_ID", "d7/d9a/a00152.html#a1372aab52ee88af350f43d4b126245d5", null ]
+    [ "PlayerCanFlyControlLossTest", "db/d3f/a30171.html", "db/d3f/a30171" ],
+    [ "TEST_F", "d7/d9a/a00152.html#a1c07c698d7bdeaf22fba056df5d8f624", null ],
+    [ "TEST_F", "d7/d9a/a00152.html#a52b3056dd11cfbc19a76d6298cb320b6", null ],
+    [ "TEST_F", "d7/d9a/a00152.html#a6dbf27a350aeab49d9517a32cdb40d9e", null ],
+    [ "TEST_F", "d7/d9a/a00152.html#aae231e3585c2e6dd64368cd95927779a", null ],
+    [ "TEST_F", "d7/d9a/a00152.html#a4ec0747df72d6538bac7e54a40912e8f", null ],
+    [ "TEST_F", "d7/d9a/a00152.html#a8f92001f958962bfd4bc64c28c775045", null ],
+    [ "TEST_F", "d7/d9a/a00152.html#a121814080cc7688c46d4b409db6acaeb", null ]
 ];

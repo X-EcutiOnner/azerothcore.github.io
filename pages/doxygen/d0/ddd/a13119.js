@@ -1,7 +1,6 @@
 var a13119 =
 [
-    [ "HandlePeriodic", "d0/ddd/a13119.html#a758b588fb02e9cdf2544dd52ceee1055", null ],
-    [ "PrepareAuraScript", "d0/ddd/a13119.html#aae9d31049889eea5c5f09dd5437de950", null ],
-    [ "Register", "d0/ddd/a13119.html#a5de6428e3359c4498f5630f85ae3fcc8", null ],
-    [ "Validate", "d0/ddd/a13119.html#a462b882e41932f99e3501f32368cf4de", null ]
+    [ "boss_flamegor", "d0/ddd/a13119.html#a721c23d631d305c102117566f609f10a", null ],
+    [ "JustEngagedWith", "d0/ddd/a13119.html#aebbcd35868c64d2a0b1f660720f84575", null ],
+    [ "UpdateAI", "d0/ddd/a13119.html#a086f8bd08ba22fff7e399bf9588cbffd", null ]
 ];

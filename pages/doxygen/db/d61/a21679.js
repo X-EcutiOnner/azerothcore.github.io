@@ -1,7 +1,12 @@
 var a21679 =
 [
-    [ "npc_azure_captain", "db/d61/a21679.html#abbdba89267506b8dd1e93ea0e059979c", null ],
-    [ "Reset", "db/d61/a21679.html#ae9b8cc434f2b5690f3abc55d557cbd54", null ],
-    [ "UpdateAI", "db/d61/a21679.html#a9aacf1533414ade27973ddcc46434978", null ],
-    [ "_events", "db/d61/a21679.html#a6a69ea3d3eb75601f723a10eab68c260", null ]
+    [ "npc_ichor_globule", "db/d61/a21679.html#a59443a6748d81ef27a030f8656697fc1", null ],
+    [ "AttackStart", "db/d61/a21679.html#a1e52599fab1b7e33d958f9815f73c6eb", null ],
+    [ "JustDied", "db/d61/a21679.html#af740ee64b1f8510b0bacba4bcfe6d418", null ],
+    [ "MoveInLineOfSight", "db/d61/a21679.html#af14fada689a1a6a780ae44865d16e465", null ],
+    [ "Reset", "db/d61/a21679.html#a78030360fcd39754744384cdba17fd9e", null ],
+    [ "SpellHit", "db/d61/a21679.html#a3d1e68f4b809286d57355de7d4482ae6", null ],
+    [ "UpdateAI", "db/d61/a21679.html#acccc54db59a18e78330011465e109439", null ],
+    [ "_events", "db/d61/a21679.html#a221c58177666ea1eb4a6b831916297eb", null ],
+    [ "_instance", "db/d61/a21679.html#a5d56f5468b146ab2f8905b807bb22edc", null ]
 ];

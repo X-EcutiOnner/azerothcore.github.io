@@ -1,8 +1,6 @@
 var a28511 =
 [
-    [ "go_bellsAI", "d4/d32/a28511.html#a6f22847c66a3b5faded35da799359846", null ],
-    [ "UpdateAI", "d4/d32/a28511.html#ab466f67665577f22bfe6cdb94d0a008b", null ],
-    [ "_events", "d4/d32/a28511.html#a46c66442078cee28a76fc412746ca026", null ],
-    [ "_soundId", "d4/d32/a28511.html#ab2491e9d27266ea69a5a9163e8c1b35b", null ],
-    [ "once", "d4/d32/a28511.html#abf6ca2fc64f5764936a6d0179d40c2fa", null ]
+    [ "go_l70_etc_musicAI", "de/d70/a28515.html", "de/d70/a28515" ],
+    [ "go_l70_etc_music", "d4/d32/a28511.html#a766dccca12fc7959273ba1e3a278564f", null ],
+    [ "GetAI", "d4/d32/a28511.html#a5231ffc778830f8a49ae85a8c1173deb", null ]
 ];

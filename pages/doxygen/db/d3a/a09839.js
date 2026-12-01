@@ -1,9 +1,10 @@
 var a09839 =
 [
-    [ "AnyFriendlyUnitInObjectRangeCheck", "db/d3a/a09839.html#a4ed3a469f35cb7b64ad5f144281b7910", null ],
-    [ "operator()", "db/d3a/a09839.html#a6e1026191fd4b1b45696a60f45b1b7b8", null ],
-    [ "i_funit", "db/d3a/a09839.html#a9ebd1a1d9716dfda55509396947c1a83", null ],
-    [ "i_obj", "db/d3a/a09839.html#adacade7450b0af19540ea705e1bd438b", null ],
-    [ "i_playerOnly", "db/d3a/a09839.html#a6b0d852333ee74a20281ce7de5a45b98", null ],
-    [ "i_range", "db/d3a/a09839.html#a2af638499152888a698b0fc1570e46ed", null ]
+    [ "PlayerListSearcherWithSharedVision", "db/d3a/a09839.html#aace01efe09c3190b81651d237e2e9a8a", null ],
+    [ "Visit", "db/d3a/a09839.html#a5348d9887ebfd9c0a0016b31d3db8ffb", null ],
+    [ "Visit", "db/d3a/a09839.html#a34c24d8e219b8dbbdf27c1d36489f3fa", null ],
+    [ "Visit", "db/d3a/a09839.html#ac45ae498dc7f74426b66344d9367046a", null ],
+    [ "i_check", "db/d3a/a09839.html#a7261e79c2980cfb61686c01254d70c8b", null ],
+    [ "i_objects", "db/d3a/a09839.html#ac8e5495912121d8d3baac9d02e947815", null ],
+    [ "i_phaseMask", "db/d3a/a09839.html#a9bd8d6c842ac2f4cf1f10441216f906c", null ]
 ];

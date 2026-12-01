@@ -1,11 +1,11 @@
 var a17751 =
 [
-    [ "boss_slad_ranAI", "d1/daa/a17751.html#ad85e2fd51d67739026a96bc757bc7801", null ],
-    [ "GetData", "d1/daa/a17751.html#a58e1188a418acdc1f327e7df90c5c122", null ],
-    [ "JustDied", "d1/daa/a17751.html#a636ca76497c33a5175986e80bbcda44a", null ],
-    [ "JustEngagedWith", "d1/daa/a17751.html#ac30b38805d0421b1be509c7d5609c648", null ],
-    [ "KilledUnit", "d1/daa/a17751.html#a4700f8c06e5fa43fc1719c19cfe79b24", null ],
-    [ "Reset", "d1/daa/a17751.html#a8759163de40d04d53c5e5ed8d8192aa7", null ],
-    [ "SetData", "d1/daa/a17751.html#a3b91eb7c2aa2aeb356c51e81f449b0a5", null ],
-    [ "_achievement", "d1/daa/a17751.html#a3ab4f94e13d414fd6c9eb0ba63941ca9", null ]
+    [ "npc_living_mojoAI", "d1/daa/a17751.html#ab0e6dd5db0c358ff4fefc4797a622b8c", null ],
+    [ "AttackStart", "d1/daa/a17751.html#ad3f73a040176cd804f9715141063d176", null ],
+    [ "DoAction", "d1/daa/a17751.html#a9d942e99f358a7488d473969ab461d6f", null ],
+    [ "JustEngagedWith", "d1/daa/a17751.html#adbc665cfba933007e3f630676ab75656", null ],
+    [ "MoveInLineOfSight", "d1/daa/a17751.html#a7981568666269e25580ae839f1f97f09", null ],
+    [ "Reset", "d1/daa/a17751.html#a139df1207438dbd3793a2fbc58c2396c", null ],
+    [ "UpdateAI", "d1/daa/a17751.html#a418d7eee72f0a8506357eee3f1fbaf6c", null ],
+    [ "events", "d1/daa/a17751.html#acc7fd42cf4ea4b0203ad7ba4f775e3f2", null ]
 ];

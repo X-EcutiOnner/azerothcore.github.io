@@ -1,12 +1,7 @@
 var a13443 =
 [
-    [ "boss_bigbadwolf", "dd/d6c/a13443.html#a1e4ad63c96d64f81e8b9ea82f118cdcc", null ],
-    [ "EnterEvadeMode", "dd/d6c/a13443.html#a4f2d5307f5d05ed58bfc200f53bf2969", null ],
-    [ "JustDied", "dd/d6c/a13443.html#a167083a43e00a60e9c3792cadaf6e80c", null ],
-    [ "JustEngagedWith", "dd/d6c/a13443.html#a529fad938a0ef7261f1c2d589b6ff29c", null ],
-    [ "JustReachedHome", "dd/d6c/a13443.html#a7755bf925d919c73075a41f8774280c0", null ],
-    [ "KilledUnit", "dd/d6c/a13443.html#a8e004a1feac796ed467eba744f211827", null ],
-    [ "UpdateAI", "dd/d6c/a13443.html#ab788a0155a3ffe6535d58263eea16dee", null ],
-    [ "_scheduler", "dd/d6c/a13443.html#a661d9b619be30764ba5b89d71de870e9", null ],
-    [ "instance", "dd/d6c/a13443.html#aed0e9edc52f13b7b0cfa5047849c26a9", null ]
+    [ "FilterTargets", "dd/d6c/a13443.html#ab00f1a67df39f01aa0ead3459c3c3183", null ],
+    [ "Load", "dd/d6c/a13443.html#a5bb1cb64090e1ebb3f6f7bcd1fa1ec21", null ],
+    [ "PrepareSpellScript", "dd/d6c/a13443.html#a17bebef0c4c59c3fd0ccfb28e103ee3e", null ],
+    [ "Register", "dd/d6c/a13443.html#ae366530ddacf45a92eaa36be7e706a84", null ]
 ];

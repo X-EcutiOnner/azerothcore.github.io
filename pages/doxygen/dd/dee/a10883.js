@@ -1,5 +1,6 @@
 var a10883 =
 [
-    [ "MailScript", "dd/dee/a10883.html#ac88f68e8ad89f950d7d3b486b03770d9", null ],
-    [ "OnBeforeMailDraftSendMailTo", "dd/dee/a10883.html#ab4e3f0552ffc705ef44e8ca6c36f2be7", null ]
+    [ "BattlegroundScript", "dd/dee/a10883.html#a482219a4f398dbc40b33f6e8de6f98e3", null ],
+    [ "GetBattleground", "dd/dee/a10883.html#a782c6e81f4ed9a63f9276dcc4f0f9116", null ],
+    [ "IsDatabaseBound", "dd/dee/a10883.html#a35b571d570c85a861af6f949b51453cb", null ]
 ];

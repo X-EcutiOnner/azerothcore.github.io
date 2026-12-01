@@ -1,7 +1,6 @@
 var a14471 =
 [
-    [ "npc_zuljin_vortex", "dd/d02/a14471.html#af3af996adc0a0dba4af992234f8356fb", null ],
-    [ "ChangeToNewPlayer", "dd/d02/a14471.html#ab353794ef978151999fdd2294783e757", null ],
-    [ "Reset", "dd/d02/a14471.html#a1331e714c5cafdc32033e73b6f3169aa", null ],
-    [ "UpdateAI", "dd/d02/a14471.html#a1ae6a08fe247e7bc812ed4f5ffebc519", null ]
+    [ "npc_the_scourge_cauldronAI", "dd/d54/a14475.html", "dd/d54/a14475" ],
+    [ "npc_the_scourge_cauldron", "dd/d02/a14471.html#a7ff5315293c4917dec3b0fe0aade2016", null ],
+    [ "GetAI", "dd/d02/a14471.html#ae4e35f1cac0c0f35333ba6113d3c1ad0", null ]
 ];

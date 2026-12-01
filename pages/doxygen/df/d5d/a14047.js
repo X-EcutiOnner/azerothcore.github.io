@@ -1,6 +1,7 @@
 var a14047 =
 [
-    [ "npc_professor_phizzlethorpeAI", "dd/dac/a14051.html", "dd/dac/a14051" ],
-    [ "npc_professor_phizzlethorpe", "df/d5d/a14047.html#a8d32b4a107533c81033c617b0b97027d", null ],
-    [ "GetAI", "df/d5d/a14047.html#a5eb540d16b2dd123d553ea4ae24d8b53", null ]
+    [ "FilterTargets", "df/d5d/a14047.html#ae945b657d0fbee4d5ee5d6e7d15ef39b", null ],
+    [ "HandleHit", "df/d5d/a14047.html#a7e28d5d89f1e622f308e1a1bf7d5dae9", null ],
+    [ "PrepareSpellScript", "df/d5d/a14047.html#a905e1f979284a368463ad4829891b6ee", null ],
+    [ "Register", "df/d5d/a14047.html#a6b0d2fc316bef6af20199b15795b00b4", null ]
 ];

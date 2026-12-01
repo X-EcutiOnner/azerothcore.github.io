@@ -1,5 +1,6 @@
 var a17663 =
 [
-    [ "endPosition", "d8/de9/a17663.html#a8a88b0191d28ef6af8f41db627552602", null ],
-    [ "entry", "d8/de9/a17663.html#ac4e55af666e269440953ced038c1a8de", null ]
+    [ "npc_pos_martin_or_gorkun_secondAI", "d9/d09/a17667.html", "d9/d09/a17667" ],
+    [ "npc_pos_martin_or_gorkun_second", "d8/de9/a17663.html#a3027c88a65aa523cc99f2fa79e1e376c", null ],
+    [ "GetAI", "d8/de9/a17663.html#a180936e3bb98eb55d29ebd51350906c0", null ]
 ];

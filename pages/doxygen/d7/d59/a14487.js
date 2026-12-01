@@ -1,6 +1,7 @@
 var a14487 =
 [
-    [ "instance_zulaman_InstanceMapScript", "d3/dad/a14491.html", "d3/dad/a14491" ],
-    [ "instance_zulaman", "d7/d59/a14487.html#a5a81dddc07dea599e2a197737206427b", null ],
-    [ "GetInstanceScript", "d7/d59/a14487.html#a2144a517b22c5d6e7f6cc31d344669fc", null ]
+    [ "npc_daphne_stilwellAI", "d3/dad/a14491.html", "d3/dad/a14491" ],
+    [ "npc_daphne_stilwell", "d7/d59/a14487.html#ad844c5f0409936d7068ee55271506041", null ],
+    [ "GetAI", "d7/d59/a14487.html#af1872100f3eeb14e894277cfc8e1a74b", null ],
+    [ "OnQuestAccept", "d7/d59/a14487.html#a421a7eb4c1391eb82f7874b081c66a36", null ]
 ];

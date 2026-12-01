@@ -1,6 +1,7 @@
 var a27439 =
 [
-    [ "HandleFinish", "dc/dd5/a27439.html#ac4c50220d86f809644e339fc578d9b4a", null ],
-    [ "PrepareSpellScript", "dc/dd5/a27439.html#a5a14594ed93150e34626a7e0edb8171b", null ],
-    [ "Register", "dc/dd5/a27439.html#a9d28a3b88d57e2f89921d59f56148f74", null ]
+    [ "HandleScript", "dc/dd5/a27439.html#a1b20a7fb4487876f305aa3a8d493ed17", null ],
+    [ "PrepareSpellScript", "dc/dd5/a27439.html#a5ac848029ef03f6779cf094f4b80dd24", null ],
+    [ "Register", "dc/dd5/a27439.html#a3d378e0eac09b00792b293b2cd7f3192", null ],
+    [ "Validate", "dc/dd5/a27439.html#a36963610ad939ec36848ff70185f47a2", null ]
 ];

@@ -1,8 +1,5 @@
 var a09715 =
 [
-    [ "GameObjectListSearcher", "d8/dbf/a09715.html#a28282af745f658ad38a9492acc22b194", null ],
-    [ "Visit", "d8/dbf/a09715.html#a1dea8a4d12e916ae64f4d1129ea6d185", null ],
-    [ "Visit", "d8/dbf/a09715.html#a82522912fde5ea92f70fa76bb127504c", null ],
-    [ "i_check", "d8/dbf/a09715.html#a85a67a285acadc451978e134d80180e7", null ],
-    [ "i_phaseMask", "d8/dbf/a09715.html#aba5302d04dad7dfe3ed8dce1ec87bfbd", null ]
+    [ "HolesType", "d8/dbf/a09715.html#a72531c15631ba45fe0c0ed962557e993", null ],
+    [ "holes", "d8/dbf/a09715.html#a496f77513e47d89adfcc2f32d4bc1242", null ]
 ];

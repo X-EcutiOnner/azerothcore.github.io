@@ -1,7 +1,7 @@
 var a26783 =
 [
-    [ "PrepareSpellScript", "d8/d2c/a26783.html#ade3a3f956ae8be922bd1d2204919d360", null ],
-    [ "Register", "d8/d2c/a26783.html#a71d397da4a4804cf6023806c15e8bedf", null ],
-    [ "TriggerHypothermia", "d8/d2c/a26783.html#af40f92afae93778e477c50ddf18c8adc", null ],
-    [ "Validate", "d8/d2c/a26783.html#a1f0cef532c2bd13d94e647722f85457a", null ]
+    [ "OnRemove", "d8/d2c/a26783.html#a8c39ba2fbd8c9c96de622afd8d04281e", null ],
+    [ "PrepareAuraScript", "d8/d2c/a26783.html#a9e13b76ceb256dec1a6c9dccd5c6c537", null ],
+    [ "Register", "d8/d2c/a26783.html#a9fbaec43bae2f4d6f4b94b18da0144fe", null ],
+    [ "Validate", "d8/d2c/a26783.html#a8f111779a3a0e68fe5a313e6eae716b3", null ]
 ];

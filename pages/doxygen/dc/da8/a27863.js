@@ -1,6 +1,7 @@
 var a27863 =
 [
-    [ "HandleBanish", "dc/da8/a27863.html#ab8dd3ab2fd7b9aff3556e6284c515474", null ],
-    [ "PrepareSpellScript", "dc/da8/a27863.html#a56118e3ed7525cdf575531a4c2f2d93f", null ],
-    [ "Register", "dc/da8/a27863.html#ad6c066c9d6a64a5d89d3c347600559a9", null ]
+    [ "HandleProc", "dc/da8/a27863.html#aeaeacf85b822cc7427234fe469aaff7f", null ],
+    [ "PrepareAuraScript", "dc/da8/a27863.html#ac9df7bea2f626b95291c18c740968da6", null ],
+    [ "Register", "dc/da8/a27863.html#a7152aa6ab02938d981ee83875e533b32", null ],
+    [ "Validate", "dc/da8/a27863.html#a0e488d9d96e37a20887f0befc1950dd5", null ]
 ];

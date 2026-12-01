@@ -1,8 +1,5 @@
 var a20679 =
 [
-    [ "HandleEffectPeriodic", "d4/d29/a20679.html#adc6e83abb52a21528c07a1d989818dcf", null ],
-    [ "OnRemove", "d4/d29/a20679.html#a903e65cc8041f9bd289bb5c6f156fa22", null ],
-    [ "PrepareAuraScript", "d4/d29/a20679.html#aa85f79f5337edca68b3cb87073eff0d4", null ],
-    [ "Register", "d4/d29/a20679.html#a2b18c5db95842a6f8959bf9affd357b7", null ],
-    [ "Validate", "d4/d29/a20679.html#ae88b8bd3e648030df48f6b80cedc4034", null ]
+    [ "FlashFreezeCheck", "d4/d29/a20679.html#a47d07a686a7c74dc8914a98762b16fe3", null ],
+    [ "operator()", "d4/d29/a20679.html#a87475dc9e2f1b0eb508e9f56aa5c1e2f", null ]
 ];

@@ -1,6 +1,7 @@
 var a16099 =
 [
-    [ "npc_bunthen_plainswind", "d8/d75/a16099.html#ad9b789ad3e958dee4733b142813b6302", null ],
-    [ "OnGossipHello", "d8/d75/a16099.html#ae2fe8bfb957dd8ea84d2585293c3b6eb", null ],
-    [ "OnGossipSelect", "d8/d75/a16099.html#a117f28d513ac645b9d3d908d052d2146", null ]
+    [ "npc_prospector_remtravelAI", "d7/dc7/a16103.html", "d7/dc7/a16103" ],
+    [ "npc_prospector_remtravel", "d8/d75/a16099.html#aa213161fc60e615682252125f6c58f7f", null ],
+    [ "GetAI", "d8/d75/a16099.html#aa8e1bb551036684b05c1b3bea4c66b1d", null ],
+    [ "OnQuestAccept", "d8/d75/a16099.html#a4bc2e5264a7a2184bf8d90b7d4045cc8", null ]
 ];

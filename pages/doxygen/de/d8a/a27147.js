@@ -1,6 +1,6 @@
 var a27147 =
 [
-    [ "CheckDummy", "de/d8a/a27147.html#ad2f75ba479a8523b0fffaae86204a25c", null ],
-    [ "PrepareAuraScript", "de/d8a/a27147.html#a7cd3757fddecca39b1b0bd95bb2b8e5b", null ],
-    [ "Register", "de/d8a/a27147.html#af0b1e469fec71b28ca349b9be9c6fdd7", null ]
+    [ "FilterTargets", "de/d8a/a27147.html#a81212064e51b7dfd148a1b18b69aafe0", null ],
+    [ "PrepareSpellScript", "de/d8a/a27147.html#a10d26377442d7a5d0c2986a65fcb57d6", null ],
+    [ "Register", "de/d8a/a27147.html#a4db02c58be57a797c26b07656d1b5409", null ]
 ];

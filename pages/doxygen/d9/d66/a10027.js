@@ -1,12 +1,7 @@
 var a10027 =
 [
-    [ "LogEntry", "d9/d66/a10027.html#af61604a7dc0cc4da315a09fa5b207f37", null ],
-    [ "LogEntry", "d9/d66/a10027.html#aba3f6f501c59e356166abe71082c421b", null ],
-    [ "~LogEntry", "d9/d66/a10027.html#a3c66b8a7be1800c5a9e1dc15aab6d3e9", null ],
-    [ "GetGUID", "d9/d66/a10027.html#a7af4eac577f8da07540f81e185b2ad49", null ],
-    [ "GetTimestamp", "d9/d66/a10027.html#a643c92439463707671bb08b72bf3a447", null ],
-    [ "SaveToDB", "d9/d66/a10027.html#a1c00aa88973423a1c112c2776a14e78f", null ],
-    [ "m_guid", "d9/d66/a10027.html#a75754f42f8a202a9a319c86515a3f0dd", null ],
-    [ "m_guildId", "d9/d66/a10027.html#a89e0192732a43dc44aff3730bc5ad445", null ],
-    [ "m_timestamp", "d9/d66/a10027.html#ad19e7364e1beba61c9b7a4383b6d42c6", null ]
+    [ "AllWorldObjectsInRange", "d9/d66/a10027.html#a63f46d510df0fa3153d4b3325676a468", null ],
+    [ "operator()", "d9/d66/a10027.html#a2cf23c24df93b5f7f29163b32e965a94", null ],
+    [ "m_fRange", "d9/d66/a10027.html#a6afe3ef05369dce8ee205db219f97846", null ],
+    [ "m_pObject", "d9/d66/a10027.html#ae7dde7b946d8affb79cb2d4c58eedbed", null ]
 ];

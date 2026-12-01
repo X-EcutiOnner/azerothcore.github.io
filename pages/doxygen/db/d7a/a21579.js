@@ -1,6 +1,8 @@
 var a21579 =
 [
-    [ "npc_frozen_orb_stalkerAI", "d3/da3/a21583.html", "d3/da3/a21583" ],
-    [ "npc_frozen_orb_stalker", "db/d7a/a21579.html#a7f025c829106aa6668427f913d07a722", null ],
-    [ "GetAI", "db/d7a/a21579.html#af33e27138a70286bac561113ed09f350", null ]
+    [ "CheckProc", "db/d7a/a21579.html#ac955cc78dd3206816906dd06b3e006f6", null ],
+    [ "HandleProc", "db/d7a/a21579.html#a966d23cc5714fe35d80b2964dddda536", null ],
+    [ "PrepareAuraScript", "db/d7a/a21579.html#a5c8464dcf2f8b62a624f38dec2f4a0a5", null ],
+    [ "Register", "db/d7a/a21579.html#a3e7479f97e4105f2c12536d9c66284aa", null ],
+    [ "Validate", "db/d7a/a21579.html#a5d8e764dafd26548af8588593bf27990", null ]
 ];

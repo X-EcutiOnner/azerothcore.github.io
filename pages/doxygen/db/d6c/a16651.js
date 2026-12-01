@@ -1,11 +1,6 @@
 var a16651 =
 [
-    [ "boss_general_zarithrianAI", "db/d6c/a16651.html#a4168a5883052810d137f59d3b104bc24", null ],
-    [ "CheckEvadeIfOutOfCombatArea", "db/d6c/a16651.html#a22f6ff041e61c94df73a938162fa26f5", null ],
-    [ "JustDied", "db/d6c/a16651.html#a49be533142c82a95a136dc2dcbf4843c", null ],
-    [ "JustEngagedWith", "db/d6c/a16651.html#a9ec34e473b9d478277f472ab3bb7c7ef", null ],
-    [ "JustSummoned", "db/d6c/a16651.html#acb694d20b35d57a315aa4662562af210", null ],
-    [ "KilledUnit", "db/d6c/a16651.html#ad385477740b728e63acff7c184df3c09", null ],
-    [ "Reset", "db/d6c/a16651.html#a3093369d5f3c7e2a1a5828671ac0af0a", null ],
-    [ "UpdateAI", "db/d6c/a16651.html#a3a7e578d64a760cd38712c725eecc97d", null ]
+    [ "HandleScriptEffect", "db/d6c/a16651.html#aaa650972803d14e4d74be977430b04f6", null ],
+    [ "PrepareSpellScript", "db/d6c/a16651.html#a1e166c53e2051f3fae1b085a76a08c3f", null ],
+    [ "Register", "db/d6c/a16651.html#a3405c1b04f2e623662c7acaa6810278c", null ]
 ];

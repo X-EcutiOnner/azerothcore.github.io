@@ -1,8 +1,5 @@
 var a17383 =
 [
-    [ "npc_fos_leaderAI", "da/da9/a17383.html#ae6a80f77558e0f5a62efc3b5ef1f61d6", null ],
-    [ "DoAction", "da/da9/a17383.html#a1fd8cea6f8a6d8f76ba3c484b15c4054", null ],
-    [ "Reset", "da/da9/a17383.html#a33364da3af4681de9f9e21b9dcf7f16c", null ],
-    [ "UpdateAI", "da/da9/a17383.html#ac6f2aedc40e415ac0f7e8c212d4deae5", null ],
-    [ "events", "da/da9/a17383.html#ac02a0c34096086e7baf1dc004811f4c1", null ]
+    [ "achievement_consumption_junction", "da/da9/a17383.html#aab08732c13f41e0e8d27e9f482bd7351", null ],
+    [ "OnCheck", "da/da9/a17383.html#a14dae1bf9d4d7c79f11de40b372f353e", null ]
 ];

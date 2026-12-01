@@ -1,8 +1,8 @@
 var a27079 =
 [
-    [ "HandleApplyEffect", "d1/d11/a27079.html#a50102ae92f44fd7c2bd9afc3fec5a291", null ],
-    [ "Load", "d1/d11/a27079.html#ab6ba9d68b968ae41ee9c9869df686f02", null ],
-    [ "PrepareAuraScript", "d1/d11/a27079.html#a6e212284f72320356cfa2f0c2a59999d", null ],
-    [ "Register", "d1/d11/a27079.html#afcdd6cc19b59b5e6aa0cfdb9189edc99", null ],
-    [ "Validate", "d1/d11/a27079.html#a985a52f71371443454d6dd36f7fe83b2", null ]
+    [ "CheckProc", "d1/d11/a27079.html#adf8318a646fab2d5794e6207e14a05d5", null ],
+    [ "HandleProc", "d1/d11/a27079.html#a09d717ce8371e15c38093cb120f7b39a", null ],
+    [ "PrepareAuraScript", "d1/d11/a27079.html#a6df6c44fbb742caf264e81d2bf73f662", null ],
+    [ "Register", "d1/d11/a27079.html#ac7fc2bff25209f4ebbc9305734a7878b", null ],
+    [ "Validate", "d1/d11/a27079.html#ab0b647863fec0fd7880cdcc506caa148", null ]
 ];

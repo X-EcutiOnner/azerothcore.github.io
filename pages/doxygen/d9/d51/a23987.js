@@ -1,6 +1,6 @@
 var a23987 =
 [
-    [ "HandleCast", "d9/d51/a23987.html#a912dc3b17ab7d0818089c32610d82a16", null ],
-    [ "PrepareSpellScript", "d9/d51/a23987.html#a6590aab70049aa5e94ed48aeb99ab1d0", null ],
-    [ "Register", "d9/d51/a23987.html#a09d4af96e2d5a69b1b61a6055bcb04d4", null ]
+    [ "instance_shattered_halls_InstanceMapScript", "de/d95/a23991.html", "de/d95/a23991" ],
+    [ "instance_shattered_halls", "d9/d51/a23987.html#a9d0d3b6baec34c679151791610cff3a7", null ],
+    [ "GetInstanceScript", "d9/d51/a23987.html#a82388466811b022a725ba721845cadf3", null ]
 ];

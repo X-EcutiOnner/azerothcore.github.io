@@ -1,10 +1,8 @@
 var a26843 =
 [
-    [ "CheckProc", "d0/d00/a26843.html#a23dfb39522f7a5437af439ef567d6ec6", null ],
-    [ "HandleEffectApply", "d0/d00/a26843.html#ab83f17b45edc5dba8f4b3f3fbc88c626", null ],
-    [ "HandleEffectRemove", "d0/d00/a26843.html#a7bab07fde0fb18e89388e1bc4c72c165", null ],
-    [ "HandleProc", "d0/d00/a26843.html#a8352d7d9376f149fa227f7ca983e2660", null ],
-    [ "PrepareAuraScript", "d0/d00/a26843.html#a309dabfa452d3279e7fb47a8e4784779", null ],
-    [ "Register", "d0/d00/a26843.html#a3d020d3025f0ad086c43b4239205cd94", null ],
-    [ "Validate", "d0/d00/a26843.html#ac3a5505808b3a7e718071f1202805ac5", null ]
+    [ "CheckProc", "d0/d00/a26843.html#a9895aa713e01c6322363c743049c1bc8", null ],
+    [ "HandleProc", "d0/d00/a26843.html#ab75f7630b98e266b08d0317bd852b1a9", null ],
+    [ "PrepareAuraScript", "d0/d00/a26843.html#a7a1066e9cde0a782db105ef32003274d", null ],
+    [ "Register", "d0/d00/a26843.html#aac269ad519a8c15334526629786b60b3", null ],
+    [ "Validate", "d0/d00/a26843.html#a42f67d758360e142c9434186a07c1a71", null ]
 ];

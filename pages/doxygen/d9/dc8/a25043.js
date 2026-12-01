@@ -1,6 +1,7 @@
 var a25043 =
 [
-    [ "CheckProc", "d9/dc8/a25043.html#a67f31710f6a3e843b9d3539710100898", null ],
-    [ "PrepareAuraScript", "d9/dc8/a25043.html#ad59ef816bd24f6215cc853386859dbb4", null ],
-    [ "Register", "d9/dc8/a25043.html#af499437b1af535488792f44c18ad9bf7", null ]
+    [ "HandleProc", "d9/dc8/a25043.html#ae8764fc6c284a13f610e55933b24102e", null ],
+    [ "PrepareAuraScript", "d9/dc8/a25043.html#a9ea55387324cbcecc72b82a58bcd9a48", null ],
+    [ "Register", "d9/dc8/a25043.html#ae65e0a22aab9802ed869b7fb6e823d9e", null ],
+    [ "Validate", "d9/dc8/a25043.html#aafa30eef7a8c8aac3699edc4afb97f19", null ]
 ];

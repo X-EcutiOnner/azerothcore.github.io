@@ -1,8 +1,6 @@
 var a14299 =
 [
-    [ "HandleHit", "d8/d56/a14299.html#a6a2811ee701a254e2857ae5923ec9f5f", null ],
-    [ "PrepareSpellScript", "d8/d56/a14299.html#a53f170244b390f7035e131fb5c79cb3f", null ],
-    [ "Register", "d8/d56/a14299.html#a248124b837cf71f7d422154db4581747", null ],
-    [ "Validate", "d8/d56/a14299.html#a3061dcd7b831a13b1d270732d0ee8a7e", null ],
-    [ "_emote", "d8/d56/a14299.html#a43e28dbdfcd034a2a08f6d57171462ee", null ]
+    [ "npc_marzon_silent_bladeAI", "d1/dd3/a14303.html", "d1/dd3/a14303" ],
+    [ "npc_marzon_silent_blade", "d8/d56/a14299.html#a8fa1c0e11555df45005f37fd9de7f3a8", null ],
+    [ "GetAI", "d8/d56/a14299.html#aadde9b84b46c594e41ae8ca3ae0265a1", null ]
 ];

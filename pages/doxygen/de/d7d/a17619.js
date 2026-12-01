@@ -1,6 +1,14 @@
 var a17619 =
 [
-    [ "npc_pos_freed_slaveAI", "dc/d1b/a17623.html", "dc/d1b/a17623" ],
-    [ "npc_pos_freed_slave", "de/d7d/a17619.html#a19fd79279646cb1c49c04056636615fc", null ],
-    [ "GetAI", "de/d7d/a17619.html#ac798c2584d48892162cc2bc779701e16", null ]
+    [ "npc_pos_leaderAI", "de/d7d/a17619.html#a21973bccde394785f8619df7cae5270b", null ],
+    [ "AttackStart", "de/d7d/a17619.html#a6dc4161441752b8ea9baab642d6a0684", null ],
+    [ "JustSummoned", "de/d7d/a17619.html#a94d7f5b9b14d4c205cec7ee8fca90455", null ],
+    [ "MoveInLineOfSight", "de/d7d/a17619.html#ad28f607b313f7729649261969912eba5", null ],
+    [ "Reset", "de/d7d/a17619.html#aee23a2835b84ac060a29b41c10116904", null ],
+    [ "SetData", "de/d7d/a17619.html#a2b49d5045e0d1e25e7a05b1e3ce65b4f", null ],
+    [ "SummonedCreatureDespawn", "de/d7d/a17619.html#abf9e86e83b9363e0a0f386149d211805", null ],
+    [ "UpdateAI", "de/d7d/a17619.html#a1507ab4bdade501cf92f843cec20842d", null ],
+    [ "_counter", "de/d7d/a17619.html#ab51a2fa766fffbdb99b34d65766f6d28", null ],
+    [ "_instance", "de/d7d/a17619.html#acdf90541246c6c24e753c8a37c40f155", null ],
+    [ "_summons", "de/d7d/a17619.html#a2df375011d8bead8f7e17eac11f623ea", null ]
 ];

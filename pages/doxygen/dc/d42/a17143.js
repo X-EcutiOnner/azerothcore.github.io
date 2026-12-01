@@ -1,6 +1,6 @@
 var a17143 =
 [
-    [ "boss_gormokAI", "d1/df8/a17147.html", "d1/df8/a17147" ],
-    [ "boss_gormok", "dc/d42/a17143.html#a86ce0681be4370198c44dde5aa98a593", null ],
-    [ "GetAI", "dc/d42/a17143.html#a45cff2e7ee0525de37382cf09b116a32", null ]
+    [ "npc_toc_pet_hunterAI", "d1/df8/a17147.html", "d1/df8/a17147" ],
+    [ "npc_toc_pet_hunter", "dc/d42/a17143.html#a1aa59cca8cd71e9f17fb9f55cf03c1da", null ],
+    [ "GetAI", "dc/d42/a17143.html#a9febc3086b0627324277f45d49cdd03f", null ]
 ];

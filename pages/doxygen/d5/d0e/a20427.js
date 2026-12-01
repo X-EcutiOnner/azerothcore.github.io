@@ -1,8 +1,6 @@
 var a20427 =
 [
-    [ "HandleOnEffectApply", "d5/d0e/a20427.html#a83ff54727e886161c5568a60833932d1", null ],
-    [ "HandleOnEffectRemove", "d5/d0e/a20427.html#a9e48d1c9dc26f882ee685a2cbf59667e", null ],
-    [ "PrepareAuraScript", "d5/d0e/a20427.html#a5ec8ffeceae335423dff10f54e096e8a", null ],
-    [ "Register", "d5/d0e/a20427.html#ae07af138c6f9c565799574b4f8343492", null ],
-    [ "Validate", "d5/d0e/a20427.html#a3a24a25c9b9b118d20ca2b14fbfc5869", null ]
+    [ "npc_pool_of_tar", "d5/d0e/a20427.html#a03de46dfa133992d094ab607a49b7236", null ],
+    [ "DamageTaken", "d5/d0e/a20427.html#ac72ad742cb16e27abf25fe0e88408315", null ],
+    [ "SpellHit", "d5/d0e/a20427.html#a61886862df88b41bf0c6959c9a564cea", null ]
 ];

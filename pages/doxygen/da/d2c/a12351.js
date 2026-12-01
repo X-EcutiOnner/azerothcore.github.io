@@ -1,5 +1,12 @@
 var a12351 =
 [
-    [ "Command", "da/d2c/a12351.html#af0e8f46d4352430d12f932b5a9e4c44e", null ],
-    [ "Seed", "da/d2c/a12351.html#a8770c7de1b983d75214d1de39d0c02ab", null ]
+    [ "CreatureTextBuilder", "da/d2c/a12351.html#a582eed3ab284675e72261a1db9808925", null ],
+    [ "operator()", "da/d2c/a12351.html#a851cc84cc7faebfffe3267ecb0d3b3fb", null ],
+    [ "_gender", "da/d2c/a12351.html#a615c3046f749bf44b036958fb1a50128", null ],
+    [ "_language", "da/d2c/a12351.html#ac6e3bea125cd2b44a56f899c4aa35e1b", null ],
+    [ "_msgType", "da/d2c/a12351.html#ac4b4f75821f4ff5855cafca91523cbca", null ],
+    [ "_source", "da/d2c/a12351.html#ab87c45c49aa07b4434e42b6d7948e8b3", null ],
+    [ "_target", "da/d2c/a12351.html#a5a5fd218c7162ba634455e0db6ee35a1", null ],
+    [ "_textGroup", "da/d2c/a12351.html#afcd842c1482980c6232f3f19d21a1481", null ],
+    [ "_textId", "da/d2c/a12351.html#a3f40b8dd1da052a372afbbc5f06700ac", null ]
 ];

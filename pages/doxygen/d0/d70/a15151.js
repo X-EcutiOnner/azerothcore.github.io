@@ -1,6 +1,8 @@
 var a15151 =
 [
-    [ "HandleScriptEffect", "d0/d70/a15151.html#a074f54a4b022adc6ea34b3716dec745f", null ],
-    [ "PrepareSpellScript", "d0/d70/a15151.html#a725d5bc1f76614778b140f3061aa2e03", null ],
-    [ "Register", "d0/d70/a15151.html#a339df7ae9553fbae68ce791baef1df5e", null ]
+    [ "OnApply", "d0/d70/a15151.html#aa38abcc9fa49fc2c397edbfff2c0ea0d", null ],
+    [ "OnRemove", "d0/d70/a15151.html#a64018d24a33565e615c6c2d3eb4810f8", null ],
+    [ "PrepareAuraScript", "d0/d70/a15151.html#acb57b284b9d9116b6b0c0a758e09a8d5", null ],
+    [ "Register", "d0/d70/a15151.html#a9cd1e664cb6ccec5dc897b586203faf1", null ],
+    [ "Validate", "d0/d70/a15151.html#a77ed6196af0fcf75c6d1071e236f6210", null ]
 ];

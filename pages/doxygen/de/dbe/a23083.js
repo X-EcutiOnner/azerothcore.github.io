@@ -1,7 +1,8 @@
 var a23083 =
 [
-    [ "SuckBackEvent", "de/dbe/a23083.html#a6525e2aefec2680fde20e27ebf962f4c", null ],
-    [ "Execute", "de/dbe/a23083.html#aae1664e6ef9d90ec8a0e12554b991bf0", null ],
-    [ "_action", "de/dbe/a23083.html#abc54669df2dba0238723a40ababe4c0a", null ],
-    [ "_owner", "de/dbe/a23083.html#a4d8bc09803f7786022c1836457ded488", null ]
+    [ "Load", "de/dbe/a23083.html#a4ff26763f05b07d882cd8d209464910e", null ],
+    [ "OnPeriodic", "de/dbe/a23083.html#a3e3bb503a6b5f90741a4df668851accf", null ],
+    [ "PrepareAuraScript", "de/dbe/a23083.html#a4126d35669859963f10ed1425a054298", null ],
+    [ "Register", "de/dbe/a23083.html#adb6a44892d80aeaaf4c15c71a47f422e", null ],
+    [ "Validate", "de/dbe/a23083.html#a22d6c338ea1f2af9be0eb02aceba42bd", null ]
 ];

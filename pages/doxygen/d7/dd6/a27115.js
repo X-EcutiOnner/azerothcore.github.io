@@ -1,7 +1,8 @@
 var a27115 =
 [
-    [ "CheckProc", "d7/dd6/a27115.html#a068e3d66059d0d34b39ef43bc259eb70", null ],
-    [ "HandleProc", "d7/dd6/a27115.html#ac3da721ff9df529738eeb33e95fb0dac", null ],
-    [ "PrepareAuraScript", "d7/dd6/a27115.html#ab346f33f7d467f89c9bc9ecc569a8c8c", null ],
-    [ "Register", "d7/dd6/a27115.html#afa041c16f5d6c80aa74402fbdbea1701", null ]
+    [ "CheckCast", "d7/dd6/a27115.html#a5fc226206c08aa65459c144cd5f34c6c", null ],
+    [ "PrepareSpellScript", "d7/dd6/a27115.html#a1c0f324c7c2f2799990dcc116edd69cf", null ],
+    [ "Register", "d7/dd6/a27115.html#a35239e58eb76c0ffe74e0feee2250fa1", null ],
+    [ "TriggerDebuffs", "d7/dd6/a27115.html#a1579b28071e2194625f722a29ded39b8", null ],
+    [ "Validate", "d7/dd6/a27115.html#a767853d4b05e055cb32991bfe8c6516a", null ]
 ];

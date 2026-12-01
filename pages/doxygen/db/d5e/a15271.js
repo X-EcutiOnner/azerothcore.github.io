@@ -1,7 +1,7 @@
 var a15271 =
 [
-    [ "OnPeriodic", "db/d5e/a15271.html#a4ed63f32afe3831d7fb08333ff1d379f", null ],
-    [ "PrepareAuraScript", "db/d5e/a15271.html#a74be4e2b0f9c6254a87a7cfb8159fc9b", null ],
-    [ "Register", "db/d5e/a15271.html#aeb388d608830aeb3b30f707304403b41", null ],
-    [ "Validate", "db/d5e/a15271.html#af27768000c5c3232a1264f4f1f2bd7b3", null ]
+    [ "HandleScript", "db/d5e/a15271.html#adc8ab610e3b816dcce57fe44b6585bdb", null ],
+    [ "PrepareSpellScript", "db/d5e/a15271.html#a05059d25127cd8d3aa51e4374963f9d9", null ],
+    [ "Register", "db/d5e/a15271.html#aabe7d4213bbafdb6d072ba50bcfd1793", null ],
+    [ "Validate", "db/d5e/a15271.html#aa1e74de390a8b71e43e43664981a36ff", null ]
 ];

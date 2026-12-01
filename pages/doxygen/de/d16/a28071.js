@@ -1,6 +1,7 @@
 var a28071 =
 [
-    [ "CalculateAmount", "de/d16/a28071.html#a94b6fab25e8cb298650f2a1e2d0b4347", null ],
-    [ "PrepareAuraScript", "de/d16/a28071.html#a845476e27b3751fd5aab505d41d8696d", null ],
-    [ "Register", "de/d16/a28071.html#aa5141f11bcd97cc501297a5309df1079", null ]
+    [ "CalculateAmount", "de/d16/a28071.html#a893842dfe5e1d6f7977e2fc97471b265", null ],
+    [ "PrepareAuraScript", "de/d16/a28071.html#a20dad49a99420556f393a16525eb14b4", null ],
+    [ "Register", "de/d16/a28071.html#ad7d339ab137ebd640981f7789e1757f0", null ],
+    [ "Validate", "de/d16/a28071.html#a341acb2dd25c1db94777f7036f3338ac", null ]
 ];

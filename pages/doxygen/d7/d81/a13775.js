@@ -1,7 +1,7 @@
 var a13775 =
 [
-    [ "HandleScriptEffect", "d7/d81/a13775.html#a703ac8467126f5c2aee393fcf2400ffc", null ],
-    [ "PrepareSpellScript", "d7/d81/a13775.html#a17c49de5f6a37ff83126398d96b43a51", null ],
-    [ "Register", "d7/d81/a13775.html#ae205d84cdbe3fbfa519e7d1c8f2ffe16", null ],
-    [ "Validate", "d7/d81/a13775.html#a17d53f598be9fe9e9790bb96dfcb4891", null ]
+    [ "HandleAfterCast", "d7/d81/a13775.html#afa662fbe1b777047259ac6212961f7a5", null ],
+    [ "HandleScript", "d7/d81/a13775.html#acd21d059ce10a64a3fe648d104d75ec1", null ],
+    [ "PrepareSpellScript", "d7/d81/a13775.html#aca33d0a7c792a6ac18deaaa945a28a26", null ],
+    [ "Register", "d7/d81/a13775.html#a4a898b0b096583af33f1f691a252b2ed", null ]
 ];

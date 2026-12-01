@@ -1,8 +1,23 @@
 var a10487 =
 [
-    [ "TimedFleeingMovementGenerator", "dd/d3b/a10487.html#ae3eed5f4b5a8d11ad4eed67ce5329742", null ],
-    [ "Finalize", "dd/d3b/a10487.html#a1a18f033663fa93ef0b9885aae21f766", null ],
-    [ "GetMovementGeneratorType", "dd/d3b/a10487.html#a1533d13f4e786e498353805a2a2daf85", null ],
-    [ "Update", "dd/d3b/a10487.html#a53688aae55bfdd3a33eb24484fcc157e", null ],
-    [ "i_totalFleeTime", "dd/d3b/a10487.html#a2858047459ff675383e7b86805702369", null ]
+    [ "TransportMgr", "dd/d3b/a10487.html#a864650522d61689f4915228165849d38", null ],
+    [ "~TransportMgr", "dd/d3b/a10487.html#a3804895a34944bf7971b27f6069e4e33", null ],
+    [ "TransportMgr", "dd/d3b/a10487.html#a6aff0c119db7cd54732955f684acfab4", null ],
+    [ "AddPathNodeToTransport", "dd/d3b/a10487.html#aac45c48421abd6a85bddf4b2570807dc", null ],
+    [ "AddPathRotationToTransport", "dd/d3b/a10487.html#ab2fc9ffddd2c6acb4f6b8db4629a11d8", null ],
+    [ "CreateInstanceTransports", "dd/d3b/a10487.html#a818028f54e44fd23ca0afecccf44ccba", null ],
+    [ "CreateTransport", "dd/d3b/a10487.html#a7e0ba6cf10e10a6aeca1f683bbf7e755", null ],
+    [ "GeneratePath", "dd/d3b/a10487.html#afd703e2da6667f5499e75eb6c85c4fec", null ],
+    [ "GetTransportAnimInfo", "dd/d3b/a10487.html#a205be05963bc790f64ed5bfac58a87e2", null ],
+    [ "GetTransportTemplate", "dd/d3b/a10487.html#a93ea26ec255ff5be114b3c0779ae894f", null ],
+    [ "instance", "dd/d3b/a10487.html#a843726202931931587280fefd703cff8", null ],
+    [ "LoadTransportTemplates", "dd/d3b/a10487.html#a0b3e4e63bc4194c40f5dba6ced1ed205", null ],
+    [ "operator=", "dd/d3b/a10487.html#accb329967e8129ddcf857ecb6269c4d5", null ],
+    [ "PreloadGridsFromQuery", "dd/d3b/a10487.html#abbb04cc2b20a061c8044735cd1db7446", null ],
+    [ "SpawnContinentTransports", "dd/d3b/a10487.html#afff76c3893f5a76d83d48f0074e77349", null ],
+    [ "Unload", "dd/d3b/a10487.html#a99b8ff087e7d32428b8463f3ff229dee", null ],
+    [ "LoadDBCStores", "dd/d3b/a10487.html#a0bbf145faec5eed353431235243dbcbf", null ],
+    [ "_instanceTransports", "dd/d3b/a10487.html#a97799b68a08a24beb14abd4fae1468d1", null ],
+    [ "_transportAnimations", "dd/d3b/a10487.html#a4dc2def28c51bfa78fdf01aaa25e40ae", null ],
+    [ "_transportTemplates", "dd/d3b/a10487.html#a0b89cc26375f14eb4bb5f8b0d1722f8f", null ]
 ];

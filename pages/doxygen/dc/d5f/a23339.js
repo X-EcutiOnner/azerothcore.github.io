@@ -1,7 +1,9 @@
 var a23339 =
 [
-    [ "HandleEffectApply", "dc/d5f/a23339.html#acc7aeb8a002db3a846cbac29053af441", null ],
-    [ "HandleEffectRemove", "dc/d5f/a23339.html#a11de5d496bc1265ceb01c2bb91da4a57", null ],
-    [ "PrepareAuraScript", "dc/d5f/a23339.html#a7203f8808f6afc5bdaf49a26ae8b0c20", null ],
-    [ "Register", "dc/d5f/a23339.html#a7b62d651a57e2dc9d8e461f7a5c9d500", null ]
+    [ "instance_black_temple_InstanceMapScript", "dc/d5f/a23339.html#aa59f4d11ca1418bb3df3a7d5b11795b9", null ],
+    [ "GetData", "dc/d5f/a23339.html#afea1ed4660bcaa1f79b53cf5389a4da9", null ],
+    [ "OnCreatureCreate", "dc/d5f/a23339.html#a814ac33238558b4e2a2ff57e6039d4fc", null ],
+    [ "OnGameObjectCreate", "dc/d5f/a23339.html#a564a49814ceb3b3161a6476335ab653a", null ],
+    [ "SetBossState", "dc/d5f/a23339.html#aadcbe48888eba0d0ed50eb9811ce40b0", null ],
+    [ "ashtongueGUIDs", "dc/d5f/a23339.html#a85fa9c5231f13529a0741b0f92266c90", null ]
 ];

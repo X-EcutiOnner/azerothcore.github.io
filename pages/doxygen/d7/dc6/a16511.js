@@ -1,6 +1,7 @@
 var a16511 =
 [
-    [ "npc_anub_ar_crusher_necromancer", "d7/dc6/a16511.html#a469d30b357551c4ce77f040bea79e951", null ],
-    [ "DoEngagedWith", "d7/dc6/a16511.html#ab83cd9a16b191547f9307b80d8c697f6", null ],
-    [ "DoEvent", "d7/dc6/a16511.html#a67889b3a207ab26b7895e2f7996359b1", null ]
+    [ "HandleDummy", "d7/dc6/a16511.html#a5d619c13c620fedeea803a0802fd9ee6", null ],
+    [ "PrepareSpellScript", "d7/dc6/a16511.html#a04ed0daa21e66b842b8443b5e102ec1d", null ],
+    [ "Register", "d7/dc6/a16511.html#a4359ad73b513a368509a066a039ddf53", null ],
+    [ "_targetCount", "d7/dc6/a16511.html#a3ba108d63ef38af0a8730c1bf1aa69e9", null ]
 ];

@@ -1,8 +1,5 @@
 var a13463 =
 [
-    [ "CalcPeriodic", "dd/d11/a13463.html#a493609298c152df8216641ba2e5861cd", null ],
-    [ "PrepareAuraScript", "dd/d11/a13463.html#a30c2bac7e939cf7de2141f6cdfa51619", null ],
-    [ "Register", "dd/d11/a13463.html#a44002db5980dfc1db816cf61fd446491", null ],
-    [ "Update", "dd/d11/a13463.html#a7a1fc11cf4183c7202a929c72035d8e7", null ],
-    [ "Validate", "dd/d11/a13463.html#a060e189aaa4396681d42906b65c9196f", null ]
+    [ "at_karazhan_atiesh_aran", "dd/d11/a13463.html#ac84f5848b8a26cbfdd2544108567a6cc", null ],
+    [ "OnTrigger", "dd/d11/a13463.html#a5a6646c573b6e0bab0cbc288e594979e", null ]
 ];

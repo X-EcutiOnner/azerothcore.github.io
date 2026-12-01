@@ -1,8 +1,8 @@
 var a27743 =
 [
-    [ "CheckProc", "d5/d9b/a27743.html#a825ef4acafa2371f27ca8ca6465610f9", null ],
-    [ "HandleProc", "d5/d9b/a27743.html#a311916a7939ea2c4c2e23d6e4778aba4", null ],
-    [ "PrepareAuraScript", "d5/d9b/a27743.html#a89c7a57718cdb23f7235ff2379a7a192", null ],
-    [ "Register", "d5/d9b/a27743.html#abff50b0398b596898db4638fbadffa9c", null ],
-    [ "Validate", "d5/d9b/a27743.html#abedd0e9efa9c595e1142f0358d135d1b", null ]
+    [ "FilterTargets", "d5/d9b/a27743.html#a3766e5ed1f75c242f45b24c90eef7e11", null ],
+    [ "HandleDummy", "d5/d9b/a27743.html#a2214b10da042a3af2fd3311872cc5286", null ],
+    [ "PrepareSpellScript", "d5/d9b/a27743.html#a9959966856601f79a83931a7a7ecff91", null ],
+    [ "Register", "d5/d9b/a27743.html#a6ac1d4f1d82aabb39526aca92636a41f", null ],
+    [ "Validate", "d5/d9b/a27743.html#a67d4b92cc494b6081247a90e8d4c9628", null ]
 ];

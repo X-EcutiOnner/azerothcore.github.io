@@ -1,7 +1,6 @@
 var a12303 =
 [
-    [ "PlayerGuid", "d8/d73/a12303.html#a629a600c48376d04293c225390f747ff", null ],
-    [ "PrimaryKey", "d8/d73/a12303.html#a7c1ef4d19fb49e5813868ff2ccfe12fc", null ],
-    [ "StoredType", "d8/d73/a12303.html#a9bea7cf549813010b55c23417d65edc6", null ],
-    [ "TableName", "d8/d73/a12303.html#a0f308af88812c110c490c94368bda482", null ]
+    [ "CheckEffectProcHandler", "d8/d73/a12303.html#ac91e234c2ec9d458a70f501e9b672af0", null ],
+    [ "Call", "d8/d73/a12303.html#aca4c845623e63c38310986b86e312247", null ],
+    [ "_HandlerScript", "d8/d73/a12303.html#a0bb540e91e691b31191983614fa737dc", null ]
 ];

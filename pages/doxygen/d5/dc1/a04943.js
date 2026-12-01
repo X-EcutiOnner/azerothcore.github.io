@@ -1,6 +1,6 @@
 var a04943 =
 [
-    [ "DatabaseWorkerPool< T >", "d9/d6f/a06149.html", "d9/d6f/a06149" ],
-    [ "MIN_MYSQL_CLIENT_VERSION", "d5/dc1/a04943.html#abfde8cf59610848eff4ea61d09bb8ca7", null ],
-    [ "MIN_MYSQL_SERVER_VERSION", "d5/dc1/a04943.html#acd4a83e86313ca0bb35cb66497bc79b2", null ]
+    [ "instance_razorfen_kraul", "d6/d09/a15663.html", "d6/d09/a15663" ],
+    [ "instance_razorfen_kraul::instance_razorfen_kraul_InstanceMapScript", "db/d8a/a15667.html", "db/d8a/a15667" ],
+    [ "AddSC_instance_razorfen_kraul", "d5/dc1/a04943.html#a27080d618fc76ad4f3d6b9e8ad4cc3c0", null ]
 ];

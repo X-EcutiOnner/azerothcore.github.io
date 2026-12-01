@@ -1,7 +1,6 @@
 var a20891 =
 [
-    [ "go_razorscale_harpoonAI", "d6/dc7/a20891.html#afff12f330538843c477f75500f731ea3", null ],
-    [ "Reset", "d6/dc7/a20891.html#aae5f0f7ff2b206872c02bd7da90afdc0", null ],
-    [ "UpdateAI", "d6/dc7/a20891.html#a906b14e1bc6b71f95aa2fcde83846f0a", null ],
-    [ "_scheduler", "d6/dc7/a20891.html#a6f6e325b1b1599f90173e8c8a68c7956", null ]
+    [ "HandlePeriodic", "d6/dc7/a20891.html#ab3f6a58bcea3fc75ccbac99cd911e7f8", null ],
+    [ "PrepareAuraScript", "d6/dc7/a20891.html#a09d6fccb19df088780c5baa0ef656da7", null ],
+    [ "Register", "d6/dc7/a20891.html#abbf60dac3d36d0833e6509aac83f2b49", null ]
 ];

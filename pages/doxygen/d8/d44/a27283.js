@@ -1,5 +1,6 @@
 var a27283 =
 [
-    [ "spell_q11515_fel_siphon_dummy", "d8/d44/a27283.html#a80fa790a716d1ae950f43f9a298afd66", null ],
-    [ "GetSpellScript", "d8/d44/a27283.html#a0d122972fc036d1f1e49c49acda58be3", null ]
+    [ "HandleDummyEffect", "d8/d44/a27283.html#a6340c91d8419755386cb3e138cb3c171", null ],
+    [ "PrepareSpellScript", "d8/d44/a27283.html#a67d08252c8b8deee312f17affb557df8", null ],
+    [ "Register", "d8/d44/a27283.html#a262bb06ac1d6a55e886d1226ad7bb583", null ]
 ];

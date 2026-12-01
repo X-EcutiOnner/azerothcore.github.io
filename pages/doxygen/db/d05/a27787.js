@@ -1,7 +1,8 @@
 var a27787 =
 [
-    [ "HandleProc", "db/d05/a27787.html#a9531d72f68dfc46cb6a49c9d10ee14dc", null ],
-    [ "PrepareAuraScript", "db/d05/a27787.html#a4bd22c4f4cbd80ca26b0e27081dcb406", null ],
-    [ "Register", "db/d05/a27787.html#a5cdc48d549e97060e837c6396e19cfb4", null ],
-    [ "Validate", "db/d05/a27787.html#ad69695289aca17548b11199a84bbaf37", null ]
+    [ "CheckFireTotem", "db/d05/a27787.html#a9d6b4368f5c72b95c25415ea87575fce", null ],
+    [ "HandleDummy", "db/d05/a27787.html#a179d07e7090cec396a7845754e545e8e", null ],
+    [ "PrepareSpellScript", "db/d05/a27787.html#a8311cc106da26267e90acd98698cb737", null ],
+    [ "Register", "db/d05/a27787.html#abae5a4961888e6ba2d876e450307e362", null ],
+    [ "Validate", "db/d05/a27787.html#a2048b0e43dbe2df6e4dfc42d912a74a7", null ]
 ];

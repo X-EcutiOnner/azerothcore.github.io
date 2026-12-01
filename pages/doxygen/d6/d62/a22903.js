@@ -1,7 +1,8 @@
 var a22903 =
 [
-    [ "HandleProc", "d6/d62/a22903.html#a4d12ab1b286105fdad5eb2dd20131408", null ],
-    [ "PrepareAuraScript", "d6/d62/a22903.html#a94b6499dc2e1fa95a50bd9c3c491e858", null ],
-    [ "Register", "d6/d62/a22903.html#a6b764182501a1d192f90dc20bbd6549e", null ],
-    [ "Validate", "d6/d62/a22903.html#ad89123425cca5bd02a18526a11595a1a", null ]
+    [ "CalcPeriodic", "d6/d62/a22903.html#a7a34b9bd77cd1f15a1cd7954d76d80d0", null ],
+    [ "OnRemove", "d6/d62/a22903.html#af120bb9d6a0c3d338706613540849412", null ],
+    [ "PrepareAuraScript", "d6/d62/a22903.html#ad413f14193013058e1775f80b457a81d", null ],
+    [ "Register", "d6/d62/a22903.html#aa35fc5865f108712e450661e67c384ce", null ],
+    [ "Update", "d6/d62/a22903.html#aebc61b57ed8038488ec06c14483b2099", null ]
 ];

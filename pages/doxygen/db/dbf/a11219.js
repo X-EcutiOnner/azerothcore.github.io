@@ -1,6 +1,9 @@
 var a11219 =
 [
-    [ "GuildDemoteMember", "db/dbf/a11219.html#aa3d68021828c516d7b1995811e8df7d7", null ],
-    [ "Read", "db/dbf/a11219.html#aca46670c89e3d15df6a3f6694ab3dcb6", null ],
-    [ "Demotee", "db/dbf/a11219.html#a60c7e56c201d794fb473a62fccc160bb", null ]
+    [ "GuildRoster", "db/dbf/a11219.html#a2161128d6fb6fa53a5129a95ded2b5fc", null ],
+    [ "Write", "db/dbf/a11219.html#a544a539999827d4eb8923cbbcdf42bac", null ],
+    [ "InfoText", "db/dbf/a11219.html#a9d457ee8feb6c173d960b360aca90fc6", null ],
+    [ "MemberData", "db/dbf/a11219.html#a964fc72bf3ada77c171fd1f691449241", null ],
+    [ "RankData", "db/dbf/a11219.html#a67b0a12fae93c5807030c1062f328abb", null ],
+    [ "WelcomeText", "db/dbf/a11219.html#a5ec2c209558d2c34feee4bfd8cda201c", null ]
 ];

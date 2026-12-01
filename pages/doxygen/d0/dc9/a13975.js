@@ -1,8 +1,8 @@
 var a13975 =
 [
-    [ "HandleApply", "d0/dc9/a13975.html#a717e3428afd59fa3a5e9916887d88273", null ],
-    [ "HandleRemove", "d0/dc9/a13975.html#ae389028340dc25ee0260ed3e9f1d5ceb", null ],
-    [ "PrepareAuraScript", "d0/dc9/a13975.html#a58e6bae0c4c203c704cfa6cfdd6d560f", null ],
-    [ "Register", "d0/dc9/a13975.html#ac2ba66696c791d47c7c485aec6028f0b", null ],
-    [ "Validate", "d0/dc9/a13975.html#a393a46618a4e1928b8149e04b4823726", null ]
+    [ "OnPeriodic", "d0/dc9/a13975.html#acd400b0a061d1814591e33d16bf4180a", null ],
+    [ "OnRemove", "d0/dc9/a13975.html#a3da85c726007690220e9b4f81d30f185", null ],
+    [ "PrepareAuraScript", "d0/dc9/a13975.html#a216d723f309ffa46df4bba7af79752c8", null ],
+    [ "Register", "d0/dc9/a13975.html#a43fe84c2717d73e20a2562f596a84f36", null ],
+    [ "Validate", "d0/dc9/a13975.html#a4ab8e285bae57560eee85d3a837ac2f5", null ]
 ];

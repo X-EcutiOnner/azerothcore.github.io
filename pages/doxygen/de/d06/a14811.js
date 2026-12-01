@@ -1,6 +1,6 @@
 var a14811 =
 [
-    [ "HandleEffectApply", "de/d06/a14811.html#a06d50e8c0f7bfd1b055d8a3f5c14d357", null ],
-    [ "PrepareAuraScript", "de/d06/a14811.html#a5f8abd33848c554f9a530ad23c86a7a0", null ],
-    [ "Register", "de/d06/a14811.html#a2b39daf6fe325cfa909b964da62c2571", null ]
+    [ "HandleObjectAreaTargetSelect", "de/d06/a14811.html#aa7695bddd766d5adefb04710d41894f6", null ],
+    [ "PrepareSpellScript", "de/d06/a14811.html#a77ba184428cfbb8ec3cc4670f78741e0", null ],
+    [ "Register", "de/d06/a14811.html#adbc2f1c4ec64b95ec72c82f36f12d928", null ]
 ];

@@ -1,4 +1,4 @@
 var a00596 =
 [
-    [ "AsyncCallbackProcessor< T >", "d1/dc8/a05877.html", "d1/dc8/a05877" ]
+    [ "Acore::Net::IpAllowList", "d0/d31/a05327.html", "d0/d31/a05327" ]
 ];

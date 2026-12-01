@@ -1,8 +1,6 @@
 var a15251 =
 [
-    [ "boss_azgalor", "d0/d2d/a15251.html#ac794e0eacc2d543fa62e4b521089f080", null ],
-    [ "DoAction", "d0/d2d/a15251.html#a43d7afa9da1375f431df871e2a1dfff2", null ],
-    [ "JustDied", "d0/d2d/a15251.html#a49cc8abf458f82ad7d46c9c1563f0e98", null ],
-    [ "JustEngagedWith", "d0/d2d/a15251.html#a4b067c3bccbd5f9c96c50d009250d3d0", null ],
-    [ "KilledUnit", "d0/d2d/a15251.html#a04df1058e89ccc6e7ef2d1dff38d47e7", null ]
+    [ "OnAuraRemove", "d0/d2d/a15251.html#ad16e8b64999771154360afad71454c07", null ],
+    [ "PrepareAuraScript", "d0/d2d/a15251.html#a70963be80861e10ecd093e40b77e7078", null ],
+    [ "Register", "d0/d2d/a15251.html#a7381cbea873fb57485e4539aa478d236", null ]
 ];

@@ -1,6 +1,8 @@
 var a13567 =
 [
-    [ "instance_magisters_terrace_InstanceMapScript", "d5/d5b/a13571.html", "d5/d5b/a13571" ],
-    [ "instance_magisters_terrace", "d1/d31/a13567.html#a81e23ce04c4d765193d2d2763ef78987", null ],
-    [ "GetInstanceScript", "d1/d31/a13567.html#a465cbaebb13535cdb7f6a2108e026fc5", null ]
+    [ "CalcPeriodic", "d1/d31/a13567.html#a493609298c152df8216641ba2e5861cd", null ],
+    [ "PrepareAuraScript", "d1/d31/a13567.html#a30c2bac7e939cf7de2141f6cdfa51619", null ],
+    [ "Register", "d1/d31/a13567.html#a44002db5980dfc1db816cf61fd446491", null ],
+    [ "Update", "d1/d31/a13567.html#a7a1fc11cf4183c7202a929c72035d8e7", null ],
+    [ "Validate", "d1/d31/a13567.html#a060e189aaa4396681d42906b65c9196f", null ]
 ];

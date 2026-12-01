@@ -1,9 +1,6 @@
 var a13831 =
 [
-    [ "npc_demonic_vapor_trail", "dc/d45/a13831.html#a5bd024ea050372e982a183da59b45904", null ],
-    [ "JustSummoned", "dc/d45/a13831.html#a2e18ab340bfcc5ae2f1c80b92b0b5d3d", null ],
-    [ "Reset", "dc/d45/a13831.html#a9da762ab640abfaf5092034f284239af", null ],
-    [ "SpellHitTarget", "dc/d45/a13831.html#a21e2223f58156da2fbe1803554623ecd", null ],
-    [ "UpdateAI", "dc/d45/a13831.html#a90810fcfc4f27a457917cb79f4320fe3", null ],
-    [ "_timer", "dc/d45/a13831.html#a8eb3d3a6da57b7f0a2db9ff7ca7b01af", null ]
+    [ "instance_stratholme_InstanceMapScript", "df/d01/a13835.html", "df/d01/a13835" ],
+    [ "instance_stratholme", "dc/d45/a13831.html#a42ac504b2790af8c37a44e87fbd9c6c1", null ],
+    [ "GetInstanceScript", "dc/d45/a13831.html#a3d3d2e773029dd1c4bc1a59a94c4e015", null ]
 ];

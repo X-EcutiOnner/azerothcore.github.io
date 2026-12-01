@@ -1,8 +1,7 @@
 var a21007 =
 [
-    [ "npc_pummeller", "de/d25/a21007.html#a0c67bf3781fde8d4580aad093bf87291", null ],
-    [ "Reset", "de/d25/a21007.html#abdb3f0984c03780aee9dd55496fc7835", null ],
-    [ "UpdateAI", "de/d25/a21007.html#a9d61c35dc7f86314c6beb581539fd55d", null ],
-    [ "_instance", "de/d25/a21007.html#a12df7fb27b7bd54d0bf60c3e5faee037", null ],
-    [ "_scheduler", "de/d25/a21007.html#abc1ba4d0e95d33fe42af1014c2e8448f", null ]
+    [ "boss_thorim_trap", "de/d25/a21007.html#a793ce64835292b63f81cbb7140b3c6f9", null ],
+    [ "Reset", "de/d25/a21007.html#a841cd9769b0875d01c2e65dddce0d1ef", null ],
+    [ "UpdateAI", "de/d25/a21007.html#abd5ae669c1b1ecaaa567eedb7feaad16", null ],
+    [ "_checkTimer", "de/d25/a21007.html#acb5ba7af429c9c0bdb8bed7cd411c655", null ]
 ];

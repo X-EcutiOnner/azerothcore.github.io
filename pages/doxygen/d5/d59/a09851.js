@@ -1,7 +1,9 @@
 var a09851 =
 [
-    [ "AnyUnitInObjectRangeCheck", "d5/d59/a09851.html#ab96cd47c1a4c585e52590b94cf8ff021", null ],
-    [ "operator()", "d5/d59/a09851.html#a0906cdad65a5b11dc6a8829ace8f135b", null ],
-    [ "i_obj", "d5/d59/a09851.html#a834214b260576a0fe01908a163428757", null ],
-    [ "i_range", "d5/d59/a09851.html#acc546656dbe9a405023ba56b028c8420", null ]
+    [ "PlayerDistWorker", "d5/d59/a09851.html#a53c207607485724ba7c3aa5e9fd02b51", null ],
+    [ "Visit", "d5/d59/a09851.html#a6cb5d9bdf26bc96a24e5660ca3b3758b", null ],
+    [ "Visit", "d5/d59/a09851.html#a2658f12f90953f1057a9377b21824879", null ],
+    [ "i_dist", "d5/d59/a09851.html#aad16511b6a9aaa3eb561f636475ffe97", null ],
+    [ "i_do", "d5/d59/a09851.html#a0e1738a71d7feda9f607ee964ff1fff2", null ],
+    [ "i_searcher", "d5/d59/a09851.html#a3a3bf9b1a4bd06c54c99ceb7ba39941f", null ]
 ];

@@ -1,9 +1,6 @@
 var a15731 =
 [
-    [ "npc_eye_tentacle", "dc/df8/a15731.html#a106deeb95d74597377d32e81695dc3c9", null ],
-    [ "JustDied", "dc/df8/a15731.html#aac965d97034f4f623172297e4f82647e", null ],
-    [ "JustEngagedWith", "dc/df8/a15731.html#a5f89f08634eeb79f0f9ac726cdf1841b", null ],
-    [ "Reset", "dc/df8/a15731.html#a715439dfa31b4cf9df7ddd678d912108", null ],
-    [ "UpdateAI", "dc/df8/a15731.html#a48f9067f27d61e609a014669c1daedb9", null ],
-    [ "_portalGUID", "dc/df8/a15731.html#aeaa4ec0553480b9490d5e52820c2b77f", null ]
+    [ "HandleScript", "dc/df8/a15731.html#a7e6ec873a252106ba865bdef05f757f5", null ],
+    [ "PrepareSpellScript", "dc/df8/a15731.html#a98e80c8726c350aca850b6c87c5861da", null ],
+    [ "Register", "dc/df8/a15731.html#a994bb1f4670d16f6797b9e0df1d8c36c", null ]
 ];

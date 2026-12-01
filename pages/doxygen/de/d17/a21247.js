@@ -1,7 +1,8 @@
 var a21247 =
 [
-    [ "HandleProc", "de/d17/a21247.html#a1b8782a4f22522cfe224073515abdf45", null ],
-    [ "PrepareAuraScript", "de/d17/a21247.html#ab4a8a98564d561082243c0f7a2dda1bf", null ],
-    [ "Register", "de/d17/a21247.html#a8e9b7613131ef7ea05b853df337faa4e", null ],
-    [ "Validate", "de/d17/a21247.html#ab3a99392d06ba0bea8e3f4b345acb23d", null ]
+    [ "FilterTargets", "de/d17/a21247.html#a3d92ca79a15efaff3c4dd28f0c7ede2c", null ],
+    [ "HandleDummyEffect", "de/d17/a21247.html#afbf3aab6724d12426ab0197fb9459562", null ],
+    [ "PrepareSpellScript", "de/d17/a21247.html#a7ec441904bc100c6b15ee219617489ff", null ],
+    [ "Register", "de/d17/a21247.html#a2796cc02d7c029f3f99264162a19e1d2", null ],
+    [ "Validate", "de/d17/a21247.html#a85388adbc15d449e687f9f463cce3833", null ]
 ];

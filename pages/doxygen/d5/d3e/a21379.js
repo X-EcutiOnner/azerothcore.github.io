@@ -1,6 +1,6 @@
 var a21379 =
 [
-    [ "boss_palehoofAI", "d0/d4d/a21383.html", "d0/d4d/a21383" ],
-    [ "boss_palehoof", "d5/d3e/a21379.html#ac0e541befaad7e1e6e318d64ca4a1d94", null ],
-    [ "GetAI", "d5/d3e/a21379.html#ae33ca6e71b251214be50168a5940d058", null ]
+    [ "HandleEffectPeriodic", "d5/d3e/a21379.html#a3dd6eaa3e5800b92e19c12e47b0ad132", null ],
+    [ "PrepareAuraScript", "d5/d3e/a21379.html#a0b24e94cfce6b57d2dc8b36c3fe1c39f", null ],
+    [ "Register", "d5/d3e/a21379.html#a4dd779cac93c2f847495dadc67c0beb2", null ]
 ];

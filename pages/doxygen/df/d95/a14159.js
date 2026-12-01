@@ -1,6 +1,7 @@
 var a14159 =
 [
-    [ "npc_corporal_keeshanAI", "de/d13/a14163.html", "de/d13/a14163" ],
-    [ "npc_corporal_keeshan", "df/d95/a14159.html#a0ca9459a7f283e040f14e0052762f587", null ],
-    [ "GetAI", "df/d95/a14159.html#a2cc19f28dea9ea8597648339a160d1bc", null ]
+    [ "HandleScriptEffect", "df/d95/a14159.html#aa537704c2066df4f5b4c60a775026a83", null ],
+    [ "PrepareSpellScript", "df/d95/a14159.html#ac500902c22102ebfc6dcf6f78f0dd8c1", null ],
+    [ "Register", "df/d95/a14159.html#a1d9cfdc65bd5ae76376e709d0ac891c0", null ],
+    [ "Validate", "df/d95/a14159.html#a9ef5a491b5a06c31cdb0249dc086e32f", null ]
 ];

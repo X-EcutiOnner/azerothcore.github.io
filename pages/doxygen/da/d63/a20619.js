@@ -1,7 +1,5 @@
 var a20619 =
 [
-    [ "HandleEffectPeriodic", "da/d63/a20619.html#af6c50396e9b47cd909184aea80244728", null ],
-    [ "PrepareAuraScript", "da/d63/a20619.html#aeb41825334049c8e3a39b48cbf271477", null ],
-    [ "Register", "da/d63/a20619.html#aaa44ceb54aa928c4436120f435bcdc4b", null ],
-    [ "Validate", "da/d63/a20619.html#a0098e4949fc75b1a2464128f4df869aa", null ]
+    [ "achievement_shadowdodger", "da/d63/a20619.html#a8389a4972968fcc6cd7807e96ee5e527", null ],
+    [ "OnCheck", "da/d63/a20619.html#a3ee0baca0c9163a601cd4bcfa9ebeb04", null ]
 ];

@@ -1,7 +1,6 @@
 var a25803 =
 [
-    [ "HandleOnEffectApply", "d7/d31/a25803.html#a90359e3dbb5c2c8caf275f21c107ee0a", null ],
-    [ "HandleOnEffectRemove", "d7/d31/a25803.html#a094d788d157474a9683387d5c340538f", null ],
-    [ "PrepareAuraScript", "d7/d31/a25803.html#aad378b8c45f11af51faf9128878c01df", null ],
-    [ "Register", "d7/d31/a25803.html#a8fcc385f504b3b357e9ceab76f11ca46", null ]
+    [ "OnProc", "d7/d31/a25803.html#ac7f0a86f2d0c5dcb945eb7ccb9cd5c88", null ],
+    [ "PrepareAuraScript", "d7/d31/a25803.html#a6a7b011f151ff81672221b84eb4456b8", null ],
+    [ "Register", "d7/d31/a25803.html#a15b05d352f94d2aabeb75a6bfd996fc6", null ]
 ];

@@ -1,12 +1,9 @@
 var a24747 =
 [
-    [ "CheckTarget", "db/dd6/a24747.html#a731aa2c0a2b67b8a15cab72ea2cb961a", null ],
-    [ "CheckTargets", "db/dd6/a24747.html#a3b5bbef0c43a600387235822f3c6dbc7", null ],
-    [ "HandleCorpseExplosion", "db/dd6/a24747.html#a201de2ee86d0cf954117df0e5343ee69", null ],
-    [ "HandleDamage", "db/dd6/a24747.html#a810fc65eb5d7160366d63210bad9caea", null ],
-    [ "Load", "db/dd6/a24747.html#a00b45e2f466de39c95251c2a38f6c3bd", null ],
-    [ "PrepareSpellScript", "db/dd6/a24747.html#a4cae1673a840d8ec0d727b881a3616cf", null ],
-    [ "Register", "db/dd6/a24747.html#a9e67ea51300569a0e163cb3e427b086e", null ],
-    [ "Validate", "db/dd6/a24747.html#a93984e8b831cb4c37ec2726d44532d43", null ],
-    [ "_target", "db/dd6/a24747.html#a5028b9d3166270b2b0557943e962eade", null ]
+    [ "npc_pet_shaman_fire_elemental", "db/dd6/a24747.html#a3428642963fc9e7588ec92fd838f1af9", null ],
+    [ "InitializeAI", "db/dd6/a24747.html#aef4865f83ce0c73efe0c47a11ac87594", null ],
+    [ "JustEngagedWith", "db/dd6/a24747.html#ac274b9edb03ab13a8e95d8c4fe5055db", null ],
+    [ "UpdateAI", "db/dd6/a24747.html#a2280e5cc5187a91917a1e517e80e960d", null ],
+    [ "_events", "db/dd6/a24747.html#aa4578cdbe41d28e399247c84c9fe8049", null ],
+    [ "_initAttack", "db/dd6/a24747.html#a2df79acc05dd8489e9e994e044b45404", null ]
 ];

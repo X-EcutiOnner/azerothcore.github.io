@@ -1,11 +1,7 @@
 var a18575 =
 [
-    [ "npc_ice_tombAI", "da/db3/a18575.html#ab2cd26a6f50f42f2773f8a7b522289ec", null ],
-    [ "DamageTaken", "da/db3/a18575.html#aa1451254b5eaa1332b87f2d817e1f3a7", null ],
-    [ "JustDied", "da/db3/a18575.html#a237f27260aaa9176d81b67b11d063660", null ],
-    [ "SetGUID", "da/db3/a18575.html#ac406bece1d1f1517b5837e311feef9ae", null ],
-    [ "UpdateAI", "da/db3/a18575.html#a2f613f1f4fd51dac767b97fd9b96af44", null ],
-    [ "_asphyxiationTimer", "da/db3/a18575.html#a6790d9c852279624a549f60bf26e1eb2", null ],
-    [ "_existenceCheckTimer", "da/db3/a18575.html#ab3dbf40235549be89e42951d93593ea2", null ],
-    [ "_trappedPlayerGUID", "da/db3/a18575.html#a8a7666594e59bdac449f2284387b8e2c", null ]
+    [ "HandleScript", "da/db3/a18575.html#a802f667b20bccd3395c233482aa2485b", null ],
+    [ "PrepareSpellScript", "da/db3/a18575.html#ad371e6387d5df422eaa05acc9efe2f46", null ],
+    [ "Register", "da/db3/a18575.html#a730fded490df68f501010f952ceea40b", null ],
+    [ "Validate", "da/db3/a18575.html#a8ec4a10d4d3c348029256fec28a19ed6", null ]
 ];

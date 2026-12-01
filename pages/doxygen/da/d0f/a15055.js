@@ -1,8 +1,6 @@
 var a15055 =
 [
-    [ "OnApply", "da/d0f/a15055.html#aa38abcc9fa49fc2c397edbfff2c0ea0d", null ],
-    [ "OnRemove", "da/d0f/a15055.html#a64018d24a33565e615c6c2d3eb4810f8", null ],
-    [ "PrepareAuraScript", "da/d0f/a15055.html#acb57b284b9d9116b6b0c0a758e09a8d5", null ],
-    [ "Register", "da/d0f/a15055.html#a9cd1e664cb6ccec5dc897b586203faf1", null ],
-    [ "Validate", "da/d0f/a15055.html#a77ed6196af0fcf75c6d1071e236f6210", null ]
+    [ "HandleScript", "da/d0f/a15055.html#aa60824ed67ae87e96117fc5bf90bec8c", null ],
+    [ "PrepareSpellScript", "da/d0f/a15055.html#aab4303fff660c68db100e07a4423c39b", null ],
+    [ "Register", "da/d0f/a15055.html#a0fbc130652e58d9418cb3c5036b6aed2", null ]
 ];

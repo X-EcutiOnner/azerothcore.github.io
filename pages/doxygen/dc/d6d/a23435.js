@@ -1,6 +1,6 @@
 var a23435 =
 [
-    [ "instance_serpentshrine_cavern_InstanceMapScript", "de/d08/a23439.html", "de/d08/a23439" ],
-    [ "instance_serpent_shrine", "dc/d6d/a23435.html#aac4fc7113307805138ba4ce4a9adff09", null ],
-    [ "GetInstanceScript", "dc/d6d/a23435.html#aa81add2f4aeb8b2084bcc81c05b606c7", null ]
+    [ "OnPeriodic", "dc/d6d/a23435.html#a769d30c78e4feaa9cc0c581af5264c02", null ],
+    [ "PrepareAuraScript", "dc/d6d/a23435.html#a076e4b548de5cad64b7d81ddd8c5194f", null ],
+    [ "Register", "dc/d6d/a23435.html#af1c2b7baf0ff7164cafab8f1a53bbb18", null ]
 ];

@@ -1,12 +1,7 @@
 var a20299 =
 [
-    [ "npc_auriaya_feral_defender", "d6/d89/a20299.html#a84425204b0ad06789edb331ed8495774", null ],
-    [ "DamageTaken", "d6/d89/a20299.html#aaebbf27345a546bf66e4ab7ed8eae556", null ],
-    [ "DoAction", "d6/d89/a20299.html#aea39a90b4e66796c37dde02687a9b2ad", null ],
-    [ "JustDied", "d6/d89/a20299.html#aa86cb08096ba0e43280f23d9acd0bfa1", null ],
-    [ "JustEngagedWith", "d6/d89/a20299.html#a3d91f99b57ba4d72b526a13f671961ce", null ],
-    [ "JustSummoned", "d6/d89/a20299.html#acea3175bcd4df4cf88dc9561c01bee64", null ],
-    [ "Reset", "d6/d89/a20299.html#a02b09b7dfdd4036827bb474a57296491", null ],
-    [ "UpdateAI", "d6/d89/a20299.html#a7b40afef6b58e7a41b2d00bccbdfe311", null ],
-    [ "_summons", "d6/d89/a20299.html#a0b7960f590ba76068c377cf08291ce35", null ]
+    [ "HandlePeriodic", "d6/d89/a20299.html#a14fd25f78c9e2bfbdaeb07f3233628b6", null ],
+    [ "PrepareAuraScript", "d6/d89/a20299.html#ad78b06733a8609dd39e885db2f23edba", null ],
+    [ "Register", "d6/d89/a20299.html#ac9ae9be546964752869163896c4045dd", null ],
+    [ "Validate", "d6/d89/a20299.html#afcca84d03b29ef7569c03f973a6c191b", null ]
 ];

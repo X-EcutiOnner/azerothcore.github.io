@@ -1,7 +1,6 @@
 var a18319 =
 [
-    [ "npc_coldflameAI", "d8/d29/a18319.html#a2a8420b79357f7a2167dddbd68ec8bc0", null ],
-    [ "IsSummonedBy", "d8/d29/a18319.html#a1a330428ac8f17dc673fb1ae4d57035a", null ],
-    [ "UpdateAI", "d8/d29/a18319.html#a5a847ae7c15b309cb1393b6d16a6e220", null ],
-    [ "events", "d8/d29/a18319.html#af3b7d4ca1b268fe0d786eee83c0a3596", null ]
+    [ "npc_cult_fanaticAI", "db/d8c/a18323.html", "db/d8c/a18323" ],
+    [ "npc_cult_fanatic", "d8/d29/a18319.html#af29ab8f7628b96b0f192bccab74ca02e", null ],
+    [ "GetAI", "d8/d29/a18319.html#ae4d22bac12d17d79669d3fccd4029952", null ]
 ];

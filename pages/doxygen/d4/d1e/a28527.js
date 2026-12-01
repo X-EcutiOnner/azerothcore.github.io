@@ -1,6 +1,6 @@
 var a28527 =
 [
-    [ "guard_shattrath_aldorAI", "d6/d42/a28531.html", "d6/d42/a28531" ],
-    [ "guard_shattrath_aldor", "d4/d1e/a28527.html#ab965295d9c3828ad814f658670b5f185", null ],
-    [ "GetAI", "d4/d1e/a28527.html#a3459a6a85c7e7286e3cbdd7f56fee704", null ]
+    [ "go_pirate_day_musicAI", "d6/d42/a28531.html", "d6/d42/a28531" ],
+    [ "go_pirate_day_music", "d4/d1e/a28527.html#aa8d19102357639bd160eae9e90a87505", null ],
+    [ "GetAI", "d4/d1e/a28527.html#a3bce105696415c9a31c5cbeb9607fa95", null ]
 ];

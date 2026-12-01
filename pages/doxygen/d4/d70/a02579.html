@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/game/AuctionHouse/AuctionHouseMgr.h File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/game/Tools/PlayerDump.h File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -106,391 +106,161 @@ $(document).ready(function(){initNavTree('d4/d70/a02579.html','../../'); initRes
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#define-members">Macros</a> &#124;
 <a href="#enum-members">Enumerations</a>  </div>
-  <div class="headertitle"><div class="title">AuctionHouseMgr.h File Reference</div></div>
+  <div class="headertitle"><div class="title">PlayerDump.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">Common.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">EventProcessor.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Timer.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
-<code>#include &lt;unordered_map&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
+<code>#include &lt;set&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d58/a07561.html">AuctionEntry</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d39/a12423.html">PlayerDump</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df4/a07565.html">AuctionHouseObject</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d18/a12427.html">PlayerDumpWriter</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dc8/a07569.html">AuctionHouseMgr</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4f/a12431.html">PlayerDumpReader</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
-Macros</h2></td></tr>
-<tr class="memitem:a65e0ff6290b1d068de3d9be0aa323d27"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a65e0ff6290b1d068de3d9be0aa323d27">MIN_AUCTION_TIME</a>&#160;&#160;&#160;(12*<a class="el" href="../../d9/de6/a00404.html#ac78ba8a81d12635c129fe2f92ca46c6f">HOUR</a>)</td></tr>
-<tr class="separator:a65e0ff6290b1d068de3d9be0aa323d27"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa87bb3f5c1101ca4c260c6bb743a846e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#aa87bb3f5c1101ca4c260c6bb743a846e">MAX_AUCTION_ITEMS</a>&#160;&#160;&#160;160</td></tr>
-<tr class="separator:aa87bb3f5c1101ca4c260c6bb743a846e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa815dc22ea52ecef37fa9285358247c9"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#aa815dc22ea52ecef37fa9285358247c9">MAX_AUCTIONS_PER_PAGE</a>&#160;&#160;&#160;50</td></tr>
-<tr class="separator:aa815dc22ea52ecef37fa9285358247c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2f8bc5839b2833512daadb09efb7794d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a2f8bc5839b2833512daadb09efb7794d">AUCTION_SEARCH_DELAY</a>&#160;&#160;&#160;300</td></tr>
-<tr class="separator:a2f8bc5839b2833512daadb09efb7794d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa7ea0efcb608c872aa3375218f3bf857"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#aa7ea0efcb608c872aa3375218f3bf857">MAX_GETALL_RETURN</a>&#160;&#160;&#160;55000</td></tr>
-<tr class="separator:aa7ea0efcb608c872aa3375218f3bf857"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a948e0dd86eca242e8907f45c5f16edac"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a948e0dd86eca242e8907f45c5f16edac">MAX_AUCTION_HOUSE_FACTIONS</a>&#160;&#160;&#160;3</td></tr>
-<tr class="separator:a948e0dd86eca242e8907f45c5f16edac"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac3e168154709326e99ab24a7d1395906"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>&#160;&#160;&#160;<a class="el" href="../../db/dc8/a07569.html#aeef11ff6ea7ca5986429329c76041b96">AuctionHouseMgr::instance</a>()</td></tr>
-<tr class="separator:ac3e168154709326e99ab24a7d1395906"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:acd1082bcecaa4487e9f32ad1d4cd5225"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225">AuctionError</a> { <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a> = 0
+<tr class="memitem:ad4739d865080bb5590831b606365e7ef"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7ef">DumpTableType</a> { <br />
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a> = 1
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94">DTT_CHAR_TABLE</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225ad9a6332f7dcf4f37c65a07880df64a8d">ERR_AUCTION_DATABASE_ERROR</a> = 2
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de">DTT_EQSET_TABLE</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189">ERR_AUCTION_NOT_ENOUGHT_MONEY</a> = 3
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f">DTT_INVENTORY</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a> = 4
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d">DTT_MAIL</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a> = 5
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b">DTT_MAIL_ITEM</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74">ERR_AUCTION_BID_INCREMENT</a> = 7
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d">DTT_ITEM</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a98a5a65a2cd34419689fe5d6154bf4e9">ERR_AUCTION_BID_OWN</a> = 10
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847">DTT_ITEM_GIFT</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a5d35d3c3de8c5c8418934d758db2dc35">ERR_AUCTION_RESTRICTED_ACCOUNT</a> = 13
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8">DTT_PET</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4">DTT_PET_TABLE</a>
 <br />
  }</td></tr>
-<tr class="separator:acd1082bcecaa4487e9f32ad1d4cd5225"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6f0f1b824cc940197c2bc0cd6cb1dd18"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18">AuctionAction</a> { <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a> = 0
+<tr class="separator:ad4739d865080bb5590831b606365e7ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4471667403db9bc7532f371d28743866"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866">DumpReturn</a> { <br />
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e">DUMP_SUCCESS</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a> = 1
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656">DUMP_FILE_OPEN_ERROR</a>
 , <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a> = 2
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d">DUMP_TOO_MANY_CHARS</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a08aa6d880c4d2da0ad4c8c1b27a5cc47">DUMP_CHARACTER_DELETED</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a>
 <br />
  }</td></tr>
-<tr class="separator:a6f0f1b824cc940197c2bc0cd6cb1dd18"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a098b883868639271d82defd50dad764e"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764e">MailAuctionAnswers</a> { <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eafa59fd83ffed270500a83d207c19b3d0">AUCTION_OUTBIDDED</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eac51a47dbc7d47d70e051386979fa22c8">AUCTION_WON</a> = 1
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eac212352bbd7fce3cb50b5673de71ae14">AUCTION_SUCCESSFUL</a> = 2
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea2ef6542e060c27e5364ddca4f77b5edc">AUCTION_EXPIRED</a> = 3
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea7a49299211b591c1b6b527754069a09c">AUCTION_CANCELLED_TO_BIDDER</a> = 4
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eaa56d99ef4cba6dc5afc2865810f0a4c6">AUCTION_CANCELED</a> = 5
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea9f1d5ad610d6e9d778e61d2f79643dd8">AUCTION_SALE_PENDING</a> = 6
-<br />
- }</td></tr>
-<tr class="separator:a098b883868639271d82defd50dad764e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af4f47e9bbd0faf17478c06dd0660bb84"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84">AuctionHouseFaction</a> : uint8 { <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1">Alliance</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796">Horde</a>
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01">Neutral</a>
-<br />
- }</td></tr>
-<tr class="separator:af4f47e9bbd0faf17478c06dd0660bb84"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6e313ffb5943e7c756e65c142ad1a28d"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d70/a02579.html#a6e313ffb5943e7c756e65c142ad1a28d">AuctionHouseId</a> : uint8 { <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a6e313ffb5943e7c756e65c142ad1a28da05bd29b524f0851d42e7902d6af59bf1">Alliance</a> = 2
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a6e313ffb5943e7c756e65c142ad1a28da05d822a409e1a677e40ee5ac1db7a796">Horde</a> = 6
-, <br />
-&#160;&#160;<a class="el" href="../../d4/d70/a02579.html#a6e313ffb5943e7c756e65c142ad1a28dae9bb5320b3890b6747c91b5a71ae5a01">Neutral</a> = 7
-<br />
- }</td></tr>
-<tr class="separator:a6e313ffb5943e7c756e65c142ad1a28d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:a4471667403db9bc7532f371d28743866"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Macro Definition Documentation</h2>
-<a id="a2f8bc5839b2833512daadb09efb7794d" name="a2f8bc5839b2833512daadb09efb7794d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2f8bc5839b2833512daadb09efb7794d">&#9670;&#160;</a></span>AUCTION_SEARCH_DELAY</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AUCTION_SEARCH_DELAY&#160;&#160;&#160;300</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a948e0dd86eca242e8907f45c5f16edac" name="a948e0dd86eca242e8907f45c5f16edac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a948e0dd86eca242e8907f45c5f16edac">&#9670;&#160;</a></span>MAX_AUCTION_HOUSE_FACTIONS</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define MAX_AUCTION_HOUSE_FACTIONS&#160;&#160;&#160;3</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa87bb3f5c1101ca4c260c6bb743a846e" name="aa87bb3f5c1101ca4c260c6bb743a846e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa87bb3f5c1101ca4c260c6bb743a846e">&#9670;&#160;</a></span>MAX_AUCTION_ITEMS</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define MAX_AUCTION_ITEMS&#160;&#160;&#160;160</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa815dc22ea52ecef37fa9285358247c9" name="aa815dc22ea52ecef37fa9285358247c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa815dc22ea52ecef37fa9285358247c9">&#9670;&#160;</a></span>MAX_AUCTIONS_PER_PAGE</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define MAX_AUCTIONS_PER_PAGE&#160;&#160;&#160;50</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa7ea0efcb608c872aa3375218f3bf857" name="aa7ea0efcb608c872aa3375218f3bf857"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa7ea0efcb608c872aa3375218f3bf857">&#9670;&#160;</a></span>MAX_GETALL_RETURN</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define MAX_GETALL_RETURN&#160;&#160;&#160;55000</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a65e0ff6290b1d068de3d9be0aa323d27" name="a65e0ff6290b1d068de3d9be0aa323d27"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a65e0ff6290b1d068de3d9be0aa323d27">&#9670;&#160;</a></span>MIN_AUCTION_TIME</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define MIN_AUCTION_TIME&#160;&#160;&#160;(12*<a class="el" href="../../d9/de6/a00404.html#ac78ba8a81d12635c129fe2f92ca46c6f">HOUR</a>)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac3e168154709326e99ab24a7d1395906" name="ac3e168154709326e99ab24a7d1395906"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac3e168154709326e99ab24a7d1395906">&#9670;&#160;</a></span>sAuctionMgr</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define sAuctionMgr&#160;&#160;&#160;<a class="el" href="../../db/dc8/a07569.html#aeef11ff6ea7ca5986429329c76041b96">AuctionHouseMgr::instance</a>()</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="a6f0f1b824cc940197c2bc0cd6cb1dd18" name="a6f0f1b824cc940197c2bc0cd6cb1dd18"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f0f1b824cc940197c2bc0cd6cb1dd18">&#9670;&#160;</a></span>AuctionAction</h2>
+<a id="a4471667403db9bc7532f371d28743866" name="a4471667403db9bc7532f371d28743866"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4471667403db9bc7532f371d28743866">&#9670;&#160;</a></span>DumpReturn</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18">AuctionAction</a></td>
+          <td class="memname">enum <a class="el" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866">DumpReturn</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796" name="a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796"></a>AUCTION_SELL_ITEM&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e" name="a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e"></a>AUCTION_CANCEL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80" name="a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80"></a>AUCTION_PLACE_BID&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e" name="a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e"></a>DUMP_SUCCESS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656" name="a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656"></a>DUMP_FILE_OPEN_ERROR&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d" name="a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d"></a>DUMP_TOO_MANY_CHARS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6" name="a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6"></a>DUMP_FILE_BROKEN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4471667403db9bc7532f371d28743866a08aa6d880c4d2da0ad4c8c1b27a5cc47" name="a4471667403db9bc7532f371d28743866a08aa6d880c4d2da0ad4c8c1b27a5cc47"></a>DUMP_CHARACTER_DELETED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a" name="a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a"></a>DUMP_GUID_OVERFLOW&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   63</span>{</div>
-<div class="line"><span class="lineno">   64</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a>   = 0,</div>
-<div class="line"><span class="lineno">   65</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a>      = 1,</div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a>   = 2</div>
-<div class="line"><span class="lineno">   67</span>};</div>
-<div class="ttc" id="aa02579_html_a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796"><div class="ttname"><a href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18a47c59e2fd5e2b2cdafa124fee3f94796">AUCTION_SELL_ITEM</a></div><div class="ttdeci">@ AUCTION_SELL_ITEM</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:64</div></div>
-<div class="ttc" id="aa02579_html_a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80"><div class="ttname"><a href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab934fb55a314a6d1332d37e5fde04a80">AUCTION_PLACE_BID</a></div><div class="ttdeci">@ AUCTION_PLACE_BID</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:66</div></div>
-<div class="ttc" id="aa02579_html_a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e"><div class="ttname"><a href="../../d4/d70/a02579.html#a6f0f1b824cc940197c2bc0cd6cb1dd18ab9f7fb48c99015aed9fd3a2a0a57c72e">AUCTION_CANCEL</a></div><div class="ttdeci">@ AUCTION_CANCEL</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:65</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="acd1082bcecaa4487e9f32ad1d4cd5225" name="acd1082bcecaa4487e9f32ad1d4cd5225"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd1082bcecaa4487e9f32ad1d4cd5225">&#9670;&#160;</a></span>AuctionError</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225">AuctionError</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34" name="acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34"></a>ERR_AUCTION_OK&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98" name="acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98"></a>ERR_AUCTION_INVENTORY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225ad9a6332f7dcf4f37c65a07880df64a8d" name="acd1082bcecaa4487e9f32ad1d4cd5225ad9a6332f7dcf4f37c65a07880df64a8d"></a>ERR_AUCTION_DATABASE_ERROR&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189" name="acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189"></a>ERR_AUCTION_NOT_ENOUGHT_MONEY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063" name="acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063"></a>ERR_AUCTION_ITEM_NOT_FOUND&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac" name="acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac"></a>ERR_AUCTION_HIGHER_BID&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74" name="acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74"></a>ERR_AUCTION_BID_INCREMENT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225a98a5a65a2cd34419689fe5d6154bf4e9" name="acd1082bcecaa4487e9f32ad1d4cd5225a98a5a65a2cd34419689fe5d6154bf4e9"></a>ERR_AUCTION_BID_OWN&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="acd1082bcecaa4487e9f32ad1d4cd5225a5d35d3c3de8c5c8418934d758db2dc35" name="acd1082bcecaa4487e9f32ad1d4cd5225a5d35d3c3de8c5c8418934d758db2dc35"></a>ERR_AUCTION_RESTRICTED_ACCOUNT&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
-<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a>                  = 0,</div>
-<div class="line"><span class="lineno">   52</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a>           = 1,</div>
-<div class="line"><span class="lineno">   53</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225ad9a6332f7dcf4f37c65a07880df64a8d">ERR_AUCTION_DATABASE_ERROR</a>      = 2,</div>
-<div class="line"><span class="lineno">   54</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189">ERR_AUCTION_NOT_ENOUGHT_MONEY</a>   = 3,</div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a>      = 4,</div>
-<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a>          = 5,</div>
-<div class="line"><span class="lineno">   57</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74">ERR_AUCTION_BID_INCREMENT</a>       = 7,</div>
-<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a98a5a65a2cd34419689fe5d6154bf4e9">ERR_AUCTION_BID_OWN</a>             = 10,</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a5d35d3c3de8c5c8418934d758db2dc35">ERR_AUCTION_RESTRICTED_ACCOUNT</a>  = 13</div>
+<div class="fragment"><div class="line"><span class="lineno">   53</span>{</div>
+<div class="line"><span class="lineno">   54</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e">DUMP_SUCCESS</a>,</div>
+<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656">DUMP_FILE_OPEN_ERROR</a>,</div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d">DUMP_TOO_MANY_CHARS</a>,</div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a>,</div>
+<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a08aa6d880c4d2da0ad4c8c1b27a5cc47">DUMP_CHARACTER_DELETED</a>,</div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a></div>
 <div class="line"><span class="lineno">   60</span>};</div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a2e3c0e26a932a0d123c74cd6c025c189">ERR_AUCTION_NOT_ENOUGHT_MONEY</a></div><div class="ttdeci">@ ERR_AUCTION_NOT_ENOUGHT_MONEY</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:54</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a3b16c2583b0b0097a95bc23126567b34">ERR_AUCTION_OK</a></div><div class="ttdeci">@ ERR_AUCTION_OK</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:51</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a4db8ce7711bbc2b9a30b6c93f63a7f98">ERR_AUCTION_INVENTORY</a></div><div class="ttdeci">@ ERR_AUCTION_INVENTORY</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:52</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225a5d35d3c3de8c5c8418934d758db2dc35"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a5d35d3c3de8c5c8418934d758db2dc35">ERR_AUCTION_RESTRICTED_ACCOUNT</a></div><div class="ttdeci">@ ERR_AUCTION_RESTRICTED_ACCOUNT</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:59</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a8b1421e42296f2d0141c2e2c8dfe5bac">ERR_AUCTION_HIGHER_BID</a></div><div class="ttdeci">@ ERR_AUCTION_HIGHER_BID</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:56</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225a98a5a65a2cd34419689fe5d6154bf4e9"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225a98a5a65a2cd34419689fe5d6154bf4e9">ERR_AUCTION_BID_OWN</a></div><div class="ttdeci">@ ERR_AUCTION_BID_OWN</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:58</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225aa75b2e1b0476195aeb1fe923d483a063">ERR_AUCTION_ITEM_NOT_FOUND</a></div><div class="ttdeci">@ ERR_AUCTION_ITEM_NOT_FOUND</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:55</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225ad31b9ca1c2b4338c2cc19ea57e81bf74">ERR_AUCTION_BID_INCREMENT</a></div><div class="ttdeci">@ ERR_AUCTION_BID_INCREMENT</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:57</div></div>
-<div class="ttc" id="aa02579_html_acd1082bcecaa4487e9f32ad1d4cd5225ad9a6332f7dcf4f37c65a07880df64a8d"><div class="ttname"><a href="../../d4/d70/a02579.html#acd1082bcecaa4487e9f32ad1d4cd5225ad9a6332f7dcf4f37c65a07880df64a8d">ERR_AUCTION_DATABASE_ERROR</a></div><div class="ttdeci">@ ERR_AUCTION_DATABASE_ERROR</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:53</div></div>
+<div class="ttc" id="aa02579_html_a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656"><div class="ttname"><a href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a01a5aec7fbe2bac9208d139b46a23656">DUMP_FILE_OPEN_ERROR</a></div><div class="ttdeci">@ DUMP_FILE_OPEN_ERROR</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:55</div></div>
+<div class="ttc" id="aa02579_html_a4471667403db9bc7532f371d28743866a08aa6d880c4d2da0ad4c8c1b27a5cc47"><div class="ttname"><a href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a08aa6d880c4d2da0ad4c8c1b27a5cc47">DUMP_CHARACTER_DELETED</a></div><div class="ttdeci">@ DUMP_CHARACTER_DELETED</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:58</div></div>
+<div class="ttc" id="aa02579_html_a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e"><div class="ttname"><a href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a6516d3543697022dbf635913b248e48e">DUMP_SUCCESS</a></div><div class="ttdeci">@ DUMP_SUCCESS</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:54</div></div>
+<div class="ttc" id="aa02579_html_a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d"><div class="ttname"><a href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a73b27eff0adff2ab7bfd73e34aeb307d">DUMP_TOO_MANY_CHARS</a></div><div class="ttdeci">@ DUMP_TOO_MANY_CHARS</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:56</div></div>
+<div class="ttc" id="aa02579_html_a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6"><div class="ttname"><a href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866a86acf22616e301a2ffef9ba80e227ed6">DUMP_FILE_BROKEN</a></div><div class="ttdeci">@ DUMP_FILE_BROKEN</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:57</div></div>
+<div class="ttc" id="aa02579_html_a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a"><div class="ttname"><a href="../../d4/d70/a02579.html#a4471667403db9bc7532f371d28743866ad611e98ad0ae594831f17cbab86dcb6a">DUMP_GUID_OVERFLOW</a></div><div class="ttdeci">@ DUMP_GUID_OVERFLOW</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:59</div></div>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="af4f47e9bbd0faf17478c06dd0660bb84" name="af4f47e9bbd0faf17478c06dd0660bb84"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af4f47e9bbd0faf17478c06dd0660bb84">&#9670;&#160;</a></span>AuctionHouseFaction</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum class <a class="el" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84">AuctionHouseFaction</a> : <a class="el" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1" name="af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1"></a>Alliance&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796" name="af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796"></a>Horde&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01" name="af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01"></a>Neutral&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   81</span>{</div>
-<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1">Alliance</a>,</div>
-<div class="line"><span class="lineno">   83</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796">Horde</a>,</div>
-<div class="line"><span class="lineno">   84</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01">Neutral</a></div>
-<div class="line"><span class="lineno">   85</span>};</div>
-<div class="ttc" id="aa02579_html_af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1"><div class="ttname"><a href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1">AuctionHouseFaction::Alliance</a></div><div class="ttdeci">@ Alliance</div></div>
-<div class="ttc" id="aa02579_html_af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796"><div class="ttname"><a href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796">AuctionHouseFaction::Horde</a></div><div class="ttdeci">@ Horde</div></div>
-<div class="ttc" id="aa02579_html_af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01"><div class="ttname"><a href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01">AuctionHouseFaction::Neutral</a></div><div class="ttdeci">@ Neutral</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a6e313ffb5943e7c756e65c142ad1a28d" name="a6e313ffb5943e7c756e65c142ad1a28d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e313ffb5943e7c756e65c142ad1a28d">&#9670;&#160;</a></span>AuctionHouseId</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum class <a class="el" href="../../d4/d70/a02579.html#a6e313ffb5943e7c756e65c142ad1a28d">AuctionHouseId</a> : <a class="el" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a6e313ffb5943e7c756e65c142ad1a28da05bd29b524f0851d42e7902d6af59bf1" name="a6e313ffb5943e7c756e65c142ad1a28da05bd29b524f0851d42e7902d6af59bf1"></a>Alliance&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a6e313ffb5943e7c756e65c142ad1a28da05d822a409e1a677e40ee5ac1db7a796" name="a6e313ffb5943e7c756e65c142ad1a28da05d822a409e1a677e40ee5ac1db7a796"></a>Horde&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a6e313ffb5943e7c756e65c142ad1a28dae9bb5320b3890b6747c91b5a71ae5a01" name="a6e313ffb5943e7c756e65c142ad1a28dae9bb5320b3890b6747c91b5a71ae5a01"></a>Neutral&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   88</span>{</div>
-<div class="line"><span class="lineno">   89</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05bd29b524f0851d42e7902d6af59bf1">Alliance</a>    = 2,</div>
-<div class="line"><span class="lineno">   90</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84a05d822a409e1a677e40ee5ac1db7a796">Horde</a>       = 6,</div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#af4f47e9bbd0faf17478c06dd0660bb84ae9bb5320b3890b6747c91b5a71ae5a01">Neutral</a>     = 7</div>
-<div class="line"><span class="lineno">   92</span>};</div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a098b883868639271d82defd50dad764e" name="a098b883868639271d82defd50dad764e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a098b883868639271d82defd50dad764e">&#9670;&#160;</a></span>MailAuctionAnswers</h2>
+<a id="ad4739d865080bb5590831b606365e7ef" name="ad4739d865080bb5590831b606365e7ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4739d865080bb5590831b606365e7ef">&#9670;&#160;</a></span>DumpTableType</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764e">MailAuctionAnswers</a></td>
+          <td class="memname">enum <a class="el" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7ef">DumpTableType</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764eafa59fd83ffed270500a83d207c19b3d0" name="a098b883868639271d82defd50dad764eafa59fd83ffed270500a83d207c19b3d0"></a>AUCTION_OUTBIDDED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764eac51a47dbc7d47d70e051386979fa22c8" name="a098b883868639271d82defd50dad764eac51a47dbc7d47d70e051386979fa22c8"></a>AUCTION_WON&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764eac212352bbd7fce3cb50b5673de71ae14" name="a098b883868639271d82defd50dad764eac212352bbd7fce3cb50b5673de71ae14"></a>AUCTION_SUCCESSFUL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764ea2ef6542e060c27e5364ddca4f77b5edc" name="a098b883868639271d82defd50dad764ea2ef6542e060c27e5364ddca4f77b5edc"></a>AUCTION_EXPIRED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764ea7a49299211b591c1b6b527754069a09c" name="a098b883868639271d82defd50dad764ea7a49299211b591c1b6b527754069a09c"></a>AUCTION_CANCELLED_TO_BIDDER&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764eaa56d99ef4cba6dc5afc2865810f0a4c6" name="a098b883868639271d82defd50dad764eaa56d99ef4cba6dc5afc2865810f0a4c6"></a>AUCTION_CANCELED&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a098b883868639271d82defd50dad764ea9f1d5ad610d6e9d778e61d2f79643dd8" name="a098b883868639271d82defd50dad764ea9f1d5ad610d6e9d778e61d2f79643dd8"></a>AUCTION_SALE_PENDING&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323" name="ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323"></a>DTT_CHARACTER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94" name="ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94"></a>DTT_CHAR_TABLE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de" name="ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de"></a>DTT_EQSET_TABLE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f" name="ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f"></a>DTT_INVENTORY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d" name="ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d"></a>DTT_MAIL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b" name="ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b"></a>DTT_MAIL_ITEM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d" name="ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d"></a>DTT_ITEM&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847" name="ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847"></a>DTT_ITEM_GIFT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8" name="ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8"></a>DTT_PET&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4" name="ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4"></a>DTT_PET_TABLE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   70</span>{</div>
-<div class="line"><span class="lineno">   71</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eafa59fd83ffed270500a83d207c19b3d0">AUCTION_OUTBIDDED</a>           = 0,</div>
-<div class="line"><span class="lineno">   72</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eac51a47dbc7d47d70e051386979fa22c8">AUCTION_WON</a>                 = 1,</div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eac212352bbd7fce3cb50b5673de71ae14">AUCTION_SUCCESSFUL</a>          = 2,</div>
-<div class="line"><span class="lineno">   74</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea2ef6542e060c27e5364ddca4f77b5edc">AUCTION_EXPIRED</a>             = 3,</div>
-<div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea7a49299211b591c1b6b527754069a09c">AUCTION_CANCELLED_TO_BIDDER</a> = 4,</div>
-<div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eaa56d99ef4cba6dc5afc2865810f0a4c6">AUCTION_CANCELED</a>            = 5,</div>
-<div class="line"><span class="lineno">   77</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea9f1d5ad610d6e9d778e61d2f79643dd8">AUCTION_SALE_PENDING</a>        = 6</div>
-<div class="line"><span class="lineno">   78</span>};</div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764ea2ef6542e060c27e5364ddca4f77b5edc"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea2ef6542e060c27e5364ddca4f77b5edc">AUCTION_EXPIRED</a></div><div class="ttdeci">@ AUCTION_EXPIRED</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:74</div></div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764ea7a49299211b591c1b6b527754069a09c"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea7a49299211b591c1b6b527754069a09c">AUCTION_CANCELLED_TO_BIDDER</a></div><div class="ttdeci">@ AUCTION_CANCELLED_TO_BIDDER</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:75</div></div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764ea9f1d5ad610d6e9d778e61d2f79643dd8"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764ea9f1d5ad610d6e9d778e61d2f79643dd8">AUCTION_SALE_PENDING</a></div><div class="ttdeci">@ AUCTION_SALE_PENDING</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:77</div></div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764eaa56d99ef4cba6dc5afc2865810f0a4c6"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eaa56d99ef4cba6dc5afc2865810f0a4c6">AUCTION_CANCELED</a></div><div class="ttdeci">@ AUCTION_CANCELED</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:76</div></div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764eac212352bbd7fce3cb50b5673de71ae14"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eac212352bbd7fce3cb50b5673de71ae14">AUCTION_SUCCESSFUL</a></div><div class="ttdeci">@ AUCTION_SUCCESSFUL</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:73</div></div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764eac51a47dbc7d47d70e051386979fa22c8"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eac51a47dbc7d47d70e051386979fa22c8">AUCTION_WON</a></div><div class="ttdeci">@ AUCTION_WON</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:72</div></div>
-<div class="ttc" id="aa02579_html_a098b883868639271d82defd50dad764eafa59fd83ffed270500a83d207c19b3d0"><div class="ttname"><a href="../../d4/d70/a02579.html#a098b883868639271d82defd50dad764eafa59fd83ffed270500a83d207c19b3d0">AUCTION_OUTBIDDED</a></div><div class="ttdeci">@ AUCTION_OUTBIDDED</div><div class="ttdef"><b>Definition:</b> AuctionHouseMgr.h:71</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
+<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a>,      <span class="comment">//                                  // characters</span></div>
+<div class="line"><span class="lineno">   27</span> </div>
+<div class="line"><span class="lineno">   28</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94">DTT_CHAR_TABLE</a>,     <span class="comment">//                                  // character_achievement, character_achievement_progress,</span></div>
+<div class="line"><span class="lineno">   29</span>                                                            <span class="comment">// character_action, character_aura, character_homebind,</span></div>
+<div class="line"><span class="lineno">   30</span>                                                            <span class="comment">// character_queststatus, character_queststatus_rewarded, character_reputation,</span></div>
+<div class="line"><span class="lineno">   31</span>                                                            <span class="comment">// character_spell, character_spell_cooldown, character_ticket, character_talent</span></div>
+<div class="line"><span class="lineno">   32</span> </div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de">DTT_EQSET_TABLE</a>,    <span class="comment">// &lt;- guid                          // character_equipmentsets</span></div>
+<div class="line"><span class="lineno">   34</span> </div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f">DTT_INVENTORY</a>,      <span class="comment">//    -&gt; item guids collection      // character_inventory</span></div>
+<div class="line"><span class="lineno">   36</span> </div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d">DTT_MAIL</a>,           <span class="comment">//    -&gt; mail ids collection        // mail</span></div>
+<div class="line"><span class="lineno">   38</span>                        <span class="comment">//    -&gt; item_text</span></div>
+<div class="line"><span class="lineno">   39</span> </div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b">DTT_MAIL_ITEM</a>,      <span class="comment">// &lt;- mail ids                      // mail_items</span></div>
+<div class="line"><span class="lineno">   41</span>                        <span class="comment">//    -&gt; item guids collection</span></div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d">DTT_ITEM</a>,           <span class="comment">// &lt;- item guids                    // item_instance</span></div>
+<div class="line"><span class="lineno">   44</span>                        <span class="comment">//    -&gt; item_text</span></div>
+<div class="line"><span class="lineno">   45</span> </div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847">DTT_ITEM_GIFT</a>,      <span class="comment">// &lt;- item guids                    // character_gifts</span></div>
+<div class="line"><span class="lineno">   47</span> </div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8">DTT_PET</a>,            <span class="comment">//    -&gt; pet guids collection       // character_pet</span></div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4">DTT_PET_TABLE</a>       <span class="comment">// &lt;- pet guids                     // pet_aura, pet_spell, pet_spell_cooldown</span></div>
+<div class="line"><span class="lineno">   50</span>};</div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa0588b27b8e9c5cd1cd20d4324cad45de">DTT_EQSET_TABLE</a></div><div class="ttdeci">@ DTT_EQSET_TABLE</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:33</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa137a1112df8b9582403fec12c50fea7f">DTT_INVENTORY</a></div><div class="ttdeci">@ DTT_INVENTORY</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:35</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa3c784c38ccd07be78692e3e03bb53d94">DTT_CHAR_TABLE</a></div><div class="ttdeci">@ DTT_CHAR_TABLE</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:28</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa4b50591bf81a27c7f6300f7733b14ac4">DTT_PET_TABLE</a></div><div class="ttdeci">@ DTT_PET_TABLE</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:49</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa581ecbcaf9623d952b28fd4e964ae67d">DTT_MAIL</a></div><div class="ttdeci">@ DTT_MAIL</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:37</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efa917099d0dd625e7aa46b6358fb4c036b">DTT_MAIL_ITEM</a></div><div class="ttdeci">@ DTT_MAIL_ITEM</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:40</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efacb52988d860dbf41c2e2a5e2650d95c8">DTT_PET</a></div><div class="ttdeci">@ DTT_PET</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:48</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efad5be0dba7076e09532f3eb8760b8501d">DTT_ITEM</a></div><div class="ttdeci">@ DTT_ITEM</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:43</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efadead833bce15df38e80b9eee85b1d847">DTT_ITEM_GIFT</a></div><div class="ttdeci">@ DTT_ITEM_GIFT</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:46</div></div>
+<div class="ttc" id="aa02579_html_ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323"><div class="ttname"><a href="../../d4/d70/a02579.html#ad4739d865080bb5590831b606365e7efaea3cb16043024e5fdfc4f3301d2df323">DTT_CHARACTER</a></div><div class="ttdeci">@ DTT_CHARACTER</div><div class="ttdef"><b>Definition:</b> PlayerDump.h:26</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -499,8 +269,8 @@ Enumerations</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_a1ce599ad2b2438c4a079c0c47195cb6.html">AuctionHouse</a></li><li class="navelem"><a class="el" href="../../d4/d70/a02579.html">AuctionHouseMgr.h</a></li>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:24 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_f49ad253a5d89b6cfd4cfde27040fa87.html">Tools</a></li><li class="navelem"><a class="el" href="../../d4/d70/a02579.html">PlayerDump.h</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:32:54 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

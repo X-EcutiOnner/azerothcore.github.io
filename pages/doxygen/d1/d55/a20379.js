@@ -1,8 +1,7 @@
 var a20379 =
 [
-    [ "OnApply", "d1/d55/a20379.html#a3f2ef4882bcd52e091a0bcfabfc352cd", null ],
-    [ "OnRemove", "d1/d55/a20379.html#ab967233994aa3ff07b272f010b2c1545", null ],
-    [ "PrepareAuraScript", "d1/d55/a20379.html#a788480ec4aaa57e643f55daca17c6ded", null ],
-    [ "Register", "d1/d55/a20379.html#a63a3e30704b282a430dcdbb9073a66df", null ],
-    [ "Validate", "d1/d55/a20379.html#a6ccb698445ce30c5224dcacc3dc8136b", null ]
+    [ "HandleOnHit", "d1/d55/a20379.html#a3a0f411a652a5753a543f57433212425", null ],
+    [ "PrepareSpellScript", "d1/d55/a20379.html#a93008907295d79e9c98747bc416b6b5a", null ],
+    [ "Register", "d1/d55/a20379.html#a858cc1c717a7cadc9eac41b89738d7e1", null ],
+    [ "Validate", "d1/d55/a20379.html#a56f021a02c261dfb694e57af35c0ca14", null ]
 ];

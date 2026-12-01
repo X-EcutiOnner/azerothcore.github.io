@@ -1,14 +1,7 @@
 var a14031 =
 [
-    [ "instance_uldaman_InstanceMapScript", "d4/d24/a14031.html#ab2607f229d1e34852c82139ddb597712", null ],
-    [ "GetData", "d4/d24/a14031.html#adef5f6d2dcaa50dbb615c4c134e7ecfb", null ],
-    [ "Initialize", "d4/d24/a14031.html#a2424bcb1aec0ffc6235a8e8b384f0ed1", null ],
-    [ "OnCreatureCreate", "d4/d24/a14031.html#a49b5562743910dc1b6b55efa8c44b6a0", null ],
-    [ "OnGameObjectCreate", "d4/d24/a14031.html#aacb9db5f66f1f9be0d993aacc3cf4348", null ],
-    [ "ReadSaveDataMore", "d4/d24/a14031.html#a8e0e03189463039dd31d883ad9c40e51", null ],
-    [ "SetData", "d4/d24/a14031.html#ab24fc2db74ef83f2b3be9603d4728385", null ],
-    [ "WriteSaveDataMore", "d4/d24/a14031.html#a3345c117f5e2ceca773843c3f51cb76f", null ],
-    [ "_encounters", "d4/d24/a14031.html#a6840bd04d25fd1f365e0c28c725cde97", null ],
-    [ "ancientVaultDoorGUID", "d4/d24/a14031.html#adf83ba0b0a1650462dbc3bc56182bed9", null ],
-    [ "archaedasTempleDoorGUID", "d4/d24/a14031.html#a6bad33c43ceaa23990544e4a8feefb34", null ]
+    [ "HandleScriptEffect", "d4/d24/a14031.html#ae631c634c77cc207338e3549a664969b", null ],
+    [ "PrepareSpellScript", "d4/d24/a14031.html#ac9f825f10512be5849c46460e9cdbec8", null ],
+    [ "Register", "d4/d24/a14031.html#ac8a4d26de8c78942efc5cfbf78c64633", null ],
+    [ "Validate", "d4/d24/a14031.html#ab05236bc29c00cfc7a5dfb88a8c2ee98", null ]
 ];

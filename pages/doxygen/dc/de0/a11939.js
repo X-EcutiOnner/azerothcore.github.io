@@ -1,14 +1,14 @@
 var a11939 =
 [
-    [ "alive", "dc/de0/a11939.html#aebeb2f67bf8646770570e5564fb01d4d", null ],
-    [ "crit", "dc/de0/a11939.html#a908278bd46f9be3e1191f4883f9eb32f", null ],
-    [ "damage", "dc/de0/a11939.html#a5bdf23f41a4a748f96dd9fffa8e8a838", null ],
-    [ "damageBeforeTakenMods", "dc/de0/a11939.html#a85196e5b5865856962898c18001880c7", null ],
-    [ "effectMask", "dc/de0/a11939.html#afb839b2b409a61e4d63de03dbce2abcb", null ],
-    [ "missCondition", "dc/de0/a11939.html#a6c17740427f4f90c7c2e4fb4854ab4b3", null ],
-    [ "processed", "dc/de0/a11939.html#a2de96d62297ff614fc3702bec035ce5b", null ],
-    [ "reflectResult", "dc/de0/a11939.html#add2beb55eb3313e474d947fd3eb1fc65", null ],
-    [ "scaleAura", "dc/de0/a11939.html#a89bba366b26686d41288e9b2e725eb75", null ],
-    [ "targetGUID", "dc/de0/a11939.html#acf55c1dd6f00c94296c592d988f959cf", null ],
-    [ "timeDelay", "dc/de0/a11939.html#abcf1acd0c3d50c2264253dc9c052795a", null ]
+    [ "Account", "dc/de0/a11939.html#acb9382abe66dd43176fb7af1f3020388", null ],
+    [ "AddonInfo", "dc/de0/a11939.html#ad39c1b9e73d5bbbe45114e3358126d73", null ],
+    [ "BattlegroupID", "dc/de0/a11939.html#aa09cd28d82e9d96d96a1ccefc4a313ca", null ],
+    [ "Build", "dc/de0/a11939.html#ae4a83f8e8c81c1d797512245392fd582", null ],
+    [ "Digest", "dc/de0/a11939.html#a6b795f38fb996534f502e1fa5de9e48e", null ],
+    [ "DosResponse", "dc/de0/a11939.html#afe2b4146ef592a7067ddaeac449b0644", null ],
+    [ "LocalChallenge", "dc/de0/a11939.html#a5c8c57127a0b1cd3cfa63503018c8ae3", null ],
+    [ "LoginServerID", "dc/de0/a11939.html#a155f8107ac5a637501a169cfaf43c4b9", null ],
+    [ "LoginServerType", "dc/de0/a11939.html#aea79adfcdb6acd5b6bf34fc9175cca3c", null ],
+    [ "RealmID", "dc/de0/a11939.html#a944915bd95665075fdf4b6fa01de9a9f", null ],
+    [ "RegionID", "dc/de0/a11939.html#a4052be051b41e931747b1956dc145d64", null ]
 ];

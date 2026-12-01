@@ -1,9 +1,8 @@
 var a06419 =
 [
-    [ "TurretAI", "d3/d9c/a06419.html#a0aaa1ee5eb1b2e83657ef24479d9a91e", null ],
-    [ "AttackStart", "d3/d9c/a06419.html#ab6eb7cf777595a4b196373123da19bea", null ],
-    [ "CanAIAttack", "d3/d9c/a06419.html#a47c1c38ddcc1f473104fb698fe338684", null ],
-    [ "Permissible", "d3/d9c/a06419.html#aac81fb574d70369fb006fb7ba22a0784", null ],
-    [ "UpdateAI", "d3/d9c/a06419.html#aa2d308443a31d8a06bbc63517695dfef", null ],
-    [ "m_minRange", "d3/d9c/a06419.html#a4cffbf9bcb29468dad6a6583c905b99a", null ]
+    [ "UpdateResult", "d3/d9c/a06419.html#af32cdf09d32607955c98353fbfa7d392", null ],
+    [ "UpdateResult", "d3/d9c/a06419.html#a225eb6b9ff745dcd72d623ca79c007c6", null ],
+    [ "archived", "d3/d9c/a06419.html#adee274af5f5d6981e28b3587008d690c", null ],
+    [ "recent", "d3/d9c/a06419.html#aea54f4388b659def734957a47e9cca8c", null ],
+    [ "updated", "d3/d9c/a06419.html#a12b3fffe01639493fc405bd5a797f463", null ]
 ];

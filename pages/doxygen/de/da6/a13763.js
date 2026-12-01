@@ -1,8 +1,7 @@
 var a13763 =
 [
-    [ "npc_madrigosa", "de/da6/a13763.html#a7624e25e00c1e7505ba171d0be40beb3", null ],
-    [ "DoAction", "de/da6/a13763.html#aaf481ec840e679a9633bd3ecdb4eb3df", null ],
-    [ "UpdateAI", "de/da6/a13763.html#a3431d13ea4ebd97d3fc6e542f89e033d", null ],
-    [ "events", "de/da6/a13763.html#a5859e4c8454371eb71740616d4763c0e", null ],
-    [ "instance", "de/da6/a13763.html#a09525d3bb35d1da4246bd84bbadea304", null ]
+    [ "npc_apothecary_genericAI", "de/da6/a13763.html#afb2b04b51e28d0795e7781effa68dffd", null ],
+    [ "DoAction", "de/da6/a13763.html#a59074beefbd3d80104b64f8ecc2ef8e0", null ],
+    [ "MovementInform", "de/da6/a13763.html#a63530bd7c3ebcd66521a268e11bf2f93", null ],
+    [ "_movePos", "de/da6/a13763.html#a53d10ab64df212b043cc21e054f6528c", null ]
 ];

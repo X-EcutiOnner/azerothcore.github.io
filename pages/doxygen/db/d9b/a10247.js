@@ -1,14 +1,14 @@
 var a10247 =
 [
-    [ "ServerMail", "db/d9b/a10247.html#a50cf3e6929e397a3c1de83b9fcf83416", null ],
-    [ "active", "db/d9b/a10247.html#a24a12fcafd0b0f4a7c0558737d8fd71f", null ],
-    [ "body", "db/d9b/a10247.html#a58d352611dcb35126f6ec93622ddc4b9", null ],
-    [ "conditions", "db/d9b/a10247.html#a818b993f72f82a022277e1c8d9160011", null ],
-    [ "id", "db/d9b/a10247.html#a6b47994eff9201a6a75f8c621b64716c", null ],
-    [ "itemsA", "db/d9b/a10247.html#a0992466672427c1d24c686bd8fa39378", null ],
-    [ "itemsH", "db/d9b/a10247.html#ad120200ba47bf8ea8511a46d56f0daec", null ],
-    [ "moneyA", "db/d9b/a10247.html#a6a84ca583beef891422f67bef7919c47", null ],
-    [ "moneyH", "db/d9b/a10247.html#a0e899ce54283bc000cc6afb96e6a3244", null ],
-    [ "senderEntry", "db/d9b/a10247.html#a3b0fe5cf5fadb5f50434836dd7026f41", null ],
-    [ "subject", "db/d9b/a10247.html#a246e499c69c57a436aac4c039ea37d31", null ]
+    [ "LootItemStorage", "db/d9b/a10247.html#aa6ece474f05744f2ce24a9fef42734af", null ],
+    [ "~LootItemStorage", "db/d9b/a10247.html#a36faeed6ef556fd13118c4ad34e38548", null ],
+    [ "AddNewStoredLoot", "db/d9b/a10247.html#a4c463773b50ae1b312865fbf72dfed18", null ],
+    [ "instance", "db/d9b/a10247.html#a58d6dc6afa42364ca1dd6cbdcfb55b2b", null ],
+    [ "LoadStorageFromDB", "db/d9b/a10247.html#a377c75f9d06eb246072b29d19baf2b62", null ],
+    [ "LoadStoredLoot", "db/d9b/a10247.html#ad9804f564302d6ea4db4b84a6cbb093b", null ],
+    [ "RemoveEntryFromDB", "db/d9b/a10247.html#a8ab68725c0525d162d325a2131db4c49", null ],
+    [ "RemoveStoredLoot", "db/d9b/a10247.html#a414dee93f9852a64f01f9d9bf8dc8b40", null ],
+    [ "RemoveStoredLootItem", "db/d9b/a10247.html#a6fd3f2ac820784ba51413b3781df3bcc", null ],
+    [ "RemoveStoredLootMoney", "db/d9b/a10247.html#ab22d267a6701fedf824f801e4b703f70", null ],
+    [ "lootItemStore", "db/d9b/a10247.html#a58ae52b9812e5752ba00d00a58eb56b0", null ]
 ];

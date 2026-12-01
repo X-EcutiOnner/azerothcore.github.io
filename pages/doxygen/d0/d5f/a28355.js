@@ -1,6 +1,5 @@
 var a28355 =
 [
-    [ "go_tadpole_cageAI", "da/da6/a28359.html", "da/da6/a28359" ],
-    [ "go_tadpole_cage", "d0/d5f/a28355.html#a1a9acacd0ebff33d402018d4205e415b", null ],
-    [ "GetAI", "d0/d5f/a28355.html#a38990dc5edd725623b6c35dba7802612", null ]
+    [ "AreaTrigger_at_stormwright_shelf", "d0/d5f/a28355.html#a97cdf51a8992b3d9edc138351770fd75", null ],
+    [ "OnTrigger", "d0/d5f/a28355.html#ab635f9328b35f3570211cf6ffc60a4c6", null ]
 ];

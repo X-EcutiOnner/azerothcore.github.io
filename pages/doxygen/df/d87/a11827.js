@@ -1,6 +1,5 @@
 var a11827 =
 [
-    [ "WorldSession", "df/d87/a11827.html#a65b5c30bf4f5f118a199e378d903aaf6", null ],
-    [ "Guid", "df/d87/a11827.html#a46a89b6904e59f39f4e1460a9bb45765", null ],
-    [ "Name", "df/d87/a11827.html#a4e747a555bde74f97a5fc78287e5e29d", null ]
+    [ "PacketHandler", "df/d87/a11827.html#a7ca20eda3de42ab35ef45c56f1d6d73e", null ],
+    [ "Call", "df/d87/a11827.html#a42ac77b81d5280c7f1c54991649ab501", null ]
 ];

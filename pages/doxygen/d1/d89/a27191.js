@@ -1,8 +1,8 @@
 var a27191 =
 [
-    [ "HandleDummy", "d1/d89/a27191.html#ae396c96647e36da357bdc70e11e3145f", null ],
-    [ "Load", "d1/d89/a27191.html#a2b4811bf7e60361e13bc382e62173cee", null ],
-    [ "PrepareSpellScript", "d1/d89/a27191.html#ac97d07fb0d964bf3fb29d8bee57fc8e7", null ],
-    [ "Register", "d1/d89/a27191.html#a7c6aa891b012a0e1820fbe67976d68fd", null ],
-    [ "count", "d1/d89/a27191.html#a73358b2272ad12faef006b1ef633cac0", null ]
+    [ "CalculateAmount", "d1/d89/a27191.html#aa1810db9a7b8fbc3572621ff35e0eeb1", null ],
+    [ "PrepareAuraScript", "d1/d89/a27191.html#ad40d44271840b8e2bd1dc22b6a04290e", null ],
+    [ "ReflectDamage", "d1/d89/a27191.html#ad8b5f9a7952fc33d7e1fee28e4872212", null ],
+    [ "Register", "d1/d89/a27191.html#a18b19ee8823e2d1747caeefaf457ad8d", null ],
+    [ "Validate", "d1/d89/a27191.html#af2936ba4a29fc8735a3cabe805c77355", null ]
 ];

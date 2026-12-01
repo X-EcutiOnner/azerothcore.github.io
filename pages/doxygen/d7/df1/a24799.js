@@ -1,10 +1,7 @@
 var a24799 =
 [
-    [ "HandleEffectRemove", "d7/df1/a24799.html#a3b43cfcbbfa8fdbf170c76dd12b72074", null ],
-    [ "HandleImprovedBloodPresence", "d7/df1/a24799.html#a020c0ae1f74856ae070ab2104232a079", null ],
-    [ "HandleImprovedFrostPresence", "d7/df1/a24799.html#a262bfd40ee2f2d8ed793f999f660ba28", null ],
-    [ "HandleImprovedUnholyPresence", "d7/df1/a24799.html#a5da86bb3686327787da5f46fc756f0a0", null ],
-    [ "PrepareAuraScript", "d7/df1/a24799.html#a96453bb078359e46665e0eaa2a6cf6d1", null ],
-    [ "Register", "d7/df1/a24799.html#a6534d2b5bca9a50830d20b08bfc1b84e", null ],
-    [ "Validate", "d7/df1/a24799.html#afc23187a3a6dd48f2ad84ef354e36f3a", null ]
+    [ "CheckProc", "d7/df1/a24799.html#abd74252153fc4fc9a4e561005ea58b3f", null ],
+    [ "HandleProc", "d7/df1/a24799.html#a8ab07569658cf2fa02193691bcab14ac", null ],
+    [ "PrepareAuraScript", "d7/df1/a24799.html#ae169eb2c0e194f8f34ee2a0d5fd973d3", null ],
+    [ "Register", "d7/df1/a24799.html#a72d89db31c1fbd5c3b49b4c05a2d90f4", null ]
 ];

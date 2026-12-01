@@ -1,7 +1,7 @@
 var a11707 =
 [
-    [ "QuestLogSwapQuest", "d7/d18/a11707.html#a5c6cca2526e2a6b11b85e8ab7233436b", null ],
-    [ "Read", "d7/d18/a11707.html#a7fea7dac43d6988dff5f38218bceb626", null ],
-    [ "Slot1", "d7/d18/a11707.html#a5dd83b2c88a07236d8937b2d536d5056", null ],
-    [ "Slot2", "d7/d18/a11707.html#a9a98532db2a51821efc95b11b8379f28", null ]
+    [ "PetActionSound", "d7/d18/a11707.html#ae20a837d2b3f647d2a1d7c5e398b7b56", null ],
+    [ "Write", "d7/d18/a11707.html#a8627631f2eb7d93cda52ce09a749fb0c", null ],
+    [ "Action", "d7/d18/a11707.html#a25b3a4b44bcda9bec898aca1a88b90ed", null ],
+    [ "UnitGUID", "d7/d18/a11707.html#a32b15c490da02bc5020653a9e9bfbd68", null ]
 ];

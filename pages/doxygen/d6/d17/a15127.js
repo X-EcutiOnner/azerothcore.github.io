@@ -1,8 +1,7 @@
 var a15127 =
 [
-    [ "CheckCast", "d6/d17/a15127.html#a1e63e7798ab5e55415eb0277f3160fa3", null ],
-    [ "HandleDummy", "d6/d17/a15127.html#ad39da0510c21855dd74abd93f33621c9", null ],
-    [ "PrepareSpellScript", "d6/d17/a15127.html#a727093fec8cc8422cbbaa79d821338c8", null ],
-    [ "Register", "d6/d17/a15127.html#a8cc68fadf4ae20a9de24c75d2f61301f", null ],
-    [ "Validate", "d6/d17/a15127.html#aacd60538c8410fc313a09b1044ad6c7a", null ]
+    [ "npc_love_in_air_supply_sentry", "d6/d17/a15127.html#ab2742c3be0ed661a509b9eb32326bee5", null ],
+    [ "MoveInLineOfSight", "d6/d17/a15127.html#a9df110324c74277e07183c7db231bbda", null ],
+    [ "UpdateAI", "d6/d17/a15127.html#aaa658222954f96d45b75daf83555f6f8", null ],
+    [ "lock", "d6/d17/a15127.html#a59bf67b114014542538165c21aa109a6", null ]
 ];

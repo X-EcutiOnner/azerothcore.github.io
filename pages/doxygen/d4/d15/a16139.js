@@ -1,7 +1,6 @@
 var a16139 =
 [
-    [ "npc_thrall_warchiefAI", "d2/dc7/a16143.html", "d2/dc7/a16143" ],
-    [ "npc_thrall_warchief", "d4/d15/a16139.html#a3958f0b444537ac8a5ebf55de44e3590", null ],
-    [ "GetAI", "d4/d15/a16139.html#a4fc3d5410b959b4289f1ced17d412c03", null ],
-    [ "OnQuestReward", "d4/d15/a16139.html#a6576664c201d62cab1fa2f073cddee6e", null ]
+    [ "npc_tiger_matriarch_creditAI", "d4/d15/a16139.html#a628772971a9c2a190ffe2fae6b0b6865", null ],
+    [ "UpdateAI", "d4/d15/a16139.html#a0fc7ca1313a21c5f74539ce2dbd7465d", null ],
+    [ "events", "d4/d15/a16139.html#ae96e0de4a36dde3237520e8a0ddd9f5f", null ]
 ];

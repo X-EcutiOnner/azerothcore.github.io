@@ -1,12 +1,11 @@
 var a20259 =
 [
-    [ "npc_assembly_lightning", "d8/d23/a20259.html#a8fcec558ec18de7bd9545779ded9e909", null ],
-    [ "AttackStart", "d8/d23/a20259.html#a140d4166e99c223b674e55b67d709613", null ],
-    [ "EnterEvadeMode", "d8/d23/a20259.html#a287f1e4fad8c8a046acc15952e2cb0b9", null ],
-    [ "MoveInLineOfSight", "d8/d23/a20259.html#a3b3ec1402907a84c0ec17522568348c6", null ],
-    [ "MovementInform", "d8/d23/a20259.html#a3117383b1d3bce6a3bbc8445e5ea7a71", null ],
-    [ "OnCharmed", "d8/d23/a20259.html#a72e93f6e1ca82e82f8f3cc051f0f1345", null ],
-    [ "Reset", "d8/d23/a20259.html#aee99895b9c4d1b5f4d1a2ae7f4bd09a8", null ],
-    [ "UpdateAI", "d8/d23/a20259.html#a0ae73d6c38064d80a7297045f2b829dd", null ],
-    [ "_boomed", "d8/d23/a20259.html#a13074c840c7e4dc94a2b30741f62ec00", null ]
+    [ "npc_living_constellation", "d8/d23/a20259.html#afb5daeb17d2a7c1ae6093ebac41addb7", null ],
+    [ "DoAction", "d8/d23/a20259.html#a45ba20e86f9d3c041260c88130521a61", null ],
+    [ "GetData", "d8/d23/a20259.html#ad698d91c81b0872385d9c5bee9ca8dd7", null ],
+    [ "Reset", "d8/d23/a20259.html#a66e2b985ccc92ff996017ece6d4ef74c", null ],
+    [ "SpellHit", "d8/d23/a20259.html#a402c1da5e1dfbeadd8413fa0d77146d5", null ],
+    [ "UpdateAI", "d8/d23/a20259.html#a0f7faec1aa3c67b8f03076ae0a52169d", null ],
+    [ "_isActive", "d8/d23/a20259.html#a810c918ac2523f04d8364f507e6c01bb", null ],
+    [ "events", "d8/d23/a20259.html#aaa9152db699878d67e8b8288d729fca3", null ]
 ];

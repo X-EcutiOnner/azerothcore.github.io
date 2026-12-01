@@ -1,11 +1,17 @@
 var a21599 =
 [
-    [ "boss_erekem", "df/d32/a21599.html#a32a7d3b83f201bd77423da1a98e742ae", null ],
-    [ "EnterEvadeMode", "df/d32/a21599.html#a3d946004c120c6daec6565e7ba815fa1", null ],
-    [ "ExecuteEvent", "df/d32/a21599.html#a24100918d900f974144f94f399e429b3", null ],
-    [ "GetChainHealTargetGuid", "df/d32/a21599.html#a809a25ac441f1ef1c60273ac1094a3b2", null ],
-    [ "JustDied", "df/d32/a21599.html#a23ce09bbe023ebab5dbe1bf26cd84c7a", null ],
-    [ "JustEngagedWith", "df/d32/a21599.html#a82faaeb00a41745d331f97037e5b4800", null ],
-    [ "KilledUnit", "df/d32/a21599.html#acaa92e69b5d4ff536d8a0a3e965a93d5", null ],
-    [ "MoveInLineOfSight", "df/d32/a21599.html#ad89c95919671fd1ae2656ed468ee022a", null ]
+    [ "boss_emalonAI", "df/d32/a21599.html#ac87b3ea34e9781f3843321ef874321fe", null ],
+    [ "AttackStart", "df/d32/a21599.html#ab08f49aabe76b623496da2fc0198a6c1", null ],
+    [ "JustDied", "df/d32/a21599.html#a79a05156b690140e955a6e850ac41e5b", null ],
+    [ "JustEngagedWith", "df/d32/a21599.html#a9a3b4e6df73586125c0369aa2d3666df", null ],
+    [ "JustSummoned", "df/d32/a21599.html#a895f302d336faa0c3f93854314d3b427", null ],
+    [ "Reset", "df/d32/a21599.html#ae5d33f728077d5bbc3b7d74db8015f5d", null ],
+    [ "ResetSummons", "df/d32/a21599.html#a7df4da85c40ba1c34063df9b2df5874b", null ],
+    [ "SpellHitTarget", "df/d32/a21599.html#a2c60642848b73bc00d1a8244d4fb4733", null ],
+    [ "SummonedCreatureDespawnAll", "df/d32/a21599.html#af3ba1614582c65e6e779bbdb35f74a71", null ],
+    [ "SummonedCreatureDies", "df/d32/a21599.html#a25a18c4d110b407c5fcf09c14444e8b0", null ],
+    [ "UpdateAI", "df/d32/a21599.html#a4701d5a77b6ae7ce3432c81b7b6d14cf", null ],
+    [ "events", "df/d32/a21599.html#a78312371e28b4be3c072dc870370b577", null ],
+    [ "pInstance", "df/d32/a21599.html#af4cc6489905f9702999cc23fd6a920c2", null ],
+    [ "summons", "df/d32/a21599.html#a1b6ccd418114e57a0c843cc980a56243", null ]
 ];

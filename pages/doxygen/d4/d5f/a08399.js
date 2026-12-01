@@ -1,7 +1,5 @@
 var a08399 =
 [
-    [ "LfgJoinResultData", "d4/d5f/a08399.html#a1d711d49a6b49f55eb3771352b294b95", null ],
-    [ "lockmap", "d4/d5f/a08399.html#aff918b3c02ca76982a964402175f8ad7", null ],
-    [ "result", "d4/d5f/a08399.html#aa713cbc1930962d520883523f6f6446c", null ],
-    [ "state", "d4/d5f/a08399.html#a2eee5e81651a7a9be245e4b717ab53ed", null ]
+    [ "CompareThreatLessThan", "d4/d5f/a08399.html#aa19219c7046b00951d23157bf00ee57d", null ],
+    [ "operator()", "d4/d5f/a08399.html#a6534d7e3cab45f2aab4f0eab96ec4416", null ]
 ];

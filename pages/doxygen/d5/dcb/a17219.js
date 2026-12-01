@@ -1,6 +1,10 @@
 var a17219 =
 [
-    [ "npc_concentrated_ballAI", "dd/d69/a17223.html", "dd/d69/a17223" ],
-    [ "npc_concentrated_ball", "d5/dcb/a17219.html#a1f3a873baf61157e704bcb7e524b1d46", null ],
-    [ "GetAI", "d5/dcb/a17219.html#add43f8cb27a699ba732d62fedd9d2f02", null ]
+    [ "CalculateAmount", "d5/dcb/a17219.html#a216034e5ef13850d946990daf7efc6f7", null ],
+    [ "HandlePeriodic", "d5/dcb/a17219.html#ad1661b8ac97f891a40694f39316fda9c", null ],
+    [ "OnApply", "d5/dcb/a17219.html#a9200f823af6faec5e465691924d299f8", null ],
+    [ "OnRemove", "d5/dcb/a17219.html#a22f800827cac4917c4a6ebb721c7fdfb", null ],
+    [ "PrepareAuraScript", "d5/dcb/a17219.html#a8f0561db040ef8fcc293d33e60df5b3b", null ],
+    [ "Register", "d5/dcb/a17219.html#ac64f95df2dea84d20e7f911ec6203794", null ],
+    [ "Validate", "d5/dcb/a17219.html#a95b48ae747cad66faa2d66360fcbf11f", null ]
 ];

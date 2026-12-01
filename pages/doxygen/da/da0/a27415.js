@@ -1,7 +1,8 @@
 var a27415 =
 [
-    [ "HandleDummy", "da/da0/a27415.html#ab046ef0adc63c32a153ba4ea866f8dcd", null ],
-    [ "PrepareSpellScript", "da/da0/a27415.html#ac293d1c1aac41808f81cad2974424c2e", null ],
-    [ "Register", "da/da0/a27415.html#ab145e1826eb63d0b6b1ea39a6c3c4d36", null ],
-    [ "Validate", "da/da0/a27415.html#aa725a6ee483dfac46724d291de4ee54b", null ]
+    [ "HandleDummy", "da/da0/a27415.html#a923fa966dc7109f7cb02c25bbd23b0ff", null ],
+    [ "Load", "da/da0/a27415.html#a5b336f402a256c80d8d3f8c5b1cbda2f", null ],
+    [ "PrepareSpellScript", "da/da0/a27415.html#a79dc24ba1f2f059d77a06b457a78fcf1", null ],
+    [ "Register", "da/da0/a27415.html#afb1c744f263b21c30a5dfd3675acb364", null ],
+    [ "Validate", "da/da0/a27415.html#acaaeacf371538cafbbb4cc7cc036280e", null ]
 ];

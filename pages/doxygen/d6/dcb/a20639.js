@@ -1,5 +1,5 @@
 var a20639 =
 [
-    [ "achievement_cheese_the_freeze", "d6/dcb/a20639.html#a5ec4c344a0ed203086be2661e4e24f0e", null ],
-    [ "OnCheck", "d6/dcb/a20639.html#aaf3342fb3153a4d9223d880c0f2a277a", null ]
+    [ "npc_ulduar_toasty_fire", "d6/dcb/a20639.html#ad63c424b2ee9ff8013bc776acb7dbba7", null ],
+    [ "DoAction", "d6/dcb/a20639.html#a514ed4231da0ad9e7d1ee2ea03106cb5", null ]
 ];

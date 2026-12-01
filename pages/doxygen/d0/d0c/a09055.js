@@ -1,8 +1,9 @@
 var a09055 =
 [
-    [ "EnchantDuration", "d0/d0c/a09055.html#a1ce5f81deaa60494c247673c113632d8", null ],
-    [ "EnchantDuration", "d0/d0c/a09055.html#a52448f2bb8b788193a69fe9a2d8729f3", null ],
-    [ "item", "d0/d0c/a09055.html#ae803f6a9ce9cdb0dbb133bc85b6613ab", null ],
-    [ "leftduration", "d0/d0c/a09055.html#a3f4edafbc9b09cb5ab660bc68af435f3", null ],
-    [ "slot", "d0/d0c/a09055.html#a3de1a8d64aea4c5c1f984a74c6bb017d", null ]
+    [ "PetInfo", "db/db0/a09059.html", "db/db0/a09059" ],
+    [ "GetUnslottedHunterPet", "d0/d0c/a09055.html#a4e0e22a135703c989976694a32912cbd", null ],
+    [ "CurrentPet", "d0/d0c/a09055.html#a7a9f76452985abc65560773ac413208f", null ],
+    [ "MaxStabledPets", "d0/d0c/a09055.html#a2a30270bbd396b7fa4e035429ff8d04e", null ],
+    [ "StabledPets", "d0/d0c/a09055.html#a6bd064e692fff316581d08680b163026", null ],
+    [ "UnslottedPets", "d0/d0c/a09055.html#a8e6f6e36722dd883e6df962a1e950346", null ]
 ];

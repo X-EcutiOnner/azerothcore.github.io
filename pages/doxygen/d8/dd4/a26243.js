@@ -1,7 +1,8 @@
 var a26243 =
 [
-    [ "Load", "d8/dd4/a26243.html#a8be944ae201f4f8406948aff78f982d9", null ],
-    [ "OnDummyEffect", "d8/dd4/a26243.html#adcb707400963e549a295e115d6f3583b", null ],
-    [ "PrepareSpellScript", "d8/dd4/a26243.html#a5b2175a933df10d775bc3381f515aa96", null ],
-    [ "Register", "d8/dd4/a26243.html#a6e41bf15401c540887dd321e4b2cc7d3", null ]
+    [ "CheckProc", "d8/dd4/a26243.html#a06d76f258699bd4f78834ef33752a351", null ],
+    [ "HandleProc", "d8/dd4/a26243.html#af22f22cbc38fabe4181b853727df83f8", null ],
+    [ "PrepareAuraScript", "d8/dd4/a26243.html#adbc2bc54974837a9784cbf8b30ef2c1e", null ],
+    [ "Register", "d8/dd4/a26243.html#a8db2cf628d44fa962bb3889b20f5dfb1", null ],
+    [ "Validate", "d8/dd4/a26243.html#aa5604d45c0c11bef130d9242c4357163", null ]
 ];

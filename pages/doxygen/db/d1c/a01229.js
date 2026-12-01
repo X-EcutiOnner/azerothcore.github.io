@@ -1,5 +1,5 @@
 var a01229 =
 [
-    [ "Acore::EmoteChatBuilder", "dd/d23/a10117.html", "dd/d23/a10117" ],
-    [ "isNasty", "db/d1c/a01229.html#ae6092f307f09a5dcbbc5ed10c145032f", null ]
+    [ "_characterCacheByNameStore", "db/d1c/a01229.html#a409431c82eb6a62b40d55a773cdb02c6", null ],
+    [ "_characterCacheStore", "db/d1c/a01229.html#a2a209686002fed926e50d55f7c7ca795", null ]
 ];

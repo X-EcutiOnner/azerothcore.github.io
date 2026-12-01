@@ -1,8 +1,6 @@
 var a19995 =
 [
-    [ "npc_centrifuge_constructAI", "df/d43/a19995.html#a9219f4955ae82ca7f401ea1c63f66b09", null ],
-    [ "DamageTaken", "df/d43/a19995.html#aa568418de267a99108698e79baa1b3f4", null ],
-    [ "JustEngagedWith", "df/d43/a19995.html#ac6ecbb17624c2747253c68a50b93c40f", null ],
-    [ "Reset", "df/d43/a19995.html#a2f7750cea2f59d794c85e20b703370af", null ],
-    [ "UpdateAI", "df/d43/a19995.html#a28316416ad6c56d83c9e878511256445", null ]
+    [ "boss_drakosAI", "de/dcc/a19999.html", "de/dcc/a19999" ],
+    [ "boss_drakos", "df/d43/a19995.html#aa70ae2809af4f24eea0b83b42d695448", null ],
+    [ "GetAI", "df/d43/a19995.html#a16dcc7f9da254d0bddc19394a1cd4ab0", null ]
 ];

@@ -1,7 +1,7 @@
 var a27695 =
 [
-    [ "HandleEffectProc", "d8/da1/a27695.html#a7f2ddbf54a4932277ad91eb0036915ab", null ],
-    [ "PrepareAuraScript", "d8/da1/a27695.html#a47d844a9700cd8add793e3f3088d1b82", null ],
-    [ "Register", "d8/da1/a27695.html#ad40dfc164ab98fc9734e1ed15ea14c17", null ],
-    [ "Validate", "d8/da1/a27695.html#a97f5239399e7135b02000722eaf837ad", null ]
+    [ "HandleProc", "d8/da1/a27695.html#adec7010a0de4ab9e8756d345c4adff14", null ],
+    [ "PrepareAuraScript", "d8/da1/a27695.html#a16986cb0bf0e46d44a640486580480aa", null ],
+    [ "Register", "d8/da1/a27695.html#a093cac6e19a12d01b7dba974b595502e", null ],
+    [ "Validate", "d8/da1/a27695.html#a558005f2d0ed6d42705a3e0ee940ffcc", null ]
 ];

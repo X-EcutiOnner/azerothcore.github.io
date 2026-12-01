@@ -1,6 +1,6 @@
 var a26235 =
 [
-    [ "CheckSinkholes", "d4/d6f/a26235.html#a5c363144cde9e809d97730f54873fe85", null ],
-    [ "PrepareSpellScript", "d4/d6f/a26235.html#a0cd1fc05ee319b04299fcebe3a405bb4", null ],
-    [ "Register", "d4/d6f/a26235.html#a6694fbf58b776b74df0a54cd96141688", null ]
+    [ "CheckProc", "d4/d6f/a26235.html#acac962ba1cb72615772fe8bc81d24f9d", null ],
+    [ "PrepareAuraScript", "d4/d6f/a26235.html#aebe1c8083ba09c21125c47843b2949da", null ],
+    [ "Register", "d4/d6f/a26235.html#adde6dada6b3012c2650ba9173c6616a0", null ]
 ];

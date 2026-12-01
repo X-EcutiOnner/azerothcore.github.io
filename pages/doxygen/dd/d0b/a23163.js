@@ -1,7 +1,6 @@
 var a23163 =
 [
-    [ "HandleEffectApply", "dd/d0b/a23163.html#a5857dbdb088de67cc15717dca0c5f7b5", null ],
-    [ "HandleEffectRemove", "dd/d0b/a23163.html#aab0536f7f73d9e354a526f56f587fff0", null ],
-    [ "PrepareAuraScript", "dd/d0b/a23163.html#a80a6b51bc6c1457edc0fb8a0089513d1", null ],
-    [ "Register", "dd/d0b/a23163.html#a194ff31e6168bca23881f3804154d479", null ]
+    [ "PrepareAuraScript", "dd/d0b/a23163.html#a5cba6aaa06f8ec6e083ee0c5064414e4", null ],
+    [ "Register", "dd/d0b/a23163.html#a75d0cf142e299783b06903ea03287e28", null ],
+    [ "Update", "dd/d0b/a23163.html#ac027b02ed0ba70d65621a6af157c98f6", null ]
 ];

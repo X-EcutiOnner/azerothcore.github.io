@@ -1,5 +1,6 @@
 var a22711 =
 [
-    [ "OutdoorPvP_hellfire_peninsula", "dc/d6d/a22711.html#a8ef74076d03225c889c6f027fbbfe25d", null ],
-    [ "GetOutdoorPvP", "dc/d6d/a22711.html#aee93a8191457d7a264053809a5c082e8", null ]
+    [ "CheckCast", "dc/d6d/a22711.html#afde7c1e90f2faa9c587490ce358a59b2", null ],
+    [ "PrepareSpellScript", "dc/d6d/a22711.html#a5139e3e9cb1c9079798cefc3cb04d387", null ],
+    [ "Register", "dc/d6d/a22711.html#a01225e48eaf2a6dfe13da245725b0a64", null ]
 ];

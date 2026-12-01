@@ -1,6 +1,6 @@
 var a15711 =
 [
-    [ "HandleScriptEffect", "d3/d7e/a15711.html#a0f03a3e09e80ae50a5ddedcea1f9f30e", null ],
-    [ "PrepareSpellScript", "d3/d7e/a15711.html#aa109d61baba87acf5bce5d44bff55214", null ],
-    [ "Register", "d3/d7e/a15711.html#ac8412777c84abfe56262d6d83163e9a1", null ]
+    [ "HandleDummyHitTarget", "d3/d7e/a15711.html#ae773d73496578170061baedd8f7daec1", null ],
+    [ "PrepareSpellScript", "d3/d7e/a15711.html#a822fe6d19c2ee0d02dc5561b4f910cf9", null ],
+    [ "Register", "d3/d7e/a15711.html#a651cc94581130224ba23e864f8ad7060", null ]
 ];

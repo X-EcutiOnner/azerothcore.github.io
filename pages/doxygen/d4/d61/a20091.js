@@ -1,5 +1,6 @@
 var a20091 =
 [
-    [ "at_hol_hall_of_watchers", "d4/d61/a20091.html#aeb6a3edb75d3592b2e3df32fa61829d0", null ],
-    [ "_OnTrigger", "d4/d61/a20091.html#adc0ed221142741010c5607f9473ed2f1", null ]
+    [ "PrepareSpellScript", "d4/d61/a20091.html#a65c3b2c9a416b7d1bbd3c14057e5f8fc", null ],
+    [ "Register", "d4/d61/a20091.html#ad8470ed0d09c2b7e79fa4ecb1867e9bf", null ],
+    [ "SetDest", "d4/d61/a20091.html#a24341aae14ed77101d4c31f2fbe11463", null ]
 ];

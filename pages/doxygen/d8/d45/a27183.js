@@ -1,6 +1,6 @@
 var a27183 =
 [
-    [ "HandleScriptEffect", "d8/d45/a27183.html#a8b60ae77f13045a582548fe5d1186d54", null ],
-    [ "PrepareSpellScript", "d8/d45/a27183.html#ad68619783c4a1aad5a24826bf5d89858", null ],
-    [ "Register", "d8/d45/a27183.html#a929c49d6dd30b6a0dedfbc23c877eb36", null ]
+    [ "HandleEffectScriptEffect", "d8/d45/a27183.html#a852a621f0b008dc1294dbeb9e9877a04", null ],
+    [ "PrepareSpellScript", "d8/d45/a27183.html#a8b0f656994289f260645a2ae60d9ee4b", null ],
+    [ "Register", "d8/d45/a27183.html#a1fa4dca7bae36c5e2acde0fe8b8cd801", null ]
 ];

@@ -1,8 +1,10 @@
 var a05239 =
 [
-    [ "VehiclePlayerBoardingTest", "d2/df1/a30082.html", "d2/df1/a30082" ],
-    [ "TEST_F", "d5/d5a/a05239.html#a9c4e3234f3f694685d6bba96a19b6885", null ],
-    [ "TEST_F", "d5/d5a/a05239.html#afc079b04a5f47d2d545b4844e88aebf8", null ],
-    [ "TEST_F", "d5/d5a/a05239.html#a639de3ec7dbf67a9b7db8b19d90d3c2e", null ],
-    [ "TEST_F", "d5/d5a/a05239.html#acdfacc03855790506711ee2410c8076a", null ]
+    [ "BladeEdgeArenaRope", "d8/d93/a10599.html", "d8/d93/a10599" ],
+    [ "GetClosestPointOnBladeEdgeArenaRope", "d5/d5a/a05239.html#ad6fb8ac315aae658ae30abe0ed4b0536", null ],
+    [ "IsOutsideExpandedXYBounds", "d5/d5a/a05239.html#a71f129f45def5530dd577d961f33ff75", null ],
+    [ "TrySnapToBladeEdgeArenaRope", "d5/d5a/a05239.html#a7545d55edb64810e769569909d3f22cc", null ],
+    [ "BLADE_EDGE_ROPE_SNAP_DIST", "d5/d5a/a05239.html#a4bd7d9d834123be5931eda51fb882654", null ],
+    [ "BLADE_EDGE_ROPE_SNAP_DIST2", "d5/d5a/a05239.html#aab9750e7a18e090ee53c16bb42eb1873", null ],
+    [ "BladeEdgeArenaRopes", "d5/d5a/a05239.html#a5bd7b066b349914a5d42899d3c1f7ce8", null ]
 ];

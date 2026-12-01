@@ -1,6 +1,6 @@
 var a19167 =
 [
-    [ "npc_captain_brandonAI", "d1/d17/a19171.html", "d1/d17/a19171" ],
-    [ "npc_captain_brandon", "d6/d03/a19167.html#ad522dd280882d894b5d32e7c888f2360", null ],
-    [ "GetAI", "d6/d03/a19167.html#a3d77951d8d9dbc14fad2fd52d84118a3", null ]
+    [ "CaptainSurviveTalk", "d6/d03/a19167.html#a43a1b1da17ed41ae765aabc47c858f80", null ],
+    [ "Execute", "d6/d03/a19167.html#a871cf08e8c7fced2971cae8abbc20454", null ],
+    [ "_owner", "d6/d03/a19167.html#ac8de506afb4688560ea637918d07b01e", null ]
 ];

@@ -1,7 +1,15 @@
 var a16519 =
 [
-    [ "HandleEffectRemove", "d0/dcf/a16519.html#a45ed6d3f1c80dcef3ee6c59e744f13c6", null ],
-    [ "PrepareAuraScript", "d0/dcf/a16519.html#a34b88963dd81e6a8855daaedb9c238d4", null ],
-    [ "Register", "d0/dcf/a16519.html#a7c0533650e772713233ea45b0264cbff", null ],
-    [ "Validate", "d0/dcf/a16519.html#a7690603bd7b01ca6da2a73ac8ed36114", null ]
+    [ "boss_volazj", "d0/dcf/a16519.html#ac1f0bc7b55a554d29e55a376680bf747", null ],
+    [ "CheckPhaseMinions", "d0/dcf/a16519.html#aa79bf97b6772956795bd2f16b85e061f", null ],
+    [ "GetPlrInsanityAuraId", "d0/dcf/a16519.html#a5b6936cedb3fc411ae58f3dc3f6b689a", null ],
+    [ "JustDied", "d0/dcf/a16519.html#a6c85c56c2483c3e8b4de67b94a45e0a6", null ],
+    [ "JustEngagedWith", "d0/dcf/a16519.html#a870dcf224bf9f252083ddf7f2b7af8ac", null ],
+    [ "KilledUnit", "d0/dcf/a16519.html#abdf2cb95f0d3d7756584c338f2e2db25", null ],
+    [ "Reset", "d0/dcf/a16519.html#a0377375b89b02db3cae01390fdd13ee2", null ],
+    [ "ResetPlayersPhaseMask", "d0/dcf/a16519.html#afbfa62f2b72a95434348f74fdda46da6", null ],
+    [ "ScheduleTasks", "d0/dcf/a16519.html#a44a8aa836a45e5a9827814bb731d2882", null ],
+    [ "SetData", "d0/dcf/a16519.html#aa8b5ae6214f0c764f15b096876d614d7", null ],
+    [ "UpdateAI", "d0/dcf/a16519.html#aceac85fb06c81ccd171b024ad0d57ffe", null ],
+    [ "insanityPhase", "d0/dcf/a16519.html#ae90de1e956eb3653c8c2f0c04d89585b", null ]
 ];

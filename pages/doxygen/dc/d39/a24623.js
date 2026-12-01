@@ -1,5 +1,11 @@
 var a24623 =
 [
-    [ "npc_pet_pri_lightwell", "dc/d39/a24623.html#aebeb192e66c7d5b4201cbaa81d46703c", null ],
-    [ "InitializeAI", "dc/d39/a24623.html#a5244bcfab27ccad603f80c6f2b2fcd3a", null ]
+    [ "npc_isla_starmaneAI", "dc/d39/a24623.html#a0cb655d324ddde173dcfdee069c0f694", null ],
+    [ "JustDied", "dc/d39/a24623.html#ac7132ac84a64bccbcf8895cbc4a86f9c", null ],
+    [ "JustEngagedWith", "dc/d39/a24623.html#ab40287c6bfc67b09bf7336ea53116cab", null ],
+    [ "JustRespawned", "dc/d39/a24623.html#a69b395a9b9504737109870c5e8db74c8", null ],
+    [ "UpdateEscortAI", "dc/d39/a24623.html#af4b8c80e7443bb671be253238b124910", null ],
+    [ "WaypointReached", "dc/d39/a24623.html#a5d00583afa4e811e4f3cb8400787a990", null ],
+    [ "WaypointReached", "dc/d39/a24623.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "events", "dc/d39/a24623.html#a53cfabbe7cf85ceb19286d67bb23f2ec", null ]
 ];

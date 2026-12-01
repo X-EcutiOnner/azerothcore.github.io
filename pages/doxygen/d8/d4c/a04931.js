@@ -1,8 +1,6 @@
 var a04931 =
 [
-    [ "GetDefaultDatabaseInfo", "d8/d4c/a04931.html#a5560c170776773a1a20d93060003e89d", null ],
-    [ "CHARACTER_DATABASE_INFO_DEFAULT", "d8/d4c/a04931.html#a6854faf653c8b94d9e1b611db3269d1a", null ],
-    [ "EMPTY_DATABASE_INFO", "d8/d4c/a04931.html#aa2920a017ca93e102f17b0ca20885c5b", null ],
-    [ "LOGIN_DATABASE_INFO_DEFAULT", "d8/d4c/a04931.html#aa5457f479ebc812232cc3f0d67fabde1", null ],
-    [ "WORLD_DATABASE_INFO_DEFAULT", "d8/d4c/a04931.html#ad2151db3d84513bc271cf642ad76bb80", null ]
+    [ "instance_dire_maul", "d2/d15/a15587.html", "d2/d15/a15587" ],
+    [ "instance_dire_maul::instance_dire_maul_InstanceMapScript", "d4/dd9/a15591.html", "d4/dd9/a15591" ],
+    [ "AddSC_instance_dire_maul", "d8/d4c/a04931.html#a4f4fdf8ebf7b15878ba29a663b037908", null ]
 ];

@@ -1,6 +1,7 @@
 var a16655 =
 [
-    [ "npc_onyx_flamecallerAI", "d6/d60/a16659.html", "d6/d60/a16659" ],
-    [ "npc_onyx_flamecaller", "d9/dd1/a16655.html#af27af3cb3bbaba0801481ba77a94f9c6", null ],
-    [ "GetAI", "d9/dd1/a16655.html#a712284f1997635aaf7ecd7ca0a263c05", null ]
+    [ "OnRemove", "d9/dd1/a16655.html#afb0821bc8774e634eefdd87efe6af945", null ],
+    [ "PrepareAuraScript", "d9/dd1/a16655.html#a54b1de501bdf3193cdb89125bc1ceb0e", null ],
+    [ "Register", "d9/dd1/a16655.html#a985ad6d7eca06fbaf869e591136f46a3", null ],
+    [ "Validate", "d9/dd1/a16655.html#aa794b76c4d9590b867dda57f02724d95", null ]
 ];

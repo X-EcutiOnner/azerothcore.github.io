@@ -1,9 +1,6 @@
 var a20347 =
 [
-    [ "npc_hodirs_fury", "d2/d7e/a20347.html#abda902842d76a0a5a17196a11654f5ab", null ],
-    [ "MovementInform", "d2/d7e/a20347.html#a4d82007c5b70edad74b461948629b9fb", null ],
-    [ "Reset", "d2/d7e/a20347.html#a8f50cc6b79ba7feab8ac2f83f82a598f", null ],
-    [ "UpdateAI", "d2/d7e/a20347.html#a58a8b1664bb00b930cce86e856facb8b", null ],
-    [ "_switchTargetTimer", "d2/d7e/a20347.html#a9736332e6f3d163f04aa12cbd6829670", null ],
-    [ "_timeToHit", "d2/d7e/a20347.html#a611d171dc27bd78d298040eabfc00e5f", null ]
+    [ "achievement_assembly_of_iron", "d2/d7e/a20347.html#ae90d193b039d88ce38108b6617b5b8e9", null ],
+    [ "OnCheck", "d2/d7e/a20347.html#ae66b3e708b38bfe685f9d28c14c2d3f5", null ],
+    [ "_targetEntry", "d2/d7e/a20347.html#a20e8938ff30b18737fb96cf0277b5680", null ]
 ];

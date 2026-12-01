@@ -1,8 +1,5 @@
 var a28323 =
 [
-    [ "FilterTargets", "da/d59/a28323.html#a53c6d73f3588e50c2be7ce68595a704c", null ],
-    [ "HandleEffect", "da/d59/a28323.html#a2edac19abf8aa765ada369e00cd7ea69", null ],
-    [ "PrepareSpellScript", "da/d59/a28323.html#ae1e1ff5456cb7c558ff4fe415de6a691", null ],
-    [ "Register", "da/d59/a28323.html#acb4d6abeb0e293728ae3dd0d248e0844", null ],
-    [ "Validate", "da/d59/a28323.html#aabc063155fad404ffd044c9f79b88051", null ]
+    [ "achievement_killed_exp_or_honor_target", "da/d59/a28323.html#aad432878c97af698dd1cc4019d716281", null ],
+    [ "OnCheck", "da/d59/a28323.html#ace8fc68ebb73e39626797be4caa45a3c", null ]
 ];

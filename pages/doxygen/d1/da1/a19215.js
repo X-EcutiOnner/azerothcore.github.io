@@ -1,8 +1,6 @@
 var a19215 =
 [
-    [ "npc_arthas_teleport_visualAI", "d1/da1/a19215.html#a9b9b2ba725cde9aec898244a9e50c394", null ],
-    [ "Reset", "d1/da1/a19215.html#a27155b8880a2a86b733bcd074e977b59", null ],
-    [ "UpdateAI", "d1/da1/a19215.html#a23c200f2c7b9f5d02bed7af37bc69c33", null ],
-    [ "_events", "d1/da1/a19215.html#a986f19145e46f5975f22a84a3e1b10ee", null ],
-    [ "_instance", "d1/da1/a19215.html#a25bc023e061a0845421a652b571a6e1e", null ]
+    [ "npc_captain_arnathAI", "d7/dc1/a19219.html", "d7/dc1/a19219" ],
+    [ "npc_captain_arnath", "d1/da1/a19215.html#ab96afce64a7714ea84bab932f80c9302", null ],
+    [ "GetAI", "d1/da1/a19215.html#a302ec007389e677011334d78f410207b", null ]
 ];

@@ -1,8 +1,6 @@
 var a13479 =
 [
-    [ "npc_barnesAI", "d1/d63/a13483.html", "d1/d63/a13483" ],
-    [ "npc_barnes", "d5/d55/a13479.html#aacdc737a94397a90b48b635293fe9c80", null ],
-    [ "GetAI", "d5/d55/a13479.html#a4e349ede566d9be90b82e7ebd9d71de3", null ],
-    [ "OnGossipHello", "d5/d55/a13479.html#a47cafa3628d2ca99582140f2a72ff8db", null ],
-    [ "OnGossipSelect", "d5/d55/a13479.html#aa04d577e318f16f581f82761b6014eb5", null ]
+    [ "HandleCast", "d5/d55/a13479.html#aefe0621647cd9e25f19063eb5ce4dd69", null ],
+    [ "PrepareSpellScript", "d5/d55/a13479.html#afb4d3414a0da5e2701ee114349cf64ce", null ],
+    [ "Register", "d5/d55/a13479.html#a261a63e366c22c6bf2d1d7dfec97c6e2", null ]
 ];

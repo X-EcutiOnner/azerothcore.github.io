@@ -1,7 +1,10 @@
 var a27635 =
 [
-    [ "HandleDummy", "d0/d43/a27635.html#a96c5064738653ce16f06634196218a88", null ],
-    [ "PrepareSpellScript", "d0/d43/a27635.html#a2fa51a29d2c8ce74c8a4351712ccdeb9", null ],
-    [ "Register", "d0/d43/a27635.html#a080969e035143ac8527443025dbacef2", null ],
-    [ "Validate", "d0/d43/a27635.html#a66fd30d7cffdc7307b4c9dc821ccdf92", null ]
+    [ "HandleProc", "d0/d43/a27635.html#af7ed59bccd5a9db04e37753e813377b6", null ],
+    [ "OnRemove", "d0/d43/a27635.html#a7dbe609ad8ced19cfa2b5625ed2a3923", null ],
+    [ "PrepareAuraScript", "d0/d43/a27635.html#a2280ebe1a928d0962c7f67e22405db18", null ],
+    [ "Register", "d0/d43/a27635.html#a1e53dfab9d98846d404ea7f57555c941", null ],
+    [ "SetRedirectTarget", "d0/d43/a27635.html#a6ed3efbadf6936d9c2f81ab1b97595ab", null ],
+    [ "Validate", "d0/d43/a27635.html#ad371bd41e4653c0a8b729321dbc830a1", null ],
+    [ "_redirectTarget", "d0/d43/a27635.html#a9baf177530d3096f06e8f37220cfb0fa", null ]
 ];

@@ -1,6 +1,5 @@
 var a16043 =
 [
-    [ "npc_tiger_matriarch_creditAI", "d4/db5/a16043.html#a628772971a9c2a190ffe2fae6b0b6865", null ],
-    [ "UpdateAI", "d4/db5/a16043.html#a0fc7ca1313a21c5f74539ce2dbd7465d", null ],
-    [ "events", "d4/db5/a16043.html#ae96e0de4a36dde3237520e8a0ddd9f5f", null ]
+    [ "go_ravager_cage", "d4/db5/a16043.html#a632c767a4ab0075ee40d40e977fe7c18", null ],
+    [ "OnGossipHello", "d4/db5/a16043.html#a83c9086cefea0d6d11a5de7a781d84db", null ]
 ];

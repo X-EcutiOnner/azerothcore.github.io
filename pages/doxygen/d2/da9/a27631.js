@@ -1,9 +1,8 @@
 var a27631 =
 [
-    [ "HandleHeal", "d2/da9/a27631.html#ad2d854d275dc6f8b67b866d864b6febe", null ],
-    [ "Load", "d2/da9/a27631.html#a507a7a4ff11f8bf1157e034d086cd9ad", null ],
-    [ "PrepareSpellScript", "d2/da9/a27631.html#a91eb46af707897f228e5d1bbd199a833", null ],
-    [ "Register", "d2/da9/a27631.html#ae28f1b0c23511153eafc037cae067bc0", null ],
-    [ "firstHeal", "d2/da9/a27631.html#a405326e6e1cd82816aef1712fdf335a0", null ],
-    [ "riptide", "d2/da9/a27631.html#acaec32f6730bc2e04e613aa982d285bf", null ]
+    [ "HandleDummy", "d2/da9/a27631.html#ab653cf0414411c17ccc674395b08af7a", null ],
+    [ "Load", "d2/da9/a27631.html#a6eb80b68a00c91d92a2963adb753ed23", null ],
+    [ "PrepareSpellScript", "d2/da9/a27631.html#ae6c5ba4ed1918125594b31368c3bcf2f", null ],
+    [ "Register", "d2/da9/a27631.html#a92eb201b3ae3ab167cc338174a355b00", null ],
+    [ "Validate", "d2/da9/a27631.html#a3635089640297e059a183322c7e8f7b9", null ]
 ];

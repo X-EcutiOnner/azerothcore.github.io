@@ -1,29 +1,17 @@
 var a03950 =
 [
-    [ "instance_stratholme", "d0/d50/a13773.html", "d0/d50/a13773" ],
-    [ "instance_stratholme::instance_stratholme_InstanceMapScript", "d3/d7b/a13777.html", "d3/d7b/a13777" ],
-    [ "go_enchanted_scarlet_thread", "d8/d17/a13781.html", "d8/d17/a13781" ],
-    [ "GateTrapIndexes", "dc/d61/a03950.html#a1e3e0f954f38fb8ebd1631cecce73103", [
-      [ "GATE_TRAP_SCARLET", "dc/d61/a03950.html#a1e3e0f954f38fb8ebd1631cecce73103a74abfbe1ca83a5c82b940d51d80917a2", null ],
-      [ "GATE_TRAP_UNDEAD", "dc/d61/a03950.html#a1e3e0f954f38fb8ebd1631cecce73103a3c280740e9b426876dcb1d9cbadeddbf", null ],
-      [ "MAX_GATE_TRAPS", "dc/d61/a03950.html#a1e3e0f954f38fb8ebd1631cecce73103a3e65c2448e5f5476658383fd1cb57b7d", null ]
+    [ "instance_zulgurub", "d6/d85/a14855.html", "d6/d85/a14855" ],
+    [ "instance_zulgurub::instance_zulgurub_InstanceMapScript", "d8/da6/a14859.html", "d8/da6/a14859" ],
+    [ "go_brazier_of_madness", "db/df1/a14863.html", "db/df1/a14863" ],
+    [ "EdgeOfMadnessEnum", "dc/d61/a03950.html#a45822838f1310b1a812eba191cb3d416", [
+      [ "EVENT_EDGE_OF_MADNESS_GRILEK", "dc/d61/a03950.html#a45822838f1310b1a812eba191cb3d416ad02945634d7affb86fe4a6fa1baee9e7", null ],
+      [ "EVENT_EDGE_OF_MADNESS_HAZZARAH", "dc/d61/a03950.html#a45822838f1310b1a812eba191cb3d416a8ec0daec449beba98b500943bcacc8e4", null ],
+      [ "EVENT_EDGE_OF_MADNESS_RENATAKI", "dc/d61/a03950.html#a45822838f1310b1a812eba191cb3d416a4d7aeb529f52ed41b6c933726f9e2e1d", null ],
+      [ "EVENT_EDGE_OF_MADNESS_WUSHOOLAY", "dc/d61/a03950.html#a45822838f1310b1a812eba191cb3d416ac13476b6183a6ba6aad91191ef3c1073", null ]
     ] ],
-    [ "SlaughterPhases", "dc/d61/a03950.html#ab74452e13a914118aee0795762828b27", [
-      [ "SLAUGHTER_ABOMINATIONS", "dc/d61/a03950.html#ab74452e13a914118aee0795762828b27a0177abc1f7a27f2a63f64b9da96ea9b1", null ],
-      [ "SLAUGHTER_RAMSTEIN", "dc/d61/a03950.html#ab74452e13a914118aee0795762828b27a122175ef2b70c82254134dd16eb909fc", null ],
-      [ "SLAUGHTER_MINDLESS_UNDEAD", "dc/d61/a03950.html#ab74452e13a914118aee0795762828b27a5ac54f5e0104f0c8d3275c6b71d143c8", null ],
-      [ "SLAUGHTER_BLACK_GUARD", "dc/d61/a03950.html#ab74452e13a914118aee0795762828b27ac961d397b2a43acbb08f5094bb5a6880", null ],
-      [ "SLAUGHTER_COMPLETE", "dc/d61/a03950.html#ab74452e13a914118aee0795762828b27a66ea693c409f7b7648b521e34d32d976", null ]
-    ] ],
-    [ "AddSC_instance_stratholme", "dc/d61/a03950.html#add44fd9ad05267cc5db256b112db2585", null ],
-    [ "aGateTrap", "dc/d61/a03950.html#aa404f6799978911e2f0e4de3b4386c59", null ],
-    [ "AllScarletThreadLocations", "dc/d61/a03950.html#a055cb3e623dd7500b61e9e36afb72af7", null ],
-    [ "aPlaguedCritters", "dc/d61/a03950.html#a4108af811b2731f9784942b89f333054", null ],
-    [ "BarthilasPos", "dc/d61/a03950.html#a3c5bc53064d7ed19146d61fbe2f25502", null ],
-    [ "BlackGuardPos", "dc/d61/a03950.html#a8ed1ccc03c022b129aa9bb9464fedd0a", null ],
-    [ "GATE_TRAP_COOLDOWN", "dc/d61/a03950.html#a4f079c66cab2d51167491563e985a489", null ],
-    [ "MAX_GATE_TRAP_GATES", "dc/d61/a03950.html#a5c405cce21d296f25e84d39b7d1d075f", null ],
-    [ "MindlessUndeadPos", "dc/d61/a03950.html#a1a89feed6c582c3bf3e51bf3a1027081", null ],
-    [ "ScarletThreadSpawnCount", "dc/d61/a03950.html#ab43e7dbe9fa919ee1b3442d6be2762f6", null ],
-    [ "SlaughterPos", "dc/d61/a03950.html#aec64d79cbf450b10fd485f2e559e0472", null ]
+    [ "AddSC_instance_zulgurub", "dc/d61/a03950.html#a224e147b1990c0996e0ac61a1865e34c", null ],
+    [ "BrazierOfMadnessContainer", "dc/d61/a03950.html#a808ff75d7f4ab6555cdc154544ef727f", null ],
+    [ "creatureData", "dc/d61/a03950.html#a412286b689bd324fedd65ddd8dde8afb", null ],
+    [ "doorData", "dc/d61/a03950.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ],
+    [ "edgeOfMagnessSummonPos", "dc/d61/a03950.html#a352683729da59da9923d0f67d510f73c", null ]
 ];

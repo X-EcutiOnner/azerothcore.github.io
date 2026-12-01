@@ -1,7 +1,13 @@
 var a20399 =
 [
-    [ "HandleScript", "d4/d96/a20399.html#a84a4d92a5dff57f612d3e45db41010d3", null ],
-    [ "PrepareSpellScript", "d4/d96/a20399.html#adc3bb6bd763905857d84ccaf456b3a2f", null ],
-    [ "Register", "d4/d96/a20399.html#a04a5b3a4f768200d74f4641508633d35", null ],
-    [ "Validate", "d4/d96/a20399.html#a78074b5b64b1ee5dfaab812f6c72bb9b", null ]
+    [ "boss_flame_leviathan_defense_turret", "d4/d96/a20399.html#a47ccbb6d0b4429763606b5a1e5719e79", null ],
+    [ "CanAIAttack", "d4/d96/a20399.html#a17020dc7facabb0cacac3209277a73f7", null ],
+    [ "DamageTaken", "d4/d96/a20399.html#ac15aadce1954d827b7e833ed761faf10", null ],
+    [ "EnterEvadeMode", "d4/d96/a20399.html#aeb9fe92f81b3734512106aa73c983a35", null ],
+    [ "JustDied", "d4/d96/a20399.html#a6865c79397cb1c6efcba9952c9a9b61f", null ],
+    [ "JustEnteredCombat", "d4/d96/a20399.html#a3e31c489f5bb4928cb9a3bc996940cd1", null ],
+    [ "KilledUnit", "d4/d96/a20399.html#ae5e411c86e88c4da2a74c7281a7c7e6b", null ],
+    [ "UpdateAI", "d4/d96/a20399.html#a9d6e48e613a65f7a3bec76ce6ea73574", null ],
+    [ "_instance", "d4/d96/a20399.html#a5f4fe282b2a9e1ba1f8dacd38572c94f", null ],
+    [ "_setHealth", "d4/d96/a20399.html#a413187aa01c119d088846a216f093baa", null ]
 ];

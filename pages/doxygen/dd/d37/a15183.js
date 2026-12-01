@@ -1,6 +1,5 @@
 var a15183 =
 [
-    [ "HandleTriggerSpell", "dd/d37/a15183.html#a7e5a03d304f0f6fe8d06ed5df12259dd", null ],
-    [ "PrepareSpellScript", "dd/d37/a15183.html#a76a070da8e719198463010499f595599", null ],
-    [ "Register", "dd/d37/a15183.html#ae237c4972167a5a17b59800983496a9d", null ]
+    [ "PrepareSpellScript", "dd/d37/a15183.html#af219083d127afe24b2541a95bfd449ff", null ],
+    [ "Register", "dd/d37/a15183.html#a03f7ac8d5968970f769191c7df7f5899", null ]
 ];

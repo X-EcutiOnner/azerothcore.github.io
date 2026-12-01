@@ -1,8 +1,7 @@
 var a29551 =
 [
-    [ "NoRuneCost", "d1/def/a29551.html#a599b2089d52bf4a009c5fbac3b0d3279", null ],
-    [ "NoRunicPowerGain", "d1/def/a29551.html#a97da075ecd116ef27fd4265bb8380667", null ],
-    [ "ID", "d1/def/a29551.html#aed245962cf1830cfa66e369b22a7ba6f", null ],
-    [ "RuneCost", "d1/def/a29551.html#a18c2e6daaaefe1c8be4a83c55a3670ff", null ],
-    [ "runePowerGain", "d1/def/a29551.html#ac5f9c69d83ff9cf230124b9dad10008b", null ]
+    [ "Id", "d1/def/a29551.html#a94843a6f0cb39332f39a9630945f1fc8", null ],
+    [ "SoundBank", "d1/def/a29551.html#a1dd2e40caf515186c831dc8cc82c095b", null ],
+    [ "SpellId", "d1/def/a29551.html#aa010947f5fbec6867b005b25728e720b", null ],
+    [ "Type", "d1/def/a29551.html#a7f610dd6a9944b4634bb981c0cb8e230", null ]
 ];

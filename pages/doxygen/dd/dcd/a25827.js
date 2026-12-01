@@ -1,7 +1,5 @@
 var a25827 =
 [
-    [ "HandleDummy", "dd/dcd/a25827.html#a84430c269e419acd94a2d0520b9ca639", null ],
-    [ "PrepareSpellScript", "dd/dcd/a25827.html#a8ec4e9cea213739825126111d038d1a5", null ],
-    [ "Register", "dd/dcd/a25827.html#a1abee3e5f324875aab8dd666ac417308", null ],
-    [ "Validate", "dd/dcd/a25827.html#a393043b94f50d9379a987f9b49b8abde", null ]
+    [ "PrepareSpellScript", "dd/dcd/a25827.html#af2a8cfb5f732691622b4c633f4dde253", null ],
+    [ "Register", "dd/dcd/a25827.html#ae171d4b40e72498a5dbb4ac65ee1619d", null ]
 ];

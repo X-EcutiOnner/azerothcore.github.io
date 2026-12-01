@@ -1,7 +1,6 @@
 var a17651 =
 [
-    [ "HandleEffectPeriodic", "d4/d79/a17651.html#a4802c810efd7dd8a9954845366398e7f", null ],
-    [ "PrepareAuraScript", "d4/d79/a17651.html#a008166d25e7a278507e953325f40ccd5", null ],
-    [ "Register", "d4/d79/a17651.html#ac239d0f42eea59b63c3d31ed275846ea", null ],
-    [ "Validate", "d4/d79/a17651.html#a3fc78060f881262c59151b6eb6a943f8", null ]
+    [ "npc_pos_icicle_triggerAI", "d4/d79/a17651.html#a28477c5f88b5ec77dc3e021ec01401ce", null ],
+    [ "UpdateAI", "d4/d79/a17651.html#a32d9b6bd2f0b994adb33e2bd99dd34ce", null ],
+    [ "_instance", "d4/d79/a17651.html#ae3db633f581d33d2a640dc345da9845a", null ]
 ];

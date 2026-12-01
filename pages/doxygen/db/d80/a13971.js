@@ -1,7 +1,8 @@
 var a13971 =
 [
-    [ "OnPeriodic", "db/d80/a13971.html#a25e7a59384f262a36c74696a1befa01d", null ],
-    [ "PrepareAuraScript", "db/d80/a13971.html#a9b82fde3e38054b686f9b2a110cfaa1e", null ],
-    [ "Register", "db/d80/a13971.html#a65e469ba04d8cd2aa23d934bf2915721", null ],
-    [ "Validate", "db/d80/a13971.html#a6843deda5be8b684c06a86920714f255", null ]
+    [ "FilterTargets", "db/d80/a13971.html#a3aac5e364d04a4a086aaa911051417d5", null ],
+    [ "HandleDummy", "db/d80/a13971.html#aa0705dee3edeca7b61f82581f367e94a", null ],
+    [ "PrepareSpellScript", "db/d80/a13971.html#a1efa036eac25d789850849dc1b209379", null ],
+    [ "Register", "db/d80/a13971.html#a656b512d5bef657004a72acbf7875760", null ],
+    [ "Validate", "db/d80/a13971.html#a33534d9fd70af99bbde1e4a908d22084", null ]
 ];

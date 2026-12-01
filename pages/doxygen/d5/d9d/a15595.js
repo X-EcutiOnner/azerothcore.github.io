@@ -1,7 +1,6 @@
 var a15595 =
 [
-    [ "HandleScript", "d5/d9d/a15595.html#a8aea4a40472aec4cbb7001fbd63db24c", null ],
-    [ "Load", "d5/d9d/a15595.html#a2dc1edf537f58133fb4daabde9f43843", null ],
-    [ "PrepareSpellScript", "d5/d9d/a15595.html#ae856c6e70ededa95c0308596a9f980af", null ],
-    [ "Register", "d5/d9d/a15595.html#ac2e82c7e626658faa968f75c26688b43", null ]
+    [ "instance_maraudon_InstanceMapScript", "d8/d27/a15599.html", "d8/d27/a15599" ],
+    [ "instance_maraudon", "d5/d9d/a15595.html#aaae11d2569d04b42840b101a5702cf24", null ],
+    [ "GetInstanceScript", "d5/d9d/a15595.html#ac4f5c7c3ee755226449c96b3e351f12d", null ]
 ];

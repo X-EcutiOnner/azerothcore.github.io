@@ -1,6 +1,7 @@
 var a24207 =
 [
-    [ "npc_aeranasAI", "d4/dc3/a24211.html", "d4/dc3/a24211" ],
-    [ "npc_aeranas", "d4/dd1/a24207.html#a6ea71481ef6a223a329b805081122537", null ],
-    [ "GetAI", "d4/dd1/a24207.html#a81167df6665bdca81ee13468dec19643", null ]
+    [ "boss_gatewatcher_gyrokill", "d4/dd1/a24207.html#a82335081dd79f7a0aa1dc0c26bd878fb", null ],
+    [ "JustDied", "d4/dd1/a24207.html#a4bbfb59c2a687ebb3e88bde9784af38e", null ],
+    [ "JustEngagedWith", "d4/dd1/a24207.html#a2344dbcbc4386b72dbd75625220277bc", null ],
+    [ "KilledUnit", "d4/dd1/a24207.html#a274355d0303d9bf5761758f175826bd1", null ]
 ];

@@ -1,11 +1,10 @@
 var a28707 =
 [
-    [ "npc_injured_patientAI", "da/d68/a28707.html#a0973487623f1771c598648bc06a6d9a3", null ],
-    [ "JustEngagedWith", "da/d68/a28707.html#a621a8cc3f6b9655760431d52766ca589", null ],
-    [ "Reset", "da/d68/a28707.html#a007c9c7a4047374574cad17e9309d7c1", null ],
-    [ "SpellHit", "da/d68/a28707.html#ac9381e7c958348ae7a5e98fea7dcbe37", null ],
-    [ "UpdateAI", "da/d68/a28707.html#a54d0a5574175747779878dce0ebfd44f", null ],
-    [ "_scheduler", "da/d68/a28707.html#a60428fa97c8f6520338d53ed368c4c35", null ],
-    [ "Coord", "da/d68/a28707.html#af5a6f87c0379edd07a8756018b0c8661", null ],
-    [ "DoctorGUID", "da/d68/a28707.html#ad1de0d556a784aa16d87b8367fdb38e3", null ]
+    [ "go_evil_book_for_dummies", "da/d68/a28707.html#a69f599910bce0070c6b1af547c459b72", null ],
+    [ "HasLeatherSpecialty", "da/d68/a28707.html#a3d755fa8777f33a318ffa6f004aecbed", null ],
+    [ "OnGossipHello", "da/d68/a28707.html#aeb29351e2faf135298419488eb16cc7e", null ],
+    [ "OnGossipSelect", "da/d68/a28707.html#ac4bc1c682b75c436a4d3fff118a20ca4", null ],
+    [ "SendActionMenu", "da/d68/a28707.html#a0aa21b4619ea5cc8229eb56e09d3233d", null ],
+    [ "SendConfirmLearn", "da/d68/a28707.html#a11a605c576a3c81b5ed96d413ec20f57", null ],
+    [ "SendConfirmUnlearn", "da/d68/a28707.html#af9c10b0423327d8644020e8f5e26a603", null ]
 ];

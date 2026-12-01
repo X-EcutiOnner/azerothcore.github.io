@@ -1,7 +1,5 @@
 var a08587 =
 [
-    [ "entry", "d7/dbe/a08587.html#aabf7002fbd171e7f1832be5f066dbe44", null ],
-    [ "pos", "d7/dbe/a08587.html#aad6aa76796625075e4fcfb7d1a3eb88c", null ],
-    [ "time", "d7/dbe/a08587.html#a8a38eed04cdb2efb89e98f869e0d800d", null ],
-    [ "type", "d7/dbe/a08587.html#a40927a435b557e4c1e5c5eedbb5d5e5b", null ]
+    [ "BoxText", "d7/dbe/a08587.html#a00882f98df67222d396ae9992084a1cd", null ],
+    [ "OptionText", "d7/dbe/a08587.html#ab69f2dac8061cf8f6762a683243934fa", null ]
 ];

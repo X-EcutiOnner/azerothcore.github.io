@@ -1,6 +1,4 @@
 var a02165 =
 [
-    [ "ConcatenateDungeons", "d7/d4c/a02165.html#aeaebe53b818ad905c96d2cc56c18b7ca", null ],
-    [ "GetRolesString", "d7/d4c/a02165.html#adc336ffd636b51b0052448739671d46b", null ],
-    [ "GetStateString", "d7/d4c/a02165.html#a9d097d73fe8f096de2098ac74022b643", null ]
+    [ "MAX_INBOX_CLIENT_CAPACITY", "d7/d4c/a02165.html#ae1d9c2394745301897af9c167e219ca8", null ]
 ];

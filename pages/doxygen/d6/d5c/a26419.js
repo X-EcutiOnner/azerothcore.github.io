@@ -1,7 +1,9 @@
 var a26419 =
 [
-    [ "OnApply", "d6/d5c/a26419.html#aa86d7b45f028773b8666c06d3a0e60b4", null ],
-    [ "OnRemove", "d6/d5c/a26419.html#a0fdd3c926bb1b2846579102e64e8e18c", null ],
-    [ "PrepareAuraScript", "d6/d5c/a26419.html#aa93b45e31c33caf3ea51a26846566b34", null ],
-    [ "Register", "d6/d5c/a26419.html#a56d819c88a4e70a89cef5183e3c5b728", null ]
+    [ "CheckCast", "d6/d5c/a26419.html#af92fe276563a8ca0d939d881dba8adda", null ],
+    [ "HandleDummy", "d6/d5c/a26419.html#a86b4413dd25f96fb197604007171a8d1", null ],
+    [ "Load", "d6/d5c/a26419.html#ab1800d2550b944dcfa9967cc0e79c5ee", null ],
+    [ "PrepareSpellScript", "d6/d5c/a26419.html#a47aa868fbabee8a3988bcc93402b8cfb", null ],
+    [ "Register", "d6/d5c/a26419.html#a1b4ff1b3b518a2e4bad1836de6793561", null ],
+    [ "Validate", "d6/d5c/a26419.html#a8d0c2f18927e811f3d3cdee94e3623c0", null ]
 ];

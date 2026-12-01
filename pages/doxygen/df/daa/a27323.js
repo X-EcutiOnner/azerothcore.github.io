@@ -1,7 +1,9 @@
 var a27323 =
 [
-    [ "HandleDummy", "df/daa/a27323.html#aef93741620dcf29179502f88891ad0b5", null ],
-    [ "Load", "df/daa/a27323.html#ab8e5dcd009cca538c9921dcb9c5fe109", null ],
-    [ "PrepareSpellScript", "df/daa/a27323.html#ac92fd133395705e4cb3730bc96e1f787", null ],
-    [ "Register", "df/daa/a27323.html#a69336bea35240c0014693ae167d4124b", null ]
+    [ "HandleAfterCast", "df/daa/a27323.html#ac08e632064c407346649f525d030d335", null ],
+    [ "HandleDummy", "df/daa/a27323.html#a9c1dadd5a3e2e039b50a414ac589ebf4", null ],
+    [ "Load", "df/daa/a27323.html#a177525c755b036a79263c0fa6fa4082e", null ],
+    [ "PrepareSpellScript", "df/daa/a27323.html#aed99b07a53068b19bddb4daff3449a52", null ],
+    [ "Register", "df/daa/a27323.html#a946e56a325d83656d9b43af80d065e45", null ],
+    [ "_triggerSpellId", "df/daa/a27323.html#a6697a22b684784853cb1999d41fcaaa7", null ]
 ];

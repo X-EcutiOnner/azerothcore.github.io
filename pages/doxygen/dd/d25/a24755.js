@@ -1,7 +1,7 @@
 var a24755 =
 [
-    [ "CheckClass", "dd/d25/a24755.html#a931d7a6aa2f1b574c225d3e803edbab4", null ],
-    [ "HandleScript", "dd/d25/a24755.html#a4f4f7004be5629efdc48b52b6667edba", null ],
-    [ "PrepareSpellScript", "dd/d25/a24755.html#a599ce758681c5196bd40e4c7b86635cc", null ],
-    [ "Register", "dd/d25/a24755.html#ab184b23aa446c826db39928eb3ff3ecc", null ]
+    [ "CheckCast", "dd/d25/a24755.html#a0e4e62a9b1763619170b6da8487e7ee1", null ],
+    [ "HandleDummy", "dd/d25/a24755.html#ac7084a563e98760d58dfbcafdd7cde11", null ],
+    [ "PrepareSpellScript", "dd/d25/a24755.html#a465da282630352a289d5daae7ccb1d01", null ],
+    [ "Register", "dd/d25/a24755.html#ae668f0c45a74d56d1be5be29309c9f6d", null ]
 ];

@@ -1,11 +1,8 @@
 var a19907 =
 [
-    [ "boss_ormorok", "d6/dc4/a19907.html#aa4862339ed41d5c593a93ef605d85a39", null ],
-    [ "JustDied", "d6/dc4/a19907.html#af84a958b2f16b082fe3b2e1dc70dd8fa", null ],
-    [ "JustEngagedWith", "d6/dc4/a19907.html#a22ac203db7c3b445e653798743e48764", null ],
-    [ "JustSummoned", "d6/dc4/a19907.html#acc149b49e6658454610a7871e3c82b5e", null ],
-    [ "KilledUnit", "d6/dc4/a19907.html#a65a1512bad7c773a0aede6ba2cb9700e", null ],
-    [ "Reset", "d6/dc4/a19907.html#a88a1c308790e45a6fa09f0d740116f4e", null ],
-    [ "UpdateAI", "d6/dc4/a19907.html#a15f2e30fa1780aadba6673f6537fc16f", null ],
-    [ "_spikesCount", "d6/dc4/a19907.html#a29cc8c3db5ba3d528ea873d66be619cd", null ]
+    [ "Load", "d6/dc4/a19907.html#a7bb0a7c71fb3b9958226069ed6e3399b", null ],
+    [ "OnRemove", "d6/dc4/a19907.html#a1d9a8a8b289f565712ab79e9857f6eb7", null ],
+    [ "PrepareAuraScript", "d6/dc4/a19907.html#aae6c3a215b09fd2270976190600e2cc4", null ],
+    [ "Register", "d6/dc4/a19907.html#aa2c970e4e5b84d79960023c79e95f9c3", null ],
+    [ "Validate", "d6/dc4/a19907.html#ae4ac76269793280335d76a78e5dced91", null ]
 ];

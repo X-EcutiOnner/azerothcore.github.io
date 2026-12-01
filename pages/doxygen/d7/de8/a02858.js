@@ -1,5 +1,17 @@
 var a02858 =
 [
-    [ "OutdoorPvP_eastern_plaguelands", "de/d87/a22717.html", "de/d87/a22717" ],
-    [ "AddSC_outdoorpvp_ep", "d7/de8/a02858.html#ac97adfc1efbcf82840cffa915a55fecb", null ]
+    [ "DeleteSpellFromAllPlayers", "d7/de8/a02858.html#af0dec25ac7c118b67a71a0356eb37877", null ],
+    [ "GetDiminishingReturnsGroupForSpell", "d7/de8/a02858.html#a35697cceaf39daf069d06c53e8e3cdf7", null ],
+    [ "GetDiminishingReturnsGroupType", "d7/de8/a02858.html#ab0fdc6c7b1e9317d6f6c0480d734b4f1", null ],
+    [ "GetDiminishingReturnsLimitDuration", "d7/de8/a02858.html#a2ba27d428865ac3f87bf6f6843271d3f", null ],
+    [ "GetDiminishingReturnsMaxLevel", "d7/de8/a02858.html#ad621262d491c800fb5ddd016250dd46f", null ],
+    [ "InitTriggerAuraData", "d7/de8/a02858.html#a70fb722e03fe637ce7c9979a00725a3c", null ],
+    [ "IsDiminishingReturnsGroupDurationLimited", "d7/de8/a02858.html#a423a80c889a3456a2b55e0e9c22ad060", null ],
+    [ "IsPartOfSkillLine", "d7/de8/a02858.html#a18102741b602d3b4473f75d4f619a09b", null ],
+    [ "IsPrimaryProfessionSkill", "d7/de8/a02858.html#a09c4e23bd85fab812b67beafbbf1b7b3", null ],
+    [ "LoadPetDefaultSpells_helper", "d7/de8/a02858.html#a26626d5f5404864fcd622872f5cd8af1", null ],
+    [ "isAlwaysTriggeredAura", "d7/de8/a02858.html#a59735a3ed46ce3add4f949e4c9e041f8", null ],
+    [ "isTriggerAura", "d7/de8/a02858.html#ad51bed43268eefcceebdda05d85c6a61", null ],
+    [ "procPrepared", "d7/de8/a02858.html#a11410c456e972de7cfb44bbe17709cc4", null ],
+    [ "spellTypeMask", "d7/de8/a02858.html#aacbfece2441a495ad1e709acd28bc9b7", null ]
 ];

@@ -1,5 +1,7 @@
 var a17391 =
 [
-    [ "npc_fos_leader_secondAI", "d9/d1c/a17391.html#a25df0b8760e9eb7d330779e10e3ac548", null ],
-    [ "MovementInform", "d9/d1c/a17391.html#a9cc0b500f1289dc8b764b3755468e639", null ]
+    [ "HandleEffectRemove", "d9/d1c/a17391.html#aa6a118f956cbdc5ad1ce0109c3a0e8e3", null ],
+    [ "Load", "d9/d1c/a17391.html#a71a31b421f192662c14bd6bf3d5eed9f", null ],
+    [ "PrepareAuraScript", "d9/d1c/a17391.html#a97411ddf89a10a962ba74d294eb653e7", null ],
+    [ "Register", "d9/d1c/a17391.html#a1207c9b2ba2e110c3f6c1309f5329d2a", null ]
 ];

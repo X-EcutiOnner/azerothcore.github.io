@@ -1,6 +1,9 @@
 var a19115 =
 [
-    [ "npc_highlord_tirion_fordringAI", "d3/dd9/a19119.html", "d3/dd9/a19119" ],
-    [ "npc_highlord_tirion_fordring_lh", "d4/d57/a19115.html#a96102a488330c54a3e3654c767e8e1a5", null ],
-    [ "GetAI", "d4/d57/a19115.html#aea42394c04c1763cffe10eb5eba09854", null ]
+    [ "npc_gluttonous_abominationAI", "d4/d57/a19115.html#a8b9b632e2e26ef8d0e8c122d28530e81", null ],
+    [ "JustDied", "d4/d57/a19115.html#abc0dd71bbaf85786f34367acc3a849e9", null ],
+    [ "JustSummoned", "d4/d57/a19115.html#a49ff3db7845167b9e98feab2a01b1ed1", null ],
+    [ "Reset", "d4/d57/a19115.html#a45588181429a74ac024e0390c76fa57a", null ],
+    [ "UpdateAI", "d4/d57/a19115.html#a33ef03a9f005ff187493275a9c2683a7", null ],
+    [ "_events", "d4/d57/a19115.html#a4a841c7d2565f4797bc893a9c1ee7acd", null ]
 ];

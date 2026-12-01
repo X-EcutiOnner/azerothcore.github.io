@@ -1,6 +1,6 @@
 var a16459 =
 [
-    [ "PrepareSpellScript", "d9/d8c/a16459.html#a74a2601e2c160bb4a9b18d421775e6b3", null ],
-    [ "Register", "d9/d8c/a16459.html#a17a07973a3c043683fc4fe0d1fc45156", null ],
-    [ "SetDest", "d9/d8c/a16459.html#a3751a14d6e36140ee368d8ded6df03ee", null ]
+    [ "npc_sergeant_blyAI", "d1/db2/a16463.html", "d1/db2/a16463" ],
+    [ "npc_sergeant_bly", "d9/d8c/a16459.html#afd5c6129098e4939e2b9f3d12b8c7058", null ],
+    [ "GetAI", "d9/d8c/a16459.html#ad54ff5aabbc30de759c8f31b7ef9f46e", null ]
 ];

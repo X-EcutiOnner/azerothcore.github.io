@@ -1,9 +1,18 @@
 var a10079 =
 [
-    [ "BroadcastTextID", "df/d54/a10079.html#a756f24dbee852a7fbe152c0cb082c412", null ],
-    [ "Emotes", "df/d54/a10079.html#a0f67a651fdb3f3217279015c9e3fb292", null ],
-    [ "Language", "df/d54/a10079.html#a33bc5a0c156918b00380710aeb275d3d", null ],
-    [ "Probability", "df/d54/a10079.html#a5c743df7a7ad634c5b3f3376547fda00", null ],
-    [ "Text_0", "df/d54/a10079.html#a046d637b91807db067c6e7050184322d", null ],
-    [ "Text_1", "df/d54/a10079.html#a8d64d7b8fcdbd995cc11e22adde8c0de", null ]
+    [ "GroupContainer", "df/d54/a10079.html#a417c5798d50cac5c1bc5b0eae13945cc", null ],
+    [ "GroupIds", "df/d54/a10079.html#ad3a9005c50a5957d3f47adf60624b9aa", null ],
+    [ "GroupMgr", "df/d54/a10079.html#a663dbeb2e20161d8d6cf72f322c05f0e", null ],
+    [ "~GroupMgr", "df/d54/a10079.html#ad5a5efeed7f78146983611c2349c111f", null ],
+    [ "AddGroup", "df/d54/a10079.html#abb97c613417573dc4cafa117065e7cf8", null ],
+    [ "GenerateGroupId", "df/d54/a10079.html#ad881433a3836a70e44734bde5a1afc6f", null ],
+    [ "GetGroupByGUID", "df/d54/a10079.html#a2af93882e217f762df95ba21af191c89", null ],
+    [ "InitGroupIds", "df/d54/a10079.html#a6881453ec34dc2d9416069a87b1a3234", null ],
+    [ "instance", "df/d54/a10079.html#a1b7275cfd70d46216df8c353e70d64c8", null ],
+    [ "LoadGroups", "df/d54/a10079.html#ab8548ce88b015ae3040cd5f2cd7b1990", null ],
+    [ "RegisterGroupId", "df/d54/a10079.html#a8bface2b6600801ebcd1cbb9070ec3ef", null ],
+    [ "RemoveGroup", "df/d54/a10079.html#a654b7c795c9c3d77a7a39bce58dec2c7", null ],
+    [ "_groupIds", "df/d54/a10079.html#af260c73ba61242f741103bdfe6d6fb9e", null ],
+    [ "_nextGroupId", "df/d54/a10079.html#a4e41d7444f8b7d3dbb54569be80b65f9", null ],
+    [ "GroupStore", "df/d54/a10079.html#ae897c661dd4b185d205c3a12d17ccb2b", null ]
 ];

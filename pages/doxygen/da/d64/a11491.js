@@ -1,7 +1,9 @@
 var a11491 =
 [
-    [ "StopMirrorTimer", "da/d64/a11491.html#aabd646c82f3dcdff2eef2158c6724dff", null ],
-    [ "StopMirrorTimer", "da/d64/a11491.html#a25f930852c7124cdfbf73687e62a26d1", null ],
-    [ "Write", "da/d64/a11491.html#ae99dab4406316eac99a6e0e0146d879e", null ],
-    [ "Timer", "da/d64/a11491.html#a5e5cf56b83aca514cff34c1a17f2d3b1", null ]
+    [ "EnchantmentLog", "da/d64/a11491.html#a4427184d166b18e984dc301a6786aac3", null ],
+    [ "Write", "da/d64/a11491.html#a17752d3e862c1915f8479058a4be1eb7", null ],
+    [ "Caster", "da/d64/a11491.html#ae35a0c689357cf4b5a031f40314a7045", null ],
+    [ "EnchantId", "da/d64/a11491.html#a72a85b9f0d40c9406d64a9bf0b06581e", null ],
+    [ "ItemId", "da/d64/a11491.html#ad393d5f227bb81738582572bd2601650", null ],
+    [ "Target", "da/d64/a11491.html#a9ef981f750bee2101c1f886fa2514913", null ]
 ];

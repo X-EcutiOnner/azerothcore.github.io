@@ -1,9 +1,8 @@
 var a23967 =
 [
-    [ "HandleEffectApply", "d1/ddc/a23967.html#ac9e030810cc1ffb3927943353bcbb764", null ],
-    [ "HandleEffectRemove", "d1/ddc/a23967.html#a2524bb4614fa62fb703a3d3cf0c25da0", null ],
-    [ "Load", "d1/ddc/a23967.html#a60f41c19f5104eef82048fd1e3416abd", null ],
-    [ "PrepareAuraScript", "d1/ddc/a23967.html#a277d9865108acafac4b1a42bc5b5714b", null ],
-    [ "Register", "d1/ddc/a23967.html#a5ffe5a8b3422382482f713ff6d8514b2", null ],
-    [ "_falconSet", "d1/ddc/a23967.html#a1a20f75d251936bff7a0777831d79140", null ]
+    [ "npc_omrogg_heads", "d1/ddc/a23967.html#ac4b4ed065de496e6084aa4efe0e1e6ae", null ],
+    [ "DoAction", "d1/ddc/a23967.html#a526163fb5cc3df66131cc16414362129", null ],
+    [ "UpdateAI", "d1/ddc/a23967.html#a3ef37788f1f6678a66d4e06bb9d28219", null ],
+    [ "_instance", "d1/ddc/a23967.html#ae0756e1df0e846ab79a4ae35c37c4825", null ],
+    [ "_scheduler", "d1/ddc/a23967.html#a293258b26cb2bd5bc1b504e359c774fc", null ]
 ];

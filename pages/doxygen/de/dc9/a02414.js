@@ -1,20 +1,21 @@
 var a02414 =
 [
-    [ "Corpse", "dd/dc7/a08501.html", "dd/dc7/a08501" ],
-    [ "CORPSE_RECLAIM_RADIUS", "de/dc9/a02414.html#a1cebf109f41dcdac8a90086696642782", null ],
-    [ "MAX_CORPSE_TYPE", "de/dc9/a02414.html#aec0512ffe7d6a8f7dd8330c334bb4fc3", null ],
-    [ "CorpseFlags", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537c", [
-      [ "CORPSE_FLAG_NONE", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537ca30260079b14373a47aef21b99e8757a2", null ],
-      [ "CORPSE_FLAG_BONES", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537ca47ec12fa0520573d7d8ff9231ca4eb8b", null ],
-      [ "CORPSE_FLAG_UNK1", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537ca043171119fe69fae07f3668763d40c7c", null ],
-      [ "CORPSE_FLAG_UNK2", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537ca769ec96151b713170c051ee6236bbd5e", null ],
-      [ "CORPSE_FLAG_HIDE_HELM", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537ca830d0cde7665a938cd48d4018ae0df79", null ],
-      [ "CORPSE_FLAG_HIDE_CLOAK", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537ca25bc5b9c02c2cce38be9bb32c2ad335a", null ],
-      [ "CORPSE_FLAG_LOOTABLE", "de/dc9/a02414.html#ac7edfbd0ad6d8a44c4ac0fe7af8f537caeb7f1630dc7c0b062b809e65cd4e5f80", null ]
-    ] ],
-    [ "CorpseType", "de/dc9/a02414.html#a43260eb47484e62a16a868f79646c683", [
-      [ "CORPSE_BONES", "de/dc9/a02414.html#a43260eb47484e62a16a868f79646c683ae7046aabaa7e6f435370eb1c49335356", null ],
-      [ "CORPSE_RESURRECTABLE_PVE", "de/dc9/a02414.html#a43260eb47484e62a16a868f79646c683a79e10cac636d94dc5aa8379ecce5cc78", null ],
-      [ "CORPSE_RESURRECTABLE_PVP", "de/dc9/a02414.html#a43260eb47484e62a16a868f79646c683a90cccb41a96804ac3340b13ff68241ba", null ]
-    ] ]
+    [ "WorldPackets::Misc::Weather", "dc/d47/a11527.html", "dc/d47/a11527" ],
+    [ "WorldPackets::Misc::LevelUpInfo", "d3/dd5/a11531.html", "d3/dd5/a11531" ],
+    [ "WorldPackets::Misc::PlayMusic", "d8/dad/a11535.html", "d8/dad/a11535" ],
+    [ "WorldPackets::Misc::PlayObjectSound", "d0/d04/a11539.html", "d0/d04/a11539" ],
+    [ "WorldPackets::Misc::Playsound", "db/d6b/a11543.html", "db/d6b/a11543" ],
+    [ "WorldPackets::Misc::MinimapPingClient", "dd/dc8/a11547.html", "dd/dc8/a11547" ],
+    [ "WorldPackets::Misc::MinimapPing", "d4/dc2/a11551.html", "d4/dc2/a11551" ],
+    [ "WorldPackets::Misc::RandomRollClient", "d5/d92/a11555.html", "d5/d92/a11555" ],
+    [ "WorldPackets::Misc::RandomRoll", "d7/d9d/a11559.html", "d7/d9d/a11559" ],
+    [ "WorldPackets::Misc::StartMirrorTimer", "d8/dc7/a11563.html", "d8/dc7/a11563" ],
+    [ "WorldPackets::Misc::PauseMirrorTimer", "dd/d35/a11567.html", "dd/d35/a11567" ],
+    [ "WorldPackets::Misc::StopMirrorTimer", "d4/d48/a11571.html", "d4/d48/a11571" ],
+    [ "WorldPackets::Misc::DurabilityDamageDeath", "d6/dda/a11575.html", "d6/dda/a11575" ],
+    [ "WorldPackets::Misc::CrossedInebriationThreshold", "dc/d15/a11579.html", "dc/d15/a11579" ],
+    [ "WorldPackets::Misc::UITime", "d6/d0f/a11583.html", "d6/d0f/a11583" ],
+    [ "WorldPackets::Misc::Complain", "d5/da7/a11587.html", "d5/da7/a11587" ],
+    [ "WorldPackets::Misc::ComplainResult", "dc/db5/a11591.html", "dc/db5/a11591" ],
+    [ "WorldPackets::Misc::PlayTimeWarning", "da/d0b/a11595.html", "da/d0b/a11595" ]
 ];

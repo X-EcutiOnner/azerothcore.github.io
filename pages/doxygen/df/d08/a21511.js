@@ -1,8 +1,7 @@
 var a21511 =
 [
-    [ "CheckProc", "df/d08/a21511.html#ac955cc78dd3206816906dd06b3e006f6", null ],
-    [ "HandleProc", "df/d08/a21511.html#a966d23cc5714fe35d80b2964dddda536", null ],
-    [ "PrepareAuraScript", "df/d08/a21511.html#a5c8464dcf2f8b62a624f38dec2f4a0a5", null ],
-    [ "Register", "df/d08/a21511.html#a3e7479f97e4105f2c12536d9c66284aa", null ],
-    [ "Validate", "df/d08/a21511.html#a5d8e764dafd26548af8588593bf27990", null ]
+    [ "HandleScript", "df/d08/a21511.html#ac8d984ac87f51050113f7ac1a4625785", null ],
+    [ "PrepareSpellScript", "df/d08/a21511.html#a34f6166e27cb99e424dd081ffce704a5", null ],
+    [ "Register", "df/d08/a21511.html#a0dd5b7a8cf086ee3b5a6f30326874ee3", null ],
+    [ "Validate", "df/d08/a21511.html#a364c96f7253fde59e1a9a59a42c4d3a5", null ]
 ];

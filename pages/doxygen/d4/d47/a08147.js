@@ -1,7 +1,8 @@
 var a08147 =
 [
-    [ "value_type", "d4/d47/a08147.html#a7a7bb2f2de595ea6ca37885da6f63b9f", null ],
-    [ "TryConsume", "d4/d47/a08147.html#ad98dd12bf2b9d4c5a3812d91232c4b8e", null ],
-    [ "_storage", "d4/d47/a08147.html#a0480bb23bf5c47ac03935901211952b5", null ],
-    [ "_string", "d4/d47/a08147.html#ae0538263243f423c8f86459300aec8d7", null ]
+    [ "SearchMap", "d4/d47/a08147.html#a21bc680abec11928000923003bbad93f", null ],
+    [ "MakeSearchMap", "d4/d47/a08147.html#a8dc3337ff2ed1427fa9efdf35e458d7d", null ],
+    [ "Match", "d4/d47/a08147.html#a9f447ee626e80d616c304a4d07f25987", null ],
+    [ "TryConsume", "d4/d47/a08147.html#ac5bc3cde0205d8a1b200989cf6eb09cb", null ],
+    [ "_map", "d4/d47/a08147.html#a97e69e0044967ebb5369bfa0f46bd7bf", null ]
 ];

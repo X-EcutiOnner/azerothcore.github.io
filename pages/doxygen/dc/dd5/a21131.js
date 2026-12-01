@@ -1,6 +1,6 @@
 var a21131 =
 [
-    [ "boss_yoggsaron_descend_portal", "dc/dd5/a21131.html#aa64788351819e9c7f5505c929818770d", null ],
-    [ "OnSpellClick", "dc/dd5/a21131.html#af72e8c3611b5e134e39ab9695405e08e", null ],
-    [ "_instance", "dc/dd5/a21131.html#a6b430a5f4045cdf3c3524208f02d53d2", null ]
+    [ "HandleScript", "dc/dd5/a21131.html#aade3cab1f80d1762bfad48407f4b91cc", null ],
+    [ "PrepareSpellScript", "dc/dd5/a21131.html#ab20e548d7c0a837ee4cb7198c09e53ee", null ],
+    [ "Register", "dc/dd5/a21131.html#a48a0a37b8e6f799ee9035bb766fd6db2", null ]
 ];

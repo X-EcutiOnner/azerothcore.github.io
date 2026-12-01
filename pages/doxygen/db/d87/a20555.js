@@ -1,5 +1,9 @@
 var a20555 =
 [
-    [ "id", "db/d87/a20555.html#accc6fc59e13a0897ae168fae33ee4c7d", null ],
-    [ "pos", "db/d87/a20555.html#aeca90e17f8b6f5b40f0f703ef9fe2b73", null ]
+    [ "boss_freya_nature_bomb", "db/d87/a20555.html#a050672942ab467557d21a930ab22827c", null ],
+    [ "Reset", "db/d87/a20555.html#ad2a679ba554a44f28d1f09a10fc88ec9", null ],
+    [ "UpdateAI", "db/d87/a20555.html#aae8b388dfa69896dd82557c1a4dcd135", null ],
+    [ "_explodeTimer", "db/d87/a20555.html#a09292e899ad771d9b15d2bc21ccd5b8d", null ],
+    [ "_goGUID", "db/d87/a20555.html#a18e66d31a4bd243ec3f7d438beacad77", null ],
+    [ "Timer", "db/d87/a20555.html#affadb797817ddf512209d1d71097baf3", null ]
 ];

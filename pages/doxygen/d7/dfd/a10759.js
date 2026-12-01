@@ -1,19 +1,6 @@
 var a10759 =
 [
-    [ "AllGameObjectScript", "d7/dfd/a10759.html#ab973d5cd7d6941988585b531a9bb812c", null ],
-    [ "CanGameObjectGossipHello", "d7/dfd/a10759.html#a33efc883fe64cdc52aa9b03f9377da97", null ],
-    [ "CanGameObjectGossipSelect", "d7/dfd/a10759.html#a317305c7dc81fede50d73f65fbc2bb42", null ],
-    [ "CanGameObjectGossipSelectCode", "d7/dfd/a10759.html#a52cacc900fffa3d1ee1d058052c9cfb4", null ],
-    [ "CanGameObjectQuestAccept", "d7/dfd/a10759.html#a0c99183b04355ecfb3460bc371b58805", null ],
-    [ "CanGameObjectQuestReward", "d7/dfd/a10759.html#a55eb61a5e4386908db998ceff1dff359", null ],
-    [ "GetGameObjectAI", "d7/dfd/a10759.html#afe0c610693bc883415952ba350596788", null ],
-    [ "OnGameObjectAddWorld", "d7/dfd/a10759.html#ae07275a83e4e1ae65371739bdc342d7f", null ],
-    [ "OnGameObjectDamaged", "d7/dfd/a10759.html#ab551bd870ab2e6513d95fcfb3e62d8c5", null ],
-    [ "OnGameObjectDestroyed", "d7/dfd/a10759.html#a3861b881456c1af3e9231d90519367d6", null ],
-    [ "OnGameObjectLootStateChanged", "d7/dfd/a10759.html#a599b35bb426d3c91c5457c838bfe910d", null ],
-    [ "OnGameObjectModifyHealth", "d7/dfd/a10759.html#a4d5607d755f044fed3a23c122bceddff", null ],
-    [ "OnGameObjectRemoveWorld", "d7/dfd/a10759.html#aca2171a8521195f06ea00c21f219d8f5", null ],
-    [ "OnGameObjectSaveToDB", "d7/dfd/a10759.html#ae4bb28ae318f13a72109a3874f2ca12d", null ],
-    [ "OnGameObjectStateChanged", "d7/dfd/a10759.html#ab0ab47240bdb815d404f8bd41fb3bdaa", null ],
-    [ "OnGameObjectUpdate", "d7/dfd/a10759.html#ada8cc5373b75025199ca62856242d0ab", null ]
+    [ "Description", "d7/dfd/a10759.html#a1d49e1ff4533507cb64dfc8fc6790c37", null ],
+    [ "MapId", "d7/dfd/a10759.html#a252400abf9080866cdf2eebba16df4dc", null ],
+    [ "MaxLimit", "d7/dfd/a10759.html#a38ba12a67e99cabba2388a63f12a2b53", null ]
 ];

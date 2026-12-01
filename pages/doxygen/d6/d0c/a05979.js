@@ -1,9 +1,7 @@
 var a05979 =
 [
-    [ "TimeTracker", "d6/d0c/a05979.html#a2b9f585de223c1051136b10b03a27684", null ],
-    [ "GetExpiry", "d6/d0c/a05979.html#acfc0d5503c1f5ec4d0bdc103d70dfbb3", null ],
-    [ "Passed", "d6/d0c/a05979.html#a9a13002766153882150b1985a84013ad", null ],
-    [ "Reset", "d6/d0c/a05979.html#a798cf19378c4de243fac01d7d51a3572", null ],
-    [ "Update", "d6/d0c/a05979.html#a2009e98647f04c20cb3064e1e9e9a611", null ],
-    [ "i_expiryTime", "d6/d0c/a05979.html#adf2e301fdefb32008f14ced5f1c37f33", null ]
+    [ "~SignalHandler", "d6/d0c/a05979.html#a9c515cb60b156629c43d1a6fce81d58e", null ],
+    [ "handle_signal", "d6/d0c/a05979.html#a56782d1718cb243bb5b0c6dc2d100042", null ],
+    [ "_handled", "d6/d0c/a05979.html#a21b208a696ed4a320a7cf312006a787f", null ],
+    [ "_mutex", "d6/d0c/a05979.html#a0c4d6ba642dd3877c3333b067db22db6", null ]
 ];

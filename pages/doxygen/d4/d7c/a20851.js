@@ -1,10 +1,9 @@
 var a20851 =
 [
-    [ "npc_expedition_defender", "d4/d7c/a20851.html#aa476e8cdb18fce94b7517caf7ec751c8", null ],
-    [ "CanAIAttack", "d4/d7c/a20851.html#aa223ec9592dcc5f8890cc7de0c8e4230", null ],
-    [ "DoAction", "d4/d7c/a20851.html#adbd3f69f46e33537786505a0bb2955d5", null ],
-    [ "MovementInform", "d4/d7c/a20851.html#acfa015071d54e353e4397c806fcab0a5", null ],
-    [ "Reset", "d4/d7c/a20851.html#ae5da35cb689ada77a00d545e0f795af7", null ],
-    [ "SetData", "d4/d7c/a20851.html#ab8d8681d244c13e51709c3ad446c8805", null ],
-    [ "_idx", "d4/d7c/a20851.html#ae50289231fcaac124f78246774dda01e", null ]
+    [ "npc_ulduar_bot_summon_trigger", "d4/d7c/a20851.html#a16d36c154b6851c0081cc05f838b0fed", null ],
+    [ "DoAction", "d4/d7c/a20851.html#a776782a85892d2d674773573be25bfa0", null ],
+    [ "Reset", "d4/d7c/a20851.html#a4ec8487028b188347cf0c9a080076fe6", null ],
+    [ "UpdateAI", "d4/d7c/a20851.html#a788d3eaba382e3af897678f6709a0242", null ],
+    [ "_option", "d4/d7c/a20851.html#a39c909b67fcdc81542470b6e96256fd5", null ],
+    [ "_timer", "d4/d7c/a20851.html#a2530742a19275efe92eeded4dce67567", null ]
 ];

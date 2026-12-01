@@ -1,8 +1,8 @@
 var dir_6ce7ede482b4d6166c965935517abf20 =
 [
-    [ "boss_omor_the_unscarred.cpp", "d3/df2/a03614.html", "d3/df2/a03614" ],
-    [ "boss_vazruden_the_herald.cpp", "d4/d35/a03617.html", "d4/d35/a03617" ],
-    [ "boss_watchkeeper_gargolmar.cpp", "d0/da2/a03620.html", "d0/da2/a03620" ],
-    [ "hellfire_ramparts.h", "d3/dce/a03608.html", "d3/dce/a03608" ],
-    [ "instance_hellfire_ramparts.cpp", "d0/d50/a03611.html", "d0/d50/a03611" ]
+    [ "boss_omor_the_unscarred.cpp", "df/d88/a04241.html", "df/d88/a04241" ],
+    [ "boss_vazruden_the_herald.cpp", "d2/d98/a04244.html", "d2/d98/a04244" ],
+    [ "boss_watchkeeper_gargolmar.cpp", "d1/dcc/a04250.html", "d1/dcc/a04250" ],
+    [ "hellfire_ramparts.h", "dc/dd9/a04247.html", "dc/dd9/a04247" ],
+    [ "instance_hellfire_ramparts.cpp", "dd/d6a/a04253.html", "dd/d6a/a04253" ]
 ];

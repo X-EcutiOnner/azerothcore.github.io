@@ -1,6 +1,5 @@
 var a27359 =
 [
-    [ "HandleScript", "dc/ded/a27359.html#a8866d650b96c4cae3201a2829cbeff3d", null ],
-    [ "PrepareSpellScript", "dc/ded/a27359.html#aa16f51aa8a4fea2a84cadbb01d18b635", null ],
-    [ "Register", "dc/ded/a27359.html#aeaa094c8d1f3407bf56d58d88c2238a1", null ]
+    [ "PrepareSpellScript", "dc/ded/a27359.html#aa2d9d885e55c1685c2ce9cbc5b4d4279", null ],
+    [ "Register", "dc/ded/a27359.html#a721430db1738b255f114483bdddef5e2", null ]
 ];

@@ -1,10 +1,9 @@
 var a06603 =
 [
-    [ "RangeSelector", "d2/db9/a06603.html#a4a87b90485180ede638e2c9bd2a7e9ed", null ],
-    [ "operator()", "d2/db9/a06603.html#a917f21b135f402210d21e6bb3f19b9fa", null ],
-    [ "_inLos", "d2/db9/a06603.html#a9dcf455d9db8d32aaebfc46eee36e1b5", null ],
-    [ "_maxDist", "d2/db9/a06603.html#a973ec93b54a839f853101ad5998c10b2", null ],
-    [ "_me", "d2/db9/a06603.html#a72ad35c7de0b5d540be27d9a9d46a1d4", null ],
-    [ "_minDist", "d2/db9/a06603.html#ac1ce7a7a7ad6d033972b449867a1c5bf", null ],
-    [ "_playerOnly", "d2/db9/a06603.html#ac68f7dfefe2e71942a3dfff7026a7ae7", null ]
+    [ "TurretAI", "d2/db9/a06603.html#a0aaa1ee5eb1b2e83657ef24479d9a91e", null ],
+    [ "AttackStart", "d2/db9/a06603.html#ab6eb7cf777595a4b196373123da19bea", null ],
+    [ "CanAIAttack", "d2/db9/a06603.html#a47c1c38ddcc1f473104fb698fe338684", null ],
+    [ "Permissible", "d2/db9/a06603.html#aac81fb574d70369fb006fb7ba22a0784", null ],
+    [ "UpdateAI", "d2/db9/a06603.html#aa2d308443a31d8a06bbc63517695dfef", null ],
+    [ "m_minRange", "d2/db9/a06603.html#a4cffbf9bcb29468dad6a6583c905b99a", null ]
 ];

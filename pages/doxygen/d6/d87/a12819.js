@@ -1,7 +1,12 @@
 var a12819 =
 [
-    [ "boss_grizzle", "d6/d87/a12819.html#af5d864d2e06859a3c21506b8def424d0", null ],
-    [ "JustEngagedWith", "d6/d87/a12819.html#ad925b3a8190037e1768b1c5565656be7", null ],
-    [ "UpdateAI", "d6/d87/a12819.html#a72c28686adf331ed291585f830041041", null ],
-    [ "nextTremorTime", "d6/d87/a12819.html#a220d7e426d7bd2034cf2dc70d0a18f26", null ]
+    [ "wp_commandscript", "d6/d87/a12819.html#a152610b5faf3ee05bb830bbf820b7162", null ],
+    [ "GetCommands", "d6/d87/a12819.html#a55ecc8d67d7c240df1b177f755fc5850", null ],
+    [ "HandleWpAddCommand", "d6/d87/a12819.html#a345a8c5a2b449dc228433b2922caab0e", null ],
+    [ "HandleWpEventCommand", "d6/d87/a12819.html#a7b9355e52cb6870e7cdec7206f800832", null ],
+    [ "HandleWpLoadCommand", "d6/d87/a12819.html#a5849689f5cd186e8fc1f91ebd5f5a21a", null ],
+    [ "HandleWpModifyCommand", "d6/d87/a12819.html#a9a3e68e19f2324783bbe9ed9fe1c3ac6", null ],
+    [ "HandleWpReloadCommand", "d6/d87/a12819.html#ae7015c0f94ca5688210d890b636a586d", null ],
+    [ "HandleWpShowCommand", "d6/d87/a12819.html#a265f60ddec02a2f24b011ccdebefa89e", null ],
+    [ "HandleWpUnLoadCommand", "d6/d87/a12819.html#a4f0a252f625e49593ad6a03086a8c7ad", null ]
 ];

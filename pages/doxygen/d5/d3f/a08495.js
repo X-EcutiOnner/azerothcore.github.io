@@ -1,10 +1,7 @@
 var a08495 =
 [
-    [ "CreatureModel", "d5/d3f/a08495.html#afd3bf8cb5ff39b862a946eab9731b251", null ],
-    [ "CreatureModel", "d5/d3f/a08495.html#a02b05bf92c3341b90173b4aa998087ba", null ],
-    [ "CreatureDisplayID", "d5/d3f/a08495.html#a0f48fde2c8438ecf411d7f80d3bca1a9", null ],
-    [ "DefaultInvisibleModel", "d5/d3f/a08495.html#a4b729e5730c1fa0e5e4995f5dd65e9b3", null ],
-    [ "DefaultVisibleModel", "d5/d3f/a08495.html#a49bec3e0996adfb6ec5bd5a9b6e38448", null ],
-    [ "DisplayScale", "d5/d3f/a08495.html#ad842b73233b84c451710767f5e58f10a", null ],
-    [ "Probability", "d5/d3f/a08495.html#a7736d6480dca65a68afb82a830b35874", null ]
+    [ "LfgProposalPlayer", "d5/d3f/a08495.html#a80f7d0f3597201dc7fca4d08dd3b7a38", null ],
+    [ "accept", "d5/d3f/a08495.html#acbf0ce1e12307569487096dc5ca544a6", null ],
+    [ "group", "d5/d3f/a08495.html#a900f24e9caaa1569eeea93b4284139a1", null ],
+    [ "role", "d5/d3f/a08495.html#a54ab4a0f32cc3abc7489fc9c3655fe99", null ]
 ];

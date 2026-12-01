@@ -1,14 +1,12 @@
 var a09695 =
 [
-    [ "WorldObjectLastSearcher", "df/dc8/a09695.html#af8baf5ff23a3167a963ade43faec09fc", null ],
-    [ "Visit", "df/dc8/a09695.html#ac011f150695eb1f3a83536175fd2a016", null ],
-    [ "Visit", "df/dc8/a09695.html#af5c5a533084c436e0d7de828e1ef82ad", null ],
-    [ "Visit", "df/dc8/a09695.html#a962a050f568dab037a9a48879eae0f86", null ],
-    [ "Visit", "df/dc8/a09695.html#a98967233e04c6223361897c02bc0edc5", null ],
-    [ "Visit", "df/dc8/a09695.html#a94d30e81eb509ff4fd3dac7c207c819b", null ],
-    [ "Visit", "df/dc8/a09695.html#a39a9d66014df641c0cb08f619f9d8434", null ],
-    [ "i_check", "df/dc8/a09695.html#a66afc21dd0fd740c2723516b8c33a319", null ],
-    [ "i_mapTypeMask", "df/dc8/a09695.html#a5689c8aa9120bc545c98ec0916d78d56", null ],
-    [ "i_object", "df/dc8/a09695.html#a765d65a90639b34a8cf9f42fdd6ae653", null ],
-    [ "i_phaseMask", "df/dc8/a09695.html#a966213d495a613f33aebaa8ebda7c380", null ]
+    [ "FloatHeightData", "dc/d36/a09707.html", "dc/d36/a09707" ],
+    [ "Uint16HeightData", "d1/d90/a09699.html", "d1/d90/a09699" ],
+    [ "Uint8HeightData", "d9/d1b/a09703.html", "d9/d1b/a09703" ],
+    [ "HeightPlanesType", "df/dc8/a09695.html#ab64c3cfcd01805f43ec4ef41fb3bc48d", null ],
+    [ "floatHeightData", "df/dc8/a09695.html#abd47b99dfa1f23b0741b66cfd4837eaa", null ],
+    [ "gridHeight", "df/dc8/a09695.html#a1f989ab0921de350dc2410129028201f", null ],
+    [ "minHeightPlanes", "df/dc8/a09695.html#aa04f68f079e1f488cf69acd24dcd7899", null ],
+    [ "uint16HeightData", "df/dc8/a09695.html#aec022a29ba14a18fdd33e8f65e1cd977", null ],
+    [ "uint8HeightData", "df/dc8/a09695.html#a60a4a267b4164347e9f3ead6b5abfe14", null ]
 ];

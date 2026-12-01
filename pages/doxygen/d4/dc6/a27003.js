@@ -1,7 +1,6 @@
 var a27003 =
 [
-    [ "CheckAreaTarget", "d4/dc6/a27003.html#a3c2dc43efc37be1b34cba266a478f46e", null ],
-    [ "PrepareAuraScript", "d4/dc6/a27003.html#a88c7c19e87106e1bbf6cc5a24a3bc2e4", null ],
-    [ "Register", "d4/dc6/a27003.html#a9cbc5794b1ed54fe9313cd161ec5b19f", null ],
-    [ "Validate", "d4/dc6/a27003.html#ab18a951259cc74b0ba8319f757e38eca", null ]
+    [ "CheckTarget", "d4/dc6/a27003.html#af1dae4f351ccaa7bc9b2ea315f0752c5", null ],
+    [ "PrepareSpellScript", "d4/dc6/a27003.html#a8f4075c80c7dcaa16f71bc1b396d005f", null ],
+    [ "Register", "d4/dc6/a27003.html#af4a27df3090a45ebd5db29c58e9ea47f", null ]
 ];

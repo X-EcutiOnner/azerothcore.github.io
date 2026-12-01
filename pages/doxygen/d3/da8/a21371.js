@@ -1,8 +1,11 @@
 var a21371 =
 [
-    [ "CheckProc", "d3/da8/a21371.html#a93a45a442c2527468a5bfd4136bb53a0", null ],
-    [ "HandleProc", "d3/da8/a21371.html#a8641ddd1b6722a30b167d170adb47fd8", null ],
-    [ "PrepareAuraScript", "d3/da8/a21371.html#a55ce8f27fa326da9b68db7f4cd4bc334", null ],
-    [ "Register", "d3/da8/a21371.html#a04df3b39b6a80592b6b2afe76e85a1e0", null ],
-    [ "Validate", "d3/da8/a21371.html#ad4176f188412053b9205820fb6183d38", null ]
+    [ "npc_ulduar_storm_tempered_keeper", "d3/da8/a21371.html#ae4dc8352fd0ff41974a33a4500d19e74", null ],
+    [ "JustDied", "d3/da8/a21371.html#a8051e2b824a6c0df08dafab6e25d6bc7", null ],
+    [ "JustEngagedWith", "d3/da8/a21371.html#a1bd5ba0e92e09953bc1ecb69a61c98f1", null ],
+    [ "JustSummoned", "d3/da8/a21371.html#a9b1f8cd15790dbd179e313546f9754bf", null ],
+    [ "Reset", "d3/da8/a21371.html#a5bbb71bfbeb2c4e09d20a94ed7913183", null ],
+    [ "UpdateAI", "d3/da8/a21371.html#a9f36f099f7db4c3e1a06b8d4082e58c5", null ],
+    [ "events", "d3/da8/a21371.html#a4a79bd561fa63230a52730da20d7143c", null ],
+    [ "otherGUID", "d3/da8/a21371.html#a4fb550c7e49ea5078ec0ab59cda2c6d8", null ]
 ];

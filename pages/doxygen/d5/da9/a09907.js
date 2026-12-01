@@ -1,8 +1,8 @@
 var a09907 =
 [
-    [ "NearestPlayerInObjectRangeCheck", "d5/da9/a09907.html#ae8e57c69baf8bdaf0448864d4afbb1a4", null ],
-    [ "NearestPlayerInObjectRangeCheck", "d5/da9/a09907.html#aac3d406d10a036b92a55bcd955411165", null ],
-    [ "operator()", "d5/da9/a09907.html#a5d7ed3141c03d2209d5a3b1a689d1668", null ],
-    [ "i_obj", "d5/da9/a09907.html#a9cd17091269bcfc2b48fefc12ac9b127", null ],
-    [ "i_range", "d5/da9/a09907.html#ab55f93d7c5d6ca3461bcbe49010fcb83", null ]
+    [ "AnyUnfriendlyNoTotemUnitInObjectRangeCheck", "d5/da9/a09907.html#ac4378cfa8fedb3453c0e810d497cb99c", null ],
+    [ "operator()", "d5/da9/a09907.html#ad9e3486316cf297ba79a588c60b4ce15", null ],
+    [ "i_funit", "d5/da9/a09907.html#ace766830b26d8aae3ec673d2102a9969", null ],
+    [ "i_obj", "d5/da9/a09907.html#ae12f4176e49438cfa248345cfe7c9947", null ],
+    [ "i_range", "d5/da9/a09907.html#a8335ef8fd7376e7c920dfbca2318d646", null ]
 ];

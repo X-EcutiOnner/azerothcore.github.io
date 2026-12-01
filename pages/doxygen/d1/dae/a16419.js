@@ -1,15 +1,6 @@
 var a16419 =
 [
-    [ "boss_volazj", "d1/dae/a16419.html#ac1f0bc7b55a554d29e55a376680bf747", null ],
-    [ "CheckPhaseMinions", "d1/dae/a16419.html#aa79bf97b6772956795bd2f16b85e061f", null ],
-    [ "GetPlrInsanityAuraId", "d1/dae/a16419.html#a5b6936cedb3fc411ae58f3dc3f6b689a", null ],
-    [ "JustDied", "d1/dae/a16419.html#a6c85c56c2483c3e8b4de67b94a45e0a6", null ],
-    [ "JustEngagedWith", "d1/dae/a16419.html#a135c5606742474e77ffd0ee0a3c3ee69", null ],
-    [ "KilledUnit", "d1/dae/a16419.html#abdf2cb95f0d3d7756584c338f2e2db25", null ],
-    [ "Reset", "d1/dae/a16419.html#a0377375b89b02db3cae01390fdd13ee2", null ],
-    [ "ResetPlayersPhaseMask", "d1/dae/a16419.html#afbfa62f2b72a95434348f74fdda46da6", null ],
-    [ "ScheduleTasks", "d1/dae/a16419.html#a44a8aa836a45e5a9827814bb731d2882", null ],
-    [ "SetData", "d1/dae/a16419.html#aa8b5ae6214f0c764f15b096876d614d7", null ],
-    [ "UpdateAI", "d1/dae/a16419.html#aceac85fb06c81ccd171b024ad0d57ffe", null ],
-    [ "insanityPhase", "d1/dae/a16419.html#ae90de1e956eb3653c8c2f0c04d89585b", null ]
+    [ "SayerEntry", "d1/dae/a16419.html#a3f9e374ec2a49823d942c29572ac2fa0", null ],
+    [ "SayTimer", "d1/dae/a16419.html#a942073f24fd12da712184243d9f098f2", null ],
+    [ "TextEntry", "d1/dae/a16419.html#a360822e4c069be6019c0a465cb2499cf", null ]
 ];

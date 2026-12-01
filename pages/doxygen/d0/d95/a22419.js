@@ -1,6 +1,5 @@
 var a22419 =
 [
-    [ "PrepareSpellScript", "d0/d95/a22419.html#a87014fc73af805b7ad052d1f4f45d7cd", null ],
-    [ "Register", "d0/d95/a22419.html#a306252bb3bc9af689400981b198f66e8", null ],
-    [ "SetDest", "d0/d95/a22419.html#a0bffbc57932a2efe33a9912d608eb79d", null ]
+    [ "chance", "d0/d95/a22419.html#a91d99044ac67aa74f171591dfea83d10", null ],
+    [ "group", "d0/d95/a22419.html#ab1dd4a592b1f77b0a2d04faca1861209", null ]
 ];

@@ -1,6 +1,5 @@
 var a20719 =
 [
-    [ "HandleInstaKill", "de/d0f/a20719.html#a593786eb89bf77e05dad4b502ffc1925", null ],
-    [ "PrepareSpellScript", "de/d0f/a20719.html#aa89401a4c6b1c85e4242bda45933b0ad", null ],
-    [ "Register", "de/d0f/a20719.html#a46f2c2658e6b55f091bf8894f06a787c", null ]
+    [ "achievement_i_have_the_coolest_friends", "de/d0f/a20719.html#a87fd2d5702fe33ee8b09042c66897636", null ],
+    [ "OnCheck", "de/d0f/a20719.html#aa77aa6129967601ede2f3fc44b2ee1aa", null ]
 ];

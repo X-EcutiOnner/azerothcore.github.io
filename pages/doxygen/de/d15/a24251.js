@@ -1,7 +1,8 @@
 var a24251 =
 [
-    [ "npc_maghar_captiveAI", "d8/de9/a24255.html", "d8/de9/a24255" ],
-    [ "npc_maghar_captive", "de/d15/a24251.html#a59e177f33306ed0bb3de9f640d3685e4", null ],
-    [ "GetAI", "de/d15/a24251.html#a7f1528549b55edfb5286db4afe6ce50e", null ],
-    [ "OnQuestAccept", "de/d15/a24251.html#a0cd3a423866b9b5449f8efc729b69c27", null ]
+    [ "instance_mechanar_InstanceMapScript", "de/d15/a24251.html#a728d427162c0f56e7d229c55ff88bfbd", null ],
+    [ "OnCreatureCreate", "de/d15/a24251.html#aa0c6a84a6ace9299b18f0cc54263b398", null ],
+    [ "OnGameObjectCreate", "de/d15/a24251.html#a236a8c67ca57ffc7d2161c00e8acbd64", null ],
+    [ "OnGameObjectRemove", "de/d15/a24251.html#ac79c4f1dad7f2caf1278e242ec8fadc9", null ],
+    [ "_pathaleonGUID", "de/d15/a24251.html#aaf5c80af5ba2ba46b3c53ccffaaa1d3b", null ]
 ];

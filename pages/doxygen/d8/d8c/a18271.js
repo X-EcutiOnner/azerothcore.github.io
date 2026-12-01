@@ -1,6 +1,7 @@
 var a18271 =
 [
-    [ "npc_cult_adherentAI", "db/d3e/a18275.html", "db/d3e/a18275" ],
-    [ "npc_cult_adherent", "d8/d8c/a18271.html#a74496518cf30674044a4a8a166e4c345", null ],
-    [ "GetAI", "d8/d8c/a18271.html#a2bfe464c738c983b9539f9216cabd63a", null ]
+    [ "FilterTargets", "d8/d8c/a18271.html#a77afd0b56c9bddd74999d5df30457b7f", null ],
+    [ "HandleDummy", "d8/d8c/a18271.html#a04166e4e5a4ba082755433555855cb30", null ],
+    [ "PrepareSpellScript", "d8/d8c/a18271.html#aaefa58014db12fb76e3416ae807c69e8", null ],
+    [ "Register", "d8/d8c/a18271.html#a497ee30669d45341023abe549c91ddaf", null ]
 ];

@@ -1,10 +1,6 @@
 var a15871 =
 [
-    [ "npc_anubisath_defender", "d4/d3b/a15871.html#ae24a21ad3ebcaa4b8312a1fea66131ba", null ],
-    [ "DamageTaken", "d4/d3b/a15871.html#a032714b16d3d77a19bec0f918d8ef8df", null ],
-    [ "JustDied", "d4/d3b/a15871.html#a225ca1b3144953bcc5890caf0d32b606", null ],
-    [ "JustEngagedWith", "d4/d3b/a15871.html#a6505fcae0e99cae44750f16daddc3309", null ],
-    [ "Reset", "d4/d3b/a15871.html#ab10d9ac93aab97172f630e1d7d8faca0", null ],
-    [ "UpdateAI", "d4/d3b/a15871.html#a1f190f45ffbaf20f5565221780dc5cc6", null ],
-    [ "_enraged", "d4/d3b/a15871.html#a4adef63a5093e3c0ecb8b57283e94ff8", null ]
+    [ "FilterTargets", "d4/d3b/a15871.html#a15ebe9125f5f4a8f66241ee4da1ac83e", null ],
+    [ "PrepareSpellScript", "d4/d3b/a15871.html#a32b0be74a9127f920e22aa03c910a005", null ],
+    [ "Register", "d4/d3b/a15871.html#a80efa2858d4270c497e49a1fe6a7472e", null ]
 ];

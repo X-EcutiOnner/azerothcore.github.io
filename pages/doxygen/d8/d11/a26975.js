@@ -1,7 +1,9 @@
 var a26975 =
 [
-    [ "OnProc", "d8/d11/a26975.html#a0a85e641521f1e9b7fd074f7edde97ac", null ],
-    [ "PrepareAuraScript", "d8/d11/a26975.html#a4ff27309c8848a6155ad28809ace5cba", null ],
-    [ "Register", "d8/d11/a26975.html#a20b6a18ce3fac99689b958b384da7836", null ],
-    [ "Validate", "d8/d11/a26975.html#ac4275cca4f974a5a131e4dc1be8eed23", null ]
+    [ "Load", "d8/d11/a26975.html#ae8329a18e94b3830e19bcbcbdf055dd2", null ],
+    [ "PrepareSpellScript", "d8/d11/a26975.html#a7a082f577937bf9f794bfb21bbc416f1", null ],
+    [ "Register", "d8/d11/a26975.html#a7b8f209bff9c2f1dff96f3d90c66cad4", null ],
+    [ "TriggerHeal", "d8/d11/a26975.html#acad9295c5c6b46bd969a4fb528a8ec25", null ],
+    [ "Validate", "d8/d11/a26975.html#a5f53a97e97f7959c51e1b5947f7c4418", null ],
+    [ "healPct", "d8/d11/a26975.html#a33b4d26c34903e45b7274e369f096ce1", null ]
 ];

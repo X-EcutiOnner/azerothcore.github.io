@@ -1,7 +1,7 @@
 var a26659 =
 [
-    [ "OnRemove", "d1/d0b/a26659.html#a8c39ba2fbd8c9c96de622afd8d04281e", null ],
-    [ "PrepareAuraScript", "d1/d0b/a26659.html#a9e13b76ceb256dec1a6c9dccd5c6c537", null ],
-    [ "Register", "d1/d0b/a26659.html#a9fbaec43bae2f4d6f4b94b18da0144fe", null ],
-    [ "Validate", "d1/d0b/a26659.html#a8f111779a3a0e68fe5a313e6eae716b3", null ]
+    [ "HandleProc", "d1/d0b/a26659.html#ab422b4755673f8af691d2672b0cb28a1", null ],
+    [ "PrepareAuraScript", "d1/d0b/a26659.html#a16098a3b719adcf3c63a09deb5ca7c80", null ],
+    [ "Register", "d1/d0b/a26659.html#a56a8e3400c89867951305494964077a4", null ],
+    [ "Validate", "d1/d0b/a26659.html#a0843ac6c6171f1f22712175d96fbafba", null ]
 ];

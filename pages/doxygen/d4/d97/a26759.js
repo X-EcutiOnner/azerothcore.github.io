@@ -1,6 +1,7 @@
 var a26759 =
 [
-    [ "CheckProc", "d4/d97/a26759.html#a4c536d65ba5325a6e63ad78bbc9bbfd6", null ],
-    [ "PrepareAuraScript", "d4/d97/a26759.html#a1dcda7de24effce7d975b714629f0e8a", null ],
-    [ "Register", "d4/d97/a26759.html#a0802e87836e910dc7007e2a2e7a888fd", null ]
+    [ "CalcPeriodic", "d4/d97/a26759.html#a404e5309016cfcaa3071c0216978699e", null ],
+    [ "PrepareAuraScript", "d4/d97/a26759.html#a9675e5c417e5e9a5a358a3ffb371073e", null ],
+    [ "Register", "d4/d97/a26759.html#a60ffc059d00fd58abe7e758f06bbf35c", null ],
+    [ "AuraEffectHandleModes", "d4/d97/a26759.html#aa66ee788b7e09815b827a0f4ac954e1f", null ]
 ];

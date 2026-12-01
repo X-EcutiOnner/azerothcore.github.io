@@ -1,12 +1,10 @@
 var a16895 =
 [
-    [ "npc_toc5_grand_champion_minionAI", "d8/d21/a16895.html#a06ff16fe0076de4e34ba20e0bbc49009", null ],
-    [ "JustDied", "d8/d21/a16895.html#a23e5001255c6d49a6b217b9606aa53c5", null ],
-    [ "JustEngagedWith", "d8/d21/a16895.html#a37a04ac2d6f30e415410f3806abaabb8", null ],
-    [ "MoveInLineOfSight", "d8/d21/a16895.html#a527113ecd490c937fc1f3e34b6b1d32d", null ],
-    [ "Reset", "d8/d21/a16895.html#ad35a26c28485b1976c55d49fcd32fb19", null ],
-    [ "UpdateAI", "d8/d21/a16895.html#a2b9fdd3daa725921819ae2acee418d51", null ],
-    [ "events", "d8/d21/a16895.html#a1b405c2acd53a4e5f1179f52c8c2261b", null ],
-    [ "pInstance", "d8/d21/a16895.html#a6edd3dc8070edd031143e7a750f4d7a8", null ],
-    [ "ShieldTimer", "d8/d21/a16895.html#a080916d385f4157afbe4c455033b88ba", null ]
+    [ "boss_eadric", "d8/d21/a16895.html#a9b61c86372b66bc7968b843f344e6adf", null ],
+    [ "DamageTaken", "d8/d21/a16895.html#a815cc4b630a53ad7f614e850660bd0c6", null ],
+    [ "JustEngagedWith", "d8/d21/a16895.html#a5ede7ec9e8d6b4e63fc1ac94ad431f53", null ],
+    [ "KilledUnit", "d8/d21/a16895.html#a603f5a50dcd5da4eb7b4fd21f5628b48", null ],
+    [ "MovementInform", "d8/d21/a16895.html#a08730e99b49e54b601569b3f3778034a", null ],
+    [ "Reset", "d8/d21/a16895.html#a886bd894d7b57f9416fbd8a9de166041", null ],
+    [ "SpellHit", "d8/d21/a16895.html#a54c3f0eb0c16d15026936c8de1092e65", null ]
 ];

@@ -1,6 +1,7 @@
 var a14575 =
 [
-    [ "boss_grilekAI", "d1/dee/a14579.html", "d1/dee/a14579" ],
-    [ "boss_grilek", "d9/d03/a14575.html#acffe0061db18c5725c8c290822c5fed7", null ],
-    [ "GetAI", "d9/d03/a14575.html#aa346fa8807069d8fc94bd4d81a014c76", null ]
+    [ "OnPeriodic", "d9/d03/a14575.html#aa541a8bc034517d1f5d034ac51bd8dac", null ],
+    [ "PrepareAuraScript", "d9/d03/a14575.html#abc166e4dc33e7bffd1d53c2ef8272efa", null ],
+    [ "Register", "d9/d03/a14575.html#a60313d4ba992b1dc81e7cdae942f1b3d", null ],
+    [ "Validate", "d9/d03/a14575.html#a7ed214de6769314a45540e9afdb82949", null ]
 ];

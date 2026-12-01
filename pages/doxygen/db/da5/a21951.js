@@ -1,6 +1,7 @@
 var a21951 =
 [
-    [ "npc_heated_battleAI", "db/da5/a21951.html#a2b73957d7890549f4b02488c5527fcef", null ],
-    [ "DamageTaken", "db/da5/a21951.html#a8422c157214195d7166ede35c9c05d19", null ],
-    [ "Reset", "db/da5/a21951.html#a11a4f3270ff260e30da89017dad38433", null ]
+    [ "npc_cosmetic_toy_plane", "db/da5/a21951.html#a71b7df4d5f78768d9e47f41ba78b93d2", null ],
+    [ "Reset", "db/da5/a21951.html#aa66f2e16ce6c4e5dd7399b48bd5bc203", null ],
+    [ "UpdateAI", "db/da5/a21951.html#a41d62b314510fbd6637d8eddbea16f96", null ],
+    [ "_movementArray", "db/da5/a21951.html#a5a85278bc14a0e3158dc3fa8abcc8392", null ]
 ];

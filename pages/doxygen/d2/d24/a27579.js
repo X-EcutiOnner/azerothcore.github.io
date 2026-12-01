@@ -1,6 +1,6 @@
 var a27579 =
 [
-    [ "CheckProc", "d2/d24/a27579.html#ae8f06d0b6738c92a2e4a45fe0ca81cb9", null ],
-    [ "PrepareAuraScript", "d2/d24/a27579.html#aafd3eba8af1edb89ded08b056f9b497c", null ],
-    [ "Register", "d2/d24/a27579.html#aeb1d84b45afc05b8b9ca5cea2a50f5a4", null ]
+    [ "HandlePeriodic", "d2/d24/a27579.html#a6fdf93580d860712943bbff07e273fef", null ],
+    [ "PrepareAuraScript", "d2/d24/a27579.html#ac64daca8467814398251ec8e590f8281", null ],
+    [ "Register", "d2/d24/a27579.html#ad0e68442f3d12cb58781e5e2d39b49ec", null ]
 ];

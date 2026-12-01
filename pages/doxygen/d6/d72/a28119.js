@@ -1,6 +1,7 @@
 var a28119 =
 [
-    [ "HandleProc", "d6/d72/a28119.html#a6b321d6ee3002f32b546aeaed0925183", null ],
-    [ "PrepareAuraScript", "d6/d72/a28119.html#a4186315ab8fa250fd108c2de1c650f9e", null ],
-    [ "Register", "d6/d72/a28119.html#a3817a49fbcac2d70ded5a39b3cce8ea7", null ]
+    [ "HandleProc", "d6/d72/a28119.html#a5046d3b14fcf4260da937032c043fe42", null ],
+    [ "PrepareAuraScript", "d6/d72/a28119.html#abcc31343fd53057e8116b47dd56033c1", null ],
+    [ "Register", "d6/d72/a28119.html#a9a04291ffb75010ccaa46801d06e2080", null ],
+    [ "Validate", "d6/d72/a28119.html#a13ecea64673f78b4b384a411a7aa8ca7", null ]
 ];

@@ -1,6 +1,6 @@
 var a21235 =
 [
-    [ "FilterTargets", "dd/de3/a21235.html#a8303045991c638e87c72940174f69a7f", null ],
-    [ "PrepareSpellScript", "dd/de3/a21235.html#a18fdfdfa7f90a903086902d249678565", null ],
-    [ "Register", "dd/de3/a21235.html#af8d3f834e06a543a96065102fa78bc5c", null ]
+    [ "FilterTargets", "dd/de3/a21235.html#adaeee235184ddc36e90e532091183056", null ],
+    [ "PrepareSpellScript", "dd/de3/a21235.html#a599f604e872d3a5a4ed2b155caefdc9f", null ],
+    [ "Register", "dd/de3/a21235.html#ab79041a2536878498744555475bce5c8", null ]
 ];

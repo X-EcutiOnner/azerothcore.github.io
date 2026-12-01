@@ -1,14 +1,14 @@
 var a12991 =
 [
-    [ "boss_chromaggus", "d5/d7c/a12991.html#a2da694ece234807365ce4f22e067eb5c", null ],
-    [ "CanAIAttack", "d5/d7c/a12991.html#aed1d8ef49450c5495045bd62f0f3e2e6", null ],
-    [ "Initialize", "d5/d7c/a12991.html#ac8d72d4c3b265abca798c9ddc166df3b", null ],
-    [ "JustEngagedWith", "d5/d7c/a12991.html#a7a9e301d17657ace82b4243814cbb52c", null ],
-    [ "PathEndReached", "d5/d7c/a12991.html#a790a3e06fb4db275bb447b15bb838508", null ],
-    [ "Reset", "d5/d7c/a12991.html#a003db2053b634c969499d45f7f65be6e", null ],
-    [ "SetGUID", "d5/d7c/a12991.html#afec7a40681ff89c4712bc50b7bc49d6a", null ],
-    [ "UpdateAI", "d5/d7c/a12991.html#abc27a22d82555fe3301708e9aaa61997", null ],
-    [ "_breathSpells", "d5/d7c/a12991.html#a5d46c6903fd106fd83f8115b48d40cf9", null ],
-    [ "_playerGUID", "d5/d7c/a12991.html#a3c04a19e87a122c12508e181319411a0", null ],
-    [ "Enraged", "d5/d7c/a12991.html#a4c19a112decabb38f1bca7dc60d622ef", null ]
+    [ "boss_mor_grayhoof", "d5/d7c/a12991.html#aef1001233a51ad3bb9963c540d39d79b", null ],
+    [ "CastRandomSpell", "d5/d7c/a12991.html#a00756d64d24088ebf408153fcb59ff13", null ],
+    [ "DamageTaken", "d5/d7c/a12991.html#a164a911eb9a86964a61866c05d44512f", null ],
+    [ "JustDied", "d5/d7c/a12991.html#aa98fbfc5cc4ee94e0323d8586dae1e1c", null ],
+    [ "JustEngagedWith", "d5/d7c/a12991.html#a2bfbb501bd882dc1475292deafa0cb89", null ],
+    [ "Reset", "d5/d7c/a12991.html#af313bd8509a76cd6b6fbc197f15afbff", null ],
+    [ "UpdateAI", "d5/d7c/a12991.html#aaa6a1a9b6e4259aea46d2f25bca3b809", null ],
+    [ "_phase", "d5/d7c/a12991.html#a40bf6a66aefe7a605d94526b5a586ba6", null ],
+    [ "_scheduler", "d5/d7c/a12991.html#ad2a897281d308475957e2636c6536fdd", null ],
+    [ "_sleepTargetGUID", "d5/d7c/a12991.html#a8baa606696dc8acf532e8badfc6c624b", null ],
+    [ "_sleepTargetThreat", "d5/d7c/a12991.html#ac62d7d30b12d0c2da9553b9689091e0e", null ]
 ];

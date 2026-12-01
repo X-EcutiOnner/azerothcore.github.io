@@ -1,7 +1,13 @@
 var a20007 =
 [
-    [ "CalcDamage", "dc/d88/a20007.html#abb2bf75cc347597b17ed5e4ccd213132", null ],
-    [ "PrepareSpellScript", "dc/d88/a20007.html#a705a6f0c9b10dc8e7e2e6c091a3ff89c", null ],
-    [ "Register", "dc/d88/a20007.html#a2c2b391b223ab92b6d644b739419a1d3", null ],
-    [ "Validate", "dc/d88/a20007.html#a773c608119a84cc3f02e7b4d786f2741", null ]
+    [ "npc_oculus_unstable_sphereAI", "dc/d88/a20007.html#a800ccd2508f8ec0e53bd185b8944acb0", null ],
+    [ "AttackStart", "dc/d88/a20007.html#a1dac85f0dae65d12740b54fe5d140a25", null ],
+    [ "MoveInLineOfSight", "dc/d88/a20007.html#a248dad12dc76b4efa2a64c02d4af4b3c", null ],
+    [ "MovementInform", "dc/d88/a20007.html#a1d6a80a4f7e9239a781bebaedfd389d7", null ],
+    [ "PickNewLocation", "dc/d88/a20007.html#a5afcf52182ed8d90aae71d46a9d33a92", null ],
+    [ "Reset", "dc/d88/a20007.html#ac2e391d0149b62823ac9074d45c694cf", null ],
+    [ "UpdateAI", "dc/d88/a20007.html#acd8fd7a6353642c8e4a61eae0150c07f", null ],
+    [ "gonext", "dc/d88/a20007.html#a6b1d2ce8ec85e5a063c215c0adef9e0e", null ],
+    [ "located", "dc/d88/a20007.html#ab8a13498d8c9926c3d6496a0d4707557", null ],
+    [ "timer", "dc/d88/a20007.html#a8e62f1613ccaba5d93758d6573f4dd6c", null ]
 ];

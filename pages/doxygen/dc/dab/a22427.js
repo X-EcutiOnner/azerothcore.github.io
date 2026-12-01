@@ -1,17 +1,14 @@
 var a22427 =
 [
-    [ "npc_frosthound", "dc/dab/a22427.html#a90dc4d1debb64354154760b52f8b1129", null ],
-    [ "AttackStart", "dc/dab/a22427.html#adf6969c7670584747e407a3bede8c928", null ],
-    [ "EnterEvadeMode", "dc/dab/a22427.html#ad0a16989c8c65eaa58deec6f885719f3", null ],
-    [ "JustDied", "dc/dab/a22427.html#a5a20cbca9da2f80c02d0697c84689c7a", null ],
-    [ "JustEngagedWith", "dc/dab/a22427.html#a8c9d22bfd32c12b3cf60f89f6856b5a5", null ],
-    [ "JustSummoned", "dc/dab/a22427.html#a93858959a06e4f1aa014fca3044949bc", null ],
-    [ "OnCharmed", "dc/dab/a22427.html#aaf081193bdae7ef30c153a3d40dcefe7", null ],
-    [ "PassengerBoarded", "dc/dab/a22427.html#a0126be35e4bbb613c9e0a1a04bef3681", null ],
-    [ "Reset", "dc/dab/a22427.html#ac2056fafcb04a827c83bc199a89a8a74", null ],
-    [ "UpdateAI", "dc/dab/a22427.html#ab163e819369b6b90b5782ab8d1cecbaf", null ],
-    [ "WaypointReached", "dc/dab/a22427.html#a9f6238bd211a1a465815c8cdd9bac1d2", null ],
-    [ "WaypointReached", "dc/dab/a22427.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "_completionWaypoint", "dc/dab/a22427.html#adfeb6a7a2755ebc0d1252cedf0f54727", null ],
-    [ "_summons", "dc/dab/a22427.html#a103a499ecce73bc4505a85a21c143e73", null ]
+    [ "npc_plague_cauldron_bunny", "dc/dab/a22427.html#a03ea0305eeb7f430784fe39b6ce7bf37", null ],
+    [ "AddFluid", "dc/dab/a22427.html#a1445a56651767cfdc289b13f08cd84d4", null ],
+    [ "DoAction", "dc/dab/a22427.html#a0ad887ebe9013967f68fcc0c296b9af1", null ],
+    [ "EndEvent", "dc/dab/a22427.html#a6a855899aa4d5ba7cee07d00bb38dff6", null ],
+    [ "GetDoser", "dc/dab/a22427.html#ab9012465c5a92e432746ffee59dd4ecc", null ],
+    [ "IsSummonedBy", "dc/dab/a22427.html#af1939d64dc4c33c8026dbc37334469dc", null ],
+    [ "RollWaveGroup", "dc/dab/a22427.html#ae37fe303bce2309d2130d098ecf19d6b", null ],
+    [ "SetGUID", "dc/dab/a22427.html#acca6a5aeec8874b569b5e044601a3f05", null ],
+    [ "SummonWave", "dc/dab/a22427.html#aa40e121847aff78b700aba99ffee67eb", null ],
+    [ "UpdateAI", "dc/dab/a22427.html#a099abb9e237d824e1b989a34322e141e", null ],
+    [ "_doserGUID", "dc/dab/a22427.html#ad764c5481c9efc1485c2ae4f0f38a4c1", null ]
 ];

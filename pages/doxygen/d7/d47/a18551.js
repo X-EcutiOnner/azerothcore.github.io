@@ -1,7 +1,11 @@
 var a18551 =
 [
-    [ "FrostBombExplosion", "d7/d47/a18551.html#ac7d318e241e6442e8aa084b27ea50236", null ],
-    [ "Execute", "d7/d47/a18551.html#a0b6521266f18b621260286c530ff3f36", null ],
-    [ "_owner", "d7/d47/a18551.html#aa9ff39ce43c351e8815f895896fa759b", null ],
-    [ "_sindragosaGUID", "d7/d47/a18551.html#a5afc3d543c8fa457c90735f841aa161c", null ]
+    [ "npc_little_oozeAI", "d7/d47/a18551.html#a6fb3ac6e3f2c39b96ee4fe265e4940dd", null ],
+    [ "EnterEvadeMode", "d7/d47/a18551.html#a0bd4bfcc8c373a449f297011289e5530", null ],
+    [ "IsSummonedBy", "d7/d47/a18551.html#afb9763ade36bd742398a8bca961c136b", null ],
+    [ "JustDied", "d7/d47/a18551.html#a37e5898e3dc1704be9fba2178567fd2a", null ],
+    [ "UpdateAI", "d7/d47/a18551.html#a6ee56789d528c2b6dcb04abaff6806cb", null ],
+    [ "events", "d7/d47/a18551.html#aa0d2113458887b73fe2af36f9d3ab0f1", null ],
+    [ "firstUpdate", "d7/d47/a18551.html#aa3aca24bc97bcd9a2030fccf6782cf9c", null ],
+    [ "instance", "d7/d47/a18551.html#a8a4ec828f144f071c0c6f2bf48b69cc0", null ]
 ];

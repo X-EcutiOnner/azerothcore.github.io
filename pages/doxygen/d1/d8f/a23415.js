@@ -1,9 +1,11 @@
 var a23415 =
 [
-    [ "CalcPeriodic", "d1/d8f/a23415.html#a5cd39919a088cab2fd160ea6e16ee7c8", null ],
-    [ "HandleEffectApply", "d1/d8f/a23415.html#adb983cc531fa666648bbdb432684ff1d", null ],
-    [ "HandleEffectRemove", "d1/d8f/a23415.html#a99c1bfc5aa4b67318bb3572589a42b1a", null ],
-    [ "OnPeriodic", "d1/d8f/a23415.html#aecefab535157dbe8e42aff3b23cd685b", null ],
-    [ "PrepareAuraScript", "d1/d8f/a23415.html#ad9ecc1fd4bcf1a2ecb5e2d1ec2ea37f7", null ],
-    [ "Register", "d1/d8f/a23415.html#a3771abcc829883ba0cbae9587adbe751", null ]
+    [ "boss_fathomlord_karathress", "d1/d8f/a23415.html#a05c483ea61011926c260b43f6c01cac3", null ],
+    [ "DoAction", "d1/d8f/a23415.html#adc5685244341e353c6dac67b0191d877", null ],
+    [ "JustDied", "d1/d8f/a23415.html#a4c356359be50b626a28fab4a803386f8", null ],
+    [ "JustEngagedWith", "d1/d8f/a23415.html#ae221d994f2ebb0a298288233727ea1ba", null ],
+    [ "JustReachedHome", "d1/d8f/a23415.html#a1e03da049ad75a464de5dd15ac5e6d88", null ],
+    [ "JustSummoned", "d1/d8f/a23415.html#a3a692ef94d555e991a7cd34dee9812d9", null ],
+    [ "KilledUnit", "d1/d8f/a23415.html#a02812a3cc7de22348058dedd107bb6d0", null ],
+    [ "Reset", "d1/d8f/a23415.html#a52f76cb43a32c5f59cbc7476f0df8646", null ]
 ];

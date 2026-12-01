@@ -1,6 +1,7 @@
 var a20111 =
 [
-    [ "boss_maiden_of_griefAI", "d6/d64/a20115.html", "d6/d64/a20115" ],
-    [ "boss_maiden_of_grief", "df/d5a/a20111.html#a8361e4961ac1da09b803ca9e7fc67f95", null ],
-    [ "GetAI", "df/d5a/a20111.html#af8d2e6392a0c73add801910945b2558e", null ]
+    [ "HandleOnEffectApply", "df/d5a/a20111.html#a4841f7a44f5df964c4eb9965383fd747", null ],
+    [ "PrepareAuraScript", "df/d5a/a20111.html#a4cf9cf2aadb43920384ec745f6be484f", null ],
+    [ "Register", "df/d5a/a20111.html#a68fba646552678744f49d10b59704a35", null ],
+    [ "Validate", "df/d5a/a20111.html#a01169ee095aa2f0051eac1b253a5daf5", null ]
 ];

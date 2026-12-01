@@ -1,8 +1,8 @@
 var a26675 =
 [
-    [ "Absorb", "d1/d68/a26675.html#a9378cde1cc6daab0dc111b94aef4f6c8", null ],
-    [ "CalculateAmount", "d1/d68/a26675.html#a20d5b4776ebeb859b0641af640e41d80", null ],
-    [ "PrepareAuraScript", "d1/d68/a26675.html#ae1a70e11e89c4252e481ad737ad00ae0", null ],
-    [ "Register", "d1/d68/a26675.html#a8c5399ba68554f4c2e842c5492ad715c", null ],
-    [ "Validate", "d1/d68/a26675.html#aa6264e4dbff71b0d82e3403984c59c03", null ]
+    [ "CheckProc", "d1/d68/a26675.html#af82895c2ed07f43c28923b61427f4ddf", null ],
+    [ "HandleProc", "d1/d68/a26675.html#ad1a13141720e0e605966c2304b0f8eb9", null ],
+    [ "PrepareAuraScript", "d1/d68/a26675.html#af3ff786badfbb56f90bc3c8865c839bb", null ],
+    [ "Register", "d1/d68/a26675.html#ac1fea3f63b5ffd742a83e8d45a26ae68", null ],
+    [ "Validate", "d1/d68/a26675.html#a980784152abf41e91b5fe5a9c2e3d5dc", null ]
 ];

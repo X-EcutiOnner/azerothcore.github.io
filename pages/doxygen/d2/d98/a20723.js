@@ -1,6 +1,5 @@
 var a20723 =
 [
-    [ "FilterTargets", "d2/d98/a20723.html#ae8d940a89be9b63286911bd55dcd3844", null ],
-    [ "PrepareSpellScript", "d2/d98/a20723.html#a8f4b4d82e53c8f820b620896478681a9", null ],
-    [ "Register", "d2/d98/a20723.html#a744d5cb8de927410ab1bf72008fff8b3", null ]
+    [ "achievement_staying_buffed_all_winter_10", "d2/d98/a20723.html#a40afd6db0bf6cff2b9b6163b7d4c31da", null ],
+    [ "OnCheck", "d2/d98/a20723.html#a67587b1659a8d026e73b42311148541a", null ]
 ];

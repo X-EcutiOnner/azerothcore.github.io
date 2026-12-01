@@ -1,7 +1,6 @@
 var a25091 =
 [
-    [ "HandleProc", "d1/d97/a25091.html#a537f3badee8fee83ff5b1aaa26bdf96d", null ],
-    [ "PrepareAuraScript", "d1/d97/a25091.html#ac234a738270dbe0d991e55da4d497490", null ],
-    [ "Register", "d1/d97/a25091.html#a8033ae66f1c92fdf596add2985d0a6b3", null ],
-    [ "Validate", "d1/d97/a25091.html#a039e765c38eb63116a546b9c541da949", null ]
+    [ "CalculateAmount", "d1/d97/a25091.html#a60d451e6b359501b138564085c87a99f", null ],
+    [ "PrepareAuraScript", "d1/d97/a25091.html#a22059b71bcfdfb9a3be59feaf8005d3f", null ],
+    [ "Register", "d1/d97/a25091.html#ab33586608d444404c07edc4ffbb717ee", null ]
 ];

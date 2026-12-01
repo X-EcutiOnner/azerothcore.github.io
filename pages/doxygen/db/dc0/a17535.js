@@ -1,8 +1,8 @@
 var a17535 =
 [
-    [ "boss_krickAI", "db/dc0/a17535.html#ac085bae551fd4d9e48b05481a86cca9f", null ],
-    [ "DoAction", "db/dc0/a17535.html#ace248881cb71c1e91f33ff93489b6f3f", null ],
-    [ "UpdateAI", "db/dc0/a17535.html#aea8dd89c8e4de1bebd94a26ead852119", null ],
-    [ "events", "db/dc0/a17535.html#a75349e2fc35832e7944fa4f772380baa", null ],
-    [ "pInstance", "db/dc0/a17535.html#aecc2cdee32c4e4fa14ecaeca9b3eb65f", null ]
+    [ "npc_hor_risen_witch_doctor", "db/dc0/a17535.html#a68e2913f88427b1d6cb35351d9b749a0", null ],
+    [ "JustDied", "db/dc0/a17535.html#ac742da67a5624aebdbbbdc51378cfc82", null ],
+    [ "JustEngagedWith", "db/dc0/a17535.html#ae612bec2e909abb2574298f4a34116f3", null ],
+    [ "Reset", "db/dc0/a17535.html#a63b9343146a8c950f5d31f21cd5f4838", null ],
+    [ "UpdateAI", "db/dc0/a17535.html#a87948e1bac92033fa700e1c0ce27cbf5", null ]
 ];

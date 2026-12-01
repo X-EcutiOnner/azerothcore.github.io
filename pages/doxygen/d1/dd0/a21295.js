@@ -1,6 +1,6 @@
 var a21295 =
 [
-    [ "HandleEffectPeriodic", "d1/dd0/a21295.html#a35ad284954a023da2ed50d010fcf8946", null ],
-    [ "PrepareAuraScript", "d1/dd0/a21295.html#a6835238f872248a76e386ded28340c81", null ],
-    [ "Register", "d1/dd0/a21295.html#aba7eea4dbaff16d49f30165cdd29a3d4", null ]
+    [ "CheckCast", "d1/dd0/a21295.html#a715a58956db4253c8adfed039833debd", null ],
+    [ "PrepareSpellScript", "d1/dd0/a21295.html#a3b03178d8ab54db36a19ba5a27444917", null ],
+    [ "Register", "d1/dd0/a21295.html#a6309c53b9e3828e76d34a77a8fe35df1", null ]
 ];

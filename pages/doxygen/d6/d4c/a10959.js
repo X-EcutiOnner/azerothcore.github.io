@@ -1,8 +1,6 @@
 var a10959 =
 [
-    [ "type", "d6/d4c/a10959.html#a93b2e49d8b93d48c1fcf9ce460f965d6", null ],
-    [ "EnabledHooks", "d6/d4c/a10959.html#ac0ca0ab60e350e783c1297a657e32cdc", null ],
-    [ "HasEnabledHooks", "d6/d4c/a10959.html#a8cad14090933423a3bd83b87af723810", null ],
-    [ "LegacyDbValidationCandidate", "d6/d4c/a10959.html#a1c71456b199770112365ee54f0bd28ad", null ],
-    [ "PromotedAfterDbLoad", "d6/d4c/a10959.html#a1800cba1759f5cdee36e47e3aa4ab2e8", null ]
+    [ "LootScript", "d6/d4c/a10959.html#acb6898fdb67e5bdcf0de945da5ec667d", null ],
+    [ "IsDatabaseBound", "d6/d4c/a10959.html#ad60b605eac89be48efd339127e9cb9cd", null ],
+    [ "OnLootMoney", "d6/d4c/a10959.html#a56a57baead49f6815a9979b181a55375", null ]
 ];

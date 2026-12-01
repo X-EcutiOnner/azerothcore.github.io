@@ -1,11 +1,9 @@
 var a30015 =
 [
-    [ "SetUp", "d4/d32/a30015.html#a236c5547ff9855b39315642ec2e79c4e", null ],
-    [ "SimulateGmVisibleOff", "d4/d32/a30015.html#a9276b43219f395a537a0ee51ab00905c", null ],
-    [ "SimulateGmVisibleOn", "d4/d32/a30015.html#afc09b0c8806fbf445e25f8f194a8228b", null ],
-    [ "TearDown", "d4/d32/a30015.html#a8fe66b3b0b3ba0d6f3393eb9a4fef3f2", null ],
-    [ "originalWorld", "d4/d32/a30015.html#a8f7396466d2b20742f66e14462de96a4", null ],
-    [ "player", "d4/d32/a30015.html#a97049ae029c9354fdf3194be77f36dfa", null ],
-    [ "session", "d4/d32/a30015.html#a2f87ec522777defa8b023274b1d78c35", null ],
-    [ "worldMock", "d4/d32/a30015.html#ae4caf6ccdfce680cce07d4759b2a4b54", null ]
+    [ "SetUp", "d4/d32/a30015.html#a664590f345cd02660adef326355c7ca2", null ],
+    [ "TearDown", "d4/d32/a30015.html#a366e1170be6f12739b2688c71763c8f0", null ],
+    [ "PERM_BAN", "d4/d32/a30015.html#a393626fe7635a8452e69207085037782", null ],
+    [ "PERM_KICK", "d4/d32/a30015.html#aa9b8c1e73b4828100386186637e30e90", null ],
+    [ "rbacData", "d4/d32/a30015.html#a6e7cb23ddb2dc22611255dff42c85e89", null ],
+    [ "ROLE_GM", "d4/d32/a30015.html#ac5d61d965657eccc145d01670a6f27bc", null ]
 ];

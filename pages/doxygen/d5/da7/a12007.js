@@ -1,17 +1,12 @@
 var a12007 =
 [
-    [ "StaticData", "d1/da9/a12011.html", "d1/da9/a12011" ],
-    [ "SpellImplicitTargetInfo", "d5/da7/a12007.html#a6eadac193f40d3a14db74d6e07552bdb", null ],
-    [ "SpellImplicitTargetInfo", "d5/da7/a12007.html#a8e746c8dd4956a1bedc78c932740dfca", null ],
-    [ "CalcDirectionAngle", "d5/da7/a12007.html#ac726d7df6103bc991e650c5d221ec4cc", null ],
-    [ "GetCheckType", "d5/da7/a12007.html#a1822c2908aff0701ab6e56ccf1c83a83", null ],
-    [ "GetDirectionType", "d5/da7/a12007.html#a094f5c6bc82196355aeded09cb469b7c", null ],
-    [ "GetExplicitTargetMask", "d5/da7/a12007.html#ad368870f99d85f27ae2a15ee75b4b5dd", null ],
-    [ "GetObjectType", "d5/da7/a12007.html#a964c185b1d3ed3563c6efa68e8bf9f42", null ],
-    [ "GetReferenceType", "d5/da7/a12007.html#a59769a12291673682e1b5c3650e8aff7", null ],
-    [ "GetSelectionCategory", "d5/da7/a12007.html#a5dd39484ccfed1e34b27d957614b45e6", null ],
-    [ "GetTarget", "d5/da7/a12007.html#ae5a138c973300efce4744ea260108097", null ],
-    [ "IsArea", "d5/da7/a12007.html#a263a4660dfdf8b77f69e5475048b414b", null ],
-    [ "_data", "d5/da7/a12007.html#a1a05bbd8400ec4451ca34b2754e056e9", null ],
-    [ "_target", "d5/da7/a12007.html#ab2cec29c53f0b9bc6a016ce177f97c1d", null ]
+    [ "SpellDestination", "d5/da7/a12007.html#aa91f31101de3139b2e2d2976dac94686", null ],
+    [ "SpellDestination", "d5/da7/a12007.html#aa27cefe3e93fedd557174a3cc8f49fe1", null ],
+    [ "SpellDestination", "d5/da7/a12007.html#a12f65757f20436b02b7aa00bb1682c8e", null ],
+    [ "SpellDestination", "d5/da7/a12007.html#a7b8949fa80249aee8bebc56620ec746c", null ],
+    [ "Relocate", "d5/da7/a12007.html#ab565861d5013130639013e3c4d22d712", null ],
+    [ "RelocateOffset", "d5/da7/a12007.html#a0bf1d731787bfed47b593d8cb4943f2a", null ],
+    [ "_position", "d5/da7/a12007.html#a6c4587b85e295d86f3479e4feeb662e5", null ],
+    [ "_transportGUID", "d5/da7/a12007.html#ad3456cf591eb32a5dd390ffbb7b27387", null ],
+    [ "_transportOffset", "d5/da7/a12007.html#a52f0f9f741985bb4d78289145fe66ba0", null ]
 ];

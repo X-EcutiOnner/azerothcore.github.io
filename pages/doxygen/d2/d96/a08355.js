@@ -1,16 +1,6 @@
 var a08355 =
 [
-    [ "DisableMap", "d2/d96/a08355.html#adf2cad99fa4b2b3ddbff05931928c1c5", null ],
-    [ "DisableTypeMap", "d2/d96/a08355.html#a70c68e93cdd77f5e54bae1b96c66da13", null ],
-    [ "DisableMgr", "d2/d96/a08355.html#afadb62b96ab43f983f8a8c3077cbe205", null ],
-    [ "~DisableMgr", "d2/d96/a08355.html#ae1483ae3fdeeb98cceb29905f7181b1a", null ],
-    [ "AddDisable", "d2/d96/a08355.html#a343955ca73dabce8e7b81bf2803992fc", null ],
-    [ "CheckQuestDisables", "d2/d96/a08355.html#a2f9fa5dadf6f2da5f01651d37d996377", null ],
-    [ "HandleDisableType", "d2/d96/a08355.html#a203bb85bc7ecb9be3cf09b5d093b90fa", null ],
-    [ "instance", "d2/d96/a08355.html#ac3787801d677b0ed6592476d648743db", null ],
-    [ "IsDisabledFor", "d2/d96/a08355.html#accac4f17d8411544e22ba2231b04f36f", null ],
-    [ "IsPathfindingEnabled", "d2/d96/a08355.html#a8dce4846886ded6ec2b882820abdc517", null ],
-    [ "IsVMAPDisabledFor", "d2/d96/a08355.html#a38b182e1836b2197303b2809006f5148", null ],
-    [ "LoadDisables", "d2/d96/a08355.html#adb464165caf6cd436499fa84969eeaf8", null ],
-    [ "m_DisableMap", "d2/d96/a08355.html#a7a299346248eb6dc692f9e56ae9efffd", null ]
+    [ "value_type", "d2/d96/a08355.html#ac481731c1965ea0420cd7820e1e89881", null ],
+    [ "StoreTo", "d2/d96/a08355.html#a36969f95d224ae4561d46a3ca7b20d26", null ],
+    [ "tag", "d2/d96/a08355.html#a24d00ca0725d6b4f236bccd7cf5ecbc7", null ]
 ];

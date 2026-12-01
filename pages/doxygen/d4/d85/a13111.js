@@ -1,8 +1,7 @@
 var a13111 =
 [
-    [ "boss_garr", "d4/d85/a13111.html#a12ac023b48fc20055cec9e7e8dbfa8a7", null ],
-    [ "JustEngagedWith", "d4/d85/a13111.html#abab82d2e00b373ea1f0e444de23f4987", null ],
-    [ "Reset", "d4/d85/a13111.html#a64bcae059cfa97def7e52a42d404a016", null ],
-    [ "UpdateAI", "d4/d85/a13111.html#a2a412224072b47de6780ea7b8d543743", null ],
-    [ "massEruptionTimer", "d4/d85/a13111.html#a6c428a4c92e4dcbe2fc2b97b5f377560", null ]
+    [ "boss_ebonroc", "d4/d85/a13111.html#a74725561727d5bf0dd266f50d377c9c8", null ],
+    [ "JustEngagedWith", "d4/d85/a13111.html#a84250d1bc0986130404433c80162ecac", null ],
+    [ "MovementInform", "d4/d85/a13111.html#afa0e5ad6e2eb3d8df539266623dbffb4", null ],
+    [ "UpdateAI", "d4/d85/a13111.html#a8d7b9b681ae8c1e4102cb90456611732", null ]
 ];

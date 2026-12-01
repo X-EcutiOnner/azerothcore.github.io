@@ -1,9 +1,7 @@
 var a30439 =
 [
-    [ "Flags", "d0/dce/a30439.html#a4471edebd870d3dfaaf34292341e5f60", null ],
-    [ "Id", "d0/dce/a30439.html#a6a25126338a8c3aa7d36c02c979639dd", null ],
-    [ "Position", "d0/dce/a30439.html#a8fa9a49b3195ffe74dcf1872d0fb05c1", null ],
-    [ "Rotation", "d0/dce/a30439.html#a986c3ea05d510db03ec969f0d116fb34", null ],
-    [ "Scale", "d0/dce/a30439.html#af8bcb02c541b9261dbf879353ba6893a", null ],
-    [ "UniqueId", "d0/dce/a30439.html#a374c9893af515badc54b22b2a4d5e024", null ]
+    [ "asyncId", "d0/dce/a30439.html#afd18849875b4562e4a532903676ce25d", null ],
+    [ "flags", "d0/dce/a30439.html#a9b9c3cec4acbd87911aa047dd52ae443", null ],
+    [ "offsMCNK", "d0/dce/a30439.html#a063c5dc62c44038e882340221bf8228a", null ],
+    [ "size", "d0/dce/a30439.html#a47a5eeb595d53de009651ae02d2b416d", null ]
 ];

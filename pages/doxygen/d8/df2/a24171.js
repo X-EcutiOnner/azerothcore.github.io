@@ -1,7 +1,8 @@
 var a24171 =
 [
-    [ "npc_daranelleAI", "d8/df2/a24171.html#a49eeff6e0aea079a0375a92074227d12", null ],
-    [ "JustEngagedWith", "d8/df2/a24171.html#aeff39dfd84986186057cdaf7632eed4f", null ],
-    [ "MoveInLineOfSight", "d8/df2/a24171.html#a353e27c1485b88f0751a64260898d35b", null ],
-    [ "Reset", "d8/df2/a24171.html#a33b2fbec775257e3ba0bebe37fb86349", null ]
+    [ "HandleScriptEffect", "d8/df2/a24171.html#a7cde39fc0844f19604c8026a853e8216", null ],
+    [ "Load", "d8/df2/a24171.html#a5d3eb86208c4aa9c6592349d28c5df79", null ],
+    [ "PrepareSpellScript", "d8/df2/a24171.html#a962de50d1fa35ca16b4753f55e5cbd47", null ],
+    [ "Register", "d8/df2/a24171.html#aee6bd90e8b39132d4b53b67c22d6c331", null ],
+    [ "_currentSpellId", "d8/df2/a24171.html#a0ad25535ba345fe9672150af67687305", null ]
 ];

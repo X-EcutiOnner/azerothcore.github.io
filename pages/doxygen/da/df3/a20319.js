@@ -1,5 +1,6 @@
 var a20319 =
 [
-    [ "achievement_auriaya_nine_lives", "da/df3/a20319.html#a750304bc946a7ecefec29dc18c429d3b", null ],
-    [ "OnCheck", "da/df3/a20319.html#ae1b7ee75a3e7343c3f5f8043b4e39362", null ]
+    [ "CastRunesEvent", "da/df3/a20319.html#aa3c5912362a4ce8a5b463da626f277b0", null ],
+    [ "Execute", "da/df3/a20319.html#ad86f17817c8a5accb1cc90e0e5d362f3", null ],
+    [ "_owner", "da/df3/a20319.html#a308c679c6e427e89734b5f506ad9d0d6", null ]
 ];

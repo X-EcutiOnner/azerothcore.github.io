@@ -1,9 +1,6 @@
 var a20139 =
 [
-    [ "boss_sjonnir_iron_sludgeAI", "dd/d69/a20139.html#aac57ae32188c47ca97b7331d62986e66", null ],
-    [ "JustDied", "dd/d69/a20139.html#a6cfebecaaf673e40f97a46a09947a1f0", null ],
-    [ "JustEngagedWith", "dd/d69/a20139.html#a772d279407d724477560898559710433", null ],
-    [ "Reset", "dd/d69/a20139.html#a5b4a726aa496923d81c41b038e5f7449", null ],
-    [ "UpdateAI", "dd/d69/a20139.html#a2745ff26c165851c367e080d28652984", null ],
-    [ "events", "dd/d69/a20139.html#a468d45f9b9c2172f326068d59a74121a", null ]
+    [ "CalculateDamage", "dd/d69/a20139.html#ae38f8cfb44de2798d7a284c942617678", null ],
+    [ "PrepareSpellScript", "dd/d69/a20139.html#a043955d56e0ae4c54d70e8fe6e417dd1", null ],
+    [ "Register", "dd/d69/a20139.html#ab4b32d2db39c8d9079a83c89d63ccd93", null ]
 ];

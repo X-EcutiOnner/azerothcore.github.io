@@ -1,6 +1,7 @@
 var a14959 =
 [
-    [ "HandleScript", "d3/d36/a14959.html#aa60824ed67ae87e96117fc5bf90bec8c", null ],
-    [ "PrepareSpellScript", "d3/d36/a14959.html#aab4303fff660c68db100e07a4423c39b", null ],
-    [ "Register", "d3/d36/a14959.html#a0fbc130652e58d9418cb3c5036b6aed2", null ]
+    [ "HandleScriptEffect", "d3/d36/a14959.html#aaad3c8870d8ad748e3ac07287da32e84", null ],
+    [ "PrepareSpellScript", "d3/d36/a14959.html#a3d906994c11e52e89c842189be73ddfd", null ],
+    [ "Register", "d3/d36/a14959.html#a4cdab36e2265c696207a39e16549ab13", null ],
+    [ "Validate", "d3/d36/a14959.html#a8aaf57bd54d3b2beb48b4e29053c1125", null ]
 ];

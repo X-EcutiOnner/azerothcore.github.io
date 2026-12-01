@@ -1,14 +1,8 @@
 var a21351 =
 [
-    [ "boss_dalronn_the_controller", "d4/dcd/a21351.html#a57718e928fa273bba3c40a05d5888a3d", null ],
-    [ "DoAction", "d4/dcd/a21351.html#ad11e43d40a61f093b5e51482437467b8", null ],
-    [ "JustDied", "d4/dcd/a21351.html#a28a669b56392b599e124573778e33134", null ],
-    [ "JustEngagedWith", "d4/dcd/a21351.html#aad89cfa81c69058adc633e85ded5b4e3", null ],
-    [ "JustSummoned", "d4/dcd/a21351.html#a1d419cec78a9a8d6ceee3651c8054762", null ],
-    [ "KilledUnit", "d4/dcd/a21351.html#a96a173e30ad81c77217b0693d1d15839", null ],
-    [ "Reset", "d4/dcd/a21351.html#a452f1bd3428cc0f4b4413d253c5f29e7", null ],
-    [ "UpdateAI", "d4/dcd/a21351.html#a1c3e44fe347e9c1ec45db19865bb5110", null ],
-    [ "events", "d4/dcd/a21351.html#a44c463df3aeb8010fa1a1cc5de82b9f1", null ],
-    [ "pInstance", "d4/dcd/a21351.html#a53e17abc63ce51830c1bcd5bd47f2a95", null ],
-    [ "summons", "d4/dcd/a21351.html#ac2845d24aa036372cd0084d2b5e8090b", null ]
+    [ "npc_ulduar_keeperAI", "d2/de7/a21355.html", "d2/de7/a21355" ],
+    [ "npc_ulduar_keeper", "d4/dcd/a21351.html#a252b781061a2e21dc961ea94f7120d59", null ],
+    [ "GetAI", "d4/dcd/a21351.html#ad0c0f5d3786e3f3b3394a599f3ee6256", null ],
+    [ "OnGossipHello", "d4/dcd/a21351.html#a4db12efd22c7d2a5f18144fd16543230", null ],
+    [ "OnGossipSelect", "d4/dcd/a21351.html#acf8681577117107d16d45705e4b8463f", null ]
 ];

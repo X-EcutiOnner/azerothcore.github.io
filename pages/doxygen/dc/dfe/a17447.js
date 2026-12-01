@@ -1,11 +1,9 @@
 var a17447 =
 [
-    [ "npc_spectral_footman", "dc/dfe/a17447.html#ab12174cbf246178b52c074024453015e", null ],
-    [ "AttackStart", "dc/dfe/a17447.html#a0fe7529c47d56f67b15023bc432f0498", null ],
-    [ "DoAction", "dc/dfe/a17447.html#a9a81be4f5c159e64ba0f8926ea095f81", null ],
-    [ "EnterEvadeMode", "dc/dfe/a17447.html#afc51e0562045028af7161ea66e7be9f0", null ],
-    [ "JustDied", "dc/dfe/a17447.html#ae4292ffa4b9e142b41e58d31338b97b5", null ],
-    [ "JustEngagedWith", "dc/dfe/a17447.html#a9d8d723b403035660b78c332d5813d3f", null ],
-    [ "Reset", "dc/dfe/a17447.html#a1c3612a7d9ac3076392c5c22e4e0a73e", null ],
-    [ "UpdateAI", "dc/dfe/a17447.html#af76de9237937199dfa715a445b0060c3", null ]
+    [ "HandleAfterEffectAbsorb", "dc/dfe/a17447.html#a4af67c41afd7843a5cfe2b2e2e9e8055", null ],
+    [ "PrepareAuraScript", "dc/dfe/a17447.html#a0856d66c801715f16cd251ddf9b25a59", null ],
+    [ "Register", "dc/dfe/a17447.html#a69d8dfebb981b51592770b7b5807bc80", null ],
+    [ "Validate", "dc/dfe/a17447.html#a55ec42ce316978220103a3a39f3939a3", null ],
+    [ "_absorbedAmount", "dc/dfe/a17447.html#a7ba87a7f6c45b4f138f3dc3e6fe07514", null ],
+    [ "_fired", "dc/dfe/a17447.html#ad73f5372a6c431dd56079a9c8440d2a6", null ]
 ];

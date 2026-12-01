@@ -1,5 +1,13 @@
 var a03305 =
 [
-    [ "pet_commandscript", "dd/dc6/a12677.html", "dd/dc6/a12677" ],
-    [ "AddSC_pet_commandscript", "d3/d34/a03305.html#a9c7b2cae4f7afb6ae0c9ccc623877625", null ]
+    [ "instance_halls_of_lightning", "d1/de1/a20151.html", "d1/de1/a20151" ],
+    [ "instance_halls_of_lightning::instance_halls_of_lightning_InstanceMapScript", "d6/d6e/a20155.html", "d6/d6e/a20155" ],
+    [ "at_hol_hall_of_watchers", "da/d10/a20159.html", "da/d10/a20159" ],
+    [ "TitaniumHallwaySpells", "d3/d34/a03305.html#acb18ad00890035d01ae1c735f67fd0c8", [
+      [ "SPELL_FREEZE_ANIM", "d3/d34/a03305.html#acb18ad00890035d01ae1c735f67fd0c8a09463e66b152e3f856401806af0a4823", null ],
+      [ "SPELL_AWAKEN", "d3/d34/a03305.html#acb18ad00890035d01ae1c735f67fd0c8a76e1fd225869c359917096a4030f4799", null ]
+    ] ],
+    [ "AddSC_instance_halls_of_lightning", "d3/d34/a03305.html#acb5e7d848388449d05e307ed07fbcfc6", null ],
+    [ "doorData", "d3/d34/a03305.html#a69c4a0ca4694d5ed1d42f0373dd5d80c", null ],
+    [ "gameObjectData", "d3/d34/a03305.html#a1461582839e3b7fdbb7397e5d2086e31", null ]
 ];

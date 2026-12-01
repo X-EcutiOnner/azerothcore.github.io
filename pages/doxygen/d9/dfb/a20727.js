@@ -1,6 +1,5 @@
 var a20727 =
 [
-    [ "OnPeriodic", "d9/dfb/a20727.html#a8a12342f694499043e8ed4446fd92d36", null ],
-    [ "PrepareAuraScript", "d9/dfb/a20727.html#a9294210ece0c3bcda0639d1fc486cc9a", null ],
-    [ "Register", "d9/dfb/a20727.html#a381709d53101832de6b2161c4a33a0d4", null ]
+    [ "achievement_staying_buffed_all_winter_25", "d9/dfb/a20727.html#a91f0ab3bada837cff6414350b98a27a3", null ],
+    [ "OnCheck", "d9/dfb/a20727.html#a36591082184bc8466e124bad9a910545", null ]
 ];

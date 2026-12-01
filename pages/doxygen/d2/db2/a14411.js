@@ -1,12 +1,13 @@
 var a14411 =
 [
-    [ "npc_akilzon_eagle", "d2/db2/a14411.html#ad70a735ce3a06f9c92ddb8ef7e5fd595", null ],
-    [ "JustEngagedWith", "d2/db2/a14411.html#aa5c3d77a1086ad90397d47f081b25476", null ],
-    [ "MoveInLineOfSight", "d2/db2/a14411.html#adefd384b8a273ca52343d836a399f3cb", null ],
-    [ "MovementInform", "d2/db2/a14411.html#abf69be0c32356e65e6d451c33fb389f0", null ],
-    [ "Reset", "d2/db2/a14411.html#a8ae0b8115d402671f94aaf27ff83eade", null ],
-    [ "UpdateAI", "d2/db2/a14411.html#a59ef60c0d16eda1b4d78ef964b42211a", null ],
-    [ "arrived", "d2/db2/a14411.html#a918dae0b34b43e10f066d32d5ebe6fcf", null ],
-    [ "EagleSwoop_Timer", "d2/db2/a14411.html#a37a5861ef690729e2a8bfafddce168be", null ],
-    [ "TargetGUID", "d2/db2/a14411.html#a14d4f82f932569d24f6014ad39640619", null ]
+    [ "npc_lady_sylvanas_windrunnerAI", "d2/db2/a14411.html#ad6eefe9a14ce64b12b65a22c3ebb4db0", null ],
+    [ "JustDied", "d2/db2/a14411.html#a410c84a1fcf50b50e6ebc340c1b58939", null ],
+    [ "JustEngagedWith", "d2/db2/a14411.html#a36324482fb264cc3cacf11c3ed542eee", null ],
+    [ "JustSummoned", "d2/db2/a14411.html#a456ee6f4b5b8cdd79647a42185265be8", null ],
+    [ "Reset", "d2/db2/a14411.html#ad4c6cb31a8d3dc280e689d5d29e27479", null ],
+    [ "SetGUID", "d2/db2/a14411.html#a10ecf7bf7551be186e1c00390eaad203", null ],
+    [ "UpdateAI", "d2/db2/a14411.html#ab704e4f3af8aa734910efd259db31407", null ],
+    [ "_events", "d2/db2/a14411.html#a621d4db4fac3a7c3d08defa2a8ed06d0", null ],
+    [ "LamentEvent", "d2/db2/a14411.html#ace9e901a965665e0f97cb9646af308aa", null ],
+    [ "playerGUID", "d2/db2/a14411.html#aa125ab2a33dbf9f1d40f238e7d45000d", null ]
 ];

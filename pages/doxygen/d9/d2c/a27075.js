@@ -1,7 +1,7 @@
 var a27075 =
 [
-    [ "HandleHeal", "d9/d2c/a27075.html#a22e3dd3ac57c7cb95162ee56ab43bc93", null ],
-    [ "PrepareSpellScript", "d9/d2c/a27075.html#a9de9260bc1e2582138c58a708e5d899c", null ],
-    [ "Register", "d9/d2c/a27075.html#ab613ce86521f1381b79f6f9f3eaea3cc", null ],
-    [ "Validate", "d9/d2c/a27075.html#aa300822cf5455404482124a6853fb314", null ]
+    [ "HandleProc", "d9/d2c/a27075.html#acec80390545c0ae674aeed8155333e6b", null ],
+    [ "PrepareAuraScript", "d9/d2c/a27075.html#a84a503ad6d4848333640ddd347a7476a", null ],
+    [ "Register", "d9/d2c/a27075.html#ae79f1ce6dc1d6c0823c8da8b6086efab", null ],
+    [ "Validate", "d9/d2c/a27075.html#a11a4d6e297251b5611e3faa1c3c33e13", null ]
 ];

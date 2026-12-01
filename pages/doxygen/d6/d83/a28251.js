@@ -1,6 +1,6 @@
 var a28251 =
 [
-    [ "AreaTrigger_at_brewfest", "d6/d83/a28251.html#ad7e2916aefc6efbfb9f747a75a4a14a3", null ],
-    [ "OnTrigger", "d6/d83/a28251.html#a17e4a8d671136466c7673789e4f69a84", null ],
-    [ "_triggerTimes", "d6/d83/a28251.html#ab763765427796ad17338bcc8d63cf891", null ]
+    [ "HandleProc", "d6/d83/a28251.html#a72d56ccc2c6f0337fa68c2759d90c5d6", null ],
+    [ "PrepareAuraScript", "d6/d83/a28251.html#a49a96d3aa0220b4ec77fb1a384826614", null ],
+    [ "Register", "d6/d83/a28251.html#adf0852d1aad8097143df205a66a49f2f", null ]
 ];

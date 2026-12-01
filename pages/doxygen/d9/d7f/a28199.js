@@ -1,5 +1,6 @@
 var a28199 =
 [
-    [ "achievement_killed_exp_or_honor_target", "d9/d7f/a28199.html#aad432878c97af698dd1cc4019d716281", null ],
-    [ "OnCheck", "d9/d7f/a28199.html#ace8fc68ebb73e39626797be4caa45a3c", null ]
+    [ "HandleScript", "d9/d7f/a28199.html#ab2bad52272a5cd7167a7601fdfa02b1d", null ],
+    [ "PrepareSpellScript", "d9/d7f/a28199.html#a60454f2c1ba8d1ea160350b5e02bf56d", null ],
+    [ "Register", "d9/d7f/a28199.html#a22b9877e2cd27c925ae7b351d3d6f41b", null ]
 ];

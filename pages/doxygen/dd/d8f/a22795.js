@@ -1,12 +1,13 @@
 var a22795 =
 [
-    [ "boss_shirrak_the_dead_watcher", "dd/d8f/a22795.html#aaa6826de3b6563342b89544b38386d93", null ],
-    [ "EnterEvadeMode", "dd/d8f/a22795.html#a23768629c4ab48954880c3c29099f432", null ],
-    [ "getStackCount", "dd/d8f/a22795.html#aabca8240dfdc6603f0c244286a4d2cfe", null ],
-    [ "JustEngagedWith", "dd/d8f/a22795.html#a095ce3401bf0e40255e3104c01ce5fb0", null ],
-    [ "JustSummoned", "dd/d8f/a22795.html#a0a8e0d5126d14bd6d15004320b311f36", null ],
-    [ "Reset", "dd/d8f/a22795.html#aa16810aeadfac21c53a28ffbca3babdc", null ],
-    [ "SpellHitTarget", "dd/d8f/a22795.html#a7cb51a74e53dd6a22a3dbfe4e2220d37", null ],
-    [ "UpdateAI", "dd/d8f/a22795.html#a855505f949f53f979187abcb5b2f617f", null ],
-    [ "focusGUID", "dd/d8f/a22795.html#a81a7eade42ef595c173d7828ce59ef88", null ]
+    [ "OPvPCapturePointEP_PWT", "dd/d8f/a22795.html#a17e3d11c9b282f203bb0e1511fb5af02", null ],
+    [ "ChangeState", "dd/d8f/a22795.html#a1e26a3ed8d700533df0a51d8db510a4f", null ],
+    [ "FillInitialWorldStates", "dd/d8f/a22795.html#ab5faf124f53394a4a54a86a7bf5d0626", null ],
+    [ "HandlePlayerEnter", "dd/d8f/a22795.html#ab9bf289c0814e60fd75902b4e87d1e46", null ],
+    [ "HandlePlayerLeave", "dd/d8f/a22795.html#a5772e54263c613eee365856def5e74e6", null ],
+    [ "SendChangePhase", "dd/d8f/a22795.html#af1cffc64adac5b64c04175ad1685d0b8", null ],
+    [ "SummonFlightMaster", "dd/d8f/a22795.html#ab3808f8d756cc5f0b48db9375ae2fa1c", null ],
+    [ "UpdateTowerState", "dd/d8f/a22795.html#af30325b43d2861eb667b33dcb23ffc1e", null ],
+    [ "m_FlightMasterSpawnedId", "dd/d8f/a22795.html#afeefd804849b925e6d0a880d8efb5319", null ],
+    [ "m_TowerState", "dd/d8f/a22795.html#a914dcbb37baf457750cfe9829d95d88c", null ]
 ];

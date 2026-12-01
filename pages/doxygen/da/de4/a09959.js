@@ -1,9 +1,8 @@
 var a09959 =
 [
-    [ "UnitAuraCheck", "da/de4/a09959.html#acbc0c969db8b768720ab3b8235c28352", null ],
-    [ "operator()", "da/de4/a09959.html#abc385cad226ac51c09a908864d360fd3", null ],
-    [ "operator()", "da/de4/a09959.html#a1c85e9d5d517a852cf4c92063e6f3ed1", null ],
-    [ "_casterGUID", "da/de4/a09959.html#ab2bdf4c05792dd83e4e9542fc3083cc3", null ],
-    [ "_present", "da/de4/a09959.html#af553a0c4db5b11ec69ae7fbe9ce5ff78", null ],
-    [ "_spellId", "da/de4/a09959.html#a0dd71c851f803fb70a4543c77b672889", null ]
+    [ "NearestHostileUnitInAttackDistanceCheck", "da/de4/a09959.html#a0b1d14f1347a3749a91ef6e888ccb23e", null ],
+    [ "NearestHostileUnitInAttackDistanceCheck", "da/de4/a09959.html#a5645c9808db082b0301ec8b2ea93ce7f", null ],
+    [ "operator()", "da/de4/a09959.html#adc28281742cd1f6a49152481b48f944e", null ],
+    [ "m_range", "da/de4/a09959.html#ab79296a88ed07257edbe3449c2515b40", null ],
+    [ "me", "da/de4/a09959.html#a298d2489b9bf30aa510407afca79a374", null ]
 ];

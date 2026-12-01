@@ -1,6 +1,6 @@
 var a28871 =
 [
-    [ "CheckCast", "df/d04/a28871.html#a477dc7a1b91ec0d9c45f249b7b3971ab", null ],
-    [ "PrepareSpellScript", "df/d04/a28871.html#aa3c18907c79309a8924a98bce41e27f1", null ],
-    [ "Register", "df/d04/a28871.html#a6eac0b63b0b566b5cba5def85748ace3", null ]
+    [ "npc_locksmith", "df/d04/a28871.html#af959a6395ebc33109405f18f262e4ecb", null ],
+    [ "OnGossipHello", "df/d04/a28871.html#aec977cf39f11a7bc2f13c2bde8e97351", null ],
+    [ "OnGossipSelect", "df/d04/a28871.html#a62ec02e226255ff1f81895391a6494b8", null ]
 ];

@@ -1,5 +1,7 @@
 var a11747 =
 [
-    [ "PacketHandler", "df/d18/a11747.html#a7ca20eda3de42ab35ef45c56f1d6d73e", null ],
-    [ "Call", "df/d18/a11747.html#a42ac77b81d5280c7f1c54991649ab501", null ]
+    [ "QuestGiverQuestFailed", "df/d18/a11747.html#aec524e18a6a0fb666061bd08b17ff9cb", null ],
+    [ "Write", "df/d18/a11747.html#a97d19e4fe5ccc50afaf91d58321d31ec", null ],
+    [ "FailureReason", "df/d18/a11747.html#a5c4d887fd352e97c10a52bb095d8e33d", null ],
+    [ "QuestId", "df/d18/a11747.html#a1c09d090cd3b7fc73becca4f523141f6", null ]
 ];

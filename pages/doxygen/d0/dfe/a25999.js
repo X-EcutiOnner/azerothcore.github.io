@@ -1,7 +1,8 @@
 var a25999 =
 [
-    [ "HandleJump", "d0/dfe/a25999.html#ac70f6d53e85af1ee2591e761e21872db", null ],
-    [ "HandleScriptEffect", "d0/dfe/a25999.html#abdaa3c5356f84429cf6d2e053a3238ff", null ],
-    [ "PrepareSpellScript", "d0/dfe/a25999.html#a7daa7cef660e9f08b8e60c7788783c99", null ],
-    [ "Register", "d0/dfe/a25999.html#a0cbd40958551e0f38850a9fdcd6f0048", null ]
+    [ "OnApply", "d0/dfe/a25999.html#aeec705e572ce6aa870bb5cc048e02e75", null ],
+    [ "OnRemove", "d0/dfe/a25999.html#a38399457b6cb8ebf4c5e457e0590cb1a", null ],
+    [ "PrepareAuraScript", "d0/dfe/a25999.html#a8d0f2113c0212a24e94054f3f1db0ad3", null ],
+    [ "Register", "d0/dfe/a25999.html#a673dc5619a33632ba3d3f1793c5cfdb4", null ],
+    [ "Validate", "d0/dfe/a25999.html#a65722a9826b14dc90cc6df47655d3d6b", null ]
 ];

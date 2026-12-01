@@ -1,11 +1,19 @@
 var a14891 =
 [
-    [ "npc_snowfall_glade_playmate", "de/dc7/a14891.html#aa31b472ad55b240faff4bc2c1ee02ebc", null ],
-    [ "MoveInLineOfSight", "de/dc7/a14891.html#a92143d0bd0eb57b59069ca7a66e16195", null ],
-    [ "Reset", "de/dc7/a14891.html#a89040d9843852b01123e102b49509857", null ],
-    [ "UpdateAI", "de/dc7/a14891.html#a6dedc1cae1e568a792341842e8a922e8", null ],
-    [ "orphanGUID", "de/dc7/a14891.html#ad9bdbee8ec178b0a6c7ff125dc698279", null ],
-    [ "phase", "de/dc7/a14891.html#a9a5b2348313063bc389b99158fc72e3f", null ],
-    [ "playerGUID", "de/dc7/a14891.html#a4ca4198fdbf3c98291255916ee53c637", null ],
-    [ "timer", "de/dc7/a14891.html#ac3d736f2cd62289b88940e0a6ddcd957", null ]
+    [ "npc_dark_iron_guzzler", "de/dc7/a14891.html#a53ce152d0bf8e727ed0b385bb2293363", null ],
+    [ "AttackStart", "de/dc7/a14891.html#a47295b69eaecf3c001c43a1550dd1a80", null ],
+    [ "DamageTaken", "de/dc7/a14891.html#affd1f78b5c1df26824b08416d6bd03a1", null ],
+    [ "FindNextKeg", "de/dc7/a14891.html#ac063799097f89c09f30bed79151e8ed6", null ],
+    [ "GetTarget", "de/dc7/a14891.html#a076305d37ce348b24b35f7956385e8fc", null ],
+    [ "JustEngagedWith", "de/dc7/a14891.html#ae8142b745e493ab4a77b9df12ea9474d", null ],
+    [ "KilledUnit", "de/dc7/a14891.html#a018513f23158fcd6f929a90cfecfde4c", null ],
+    [ "MoveInLineOfSight", "de/dc7/a14891.html#aaa4df56f1f587029b24626ae1aca552a", null ],
+    [ "MovementInform", "de/dc7/a14891.html#ada6c7f97e25eb545926d6531495bb397", null ],
+    [ "Reset", "de/dc7/a14891.html#af608024d4b41fa218a7baeae9bee72ef", null ],
+    [ "SayText", "de/dc7/a14891.html#a872bdd2e2ff2b72c983658c63d74e2c3", null ],
+    [ "SpellHit", "de/dc7/a14891.html#ae195867416885e570c2c9a4837ac33c1", null ],
+    [ "UpdateAI", "de/dc7/a14891.html#a5decab6f76369ec9ce037dd050898423", null ],
+    [ "attacking", "de/dc7/a14891.html#a18a1d7e61b99819666366c6791154e01", null ],
+    [ "targetGUID", "de/dc7/a14891.html#a620df1502373954020a910853cb6dd3a", null ],
+    [ "timer", "de/dc7/a14891.html#a9748d587b61c148a27be690a6354473f", null ]
 ];

@@ -1,9 +1,8 @@
 var a09875 =
 [
-    [ "NearestHostileUnitCheck", "d5/dde/a09875.html#aa1d706a1eb1de6168b568e70008e2d3b", null ],
-    [ "NearestHostileUnitCheck", "d5/dde/a09875.html#a2fe620370289850eb0362823de2072d1", null ],
-    [ "operator()", "d5/dde/a09875.html#a04c85a77d660bbc74279d1062dabc375", null ],
-    [ "i_playerOnly", "d5/dde/a09875.html#a64c5fce466521a6d6d78eeda0708d65e", null ],
-    [ "m_range", "d5/dde/a09875.html#a801d56a180e196943cfc2cefb6c5dda5", null ],
-    [ "me", "d5/dde/a09875.html#a67cef25e6f725ea42f0377df34d48495", null ]
+    [ "NearestGameObjectCheck", "d5/dde/a09875.html#aa8ede7ca83cc53cc5b4a8a057f6e8477", null ],
+    [ "NearestGameObjectCheck", "d5/dde/a09875.html#a366ef1710823d1e52eb2df650e60562f", null ],
+    [ "operator()", "d5/dde/a09875.html#a00df56adb5c6459c59b5ae4e0b85f0d3", null ],
+    [ "i_obj", "d5/dde/a09875.html#aeaec0e0f53cb870e1f0a93f8b05b74bc", null ],
+    [ "i_range", "d5/dde/a09875.html#a92fc9a7ac2995ad962173ae3a794e825", null ]
 ];

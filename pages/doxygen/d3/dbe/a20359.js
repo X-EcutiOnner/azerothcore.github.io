@@ -1,6 +1,8 @@
 var a20359 =
 [
-    [ "npc_pool_of_tar", "d3/dbe/a20359.html#a03de46dfa133992d094ab607a49b7236", null ],
-    [ "DamageTaken", "d3/dbe/a20359.html#ac72ad742cb16e27abf25fe0e88408315", null ],
-    [ "SpellHit", "d3/dbe/a20359.html#a61886862df88b41bf0c6959c9a564cea", null ]
+    [ "npc_auriaya_sanctum_sentry", "d3/dbe/a20359.html#ae5ed159c476c8b4569de7e2730edf447", null ],
+    [ "JustDied", "d3/dbe/a20359.html#a553aa98a00fd8999578d71911f231bb2", null ],
+    [ "JustEngagedWith", "d3/dbe/a20359.html#a5475b653a9c1fa78f2fcab8abed00863", null ],
+    [ "Reset", "d3/dbe/a20359.html#a540cb8f5c53c3648d49ec88efed8a43d", null ],
+    [ "UpdateAI", "d3/dbe/a20359.html#a93ed6a0205a042ef1fc065fc6cfd94ee", null ]
 ];

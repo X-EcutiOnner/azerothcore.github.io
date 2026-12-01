@@ -1,10 +1,8 @@
 var a27043 =
 [
-    [ "CalculateAmount", "db/de8/a27043.html#a5d4549ac73b46382c1beddbb65257ad0", null ],
-    [ "CheckDropCharge", "db/de8/a27043.html#a69bcdbce43cee47873a2ba54ff03d928", null ],
-    [ "HandleUpdateSpellclick", "db/de8/a27043.html#a89956d7f3a6404d5b60e46034867c82c", null ],
-    [ "InitializeAmount", "db/de8/a27043.html#a4b0656e78d748d974d6d77a43cfa7910", null ],
-    [ "PrepareAuraScript", "db/de8/a27043.html#a7cbdc79c63306a8fcfcc06180998a290", null ],
-    [ "Register", "db/de8/a27043.html#a2252719e6ea995b85b7b0c5ecb6a26d3", null ],
-    [ "_remainingAmount", "db/de8/a27043.html#aa9a60ff01b89cb7c800d068e92c00ce3", null ]
+    [ "CheckProc", "db/de8/a27043.html#a14978c8908b7a928459c2f6ef9adfac2", null ],
+    [ "HandleProc", "db/de8/a27043.html#ac888d49403a03aaf9a37432c3c119241", null ],
+    [ "PrepareAuraScript", "db/de8/a27043.html#ab63e1f31dbc34dd2f44a6771631a2330", null ],
+    [ "Register", "db/de8/a27043.html#ad88268da8fae421f76a5e644aae6b296", null ],
+    [ "Validate", "db/de8/a27043.html#a0cdb80ee885922a9a38c0e2bea4d33af", null ]
 ];

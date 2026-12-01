@@ -1,6 +1,6 @@
 var a24247 =
 [
-    [ "go_magtheridons_head", "d0/dac/a24247.html#af5816b083f1856196bec7a75f0a995f3", null ],
-    [ "InitializeAI", "d0/dac/a24247.html#a84fd97c0dfc2826a0b7795a9fbd70cd5", null ],
-    [ "OnStateChanged", "d0/dac/a24247.html#a28682d161074b71e1f2d70236ff2b897", null ]
+    [ "instance_mechanar_InstanceMapScript", "de/d15/a24251.html", "de/d15/a24251" ],
+    [ "instance_mechanar", "d0/dac/a24247.html#ab31a66a0eb8b9ac6f79af479528ff4fd", null ],
+    [ "GetInstanceScript", "d0/dac/a24247.html#ae8e9810a9bfd6b0ec256dd6a288392ed", null ]
 ];

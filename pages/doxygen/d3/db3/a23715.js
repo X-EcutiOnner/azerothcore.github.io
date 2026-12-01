@@ -1,5 +1,6 @@
 var a23715 =
 [
-    [ "go_broggok_lever", "d3/db3/a23715.html#af91c2e283c357d2f38c9932dcfb5c375", null ],
-    [ "OnGossipHello", "d3/db3/a23715.html#af00fe1da1cfa40dc3ece286cef45090c", null ]
+    [ "HandleScript", "d3/db3/a23715.html#ae45f8a366c1594d3723b83ee6e006957", null ],
+    [ "PrepareSpellScript", "d3/db3/a23715.html#a217953fda43e2c3abdd0d24ddbabc75d", null ],
+    [ "Register", "d3/db3/a23715.html#a6b9e449a64747f0a5715424295b1c30f", null ]
 ];

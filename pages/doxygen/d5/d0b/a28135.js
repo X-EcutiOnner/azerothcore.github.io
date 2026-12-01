@@ -1,7 +1,7 @@
 var a28135 =
 [
-    [ "HandleProc", "d5/d0b/a28135.html#a39a69b837c5844d345f5a311f5760bf6", null ],
-    [ "PrepareAuraScript", "d5/d0b/a28135.html#a673557238631dbca8954f516718f0eb2", null ],
-    [ "Register", "d5/d0b/a28135.html#aa9f71fd65dd63f66a7ff3c7757174e67", null ],
-    [ "Validate", "d5/d0b/a28135.html#aedf17c34772c0e2030388fc9b17aec38", null ]
+    [ "HandleApplyAura", "d5/d0b/a28135.html#ae364ff4048a2f59eadecd6934c7a0e13", null ],
+    [ "PrepareSpellScript", "d5/d0b/a28135.html#adf09900347264bc341884092ea0fee40", null ],
+    [ "Register", "d5/d0b/a28135.html#ac56484d4048817a164963e519a97d137", null ],
+    [ "Validate", "d5/d0b/a28135.html#ac028c0faf659fb74b2ffa5f85f58f8d1", null ]
 ];

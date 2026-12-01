@@ -1,6 +1,6 @@
 var a24035 =
 [
-    [ "HandleScriptEffect", "d9/d09/a24035.html#acfe80e22e6c78dba50155f7f20c0678b", null ],
-    [ "PrepareSpellScript", "d9/d09/a24035.html#a17cb5f874343bd40c6aafaf9d627b047", null ],
-    [ "Register", "d9/d09/a24035.html#a4bb5cfd2cc8503b3a840fc68624a33c1", null ]
+    [ "instance_arcatraz_InstanceMapScript", "d1/d2b/a24039.html", "d1/d2b/a24039" ],
+    [ "instance_arcatraz", "d9/d09/a24035.html#a6fc8860651573353b54fd26bddea32aa", null ],
+    [ "GetInstanceScript", "d9/d09/a24035.html#ad3f78e41ef2c96443ed3bd1ba4ab55bb", null ]
 ];

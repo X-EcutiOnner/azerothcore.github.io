@@ -1,6 +1,7 @@
 var a22343 =
 [
-    [ "PrepareSpellScript", "da/d30/a22343.html#aa26d34552b04dca1db32390e769ff4dc", null ],
-    [ "RecalculateDamage", "da/d30/a22343.html#a1b3458fc865d320050fae1ffeb4c7b5d", null ],
-    [ "Register", "da/d30/a22343.html#a58d28dea272b1237cf60efb45d67765d", null ]
+    [ "GetSeatNumber", "da/d30/a22343.html#a8e18a10196667fd3dfba58d16fa281b9", null ],
+    [ "HandleDummy", "da/d30/a22343.html#ac5945381452559e1d5655f5345bdeff3", null ],
+    [ "PrepareSpellScript", "da/d30/a22343.html#aad375c0d3d1f0352cbda6a23cfb61272", null ],
+    [ "Register", "da/d30/a22343.html#aad1cb82fdcd170f5a43f5007ebaadf2e", null ]
 ];

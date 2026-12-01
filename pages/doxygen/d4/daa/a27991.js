@@ -1,7 +1,7 @@
 var a27991 =
 [
-    [ "HandleProc", "d4/daa/a27991.html#a28f109c403d3bb46dd4f9c18057cfcd9", null ],
-    [ "PrepareAuraScript", "d4/daa/a27991.html#a0eb7295583f2c45c88ae266d66813b5b", null ],
-    [ "Register", "d4/daa/a27991.html#ab8848a011ec8397bc5712ced54e09432", null ],
-    [ "Validate", "d4/daa/a27991.html#ae35703b7d676fde170241dd64c3c5411", null ]
+    [ "HandleScriptEffect", "d4/daa/a27991.html#a328c1ba6ccd98e25e477a3f784cb47ff", null ],
+    [ "PrepareSpellScript", "d4/daa/a27991.html#aa211032991d8fd11d574cb364533a515", null ],
+    [ "Register", "d4/daa/a27991.html#a13315f197f2e6975dca00b53cbc599d2", null ],
+    [ "Validate", "d4/daa/a27991.html#a3b752f07631223199ed7ac404ed1afed", null ]
 ];

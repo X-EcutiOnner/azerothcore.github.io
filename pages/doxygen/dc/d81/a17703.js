@@ -1,7 +1,7 @@
 var a17703 =
 [
-    [ "HandleDummy", "dc/d81/a17703.html#a367f4ebd296aa0fd54ff9ef6185a1c92", null ],
-    [ "PrepareSpellScript", "dc/d81/a17703.html#ab6e33bf137a54c9cd792aefb0ecd2ef1", null ],
-    [ "Register", "dc/d81/a17703.html#a371073fb37337719115242fc8758026f", null ],
-    [ "Validate", "dc/d81/a17703.html#ad5df08da54defc89a7a552c39de089c3", null ]
+    [ "HandleEffectPeriodic", "dc/d81/a17703.html#a4802c810efd7dd8a9954845366398e7f", null ],
+    [ "PrepareAuraScript", "dc/d81/a17703.html#a008166d25e7a278507e953325f40ccd5", null ],
+    [ "Register", "dc/d81/a17703.html#ac239d0f42eea59b63c3d31ed275846ea", null ],
+    [ "Validate", "dc/d81/a17703.html#a3fc78060f881262c59151b6eb6a943f8", null ]
 ];

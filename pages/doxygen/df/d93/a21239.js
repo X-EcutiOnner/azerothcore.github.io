@@ -1,7 +1,9 @@
 var a21239 =
 [
-    [ "OnApply", "df/d93/a21239.html#a458871e0d2c1969a91ce9474b3ad87d0", null ],
-    [ "PrepareAuraScript", "df/d93/a21239.html#a3a6b71d35bfcf681c98bb3bb4331e91c", null ],
-    [ "Register", "df/d93/a21239.html#a4d6bb68d17bbc1b10d828b1d70155f65", null ],
-    [ "Validate", "df/d93/a21239.html#a1ffe527d33de10a7dc8431311f4d738e", null ]
+    [ "HandleOnEffectApply", "df/d93/a21239.html#a3e35c98bd5867bbb6c77b16d89ab74a9", null ],
+    [ "OnPeriodic", "df/d93/a21239.html#a49ad44eba19416743bd26252d1b40d71", null ],
+    [ "PrepareAuraScript", "df/d93/a21239.html#ae0c475babb67cebb245d6d85b50cd694", null ],
+    [ "Register", "df/d93/a21239.html#af56875f1bb85d5524841a5bbb399d7d4", null ],
+    [ "Validate", "df/d93/a21239.html#ab383a0a207aa78b7efcd400765ad0838", null ],
+    [ "_targetGUID", "df/d93/a21239.html#a9e7c6087b1c7ce3c32be661da037f1e0", null ]
 ];

@@ -1,7 +1,10 @@
 var a24039 =
 [
-    [ "HandleEffect", "d1/d2b/a24039.html#ac0fb38f62cc9a41eb70b2ca951f9d1dc", null ],
-    [ "PrepareSpellScript", "d1/d2b/a24039.html#abbbffa0a53dc2a55df5e7b17a7f4d38f", null ],
-    [ "Register", "d1/d2b/a24039.html#ac406946bb793125d49006e3a877c9638", null ],
-    [ "SelectTarget", "d1/d2b/a24039.html#ac36f3d88a0ef8ccaee5bac17bffcaf49", null ]
+    [ "instance_arcatraz_InstanceMapScript", "d1/d2b/a24039.html#a4c6594eb7fa1f7213c89ea5af6c70ae0", null ],
+    [ "GetGuidData", "d1/d2b/a24039.html#aa4bedf168359eaf5332476a6de99c830", null ],
+    [ "OnGameObjectCreate", "d1/d2b/a24039.html#ad8c84d90b85db5717b6a37fc2343e0aa", null ],
+    [ "SetBossState", "d1/d2b/a24039.html#a2937e4ea47af542a476bd3399ecc7233", null ],
+    [ "SetData", "d1/d2b/a24039.html#aca09d4856d5c3e1831ea8753a50a3b71", null ],
+    [ "StasisPodGUIDs", "d1/d2b/a24039.html#a1fb9824baee2d8d83e030da307f21fc3", null ],
+    [ "WardensShieldGUID", "d1/d2b/a24039.html#a3cbff5742e05f6cf0544807bce64b1d0", null ]
 ];

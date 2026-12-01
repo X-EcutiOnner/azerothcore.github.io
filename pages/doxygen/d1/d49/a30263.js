@@ -1,7 +1,5 @@
 var a30263 =
 [
-    [ "asyncId", "d1/d49/a30263.html#afd18849875b4562e4a532903676ce25d", null ],
-    [ "flags", "d1/d49/a30263.html#a9b9c3cec4acbd87911aa047dd52ae443", null ],
-    [ "offsMCNK", "d1/d49/a30263.html#a063c5dc62c44038e882340221bf8228a", null ],
-    [ "size", "d1/d49/a30263.html#a47a5eeb595d53de009651ae02d2b416d", null ]
+    [ "aura", "d1/d49/a30263.html#a6a57282648f4792e6dfaf4c892be90eb", null ],
+    [ "effect", "d1/d49/a30263.html#a24ce38279cb514bab8ef9924d93b5dfc", null ]
 ];

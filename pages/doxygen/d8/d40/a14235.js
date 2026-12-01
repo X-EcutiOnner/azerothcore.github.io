@@ -1,7 +1,8 @@
 var a14235 =
 [
-    [ "HandleScriptEffect", "d8/d40/a14235.html#a2ac898d186e755fbf3b3ae8812e8e579", null ],
-    [ "PrepareSpellScript", "d8/d40/a14235.html#ac3ee8d5d585eea8cbcd5e61c34c71fa5", null ],
-    [ "Register", "d8/d40/a14235.html#a99b753e49d18109e8c9c3ac7e616ce2c", null ],
-    [ "Validate", "d8/d40/a14235.html#a20f7416465ba1cc04426f24037e8074e", null ]
+    [ "npc_king_magni_bronzebeard", "d8/d40/a14235.html#af100ccf11c9d266be439318519280a9a", null ],
+    [ "JustDied", "d8/d40/a14235.html#a3323285cc5c4cee9df001e83584b8114", null ],
+    [ "JustEngagedWith", "d8/d40/a14235.html#a8c92169605d30c82f4699ff2b29101a6", null ],
+    [ "sQuestReward", "d8/d40/a14235.html#a00ce312eb3dea4993919aa53fb37a521", null ],
+    [ "UpdateAI", "d8/d40/a14235.html#ad23891becf07d991c5ffc4f89719fa04", null ]
 ];

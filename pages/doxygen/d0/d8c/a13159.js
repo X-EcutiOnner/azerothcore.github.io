@@ -1,7 +1,7 @@
 var a13159 =
 [
-    [ "HandleHit", "d0/d8c/a13159.html#a87777dce0e2bf1deba600b3ae7ce6b9c", null ],
-    [ "Load", "d0/d8c/a13159.html#ab61b4076aab18c0a6593c234209a2c1d", null ],
-    [ "PrepareSpellScript", "d0/d8c/a13159.html#a9fb8d980381264a2ef645f2e620abd21", null ],
-    [ "Register", "d0/d8c/a13159.html#a4998015873f0e0ca768c20b0f95fda90", null ]
+    [ "HandleDummy", "d0/d8c/a13159.html#a7fca477ef5c86d543cd59571ad8dc7de", null ],
+    [ "PrepareSpellScript", "d0/d8c/a13159.html#a6ec124990f202af0c6063c285bf04d88", null ],
+    [ "Register", "d0/d8c/a13159.html#a5adf9f0bbe5b72c4c22f569086582f0f", null ],
+    [ "Validate", "d0/d8c/a13159.html#ae35efa08f507aac5b72166a216d01870", null ]
 ];

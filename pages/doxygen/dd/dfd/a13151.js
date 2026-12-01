@@ -1,8 +1,7 @@
 var a13151 =
 [
-    [ "MajordomoAddData", "dd/dfd/a13151.html#aa068ada34e1275cbf97b21f74dfd2881", null ],
-    [ "MajordomoAddData", "dd/dfd/a13151.html#a9b8cc2b43ffbf268e470169e00e66671", null ],
-    [ "creatureEntry", "dd/dfd/a13151.html#ae3a0444e88158123f4d6359328e89a1d", null ],
-    [ "guid", "dd/dfd/a13151.html#a2f2b0aaace557361a21d1072f36933dc", null ],
-    [ "spawnPos", "dd/dfd/a13151.html#a31f8d24efb19c2d0e697f35b911e3237", null ]
+    [ "HandlePeriodic", "dd/dfd/a13151.html#ac2196cc9de34e286581d44d147fe9d04", null ],
+    [ "PrepareAuraScript", "dd/dfd/a13151.html#a149c974371f23268d2d929b483637b14", null ],
+    [ "Register", "dd/dfd/a13151.html#a6a2f42867a7082d2b8406c651d5dc484", null ],
+    [ "Validate", "dd/dfd/a13151.html#ab77b8a7dca3dc9bbd20cdb498d1d317e", null ]
 ];

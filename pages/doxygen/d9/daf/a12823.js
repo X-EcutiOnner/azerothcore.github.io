@@ -1,6 +1,5 @@
 var a12823 =
 [
-    [ "boss_hedrum", "d9/daf/a12823.html#adf610c943b7644aa2805934f54571492", null ],
-    [ "JustEngagedWith", "d9/daf/a12823.html#a18dd15e991417b68569b5a0e93499c0f", null ],
-    [ "UpdateAI", "d9/daf/a12823.html#a4af57f4f6d8bdaf1017788f343b5439d", null ]
+    [ "npcEntry", "d9/daf/a12823.html#a866b12ea5416f36c36bbea1a35a6a490", null ],
+    [ "spellId", "d9/daf/a12823.html#a8c2fd26e0e9de5f9292c8b993ba9f9be", null ]
 ];

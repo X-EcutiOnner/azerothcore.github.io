@@ -1,7 +1,8 @@
 var a09947 =
 [
-    [ "AllWorldObjectsInRange", "d7/dd6/a09947.html#a63f46d510df0fa3153d4b3325676a468", null ],
-    [ "operator()", "d7/dd6/a09947.html#a2cf23c24df93b5f7f29163b32e965a94", null ],
-    [ "m_fRange", "d7/dd6/a09947.html#a6afe3ef05369dce8ee205db219f97846", null ],
-    [ "m_pObject", "d7/dd6/a09947.html#ae7dde7b946d8affb79cb2d4c58eedbed", null ]
+    [ "CallOfHelpCreatureInRangeDo", "d7/dd6/a09947.html#a6ff932341f415b659d486e63cbeb5fe4", null ],
+    [ "operator()", "d7/dd6/a09947.html#a06eb5dd0f8969c20ca1234e01ae15377", null ],
+    [ "i_enemy", "d7/dd6/a09947.html#a8e2e259c0159fd9418777787e4c68ccd", null ],
+    [ "i_funit", "d7/dd6/a09947.html#aff1768cd844e4e23821cf78f9d360e06", null ],
+    [ "i_range", "d7/dd6/a09947.html#ab0544cf93f94766701b72dbb6b3b55c1", null ]
 ];

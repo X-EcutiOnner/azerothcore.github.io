@@ -1,7 +1,7 @@
 var a27391 =
 [
-    [ "HandleDummy", "db/d25/a27391.html#a2ea424e6c740305340001b1c09bfec91", null ],
-    [ "PrepareSpellScript", "db/d25/a27391.html#afe722c970155b47eac94bb9861a4eb46", null ],
-    [ "Register", "db/d25/a27391.html#a2c2b96f1c00da9884ec9d01fe897c8c1", null ],
-    [ "Validate", "db/d25/a27391.html#ac5f782da8b5e387c31e048759baf3e16", null ]
+    [ "HandleDummy", "db/d25/a27391.html#a123ddc812fb358b7517eba60d1f90eba", null ],
+    [ "Load", "db/d25/a27391.html#a64ca188f58b4f34827f03ae2878deef0", null ],
+    [ "PrepareSpellScript", "db/d25/a27391.html#a7068dd9e6f7838d9ad7023c2d61482cc", null ],
+    [ "Register", "db/d25/a27391.html#aff7ea1c5c569022ece56ecdb3f434723", null ]
 ];

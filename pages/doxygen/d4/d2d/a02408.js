@@ -1,6 +1,5 @@
 var a02408 =
 [
-    [ "WorldPackets::Packet", "df/d0a/a11037.html", "df/d0a/a11037" ],
-    [ "WorldPackets::ServerPacket", "db/d3b/a11041.html", "db/d3b/a11041" ],
-    [ "WorldPackets::ClientPacket", "d4/dcb/a11045.html", "d4/dcb/a11045" ]
+    [ "WorldPackets::LFG::LFGJoin", "dc/d96/a11519.html", "dc/d96/a11519" ],
+    [ "WorldPackets::LFG::LFGLeave", "d7/d61/a11523.html", "d7/d61/a11523" ]
 ];

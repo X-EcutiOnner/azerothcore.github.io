@@ -1,14 +1,7 @@
 var a20287 =
 [
-    [ "boss_auriaya", "d8/d77/a20287.html#a2d946ada185a29bf00dc49d28089e64e", null ],
-    [ "DespawnFormationMembers", "d8/d77/a20287.html#a46dcb873d4101174687b4189d0494403", null ],
-    [ "DoAction", "d8/d77/a20287.html#aa58503020e3382e0c541047b233945a7", null ],
-    [ "ExecuteEvent", "d8/d77/a20287.html#ad8623f7f0dcda5532893c966cb216fc0", null ],
-    [ "GetData", "d8/d77/a20287.html#a44781b758392f8f519b9684617757620", null ],
-    [ "JustDied", "d8/d77/a20287.html#aa68d15f57a1ef545572f6d14a0541f4f", null ],
-    [ "JustEngagedWith", "d8/d77/a20287.html#ac80d7bbc334e20df9e85540556b8714e", null ],
-    [ "KilledUnit", "d8/d77/a20287.html#a6a3d2a4c2ae460da8db6b92b85bed45f", null ],
-    [ "Reset", "d8/d77/a20287.html#a4e2d1f982b2d5cb34ec8f77f869e8bad", null ],
-    [ "_feralDied", "d8/d77/a20287.html#a6e9a34f197964061752d7fd8283b1bf0", null ],
-    [ "_nineLives", "d8/d77/a20287.html#a26d80573eda1aa1005e1bc5453c182af", null ]
+    [ "HandleDummyEffect", "d8/d77/a20287.html#ae95c1ce60db79c360e9c1431f27705cb", null ],
+    [ "PrepareSpellScript", "d8/d77/a20287.html#a84a4f52928873e58b1fc49e783c5083a", null ],
+    [ "Register", "d8/d77/a20287.html#a90c00bcb1768d696addab407425e406a", null ],
+    [ "SelectTarget", "d8/d77/a20287.html#a2e7a7c05a30ae1e0c5aa14dc2af19345", null ]
 ];

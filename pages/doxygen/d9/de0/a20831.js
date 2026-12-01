@@ -1,5 +1,6 @@
 var a20831 =
 [
-    [ "achievement_mimiron_set_up_us_the_bomb_11", "d9/de0/a20831.html#a5d8980111e029b4c9311737f3985ab61", null ],
-    [ "OnCheck", "d9/de0/a20831.html#a7682a7f2f4417dcf75ec58e34e4fd6bc", null ]
+    [ "HandleDamage", "d9/de0/a20831.html#af2578478e83eb2f6c2de32a692e9be91", null ],
+    [ "PrepareSpellScript", "d9/de0/a20831.html#a4ff1ab3534ea70b07b3a570afcb046fd", null ],
+    [ "Register", "d9/de0/a20831.html#a3ad00520c380e36dbb3531df0b5cc864", null ]
 ];

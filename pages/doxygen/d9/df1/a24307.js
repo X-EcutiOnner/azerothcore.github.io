@@ -1,7 +1,6 @@
 var a24307 =
 [
-    [ "npc_maxx_a_million_escortAI", "da/df0/a24311.html", "da/df0/a24311" ],
-    [ "npc_maxx_a_million_escort", "d9/df1/a24307.html#a958a88b495594dd8e14919d950ac917a", null ],
-    [ "GetAI", "d9/df1/a24307.html#af79619087908d442f503e0b0d633937d", null ],
-    [ "OnQuestAccept", "d9/df1/a24307.html#aa9a3c655ed09b1264afd8e9ca6965bf5", null ]
+    [ "npc_oscillating_frequency_scanner_master_bunnyAI", "da/df0/a24311.html", "da/df0/a24311" ],
+    [ "npc_oscillating_frequency_scanner_master_bunny", "d9/df1/a24307.html#a8ae11cadbd5e883bf12f8f5201700b4e", null ],
+    [ "GetAI", "d9/df1/a24307.html#a60d55e2eda4484ceea4e475ac8653977", null ]
 ];

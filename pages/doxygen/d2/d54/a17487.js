@@ -1,8 +1,11 @@
 var a17487 =
 [
-    [ "npc_hor_lumbering_abomination", "d2/d54/a17487.html#a08ae4bc9025a4bfbe91d39d256e34060", null ],
-    [ "JustDied", "d2/d54/a17487.html#ae8fca8b5f86fe5cba1b4de2aaac6cf61", null ],
-    [ "JustEngagedWith", "d2/d54/a17487.html#a5380771abba095749e1e0b30fe070a73", null ],
-    [ "Reset", "d2/d54/a17487.html#afd56b698fac5f7f13e718d645608213f", null ],
-    [ "UpdateAI", "d2/d54/a17487.html#a79e99c86f54a4fc7cbcf98e2a08e62ed", null ]
+    [ "npc_phantom_mage", "d2/d54/a17487.html#a96702110e1bd587aaa88a076773cac72", null ],
+    [ "AttackStart", "d2/d54/a17487.html#a79170c6d6aa434d291e50cd2153ee25a", null ],
+    [ "DoAction", "d2/d54/a17487.html#a8adf87e600eeab3678f369ab48b73927", null ],
+    [ "EnterEvadeMode", "d2/d54/a17487.html#a270f664ad9545f672405d051d1a8932a", null ],
+    [ "JustDied", "d2/d54/a17487.html#a9728d3deb8c8ef6ab82b76f79de20732", null ],
+    [ "JustEngagedWith", "d2/d54/a17487.html#a4cd8e7ba55317eb6ed2e0a7fbbebc80a", null ],
+    [ "Reset", "d2/d54/a17487.html#a3900181fe1328a3450e2e71bf30abbd7", null ],
+    [ "UpdateAI", "d2/d54/a17487.html#a919416fd6b52060e271e79afaaf14085", null ]
 ];

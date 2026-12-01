@@ -1,7 +1,6 @@
 var a26159 =
 [
-    [ "HandleDummy", "dc/d3a/a26159.html#a7a8016e1403caa0432242c5c3240f107", null ],
-    [ "PrepareSpellScript", "dc/d3a/a26159.html#ae2d2de36cceb037006eb4126f8e1778c", null ],
-    [ "Register", "dc/d3a/a26159.html#abd09f5df3f31af619f24214f90791a53", null ],
-    [ "Validate", "dc/d3a/a26159.html#ab14aedfdb61d54334f60e57968fcf081", null ]
+    [ "HandleScriptEffect", "dc/d3a/a26159.html#a94bbfc928beab8c8f27d84d1c9ab1558", null ],
+    [ "PrepareSpellScript", "dc/d3a/a26159.html#a479832175a4c77ce0c0a2f3d3f98f08c", null ],
+    [ "Register", "dc/d3a/a26159.html#aff9efad03d94958c29c84ea3c0d19fdb", null ]
 ];

@@ -1,6 +1,7 @@
 var a17587 =
 [
-    [ "npc_pos_tyrannus_eventsAI", "d5/d59/a17591.html", "d5/d59/a17591" ],
-    [ "npc_pos_tyrannus_events", "d5/d06/a17587.html#a9e61db8b2b30e86fc5e554b3f4d51b7c", null ],
-    [ "GetAI", "d5/d06/a17587.html#ae5863e99d77815de71c1774e908b3f65", null ]
+    [ "boss_krickAI", "d5/d06/a17587.html#ac085bae551fd4d9e48b05481a86cca9f", null ],
+    [ "DoAction", "d5/d06/a17587.html#ac26bb01b594c4b3af31bd34b773c040a", null ],
+    [ "UpdateAI", "d5/d06/a17587.html#aea8dd89c8e4de1bebd94a26ead852119", null ],
+    [ "_instance", "d5/d06/a17587.html#a616f36a7dfc881e50f175496e34125f7", null ]
 ];

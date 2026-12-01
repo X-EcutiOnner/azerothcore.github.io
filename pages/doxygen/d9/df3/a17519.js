@@ -1,9 +1,19 @@
 var a17519 =
 [
-    [ "FilterTargets", "d9/df3/a17519.html#aefebf504286394cf3caffa566543e4a4", null ],
-    [ "FilterTargetsNext", "d9/df3/a17519.html#a356b6ace97d07df22a232d2287072b5e", null ],
-    [ "PrepareSpellScript", "d9/df3/a17519.html#a893e0eb620e19909b2f2a715ea946f6b", null ],
-    [ "Register", "d9/df3/a17519.html#a962651920a94190f4864a3b1c7fcd1d3", null ],
-    [ "Unload", "d9/df3/a17519.html#a6adc9b6ca86da6cd9465fa0da150dcca", null ],
-    [ "targetList", "d9/df3/a17519.html#a3c839185938e0b67b97f652d1d15e213", null ]
+    [ "npc_hor_lich_king", "d9/df3/a17519.html#a2d062432ca688b498c99b1a404939482", null ],
+    [ "DoAction", "d9/df3/a17519.html#ad6c3d39fa2762b82af94c75cb13e5293", null ],
+    [ "JustSummoned", "d9/df3/a17519.html#a616641dc2e0f46d3f0a86edc87a9a301", null ],
+    [ "MovementInform", "d9/df3/a17519.html#ae7f41d3aaa28699aee477dfada1a962f", null ],
+    [ "Reset", "d9/df3/a17519.html#a5c9512ccad51c881c9e8759341fd9d14", null ],
+    [ "SpellHitTarget", "d9/df3/a17519.html#a44b63fa387d05676c992cc100fb92806", null ],
+    [ "SummonedCreatureDespawn", "d9/df3/a17519.html#ac261de86ded5c319226867dfc3a5f42f", null ],
+    [ "SummonedCreatureDies", "d9/df3/a17519.html#a56b91c8d991778306bfea3702d94f1e7", null ],
+    [ "UpdateAI", "d9/df3/a17519.html#a0b5247d0e23ede8b867343803cec9774", null ],
+    [ "WallCompleted", "d9/df3/a17519.html#ad668e38cc7c651700686665d088d3a1d", null ],
+    [ "currentWall", "d9/df3/a17519.html#a5bac2be147e9725b68f56f056a341442", null ],
+    [ "div2", "d9/df3/a17519.html#af656d33ad0117378a75551d54d2a376f", null ],
+    [ "events", "d9/df3/a17519.html#acab01caba2cf66c21fe8a164f77491f1", null ],
+    [ "instance", "d9/df3/a17519.html#acaf28a6ecc646d551795bcb10d803923", null ],
+    [ "summons", "d9/df3/a17519.html#ad7c511cfa480c3b6801b63e63c0013c6", null ],
+    [ "summonsCount", "d9/df3/a17519.html#aa2e468e58f92cbdf7377805d5711c45e", null ]
 ];

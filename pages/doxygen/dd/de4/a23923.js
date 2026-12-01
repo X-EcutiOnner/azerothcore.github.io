@@ -1,10 +1,20 @@
 var a23923 =
 [
-    [ "instance_arcatraz_InstanceMapScript", "dd/de4/a23923.html#a4c6594eb7fa1f7213c89ea5af6c70ae0", null ],
-    [ "GetGuidData", "dd/de4/a23923.html#aa4bedf168359eaf5332476a6de99c830", null ],
-    [ "OnGameObjectCreate", "dd/de4/a23923.html#ad8c84d90b85db5717b6a37fc2343e0aa", null ],
-    [ "SetBossState", "dd/de4/a23923.html#a2937e4ea47af542a476bd3399ecc7233", null ],
-    [ "SetData", "dd/de4/a23923.html#aca09d4856d5c3e1831ea8753a50a3b71", null ],
-    [ "StasisPodGUIDs", "dd/de4/a23923.html#a1fb9824baee2d8d83e030da307f21fc3", null ],
-    [ "WardensShieldGUID", "dd/de4/a23923.html#a3cbff5742e05f6cf0544807bce64b1d0", null ]
+    [ "instance_magtheridons_lair_InstanceMapScript", "dd/de4/a23923.html#a06f7e0f178d45a92f16dc06b68645fba", null ],
+    [ "Initialize", "dd/de4/a23923.html#afa054fb11fe777019baa70f46bfd8212", null ],
+    [ "IsAnyChannelerAlive", "dd/de4/a23923.html#a6cfc7ec365ab5c5d8ec9d257bca59a48", null ],
+    [ "OnCreatureCreate", "dd/de4/a23923.html#aa05f08785d9d62db41e8d29ef55db0d8", null ],
+    [ "OnCreatureEvade", "dd/de4/a23923.html#a3a757de295ca8b11d3bdf5452a859489", null ],
+    [ "OnCreatureRemove", "dd/de4/a23923.html#a727d4d3bfc52391a088e86fef013617c", null ],
+    [ "OnGameObjectCreate", "dd/de4/a23923.html#a020584d79926d170c02655c5e2841127", null ],
+    [ "OnGameObjectRemove", "dd/de4/a23923.html#a9a6ac60b68e2a515e771696c5c88b93d", null ],
+    [ "OnUnitDeath", "dd/de4/a23923.html#a9c5e797960f924ddb60d0730ebd2463c", null ],
+    [ "SetBossState", "dd/de4/a23923.html#a160269f8d4cde5297d5f70a5f8eec2b2", null ],
+    [ "SetData", "dd/de4/a23923.html#a847abafb7b00e9b2cab73a90a16b959e", null ],
+    [ "_burningAbyssalsSet", "dd/de4/a23923.html#a9b616072e8775a10db1c10d0438eb19a", null ],
+    [ "_channelersSet", "dd/de4/a23923.html#a7921231ff7314d1370dffc63e1815e16", null ],
+    [ "_columnSet", "dd/de4/a23923.html#a2593bf88b0aba019a831b3ca6a8e15b9", null ],
+    [ "_cubesSet", "dd/de4/a23923.html#ad59566c515cbea3274d17e483f3b4ef1", null ],
+    [ "_magtheridonGUID", "dd/de4/a23923.html#a03e70ccaf8c23d2c775051320c6c4636", null ],
+    [ "_wardersSet", "dd/de4/a23923.html#a37b2621d50e8a8f0bee3f089dbce88f9", null ]
 ];

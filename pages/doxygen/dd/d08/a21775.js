@@ -1,6 +1,10 @@
 var a21775 =
 [
-    [ "npc_hidden_cultistAI", "d2/d91/a21779.html", "d2/d91/a21779" ],
-    [ "npc_hidden_cultist", "dd/d08/a21775.html#ab455b35fea966360e01fb8975adad989", null ],
-    [ "GetAI", "dd/d08/a21775.html#a4897006d9416f1177b0bc0e41df60293", null ]
+    [ "npc_sinkhole_kill_creditAI", "dd/d08/a21775.html#af2050289be6bc1c47d1ad40fc4bfa313", null ],
+    [ "Reset", "dd/d08/a21775.html#a677990d64d2963ff995d9d8522c5aa81", null ],
+    [ "SpellHit", "dd/d08/a21775.html#a95eaf518fb18b67820d6195cd525b017", null ],
+    [ "UpdateAI", "dd/d08/a21775.html#a75611004a543bece9d3f51914547f2fe", null ],
+    [ "casterGuid", "dd/d08/a21775.html#a147921788b07f5e776e03aaf15049cf0", null ],
+    [ "phase", "dd/d08/a21775.html#aa45455a8d540d6f942c948cf56d11f05", null ],
+    [ "phaseTimer", "dd/d08/a21775.html#aa268004c1eedf086ae8345e0ba10e2ca", null ]
 ];

@@ -1,8 +1,7 @@
 var a24383 =
 [
-    [ "CreatureId", "dd/d9b/a24383.html#a127341c70f8785ceb556b1c11b23f477", null ],
-    [ "SpawnCount", "dd/d9b/a24383.html#ad51fb68e41e04490f658a4c4f62612bd", null ],
-    [ "SpawnTimer", "dd/d9b/a24383.html#aa57ff686c5fde12269e231333d8a8bef", null ],
-    [ "UsedSpawnPoint", "dd/d9b/a24383.html#a2d5f42a6b1a309c8db74febcedf457eb", null ],
-    [ "YellTimer", "dd/d9b/a24383.html#a6346259269af7f2936f959f87288dd69", null ]
+    [ "npc_kurenai_captiveAI", "d5/d7e/a24387.html", "d5/d7e/a24387" ],
+    [ "npc_kurenai_captive", "dd/d9b/a24383.html#ae0e283bfc476f2d9e602158fa8720cdc", null ],
+    [ "GetAI", "dd/d9b/a24383.html#ad6f9abf280ca7c3a1b16f7e4815fb979", null ],
+    [ "OnQuestAccept", "dd/d9b/a24383.html#a5e87cd850d0fc6272d89dd3c7901af5f", null ]
 ];

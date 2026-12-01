@@ -1,6 +1,7 @@
 var a19335 =
 [
-    [ "HandleScript", "d3/d8c/a19335.html#a33f15ecf0c0ff013d03742cb2130f372", null ],
-    [ "PrepareSpellScript", "d3/d8c/a19335.html#ab3a832cf53f4438db0d9e58b89c0ef7f", null ],
-    [ "Register", "d3/d8c/a19335.html#ad0c6d34103244cded41481c745dafe58", null ]
+    [ "OnApply", "d3/d8c/a19335.html#a5f62c11ef96edbf6f2906bd5f41109d5", null ],
+    [ "OnRemove", "d3/d8c/a19335.html#a697a7c76f944b5df956a9de07746b7a9", null ],
+    [ "PrepareAuraScript", "d3/d8c/a19335.html#a338d0fa22368d01fe7523b7cc1acea4b", null ],
+    [ "Register", "d3/d8c/a19335.html#ab915b3ede10526b3e7ccbe33f2568fae", null ]
 ];

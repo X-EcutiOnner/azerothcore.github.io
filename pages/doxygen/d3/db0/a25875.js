@@ -1,6 +1,7 @@
 var a25875 =
 [
-    [ "CheckCast", "d3/db0/a25875.html#a7fa12be149f0cb2202142d7f44cde0a6", null ],
-    [ "PrepareSpellScript", "d3/db0/a25875.html#ad6867dad8bda358bd1479935c80b82e7", null ],
-    [ "Register", "d3/db0/a25875.html#a0ab2f1f2a87db93e54dc883c4e53d7ba", null ]
+    [ "HandleProc", "d3/db0/a25875.html#a8a66eb1c15d8da265deed2c8a8a9cd50", null ],
+    [ "PrepareAuraScript", "d3/db0/a25875.html#aa2fd33ce33d6882292ba8ee588743fd3", null ],
+    [ "Register", "d3/db0/a25875.html#ab09dcc534ebda11da4a2234ee82233a2", null ],
+    [ "Validate", "d3/db0/a25875.html#a33c8ed96d3d4efd8841c10af7b7bf470", null ]
 ];

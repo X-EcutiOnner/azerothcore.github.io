@@ -1,6 +1,8 @@
 var a21083 =
 [
-    [ "x", "d7/dd1/a21083.html#ae4223168378b602a0a96dbb424a22be4", null ],
-    [ "y", "d7/dd1/a21083.html#a30f361d8104e4de44541d75945105963", null ],
-    [ "z", "d7/dd1/a21083.html#ae68a79519c35302b89976ac29bb77e26", null ]
+    [ "npc_life_spark", "d7/dd1/a21083.html#a76bbbdc610dbc433007930c7a45d03be", null ],
+    [ "JustEngagedWith", "d7/dd1/a21083.html#af4111bf747f0d5c510f72f32d42f90e3", null ],
+    [ "Reset", "d7/dd1/a21083.html#a3c5b0ee2fac3bc444cc3c58e70284b72", null ],
+    [ "UpdateAI", "d7/dd1/a21083.html#a3dffda7a220e41302b928f55995d4dce", null ],
+    [ "_scheduler", "d7/dd1/a21083.html#a7e77d71508031a75655db8aaa34d0f9d", null ]
 ];

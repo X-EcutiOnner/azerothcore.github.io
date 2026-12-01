@@ -1,6 +1,7 @@
 var a24287 =
 [
-    [ "npc_commander_dawnforgeAI", "d6/d33/a24291.html", "d6/d33/a24291" ],
-    [ "npc_commander_dawnforge", "df/d9c/a24287.html#ab4d430725f68f906e9c8def66b1d6646", null ],
-    [ "GetAI", "df/d9c/a24287.html#a6089b087b7c3b18659e23c677814318b", null ]
+    [ "npc_daranelleAI", "df/d9c/a24287.html#a49eeff6e0aea079a0375a92074227d12", null ],
+    [ "JustEngagedWith", "df/d9c/a24287.html#aeff39dfd84986186057cdaf7632eed4f", null ],
+    [ "MoveInLineOfSight", "df/d9c/a24287.html#a353e27c1485b88f0751a64260898d35b", null ],
+    [ "Reset", "df/d9c/a24287.html#a33b2fbec775257e3ba0bebe37fb86349", null ]
 ];

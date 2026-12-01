@@ -1,5 +1,6 @@
 var a28175 =
 [
-    [ "achievement_sickly_gazelle", "d2/d5e/a28175.html#abb613cb222c727923c4c5ce843db3a5f", null ],
-    [ "OnCheck", "d2/d5e/a28175.html#a5a4fcd30c92c10a9c0fb8fc1372f3857", null ]
+    [ "HandleDummy", "d2/d5e/a28175.html#a68a86f7f86324336dc837622e01fa6af", null ],
+    [ "PrepareSpellScript", "d2/d5e/a28175.html#a8c0a4b3b96a93b6977c2d3077fdfff1d", null ],
+    [ "Register", "d2/d5e/a28175.html#ad168c9164d1edd23abfbf05141b96de4", null ]
 ];

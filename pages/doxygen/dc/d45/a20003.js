@@ -1,7 +1,6 @@
 var a20003 =
 [
-    [ "HandleProc", "dc/d45/a20003.html#adb7714eca4c317ab76db0ecbc813669e", null ],
-    [ "PrepareAuraScript", "dc/d45/a20003.html#a70f2c5c4656abb4798ad39b015fc2a9a", null ],
-    [ "Register", "dc/d45/a20003.html#a445ce7331c36e507aa24466ff9a67781", null ],
-    [ "Validate", "dc/d45/a20003.html#ad0e44f34d7bd1671ef7dcc2165abaa66", null ]
+    [ "npc_oculus_unstable_sphereAI", "dc/d88/a20007.html", "dc/d88/a20007" ],
+    [ "npc_oculus_unstable_sphere", "dc/d45/a20003.html#a5167370a6d3fd32a5673bbeb95ed3f3c", null ],
+    [ "GetAI", "dc/d45/a20003.html#adda2a9e7eab03444742e85729673ab2f", null ]
 ];

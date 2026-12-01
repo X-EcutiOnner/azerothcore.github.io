@@ -1,6 +1,6 @@
 var a21455 =
 [
-    [ "CanBeAppliedOn", "d7/d62/a21455.html#ad92126f58e8ac8c83449725bc29fda8b", null ],
-    [ "PrepareAuraScript", "d7/d62/a21455.html#aaa7631a3d8a5476da6e051de90f34ee4", null ],
-    [ "Register", "d7/d62/a21455.html#a9a3e0c1a86cfc1b9747810cfca76f784", null ]
+    [ "npc_massive_jormungarAI", "d9/df8/a21459.html", "d9/df8/a21459" ],
+    [ "npc_massive_jormungar", "d7/d62/a21455.html#ad17b632fcfe78019dcb9e6b58fa1ac01", null ],
+    [ "GetAI", "d7/d62/a21455.html#a68e3557e967ef633ba59fa81e661b80c", null ]
 ];

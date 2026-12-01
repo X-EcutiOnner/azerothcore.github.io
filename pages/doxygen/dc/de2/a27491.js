@@ -1,9 +1,6 @@
 var a27491 =
 [
-    [ "Absorb", "dc/de2/a27491.html#a22b175a7a07f950b5be1aad60e096e4f", null ],
-    [ "CalculateAmount", "dc/de2/a27491.html#a9aa29ca1e77a2ef060d94d4d07a7c0e6", null ],
-    [ "Load", "dc/de2/a27491.html#acf7851d34fa2368c9e711e8b3943c09b", null ],
-    [ "PrepareAuraScript", "dc/de2/a27491.html#ac273b669dc396561d9ec8b523659363f", null ],
-    [ "Register", "dc/de2/a27491.html#a656f4770b0f7099f5926a8063f7d740c", null ],
-    [ "absorbPct", "dc/de2/a27491.html#a31d7ca52ace4e22652403292969baf55", null ]
+    [ "HandleDummy", "dc/de2/a27491.html#a73628636431d3549d6e3530c6ef23c08", null ],
+    [ "PrepareSpellScript", "dc/de2/a27491.html#ab90d3031b356e8004fa62c9562f1ba1f", null ],
+    [ "Register", "dc/de2/a27491.html#a7f42cf47831d3c8544453530a1454ddc", null ]
 ];

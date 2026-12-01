@@ -1,6 +1,6 @@
 var a25239 =
 [
-    [ "HandleScriptEffect", "d9/dd5/a25239.html#a1ace281bf2fd53722f8328a79369b5df", null ],
-    [ "PrepareSpellScript", "d9/dd5/a25239.html#ac9a0019091f291b1b3a770ec57bd83e8", null ],
-    [ "Register", "d9/dd5/a25239.html#a821a6b11a177bf7586ab666081ab222a", null ]
+    [ "HandleHeal", "d9/dd5/a25239.html#a682a496d59201774de50951ffd2c7c0d", null ],
+    [ "PrepareSpellScript", "d9/dd5/a25239.html#a10dd1c0f67ff07f8e35ba0322c934899", null ],
+    [ "Register", "d9/dd5/a25239.html#abc29f509e703f3807241b63f728a69af", null ]
 ];

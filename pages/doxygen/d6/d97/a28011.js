@@ -1,7 +1,7 @@
 var a28011 =
 [
-    [ "HandleApplyAura", "d6/d97/a28011.html#ae364ff4048a2f59eadecd6934c7a0e13", null ],
-    [ "PrepareSpellScript", "d6/d97/a28011.html#adf09900347264bc341884092ea0fee40", null ],
-    [ "Register", "d6/d97/a28011.html#ac56484d4048817a164963e519a97d137", null ],
-    [ "Validate", "d6/d97/a28011.html#ac028c0faf659fb74b2ffa5f85f58f8d1", null ]
+    [ "HandleDummy", "d6/d97/a28011.html#ab8916b5c232d7b55f4a6bb3e9f9ab122", null ],
+    [ "PrepareSpellScript", "d6/d97/a28011.html#ac8cfa0b54c585f12682602a678d7bf2d", null ],
+    [ "Register", "d6/d97/a28011.html#aee02661fa8845afd666ca27163b4a761", null ],
+    [ "Validate", "d6/d97/a28011.html#aba9079e2418281315029c839b22df1c5", null ]
 ];

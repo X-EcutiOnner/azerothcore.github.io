@@ -1,7 +1,6 @@
 var a26343 =
 [
-    [ "HandleDummy", "dd/d67/a26343.html#a884ab3487725dbdd5b069f3a45b7164b", null ],
-    [ "PrepareSpellScript", "dd/d67/a26343.html#a6ad225a1bcd7bdad7ee1751766e7c129", null ],
-    [ "Register", "dd/d67/a26343.html#a0877a96dde66adb988628ebb93fe15b6", null ],
-    [ "Validate", "dd/d67/a26343.html#ad784bb6b5d3588965492b102f2b2898e", null ]
+    [ "CalculateAmount", "dd/d67/a26343.html#a6faee23ed5947a904e58bfb38cf01d05", null ],
+    [ "PrepareAuraScript", "dd/d67/a26343.html#a5e7d089dd117b6b3a605ea2e8aea0b04", null ],
+    [ "Register", "dd/d67/a26343.html#a37e277143b2ae6cd88260776941b59bf", null ]
 ];

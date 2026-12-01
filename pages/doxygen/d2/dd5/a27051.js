@@ -1,10 +1,8 @@
 var a27051 =
 [
-    [ "CheckProc", "d2/dd5/a27051.html#adce0da60782bcdadbb42ec1c73fddec1", null ],
-    [ "HandleProc", "d2/dd5/a27051.html#a82218c6f6319c60c26a7d4ec01b64bf9", null ],
-    [ "Load", "d2/dd5/a27051.html#ab9054a6d771022e4bf2b495c30ad8361", null ],
-    [ "PrepareAuraScript", "d2/dd5/a27051.html#ab8f483be4d01aa2460c90b043d7a441b", null ],
-    [ "Register", "d2/dd5/a27051.html#a4cb08499767ab58f0e525c382b662fbd", null ],
-    [ "Validate", "d2/dd5/a27051.html#aa6165f28706d49940dd1f62065631119", null ],
-    [ "_procTarget", "d2/dd5/a27051.html#a7b9426e18b454bf631992518c2bdbde0", null ]
+    [ "CheckProc", "d2/dd5/a27051.html#ad6222902fd6882322ba082981e151c45", null ],
+    [ "HandleProc", "d2/dd5/a27051.html#a4d90d29e4e11470076c759831836057d", null ],
+    [ "PrepareAuraScript", "d2/dd5/a27051.html#a5be2448ea5014c611dbaa262d49ff151", null ],
+    [ "Register", "d2/dd5/a27051.html#a4f78fb7ae8bef4e9dd2a29205bcec83e", null ],
+    [ "Validate", "d2/dd5/a27051.html#a9d0797992a6f3bfd5bd9f678c4465a4c", null ]
 ];

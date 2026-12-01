@@ -1,7 +1,4 @@
 var a11627 =
 [
-    [ "PetActionSound", "d9/d6f/a11627.html#ae20a837d2b3f647d2a1d7c5e398b7b56", null ],
-    [ "Write", "d9/d6f/a11627.html#a8627631f2eb7d93cda52ce09a749fb0c", null ],
-    [ "Action", "d9/d6f/a11627.html#a25b3a4b44bcda9bec898aca1a88b90ed", null ],
-    [ "UnitGUID", "d9/d6f/a11627.html#a32b15c490da02bc5020653a9e9bfbd68", null ]
+    [ "InvalidUtf8ValueException", "d9/d6f/a11627.html#ad629b46d769fbf8784ce3c4a04c1f121", null ]
 ];

@@ -1,6 +1,8 @@
 var a25167 =
 [
-    [ "CheckProc", "d9/d32/a25167.html#a68d2d8168e405ea4250e2e43a1a350fa", null ],
-    [ "PrepareAuraScript", "d9/d32/a25167.html#a9d797e7bc7133f4a626f4352b2fe7141", null ],
-    [ "Register", "d9/d32/a25167.html#a5b96bb8c2ff456b63bbd200f54294251", null ]
+    [ "CheckProc", "d9/d32/a25167.html#a465402287949b12e5f4a4fe5405c32ce", null ],
+    [ "HandleProc", "d9/d32/a25167.html#a11329d2093e30e91d7582c5eb34228ab", null ],
+    [ "PrepareAuraScript", "d9/d32/a25167.html#a0c17de6a23adf74e32cf7c50b09762fc", null ],
+    [ "Register", "d9/d32/a25167.html#ade6720401687c7ad102e51572351705c", null ],
+    [ "Validate", "d9/d32/a25167.html#a71c224e13289673e5d2ed700cde6cd6a", null ]
 ];

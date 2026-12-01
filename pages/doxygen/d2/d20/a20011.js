@@ -1,7 +1,6 @@
 var a20011 =
 [
-    [ "HandleProc", "d2/d20/a20011.html#a84255cd31ebaa7c70de93d569258c709", null ],
-    [ "PrepareAuraScript", "d2/d20/a20011.html#a8d9c8122b105b28b88c4297d3a9acf7f", null ],
-    [ "Register", "d2/d20/a20011.html#a6bc166d2e1455537fa78c4223da17746", null ],
-    [ "Validate", "d2/d20/a20011.html#ab38bde2ed642dcf4fda1893a131aa6fe", null ]
+    [ "boss_eregosAI", "df/d37/a20015.html", "df/d37/a20015" ],
+    [ "boss_eregos", "d2/d20/a20011.html#a105820f29aa1391d77a56e024c4b5637", null ],
+    [ "GetAI", "d2/d20/a20011.html#aee43f0dfee70ab9618c560a27504cb02", null ]
 ];

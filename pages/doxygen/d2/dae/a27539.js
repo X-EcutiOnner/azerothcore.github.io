@@ -1,8 +1,7 @@
 var a27539 =
 [
-    [ "AfterApply", "d2/dae/a27539.html#a3299de0703ca1e14760e9f33b124ac44", null ],
-    [ "PeriodicTick", "d2/dae/a27539.html#a34f2fd8d142083705101f8265297c20e", null ],
-    [ "PrepareAuraScript", "d2/dae/a27539.html#a79c80876d5788a20a9f686548b70fd64", null ],
-    [ "Register", "d2/dae/a27539.html#a58fc81f4c270a1a8a2ec07a374ced4fd", null ],
-    [ "Validate", "d2/dae/a27539.html#a9ec4d4488bce0acfc725d8c04c81ec41", null ]
+    [ "HandleDummy", "d2/dae/a27539.html#ab046ef0adc63c32a153ba4ea866f8dcd", null ],
+    [ "PrepareSpellScript", "d2/dae/a27539.html#ac293d1c1aac41808f81cad2974424c2e", null ],
+    [ "Register", "d2/dae/a27539.html#ab145e1826eb63d0b6b1ea39a6c3c4d36", null ],
+    [ "Validate", "d2/dae/a27539.html#aa725a6ee483dfac46724d291de4ee54b", null ]
 ];

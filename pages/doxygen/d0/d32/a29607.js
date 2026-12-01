@@ -1,6 +1,7 @@
 var a29607 =
 [
-    [ "categoryMask", "d0/d32/a29607.html#abd8816e5dda7bda455ccd6932647c4be", null ],
-    [ "categoryType", "d0/d32/a29607.html#a954f9fca8d0d84d5aec66f4a3f642f96", null ],
-    [ "ID", "d0/d32/a29607.html#a2e0f0cb7a05da77dee49bd7221c01d60", null ]
+    [ "EpicPropertiesPoints", "d0/d32/a29607.html#a35dc60a15091357e03032226621340f7", null ],
+    [ "itemLevel", "d0/d32/a29607.html#a35506e3235c2c24230058dc2fb9abc4f", null ],
+    [ "RarePropertiesPoints", "d0/d32/a29607.html#a9359171635ef3e9a0029820fad286368", null ],
+    [ "UncommonPropertiesPoints", "d0/d32/a29607.html#a74acb6861a84d5d193038eaa5ac9b12f", null ]
 ];

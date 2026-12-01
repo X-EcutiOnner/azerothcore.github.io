@@ -1,5 +1,5 @@
 var a22767 =
 [
-    [ "OutdoorPvP_zangarmarsh", "dc/d17/a22767.html#ae287d5df21bf75efab6c651f4f3d875e", null ],
-    [ "GetOutdoorPvP", "dc/d17/a22767.html#a145ddfe383663ed3fb46960e39691f8f", null ]
+    [ "go_scourge_enclosure", "dc/d17/a22767.html#a3611232cb735f336087d4d3c90f66b8d", null ],
+    [ "OnGossipHello", "dc/d17/a22767.html#af505dd0a5d9224cd7586878d1fbd3351", null ]
 ];

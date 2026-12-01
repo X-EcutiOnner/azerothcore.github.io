@@ -1,7 +1,8 @@
 var a20771 =
 [
-    [ "FilterTargets", "d0/d6d/a20771.html#a4ea7a7ee257a74c7ae1da47b9a75f852", null ],
-    [ "HandleScript", "d0/d6d/a20771.html#a3b5fa94cdc2da133ae0cfaab9f949a57", null ],
-    [ "PrepareSpellScript", "d0/d6d/a20771.html#a9e29a54a0c4bbc32b5d9fffe6d34a41d", null ],
-    [ "Register", "d0/d6d/a20771.html#a53f90eb4dc7cdeab5bee4ab1a21691ac", null ]
+    [ "FilterTargetsInitial", "d0/d6d/a20771.html#a5632307d9a1a89d530a63e71c8abad1c", null ],
+    [ "HandleScriptEffect", "d0/d6d/a20771.html#ac2cb57964b5bbd9dee532f6064f3c75d", null ],
+    [ "Load", "d0/d6d/a20771.html#a5467818535c6c7239e185d7c6c3bbd27", null ],
+    [ "PrepareSpellScript", "d0/d6d/a20771.html#a4d1e588557fa3fa432d4015fda930877", null ],
+    [ "Register", "d0/d6d/a20771.html#a0428375ddb89907e7f1728757d55d052", null ]
 ];

@@ -1,7 +1,8 @@
 var a26595 =
 [
-    [ "HandleProc", "d3/dca/a26595.html#a88510ad234c654bbe3316f6557742f77", null ],
-    [ "PrepareAuraScript", "d3/dca/a26595.html#adff2a6b6161cc6fa6a49bd55c088394c", null ],
-    [ "Register", "d3/dca/a26595.html#aeaae510592ba20f76e322701a9c30c17", null ],
-    [ "Validate", "d3/dca/a26595.html#a1d9dc752bd385ff99ee4c39094c68d8a", null ]
+    [ "AfterApply", "d3/dca/a26595.html#a972d3ec2a26bbf93e47f696f44ff22b0", null ],
+    [ "AfterRemove", "d3/dca/a26595.html#a29d4dbe7d36d256cf89fdde1bbabac85", null ],
+    [ "PrepareAuraScript", "d3/dca/a26595.html#a1e44672c1f47dbd8e57f7653d905e3e6", null ],
+    [ "Register", "d3/dca/a26595.html#a293ea418e290d96bbcaaed24cad663b0", null ],
+    [ "Validate", "d3/dca/a26595.html#aa67afc85c142006efad986859f14941c", null ]
 ];

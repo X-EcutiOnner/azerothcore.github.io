@@ -1,7 +1,10 @@
 var a19879 =
 [
-    [ "boss_commander_stoutbeard", "da/d9b/a19879.html#a9489874e93ea9f425ff4e3748ba10ded", null ],
-    [ "JustDied", "da/d9b/a19879.html#a2fd835408045715058ba476aa56cb4f7", null ],
-    [ "JustEngagedWith", "da/d9b/a19879.html#af960c10b2b98d43b4b1311a0a7616aa8", null ],
-    [ "KilledUnit", "da/d9b/a19879.html#acf7016c65f020dca9228bd2d2fd89299", null ]
+    [ "npc_power_spark", "da/d9b/a19879.html#a97ec0ed1157578fb7e1d8c4e146b2a4f", null ],
+    [ "DamageTaken", "da/d9b/a19879.html#afe33d511823666929232bfd0179ee72a", null ],
+    [ "DoAction", "da/d9b/a19879.html#ab99a859ee718d49ce59171e7e7159abc", null ],
+    [ "UpdateAI", "da/d9b/a19879.html#ab36e75c87aa262a57be1594289284730", null ],
+    [ "_checkTimer", "da/d9b/a19879.html#ae63f0f359037363b840fe51a797969b5", null ],
+    [ "_instance", "da/d9b/a19879.html#a776b7fef26fd67961b0fdf0596d7beb2", null ],
+    [ "_moveTimer", "da/d9b/a19879.html#a52c953a524bb7f26c6713ac5d83eb068", null ]
 ];

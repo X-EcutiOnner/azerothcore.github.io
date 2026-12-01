@@ -1,5 +1,6 @@
 var a05939 =
 [
-    [ "FromString", "dd/d7b/a05939.html#a6992aa92f56607d9546dae7ab5d1af74", null ],
-    [ "ToString", "dd/d7b/a05939.html#abf8940ea78f2f947274a2653da04b0a3", null ]
+    [ "operator()", "dd/d7b/a05939.html#a0221f13bb39f5087bce33b6075edaf3b", null ],
+    [ "operator+=", "dd/d7b/a05939.html#a685854261b2714cf924622e58a88e6b6", null ],
+    [ "functions", "dd/d7b/a05939.html#aae8c666d695a517a3ad1e08afa8c355a", null ]
 ];

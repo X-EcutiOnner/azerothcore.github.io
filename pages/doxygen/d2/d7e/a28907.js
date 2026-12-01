@@ -1,5 +1,6 @@
 var a28907 =
 [
-    [ "npc_bombardier_petrov", "d2/d7e/a28907.html#ac0314c37918381ed6242fcfa4790461a", null ],
-    [ "OnGossipHello", "d2/d7e/a28907.html#ab67c12cf53bc5bec85a0707ce35ce888", null ]
+    [ "npc_venomhide_hatchlingAI", "d2/d7e/a28907.html#aa5929973ae39166ef381a3ed3c42a29c", null ],
+    [ "IsSummonedBy", "d2/d7e/a28907.html#a6e1b76f43217f1eb855b50d58a069518", null ],
+    [ "SpellHit", "d2/d7e/a28907.html#ac6c255438dc2f6c750ee47b61fbc20a3", null ]
 ];

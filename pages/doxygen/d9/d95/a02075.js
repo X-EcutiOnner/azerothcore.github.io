@@ -1,22 +1,9 @@
 var a02075 =
 [
-    [ "ServerMailCondition", "d4/db5/a10270.html", "d4/db5/a10270" ],
-    [ "ServerMailItems", "d1/d6c/a10274.html", "d1/d6c/a10274" ],
-    [ "ServerMail", "df/d88/a10278.html", "df/d88/a10278" ],
-    [ "ServerMailMgr", "d4/dc9/a10282.html", "d4/dc9/a10282" ],
-    [ "sServerMailMgr", "d9/d95/a02075.html#a6423d219eaead162b40b6021eadca0c4", null ],
-    [ "ServerMailContainer", "d9/d95/a02075.html#a9c10c94a0a8508b3af2e92d3455d063b", null ],
-    [ "ServerMailConditionType", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2b", [
-      [ "Invalid", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba4bbb8f967da6d1a610596d7257179c2b", null ],
-      [ "Level", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2baa0db49ba470c1c9ae2128c3470339153", null ],
-      [ "PlayTime", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2bad50a5da6b13baa381b72761aae02cde3", null ],
-      [ "Quest", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba07bf513a88c3df282a30cb374f8a933d", null ],
-      [ "Achievement", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2bae29be78e8cf65f9f1a934917f9e0903e", null ],
-      [ "Reputation", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba8d9bec4f224970e231041639de877092", null ],
-      [ "Faction", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba3dcd53a8339c060c69c660b1b89b5201", null ],
-      [ "Race", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba4e221fc084bb69a82315a154d6dd7879", null ],
-      [ "Class", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba9bd81329febf6efe22788e03ddeaf0af", null ],
-      [ "AccountFlags", "d9/d95/a02075.html#ab25c41bc314095f74fe678a33e086a2ba1c14759edfa3dbd063ee9d758a175225", null ]
-    ] ],
-    [ "ServerMailConditionTypePairs", "d9/d95/a02075.html#af981b509cb816fa6720cf16cceaa9081", null ]
+    [ "GetCheckPacketBaseSize", "d9/d95/a02075.html#aa48d9759919f0fb8415c0fd0731a23b1", null ],
+    [ "GetCheckPacketSize", "d9/d95/a02075.html#adfb39c1ce4f6159c2c70e3cdf26978c9", null ],
+    [ "GetMaxWardenChecksForType", "d9/d95/a02075.html#aedb0d8dcf11f0df50080f361dcd78fed", null ],
+    [ "_luaEvalMidfix", "d9/d95/a02075.html#a5506a4e4233b2c380f79ad1225c4dc93", null ],
+    [ "_luaEvalPostfix", "d9/d95/a02075.html#ad14853510c2482e64bd81633e5074206", null ],
+    [ "_luaEvalPrefix", "d9/d95/a02075.html#a259abc7d98e16cefc14404b5886cbc09", null ]
 ];

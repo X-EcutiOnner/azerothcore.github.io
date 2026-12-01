@@ -1,6 +1,6 @@
 var a19055 =
 [
-    [ "npc_gluttonous_abominationAI", "dd/de6/a19059.html", "dd/de6/a19059" ],
-    [ "npc_gluttonous_abomination", "d6/d51/a19055.html#a895d1afcfc62bcaac6cc0d20465f1e7a", null ],
-    [ "GetAI", "d6/d51/a19055.html#aedbd808da5e8ea0e2111e78be9d846ce", null ]
+    [ "npc_the_lich_king_controllerAI", "dd/de6/a19059.html", "dd/de6/a19059" ],
+    [ "npc_the_lich_king_controller", "d6/d51/a19055.html#a32b14d699737497ba7c90d8ef17557d7", null ],
+    [ "GetAI", "d6/d51/a19055.html#ae9b6dacb0f4e8e6f12f187ab0dfd2165", null ]
 ];

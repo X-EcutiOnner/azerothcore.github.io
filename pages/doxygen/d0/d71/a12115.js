@@ -1,8 +1,8 @@
 var a12115 =
 [
-    [ "EffectHandler", "d0/d71/a12115.html#aebdff9758b3ec51a75220be43b0d7b44", null ],
-    [ "Call", "d0/d71/a12115.html#a7696d64688fa8b10cd58220fdd5fa5ba", null ],
-    [ "CheckEffect", "d0/d71/a12115.html#a8eeff14be65159b6f9a88b04abe14e8b", null ],
-    [ "ToString", "d0/d71/a12115.html#a5b583dc87f0146f06c9a38a5db92f4fb", null ],
-    [ "pEffectHandlerScript", "d0/d71/a12115.html#a88fbf00b2e35c462423ddeff55ac3dee", null ]
+    [ "DirectionType", "d0/d71/a12115.html#a8491033c0286895c2d4d3280cfd529f0", null ],
+    [ "ObjectType", "d0/d71/a12115.html#a20c29be1005aa52993d4ec0a13c36f4d", null ],
+    [ "ReferenceType", "d0/d71/a12115.html#a44e310a789c4c5a288f07c9254ad389a", null ],
+    [ "SelectionCategory", "d0/d71/a12115.html#a4a42ef329b6cfcfcd7fd4ce59e8f597c", null ],
+    [ "SelectionCheckType", "d0/d71/a12115.html#a35c8d221b47de13408a0256598fa9d63", null ]
 ];

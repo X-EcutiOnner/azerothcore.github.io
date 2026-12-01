@@ -1,6 +1,6 @@
 var a17023 =
 [
-    [ "npc_toc_warlockAI", "d5/d46/a17027.html", "d5/d46/a17027" ],
-    [ "npc_toc_warlock", "d1/d97/a17023.html#a75ac1d6f6835860fed8a9197fa1cf3c2", null ],
-    [ "GetAI", "d1/d97/a17023.html#ad3162c9414be83d53d9513c7aa6b75d7", null ]
+    [ "npc_toc_druidAI", "d5/d46/a17027.html", "d5/d46/a17027" ],
+    [ "npc_toc_druid", "d1/d97/a17023.html#a07321d5ee164b8e47f652f9bad65216b", null ],
+    [ "GetAI", "d1/d97/a17023.html#a4f33e8f3649c0b398448cd01666cf92b", null ]
 ];

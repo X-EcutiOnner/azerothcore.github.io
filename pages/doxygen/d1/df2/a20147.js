@@ -1,9 +1,10 @@
 var a20147 =
 [
-    [ "boss_sjonnir_malformed_oozeAI", "d1/df2/a20147.html#a0624f769d0ce5a95ea2bb877811b0409", null ],
-    [ "JustEngagedWith", "d1/df2/a20147.html#a9e6527bc46d7b685d938833d18796cee", null ],
-    [ "MoveInLineOfSight", "d1/df2/a20147.html#a7449e135f088a2d4b22a423c71118093", null ],
-    [ "MovementInform", "d1/df2/a20147.html#ac04d90e974f85282737bb5081a123106", null ],
-    [ "UpdateAI", "d1/df2/a20147.html#afccd77c8e90d129fb3a347205a2102db", null ],
-    [ "events", "d1/df2/a20147.html#a73c135ec94b41a752fc203c5e20128d0", null ]
+    [ "npc_molten_golem", "d1/df2/a20147.html#a38350948396b7df97837780531f79515", null ],
+    [ "DamageTaken", "d1/df2/a20147.html#aa3521246b0c2bed18b5466879ec1d107", null ],
+    [ "DoAction", "d1/df2/a20147.html#a1936beed47707f2f0e560d7d3b3440ba", null ],
+    [ "Reset", "d1/df2/a20147.html#a24e23d0959bcda5be05786381a35ac77", null ],
+    [ "UpdateAI", "d1/df2/a20147.html#ac62f71bc6b3fa8ab6c1a5fc73915d64e", null ],
+    [ "events", "d1/df2/a20147.html#a2a552e27aca0e188a4d5ae46f639cbef", null ],
+    [ "m_pInstance", "d1/df2/a20147.html#af46ccffa6a7fcf3cbee893eba6435159", null ]
 ];

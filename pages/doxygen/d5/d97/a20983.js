@@ -1,6 +1,6 @@
 var a20983 =
 [
-    [ "OnPeriodic", "d5/d97/a20983.html#a5247db3b621d1d499b9e22e16c7a951a", null ],
-    [ "PrepareAuraScript", "d5/d97/a20983.html#a6aa46e818199da206e6543005a7fe87f", null ],
-    [ "Register", "d5/d97/a20983.html#ab64dfdda3c09e65cfaeb90d20a5212ed", null ]
+    [ "FilterTargets", "d5/d97/a20983.html#aa7fcef13b5a4ba40092f2f95842349ff", null ],
+    [ "PrepareSpellScript", "d5/d97/a20983.html#a5b94fde8602f7f00342bd81dc9c8cc11", null ],
+    [ "Register", "d5/d97/a20983.html#a6d990937a5fd06a877b775f719ba5a9f", null ]
 ];

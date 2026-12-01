@@ -1,7 +1,9 @@
 var a15227 =
 [
-    [ "HandleProc", "d9/d21/a15227.html#a6d1d8eb2ad0085df31d4f0e00c632fb2", null ],
-    [ "PrepareAuraScript", "d9/d21/a15227.html#a95e3495f3e696ee908c4b17cf6dee370", null ],
-    [ "Register", "d9/d21/a15227.html#a9beecfcf0f11b551bfdc840e10db2432", null ],
-    [ "Validate", "d9/d21/a15227.html#a18398f81a80f9a1f47958de3be7b9189", null ]
+    [ "HandlePeriodic", "d9/d21/a15227.html#ae5f611f0643cdfc3d403cee89667b0f6", null ],
+    [ "Load", "d9/d21/a15227.html#aa90cfb5fdb96e8670fa35dd3c16350c0", null ],
+    [ "PrepareAuraScript", "d9/d21/a15227.html#afeb65196cbafc813bb02eb3907e59fc2", null ],
+    [ "Register", "d9/d21/a15227.html#ac331de3219ae7da9e35e962011540bdf", null ],
+    [ "Validate", "d9/d21/a15227.html#a7de36e3ee777b02ab6fc4671e4e9f5ab", null ],
+    [ "_buffGiven", "d9/d21/a15227.html#aec2476ad5e046213b90af04ad91f0230", null ]
 ];

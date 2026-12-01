@@ -1,10 +1,10 @@
 var a15315 =
 [
-    [ "npc_hyjal_frost_wyrm", "d1/d9f/a15315.html#a7cdc8ef87d5ccb88777fa823e199b9ce", null ],
-    [ "AttackStart", "d1/d9f/a15315.html#abaaea3bcbb8806ed9d807742273eb06d", null ],
-    [ "DoAction", "d1/d9f/a15315.html#adab2b42c582cee234aea37d187b66138", null ],
-    [ "JustEngagedWith", "d1/d9f/a15315.html#a23dace13bb2811dea43b63f0b970a2ce", null ],
-    [ "PathEndReached", "d1/d9f/a15315.html#a2ec3137dad743e4766ca402282d913c7", null ],
-    [ "Reset", "d1/d9f/a15315.html#a550c20113f4ebe4015f9a8088888f99b", null ],
-    [ "UpdateAI", "d1/d9f/a15315.html#a182c3b440f74a4ebe6dee64651bf701f", null ]
+    [ "boss_anetheron", "d1/d9f/a15315.html#a6c103caa3f137756599a75bff03a6648", null ],
+    [ "DoAction", "d1/d9f/a15315.html#a2fd485de26c820fec5240f9141a09964", null ],
+    [ "JustDied", "d1/d9f/a15315.html#a7c8b2039ee7e379bed8387b7236b7ee5", null ],
+    [ "JustEngagedWith", "d1/d9f/a15315.html#aa34ac87ad4014fbecb481be7896c577c", null ],
+    [ "JustSummoned", "d1/d9f/a15315.html#af9c156e28c7eca710d8367bd2a99387d", null ],
+    [ "KilledUnit", "d1/d9f/a15315.html#a4471af823278a3664574729bf5c749be", null ],
+    [ "PathEndReached", "d1/d9f/a15315.html#a75ed708e2769a77defa5c9a0b22dcae9", null ]
 ];

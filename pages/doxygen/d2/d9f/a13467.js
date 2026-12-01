@@ -1,7 +1,11 @@
 var a13467 =
 [
-    [ "PeriodicTick", "d2/d9f/a13467.html#a267d6df2c08039581fd1c008ffc14b8c", null ],
-    [ "PrepareAuraScript", "d2/d9f/a13467.html#ab75f10a475a4302897cbb90a3adb5b03", null ],
-    [ "Register", "d2/d9f/a13467.html#a2681d44b149e9f1d797df4147e20e686", null ],
-    [ "Validate", "d2/d9f/a13467.html#a9a5f11a3024a14911b478cdf59a7abb9", null ]
+    [ "boss_tenris_mirkblood", "d2/d9f/a13467.html#ae626332a437983bbb0219bbe2d4b75dc", null ],
+    [ "DamageTaken", "d2/d9f/a13467.html#a0316d2d936f10928fe01d1d5a532e9e0", null ],
+    [ "EnterEvadeMode", "d2/d9f/a13467.html#a5da11ca73a280c08d1ab0ab4df66d836", null ],
+    [ "JustEngagedWith", "d2/d9f/a13467.html#ad95106bbe08589a5ca1d0f2f30aab0ec", null ],
+    [ "KilledUnit", "d2/d9f/a13467.html#ab0a5fedbd8714326a948163d7bcc0838", null ],
+    [ "Reset", "d2/d9f/a13467.html#a88d46f6e972525979687b315db90dc30", null ],
+    [ "SpellHit", "d2/d9f/a13467.html#a5d69e0cf2a394ac9eed94bb82ab35949", null ],
+    [ "_mirrorTarget", "d2/d9f/a13467.html#a1e9a1c361046b12fe0569fbdef4a7033", null ]
 ];

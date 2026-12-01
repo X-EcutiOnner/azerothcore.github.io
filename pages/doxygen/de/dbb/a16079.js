@@ -1,7 +1,7 @@
 var a16079 =
 [
-    [ "HandleDummy", "de/dbb/a16079.html#a30a87266b89021caf7d05c45397f70d1", null ],
-    [ "PrepareSpellScript", "de/dbb/a16079.html#a43a92b346088d710719722e8feed9634", null ],
-    [ "Register", "de/dbb/a16079.html#ad7a53cc6a24197c050ed8577f6c6cc12", null ],
-    [ "Validate", "de/dbb/a16079.html#a8b5097b623adbc1d8a10d7b1c4c248ab", null ]
+    [ "npc_webbed_creatureAI", "de/dbb/a16079.html#a6b7507eda84c29d6bd557b1b424ee10a", null ],
+    [ "JustDied", "de/dbb/a16079.html#a5b6d5acdc124cba74229b20b2628c3c3", null ],
+    [ "JustEngagedWith", "de/dbb/a16079.html#ac52ad6512bcaee35932f856abdac80d4", null ],
+    [ "Reset", "de/dbb/a16079.html#a459eaadd7f0145b7a1a6caf99d1e8a5d", null ]
 ];

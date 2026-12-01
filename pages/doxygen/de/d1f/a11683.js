@@ -1,7 +1,6 @@
 var a11683 =
 [
-    [ "QuestPushResult", "de/d1f/a11683.html#a71a5435a0d9dbc648a83ec90ec99215f", null ],
-    [ "Write", "de/d1f/a11683.html#a90c79fdc1bf593e4d51f3d7a6e423eac", null ],
-    [ "PlayerGuid", "de/d1f/a11683.html#a449c6537a692edae94f173236d0d449e", null ],
-    [ "QuestShareMessage", "de/d1f/a11683.html#af80f4138f3689721f44059a9250246f0", null ]
+    [ "PetAbandon", "de/d1f/a11683.html#aeac05969ce6bdb41a02f7ffe56126dfd", null ],
+    [ "Read", "de/d1f/a11683.html#a58ebb244de4bd65a85f75dcc24250883", null ],
+    [ "PetGUID", "de/d1f/a11683.html#a7175c081b7cb691ceb4729c1abc5028e", null ]
 ];

@@ -1,8 +1,10 @@
 var a09879 =
 [
-    [ "NearestHostileUnitInAttackDistanceCheck", "d7/d81/a09879.html#a0b1d14f1347a3749a91ef6e888ccb23e", null ],
-    [ "NearestHostileUnitInAttackDistanceCheck", "d7/d81/a09879.html#a5645c9808db082b0301ec8b2ea93ce7f", null ],
-    [ "operator()", "d7/d81/a09879.html#adc28281742cd1f6a49152481b48f944e", null ],
-    [ "m_range", "d7/d81/a09879.html#ab79296a88ed07257edbe3449c2515b40", null ],
-    [ "me", "d7/d81/a09879.html#a298d2489b9bf30aa510407afca79a374", null ]
+    [ "NearestGameObjectEntryInObjectRangeCheck", "d7/d81/a09879.html#a7d57ae865868d4848caf088c4520b2a7", null ],
+    [ "NearestGameObjectEntryInObjectRangeCheck", "d7/d81/a09879.html#a28d97af524c2bab39e1bd2e5508e434b", null ],
+    [ "operator()", "d7/d81/a09879.html#ad0c6798e28784ed547102414f4c6a31f", null ],
+    [ "i_entry", "d7/d81/a09879.html#a5d19a23e7da2e5e5ed417d0a9623ffbb", null ],
+    [ "i_obj", "d7/d81/a09879.html#a104b8bece6ea78ba049dc592e54311be", null ],
+    [ "i_onlySpawned", "d7/d81/a09879.html#a2a58a6bcff73142e21c082bf2c11eff2", null ],
+    [ "i_range", "d7/d81/a09879.html#a94fc995a14f84060f3bfe5827f17b95e", null ]
 ];

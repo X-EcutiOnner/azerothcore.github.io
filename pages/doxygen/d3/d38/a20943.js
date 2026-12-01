@@ -1,11 +1,10 @@
 var a20943 =
 [
-    [ "boss_thorim_sif_blizzard", "d3/d38/a20943.html#a7d4054eb43079fe13e5a7a6c85b461ec", null ],
-    [ "AttackStart", "d3/d38/a20943.html#ab41c744d8573b1f8ce5e82e798c9bd4f", null ],
-    [ "InitWaypoint", "d3/d38/a20943.html#a55424c77633aaa62e12581a818736441", null ],
-    [ "JustEngagedWith", "d3/d38/a20943.html#a019b50cc265dff0e92417482b85ccf64", null ],
-    [ "MoveInLineOfSight", "d3/d38/a20943.html#a6e5333d6a87956d2052c2212a3dcb0fa", null ],
-    [ "Reset", "d3/d38/a20943.html#a347fcc28a0bc660b9fa93fe7fc54eea0", null ],
-    [ "WaypointReached", "d3/d38/a20943.html#af69dfd0ec232c7e45d13b117988ba924", null ],
-    [ "WaypointReached", "d3/d38/a20943.html#a0d1122895c25211ca4c71cb651f13cef", null ]
+    [ "npc_razorscale_dark_rune_watcher", "d3/d38/a20943.html#aff56f4cadfeb72f6a96f8ac86b27a6a1", null ],
+    [ "CanAIAttack", "d3/d38/a20943.html#a68ef8f2c7014850c5107cc22deff8658", null ],
+    [ "JustEngagedWith", "d3/d38/a20943.html#a303994b6f5e2ae6e4d6f0e44d9eb60a9", null ],
+    [ "Reset", "d3/d38/a20943.html#aaab4be32140991366f1a004622bf3b31", null ],
+    [ "UpdateAI", "d3/d38/a20943.html#a8d1518f80cc6427d0334770a5aaf130a", null ],
+    [ "_events", "d3/d38/a20943.html#a15fa73dea3b9b86a6d1b42f9d1296d6e", null ],
+    [ "_instance", "d3/d38/a20943.html#ac08ba6b60827408aeb1b63a48a57fa9e", null ]
 ];

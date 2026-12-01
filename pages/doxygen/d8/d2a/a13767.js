@@ -1,6 +1,5 @@
 var a13767 =
 [
-    [ "HandleActivateObject", "d8/d2a/a13767.html#afd73a7f5ec26c9ecb0424ee09ce638fe", null ],
-    [ "PrepareSpellScript", "d8/d2a/a13767.html#ad55914fdc6771e09a508572d59ad30ed", null ],
-    [ "Register", "d8/d2a/a13767.html#a6a0fe507ca7a382122d55e04d3c021d9", null ]
+    [ "npc_apothecary_frye", "d8/d2a/a13767.html#a5546099958a9a267d237e65720588456", null ],
+    [ "JustDied", "d8/d2a/a13767.html#ab1dc310e90c591b44ce4d5bcf1bac930", null ]
 ];

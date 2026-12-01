@@ -1,6 +1,6 @@
 var a27295 =
 [
-    [ "HandleDummy", "de/d3b/a27295.html#a39c913c3e3225a9b27d17d4ceadd3c70", null ],
-    [ "PrepareSpellScript", "de/d3b/a27295.html#a7936186af106ae3ddeec3bc9b39ff127", null ],
-    [ "Register", "de/d3b/a27295.html#aa8ce1f0413e19d8f6d403b220fc6749c", null ]
+    [ "HandleDummyEffect", "de/d3b/a27295.html#ad5421ca3dd5bf802952f98e6d1170003", null ],
+    [ "PrepareSpellScript", "de/d3b/a27295.html#a9489556e1e16cd2e0d5c43b38d7ea5ee", null ],
+    [ "Register", "de/d3b/a27295.html#a2ad2c00807d07aeb55a8fd848a69f9d1", null ]
 ];

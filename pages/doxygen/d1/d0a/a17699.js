@@ -1,7 +1,6 @@
 var a17699 =
 [
-    [ "HandleDummy", "d1/d0a/a17699.html#ab614c27fbeb0fc6cac42c3e8f981e11d", null ],
-    [ "PrepareSpellScript", "d1/d0a/a17699.html#a3ef0564565ea49265800422c835432b0", null ],
-    [ "Register", "d1/d0a/a17699.html#a7b685926a8d511397889616e97bbd563", null ],
-    [ "Validate", "d1/d0a/a17699.html#aecd40c136e44dfc9c5e4dd572d577578", null ]
+    [ "HandleDummy", "d1/d0a/a17699.html#a5b56eabdba4e6c9e23fe5a40b20417fe", null ],
+    [ "PrepareSpellScript", "d1/d0a/a17699.html#a6c53fed364a1a31cd170102d4d6878b1", null ],
+    [ "Register", "d1/d0a/a17699.html#ac49eaa96ebb95a38f54a9bb6321f5585", null ]
 ];

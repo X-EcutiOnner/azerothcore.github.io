@@ -1,8 +1,6 @@
 var a26931 =
 [
-    [ "CheckProc", "db/d36/a26931.html#a2e7c3b219786c4328c6f5de2b4e6b684", null ],
-    [ "HandleProc", "db/d36/a26931.html#ac564fc88a0cfe410b7caaeed639b5258", null ],
-    [ "PrepareAuraScript", "db/d36/a26931.html#ab8c2f9f3f3750419ad62d72e284bf3b1", null ],
-    [ "Register", "db/d36/a26931.html#ac5bb4e949f4a7b86b41861777f86bd7a", null ],
-    [ "Validate", "db/d36/a26931.html#af67336b40e69f72f8cd5aa1776490bad", null ]
+    [ "HandleRemove", "db/d36/a26931.html#a491765056e8c4d97d9cdaaea9d11a0af", null ],
+    [ "PrepareAuraScript", "db/d36/a26931.html#abe5d45b960fda879f48e3e98db9ad4ac", null ],
+    [ "Register", "db/d36/a26931.html#ab00f3119d6c1bd1ad185374144f2987e", null ]
 ];

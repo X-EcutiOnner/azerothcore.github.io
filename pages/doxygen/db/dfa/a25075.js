@@ -1,8 +1,12 @@
 var a25075 =
 [
-    [ "CheckProc", "db/dfa/a25075.html#a1b9f36ea8dae6ad947a75bbe23f7fc2d", null ],
-    [ "HandleProc", "db/dfa/a25075.html#a506420e3e109bf8f4e7c83b101c80c3c", null ],
-    [ "PrepareAuraScript", "db/dfa/a25075.html#a5e81587c47cbb6f331b6d5f8f22d7616", null ],
-    [ "Register", "db/dfa/a25075.html#a38de7578466df47ebe6fc7b5bfab616b", null ],
-    [ "Validate", "db/dfa/a25075.html#ad81044da0924211cbbaccc671839983c", null ]
+    [ "Spells", "db/dfa/a25075.html#a4dfabb0b1d7d3b7325577e0aa6d1b93d", [
+      [ "SPELL_DRUID_AURA_OF_DESPAIR_1", "db/dfa/a25075.html#a4dfabb0b1d7d3b7325577e0aa6d1b93dabf914d1cbef9eb4a422e06804c12d220", null ],
+      [ "SPELL_DRUID_AURA_OF_DESPAIR_2", "db/dfa/a25075.html#a4dfabb0b1d7d3b7325577e0aa6d1b93da0506acea11f9eb6b7f3f8e99b434daef", null ]
+    ] ],
+    [ "AfterRemove", "db/dfa/a25075.html#afdd1575bce3b34da6e3a101eaa695c41", null ],
+    [ "HandleDispel", "db/dfa/a25075.html#a3c2ffe31074115f6cab5f4b18b05dbc3", null ],
+    [ "PrepareAuraScript", "db/dfa/a25075.html#a44e66753516d693c31dba27c9d1ad250", null ],
+    [ "Register", "db/dfa/a25075.html#aa21ecabbf52b457e163f17b3012b0f84", null ],
+    [ "Validate", "db/dfa/a25075.html#a6af7e5aa16b3c84ed1388e2f62424701", null ]
 ];

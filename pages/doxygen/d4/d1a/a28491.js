@@ -1,5 +1,6 @@
 var a28491 =
 [
-    [ "go_dragonflayer_cage", "d4/d1a/a28491.html#a9f36ba678a1e3954f21b96b227fb999e", null ],
-    [ "OnGossipHello", "d4/d1a/a28491.html#a542530a0b84879b21a4b9982cf4300d0", null ]
+    [ "go_flamesAI", "d4/d1a/a28491.html#a6473bff84b5c99cc616aa2d0912ed308", null ],
+    [ "UpdateAI", "d4/d1a/a28491.html#a2d4c91f0bff924335881d1096c0af313", null ],
+    [ "timer", "d4/d1a/a28491.html#ae53c7c6c669e982babf304f173b58b1a", null ]
 ];

@@ -1,7 +1,7 @@
 var a17275 =
 [
-    [ "HandleScriptEffect", "d4/def/a17275.html#a51064b3a11f453724ae0879c80eaf8df", null ],
-    [ "PrepareSpellScript", "d4/def/a17275.html#aac26002ff107e609fb7258306b430f1b", null ],
-    [ "Register", "d4/def/a17275.html#a0efef7644706940e3929ce99cd162c91", null ],
-    [ "Validate", "d4/def/a17275.html#a7110d4136337d44aa0300ec82e5a6511", null ]
+    [ "HandleDummy", "d4/def/a17275.html#afcc28063d66105fbd4f62f5060c3ffa4", null ],
+    [ "PrepareSpellScript", "d4/def/a17275.html#ab7739c0b49de84c606a50701a38508bb", null ],
+    [ "Register", "d4/def/a17275.html#ab425e192f059bade4e2c04189ea5750b", null ],
+    [ "Validate", "d4/def/a17275.html#aff40435af04fdffc0b9e37a0cf8d7de2", null ]
 ];

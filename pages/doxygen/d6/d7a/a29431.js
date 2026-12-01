@@ -1,8 +1,8 @@
 var a29431 =
 [
-    [ "Id", "d6/d7a/a29431.html#a6943bf760d15b3f8af4109d131652d72", null ],
-    [ "MapId", "d6/d7a/a29431.html#ab0cccd760636a3b42af693d6c483bed9", null ],
-    [ "X", "d6/d7a/a29431.html#a91183890254546efeb3162173cc60dad", null ],
-    [ "Y", "d6/d7a/a29431.html#a19ab4d026b45d74f006479641afbc4d3", null ],
-    [ "Z", "d6/d7a/a29431.html#aaa23c59f20fc96aec148b82516f30036", null ]
+    [ "EmotesTextId", "d6/d7a/a29431.html#a8a45e92993f75f5d3b8e8fb045a294da", null ],
+    [ "Id", "d6/d7a/a29431.html#a60760a3e9768f1b189a4373ffe0b9bca", null ],
+    [ "RaceId", "d6/d7a/a29431.html#a8427fb95e778194124143d276b527213", null ],
+    [ "SexId", "d6/d7a/a29431.html#a818eae8ffc756fc359a822de63d21976", null ],
+    [ "SoundId", "d6/d7a/a29431.html#a17a267412c8a1527370b1e67ea5b6211", null ]
 ];

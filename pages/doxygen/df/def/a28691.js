@@ -1,10 +1,10 @@
 var a28691 =
 [
-    [ "npc_dancing_flamesAI", "df/def/a28691.html#a3d597b2ee826c86b5a8feb3aa144a459", null ],
-    [ "JustEngagedWith", "df/def/a28691.html#ae0d71d4f9074c05ea76951ede6c7702a", null ],
-    [ "ReceiveEmote", "df/def/a28691.html#a13aae489e8b03121c8fbae12e83bdfaa", null ],
-    [ "Reset", "df/def/a28691.html#a53b49dadc70e3e134ca49cd239b569d6", null ],
-    [ "UpdateAI", "df/def/a28691.html#a555f2ed0d762c5c183ec87580bae46b1", null ],
-    [ "Active", "df/def/a28691.html#aa79036bed206327847bf5ad2e768e8f6", null ],
-    [ "CanIteract", "df/def/a28691.html#a866bfc106fc33433b4eb13fabd9c39c6", null ]
+    [ "npc_prof_alchemy", "df/def/a28691.html#a43ea842214fc507c34586d12df8f7fea", null ],
+    [ "HasAlchemySpell", "df/def/a28691.html#ac9df824e0923ca86189a53ae391b43c0", null ],
+    [ "OnGossipHello", "df/def/a28691.html#add760c538c7882e1ad8331b8ded74f5c", null ],
+    [ "OnGossipSelect", "df/def/a28691.html#a2377df97a293fb3fcbe7f70d4d815b75", null ],
+    [ "SendActionMenu", "df/def/a28691.html#a2d4c7337b40be323a384a9e755fc3145", null ],
+    [ "SendConfirmLearn", "df/def/a28691.html#a548224b30494636b9ee292a533fc7b39", null ],
+    [ "SendConfirmUnlearn", "df/def/a28691.html#ae4c861cf383f39d2e5ceebc9be4b568c", null ]
 ];

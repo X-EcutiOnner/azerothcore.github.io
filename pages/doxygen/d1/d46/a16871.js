@@ -1,10 +1,11 @@
 var a16871 =
 [
-    [ "npc_black_knight_ghoulAI", "d1/d46/a16871.html#a6e108052a7f9911dcd1b0ed13b2b8a0f", null ],
-    [ "JustEngagedWith", "d1/d46/a16871.html#a8353dea0de91017223c7624a5a96ebec", null ],
-    [ "Reset", "d1/d46/a16871.html#a8a33efa0719063a9565bc07143f8ad83", null ],
-    [ "SpellHit", "d1/d46/a16871.html#aa1b1fbb1a4633831774c7a7dd5cbb546", null ],
-    [ "UpdateAI", "d1/d46/a16871.html#a6ccdb6a59b93999c01d434bcda593f25", null ],
-    [ "events", "d1/d46/a16871.html#acb56826a164e4d7da0a2f04c1efaf72b", null ],
-    [ "pInstance", "d1/d46/a16871.html#a35b8375f1b3407f5cee653ee118e0697", null ]
+    [ "boss_saviana_ragefireAI", "d1/d46/a16871.html#ab4fa6a2cc57c9d110bfd3cf16a016942", null ],
+    [ "JustDied", "d1/d46/a16871.html#a30331f9cdb141cd2dbc043888b48a6eb", null ],
+    [ "JustEngagedWith", "d1/d46/a16871.html#a458eb370872c20441b5ec6ecd2c97500", null ],
+    [ "JustReachedHome", "d1/d46/a16871.html#a74abf893a37874eb98aa5ba9883e8d62", null ],
+    [ "KilledUnit", "d1/d46/a16871.html#ac07513681c72d6748246cc7c349d117c", null ],
+    [ "MovementInform", "d1/d46/a16871.html#aed4c70f571586c8cbcc044c01bdc472d", null ],
+    [ "Reset", "d1/d46/a16871.html#a4b7f103331c566cbf007a075161505af", null ],
+    [ "UpdateAI", "d1/d46/a16871.html#af36ca2a359f950a10214d07aad240324", null ]
 ];

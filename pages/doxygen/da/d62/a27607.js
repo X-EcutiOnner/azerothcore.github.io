@@ -1,6 +1,11 @@
 var a27607 =
 [
-    [ "HandlePeriodic", "da/d62/a27607.html#af875d62dd47650c9f2e9c3a4508ed05b", null ],
-    [ "PrepareAuraScript", "da/d62/a27607.html#a2efdcd0902e9cb5c47e285492dd93789", null ],
-    [ "Register", "da/d62/a27607.html#ac90afe9f5d9d55faba2282a875469311", null ]
+    [ "AddTarget", "da/d62/a27607.html#a18875ef707271a77c0c5867fa8de7ff7", null ],
+    [ "HandleApply", "da/d62/a27607.html#afad10ab0f64e688a18ed749c294a2fbe", null ],
+    [ "HandleEffectPeriodic", "da/d62/a27607.html#a339b71689056a61e4eebf77f1abcb3dd", null ],
+    [ "HandleRemove", "da/d62/a27607.html#a1bd9806323ad6b26a0c1fb8773596c98", null ],
+    [ "PrepareAuraScript", "da/d62/a27607.html#abd535f756fae06c9fae613d69ef4e353", null ],
+    [ "Register", "da/d62/a27607.html#a0f41f9287f5eb5046e6679d22c65416a", null ],
+    [ "Validate", "da/d62/a27607.html#a47351141df5e5e15a2d454cc653a9cf5", null ],
+    [ "_targets", "da/d62/a27607.html#ad2467bc150cb08766c57cca23d4d9843", null ]
 ];

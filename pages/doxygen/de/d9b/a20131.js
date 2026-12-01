@@ -1,5 +1,7 @@
 var a20131 =
 [
-    [ "boss_sjonnir_dwarfAI", "de/d9b/a20131.html#aee7608282bef500a7eb3e0d3130fa01c", null ],
-    [ "UpdateAI", "de/d9b/a20131.html#afef50cec19e4cb2018c7c8a9e36ef41c", null ]
+    [ "OnRemove", "de/d9b/a20131.html#adf6b3d56199ad5a4545ce3874d1223db", null ],
+    [ "PrepareAuraScript", "de/d9b/a20131.html#a2d278e60b34870110dab188896109e24", null ],
+    [ "Register", "de/d9b/a20131.html#ac15847527cc4d162b3b34b8ca8628864", null ],
+    [ "Validate", "de/d9b/a20131.html#ac573e5bd171c97af1905b4a57a45e1f4", null ]
 ];

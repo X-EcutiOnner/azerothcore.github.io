@@ -1,11 +1,6 @@
 var a28947 =
 [
-    [ "ClassID", "df/dd9/a28947.html#a8cc7d61907f8fd5c2b3429c21ccbcc05", null ],
-    [ "DisplayInfoID", "df/dd9/a28947.html#a87657df2ad024245ccb2192303f76b7a", null ],
-    [ "ID", "df/dd9/a28947.html#a8ee5b01112a6d01cf46b4e37fb2e6269", null ],
-    [ "InventoryType", "df/dd9/a28947.html#a6dc33fc40a299b010c18a7009aff648b", null ],
-    [ "Material", "df/dd9/a28947.html#ab07b947a5b8c2e7aee60ac96d979ad3c", null ],
-    [ "SheatheType", "df/dd9/a28947.html#a63a6d7c2a8e2514384a5eb99cd890747", null ],
-    [ "SoundOverrideSubclassID", "df/dd9/a28947.html#a6072ce88b5c93034418c590d8aba1ea3", null ],
-    [ "SubclassID", "df/dd9/a28947.html#ac39254716573e335caf312f635353a2e", null ]
+    [ "npc_necropolis_proxy", "df/dd9/a28947.html#a73f92ee73673172989d48064e5984db0", null ],
+    [ "SpellHit", "df/dd9/a28947.html#a90d1ab55683a6409403e24291643cca5", null ],
+    [ "SpellHitTarget", "df/dd9/a28947.html#a79ee941ff32f8bbb1b93242f46a91c1a", null ]
 ];

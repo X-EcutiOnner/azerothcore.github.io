@@ -1,6 +1,8 @@
 var a26007 =
 [
-    [ "CheckProc", "de/da1/a26007.html#a8158e7338b29b072f0c851771d0e8eee", null ],
-    [ "PrepareAuraScript", "de/da1/a26007.html#a44a18144e276e7bdc80c5a19f1d442e2", null ],
-    [ "Register", "de/da1/a26007.html#ae24336f87db322e546bd858bc50f2351", null ]
+    [ "HandleFinish", "de/da1/a26007.html#aac1981a16cbb61bfaf20c865bcfaf6a8", null ],
+    [ "PrepareSpellScript", "de/da1/a26007.html#a73865997890d4f58cc09d54c2c4e5243", null ],
+    [ "Register", "de/da1/a26007.html#a106cf5d53956b66f8f548caceda41dc8", null ],
+    [ "SelectTarget", "de/da1/a26007.html#ab33513df20e942ba354932df5082efa8", null ],
+    [ "_target", "de/da1/a26007.html#af25d11fc93423ee6e1678ebb5dcf1276", null ]
 ];

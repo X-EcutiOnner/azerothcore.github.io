@@ -1,8 +1,8 @@
 var a26323 =
 [
-    [ "HandleDummy", "d9/d38/a26323.html#a13b4ea32e03dec26d0cdaa9537abb3b0", null ],
-    [ "Load", "d9/d38/a26323.html#a78506404ba25b054a9ab3f7176a5d4fc", null ],
-    [ "PrepareSpellScript", "d9/d38/a26323.html#a070e83b84feb418f02327240daebede7", null ],
-    [ "Register", "d9/d38/a26323.html#a0c2965e62feb26ca764636fcd3a1f885", null ],
-    [ "Validate", "d9/d38/a26323.html#a48934cde38c6f3b18087267b616ff338", null ]
+    [ "CheckProc", "d9/d38/a26323.html#a8b3f8cf17dda2322d0e9f8f4211cbd20", null ],
+    [ "HandleProc", "d9/d38/a26323.html#ae034bd626880858c9701ed963de993c9", null ],
+    [ "isException", "d9/d38/a26323.html#aa5f4fcd1b9b710e2931460207cfc6dea", null ],
+    [ "PrepareAuraScript", "d9/d38/a26323.html#a50348fd27947f67df03bf4ddbec89cca", null ],
+    [ "Register", "d9/d38/a26323.html#aaa14b34ac54b4caee76ff72d07dd5c2d", null ]
 ];

@@ -1,7 +1,6 @@
 var a28787 =
 [
-    [ "npc_venomhide_hatchlingAI", "d0/d59/a28791.html", "d0/d59/a28791" ],
-    [ "npc_venomhide_hatchling", "d9/d58/a28787.html#a4dc217dd5950db7b270b7cce3e594e4d", null ],
-    [ "GetAI", "d9/d58/a28787.html#a96110b752965d751ab7b466c4f67e333", null ],
-    [ "OnGossipHello", "d9/d58/a28787.html#a404d875592b847ddb9f3250c9d954bfc", null ]
+    [ "npc_air_force_botsAI", "d0/d59/a28791.html", "d0/d59/a28791" ],
+    [ "npc_air_force_bots", "d9/d58/a28787.html#a00b8f274bde3260a113ea21e0f68cdf8", null ],
+    [ "GetAI", "d9/d58/a28787.html#ae971e34d61b0f960d8f5940f9015523d", null ]
 ];

@@ -1,6 +1,6 @@
 var a20235 =
 [
-    [ "PrepareSpellScript", "d1/d1b/a20235.html#af280f3880e2e567188ba8ca3e45c00c0", null ],
-    [ "RecalculateDamage", "d1/d1b/a20235.html#a54c26d24f62c36108f9fceb7a0c53e37", null ],
-    [ "Register", "d1/d1b/a20235.html#aac131aa2d2e5342cf0303b918a077b45", null ]
+    [ "instance_halls_of_stone_InstanceMapScript", "dc/da8/a20239.html", "dc/da8/a20239" ],
+    [ "instance_halls_of_stone", "d1/d1b/a20235.html#ad0237cfaf2e48036f45181fd7746df2b", null ],
+    [ "GetInstanceScript", "d1/d1b/a20235.html#a784906c7710a216016101cf7a6a915f3", null ]
 ];

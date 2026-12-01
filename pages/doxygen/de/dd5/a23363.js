@@ -1,6 +1,6 @@
 var a23363 =
 [
-    [ "HandleScriptEffect", "de/dd5/a23363.html#a766edc5924124c869b04ec82cd2bc693", null ],
-    [ "PrepareSpellScript", "de/dd5/a23363.html#a1eac10c673b8f43ae08f8bbdf949f82f", null ],
-    [ "Register", "de/dd5/a23363.html#a60d4e21bf31c997ef4105ad72c8b4e85", null ]
+    [ "PrepareAuraScript", "de/dd5/a23363.html#a0dca39c324a5431d4861c1f20a34355e", null ],
+    [ "Register", "de/dd5/a23363.html#a8f52092f25bdbf453d4126c56ff69f0a", null ],
+    [ "Update", "de/dd5/a23363.html#a6201eaa3b961e838a535b80679996ada", null ]
 ];

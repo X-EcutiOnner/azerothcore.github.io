@@ -1,11 +1,14 @@
 var a05274 =
 [
-    [ "IoContext", "dd/d95/a05274.html#a6ba4b629a3704fcb5d110a71f09900be", null ],
-    [ "IoContext", "dd/d95/a05274.html#a8dc945d02df9d28f3dda6c17f1c91502", null ],
-    [ "get_executor", "dd/d95/a05274.html#aa642c9d6e49d2396c267c6fc404b2a6b", null ],
-    [ "operator IoContextBaseNamespace::IoContextBase &", "dd/d95/a05274.html#a51e3067d9ba9b0b4a557a7e586b1ef91", null ],
-    [ "operator IoContextBaseNamespace::IoContextBase const &", "dd/d95/a05274.html#af4aa281948ab71b76bc8f66b735425b3", null ],
-    [ "run", "dd/d95/a05274.html#a086cd2ed56d61cf1ec0dbfdec16c50fe", null ],
-    [ "stop", "dd/d95/a05274.html#a1165b11f60d138d56eba43657fc299cd", null ],
-    [ "_impl", "dd/d95/a05274.html#a22cdb3c45a6dbacb13f90f654bc0c65d", null ]
+    [ "DamageCombatTest", "d7/d50/a30131.html", "d7/d50/a30131" ],
+    [ "DamageTransferCombatTest", "d8/d96/a30135.html", null ],
+    [ "INSTANTIATE_TEST_SUITE_P", "dd/d95/a05274.html#a709332ad029d06059aa01a423fb0cc25", null ],
+    [ "TEST_F", "dd/d95/a05274.html#a2cc4cca290b8184b75d78e75668dc400", null ],
+    [ "TEST_F", "dd/d95/a05274.html#ac77ed276f26c5e8e20b553428239e09e", null ],
+    [ "TEST_F", "dd/d95/a05274.html#a980d1da8a140d85e6138726bfda67745", null ],
+    [ "TEST_F", "dd/d95/a05274.html#ac75fd4238138cfac578b45ef034476ad", null ],
+    [ "TEST_F", "dd/d95/a05274.html#a1427cff322ec011b5a3a415c709cedc9", null ],
+    [ "TEST_P", "dd/d95/a05274.html#a745b8e78a7bdbf5d9fe57126bb8993bb", null ],
+    [ "TEST_P", "dd/d95/a05274.html#a53f3230dc9674dcbad9ac512d71a2a36", null ],
+    [ "TEST_P", "dd/d95/a05274.html#a5111c6897c41fc4c239cb5236ffbe2c1", null ]
 ];

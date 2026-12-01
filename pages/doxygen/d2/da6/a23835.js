@@ -1,5 +1,7 @@
 var a23835 =
 [
-    [ "at_rp_nethekurse", "d2/da6/a23835.html#ac0a1891f90b674ad0ccbeb27f170e643", null ],
-    [ "_OnTrigger", "d2/da6/a23835.html#a93001d6dda7b2711f1efe100ffab5879", null ]
+    [ "boss_the_maker", "d2/da6/a23835.html#a478c48f225e8fdf14cde5b1f144cb6c4", null ],
+    [ "JustDied", "d2/da6/a23835.html#a564abd0a8f52c8c58a305f9c47d8475c", null ],
+    [ "JustEngagedWith", "d2/da6/a23835.html#aadf44f0b4a31efa4f2128cbe6c141792", null ],
+    [ "KilledUnit", "d2/da6/a23835.html#a40643ca00fe7d7029a291335e47c722a", null ]
 ];

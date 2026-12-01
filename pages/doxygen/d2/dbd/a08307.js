@@ -1,9 +1,11 @@
 var a08307 =
 [
-    [ "PvPCombatReference", "d2/dbd/a08307.html#a1439519e8f8665e345cd1bd3d28031aa", null ],
-    [ "RefreshTimer", "d2/dbd/a08307.html#ad8d05318d995aca2196c06768695b48e", null ],
-    [ "Update", "d2/dbd/a08307.html#a88d3291f9e29fa72f610b6c2a224fa4a", null ],
-    [ "CombatManager", "d2/dbd/a08307.html#ae013513b37e5f4a92a90f8c59f9291c1", null ],
-    [ "_combatTimer", "d2/dbd/a08307.html#accd9e37fa63f110daebb0086027f8ab6", null ],
-    [ "PVP_COMBAT_TIMEOUT", "d2/dbd/a08307.html#ae7026b02e2701be7a84d6da26bd3a432", null ]
+    [ "EnchantId", "d2/dbd/a08307.html#ad68d4f09195ba9c2a74bc9187e1cc1dd", null ],
+    [ "GemEnchantId", "d2/dbd/a08307.html#a680481a1dcc0a163cabeb02e426d89cd", null ],
+    [ "IsBuggedInspectLink", "d2/dbd/a08307.html#a1db96c31b140774302c633e99bcea93f", null ],
+    [ "Item", "d2/dbd/a08307.html#a89b08bf0a3fb31ef6c0f71919b05195e", null ],
+    [ "RandomProperty", "d2/dbd/a08307.html#a07871677ea967da347a6debafa7c91e7", null ],
+    [ "RandomSuffix", "d2/dbd/a08307.html#a39126c77bdd1d3d850a20cf02bb034ae", null ],
+    [ "RandomSuffixBaseAmount", "d2/dbd/a08307.html#aa9a99d071ee623b0df6f456199e1262a", null ],
+    [ "RenderLevel", "d2/dbd/a08307.html#acb1024455a3b847ea13390c05b79cd0c", null ]
 ];

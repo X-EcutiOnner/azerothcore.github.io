@@ -1,6 +1,8 @@
 var a28099 =
 [
-    [ "CheckProc", "d8/d75/a28099.html#a957f8837b5613a3bfd8200ded3529c54", null ],
-    [ "PrepareAuraScript", "d8/d75/a28099.html#a37950bfd846e1c2c550a108461941a26", null ],
-    [ "Register", "d8/d75/a28099.html#a16c273043e81fd163fb7c3f517ee6f4c", null ]
+    [ "CheckProc", "d8/d75/a28099.html#a88fc4939e903f4914a41cf18b34ad344", null ],
+    [ "HandleProc", "d8/d75/a28099.html#a607054f11843147a09b202ea65f68b65", null ],
+    [ "PrepareAuraScript", "d8/d75/a28099.html#affe76b0d20d431ba459ceb42934689fc", null ],
+    [ "Register", "d8/d75/a28099.html#a99345afecc0612c33db996cebab99e09", null ],
+    [ "Validate", "d8/d75/a28099.html#a9b0a80cc044d198178bd629eb8731260", null ]
 ];

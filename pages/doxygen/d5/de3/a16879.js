@@ -1,6 +1,6 @@
 var a16879 =
 [
-    [ "HandleSpellHit", "d5/de3/a16879.html#a11b9bb078e5c38b8db8b3e3fcd5114d8", null ],
-    [ "PrepareSpellScript", "d5/de3/a16879.html#a75a2441ca6b4fb7928c4d14f44c08ba3", null ],
-    [ "Register", "d5/de3/a16879.html#a9322b834fadc89b4fbc19dbbc762f205", null ]
+    [ "HandleScript", "d5/de3/a16879.html#a647f39eb125537cd7545ab4115be1091", null ],
+    [ "PrepareSpellScript", "d5/de3/a16879.html#a55dec84643f9bd536c7c73b5909ab303", null ],
+    [ "Register", "d5/de3/a16879.html#a0077abbe11092b9636c3bb7b5c367946", null ]
 ];

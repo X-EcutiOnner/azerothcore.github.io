@@ -1,7 +1,5 @@
 var a28291 =
 [
-    [ "npc_spirit_shadeAI", "da/de2/a28291.html#a8b7bf7c7cc541a47be79aad76a9bbcbc", null ],
-    [ "IsSummonedBy", "da/de2/a28291.html#a3a7fcb4af8e3b27e06b4665e8a864b38", null ],
-    [ "MovementInform", "da/de2/a28291.html#ab001fdc09efe9f8c03ad1b7610124e6d", null ],
-    [ "_summonerGuid", "da/de2/a28291.html#aa7c6abb848ab37f407a3553d04d0ad81", null ]
+    [ "achievement_bg_sa_artillery", "da/de2/a28291.html#aa81ae215bc91fd4598d7c9a1b02e3fcc", null ],
+    [ "OnCheck", "da/de2/a28291.html#ac24f32f872ae32e90f06f642ea2dfebc", null ]
 ];

@@ -1,7 +1,6 @@
 var a24779 =
 [
-    [ "CalculateAmount", "d2/d8f/a24779.html#ad99a4176d27864280a79ac548a57a4c8", null ],
-    [ "Load", "d2/d8f/a24779.html#aeafec50b06b5dd2f69ca6ab4096aea4d", null ],
-    [ "PrepareAuraScript", "d2/d8f/a24779.html#a76528513f0f6728e73085a3d403c3e59", null ],
-    [ "Register", "d2/d8f/a24779.html#a4d09be7d33755ae719138d079884e281", null ]
+    [ "HandleAfterCast", "d2/d8f/a24779.html#aaa65e67362ded5318e89272acf073bf3", null ],
+    [ "PrepareSpellScript", "d2/d8f/a24779.html#a7d0dd936965845c14e7b54846facdb89", null ],
+    [ "Register", "d2/d8f/a24779.html#ab7b767743d62d9763bea710b7552a8cf", null ]
 ];

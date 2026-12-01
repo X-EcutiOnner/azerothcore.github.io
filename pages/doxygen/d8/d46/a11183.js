@@ -1,5 +1,6 @@
 var a11183 =
 [
-    [ "GuildPermissionsQuery", "d8/d46/a11183.html#a6ab30e173d26362db0065f4f9f8fa5f8", null ],
-    [ "Read", "d8/d46/a11183.html#aec20af8c3c8236627353287fe2eaa0a7", null ]
+    [ "QueryGuildInfo", "d8/d46/a11183.html#a34b129b3c9fef61aa4211a9bc2783aef", null ],
+    [ "Read", "d8/d46/a11183.html#a0396a58ca114706f7de91f51c5ab949d", null ],
+    [ "GuildId", "d8/d46/a11183.html#ad221eecdb16233251306fff3d9801f38", null ]
 ];

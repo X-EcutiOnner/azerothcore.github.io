@@ -1,6 +1,7 @@
 var a27083 =
 [
-    [ "HandleDamage", "de/d9c/a27083.html#ae34b85a4830066e21069e5ab8373e5c4", null ],
-    [ "PrepareSpellScript", "de/d9c/a27083.html#a86fd53d1f9a2ecf22c4969e2f8506acf", null ],
-    [ "Register", "de/d9c/a27083.html#a1a679fb0be26228f5fcdb45da2b994ff", null ]
+    [ "OnProc", "de/d9c/a27083.html#a00545522da76162e837a3f9ce1f38988", null ],
+    [ "PrepareAuraScript", "de/d9c/a27083.html#ae11900dc2baee4882ffbc7fde71204e9", null ],
+    [ "Register", "de/d9c/a27083.html#aa326bd80c927ee5ffb06b5676e8d5b40", null ],
+    [ "Validate", "de/d9c/a27083.html#af5525b7097363c3357db853b46a26bd7", null ]
 ];

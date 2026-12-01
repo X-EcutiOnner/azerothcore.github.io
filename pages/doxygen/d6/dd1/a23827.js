@@ -1,6 +1,7 @@
 var a23827 =
 [
-    [ "PrepareSpellScript", "d6/dd1/a23827.html#a5b17110b189b7134939aea9dbf2d724b", null ],
-    [ "Register", "d6/dd1/a23827.html#aab0cdddfc5c8188ff246a04035b8b552", null ],
-    [ "SelectRandomPlayer", "d6/dd1/a23827.html#a8a2229c61fb2eaaac3b0694008ec3ae1", null ]
+    [ "PeriodicTick", "d6/dd1/a23827.html#a53541105e40202e4a73ecc38d84e9eca", null ],
+    [ "PrepareAuraScript", "d6/dd1/a23827.html#a79c8829a86db535e254db009d5286430", null ],
+    [ "Register", "d6/dd1/a23827.html#a58cd762eb10d224bb188aaf167c816b9", null ],
+    [ "Validate", "d6/dd1/a23827.html#a0a4a1c0b460f7a0ade6ddbbedc893c6f", null ]
 ];

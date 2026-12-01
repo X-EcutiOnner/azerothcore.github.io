@@ -1,8 +1,6 @@
 var a25111 =
 [
-    [ "CheckProc", "dd/dc8/a25111.html#aa3b4d0bb214146b14d7a991c12f2f38d", null ],
-    [ "HandleProc", "dd/dc8/a25111.html#a020b3e9890b8ef88887ec3cf35f7ca6d", null ],
-    [ "PrepareAuraScript", "dd/dc8/a25111.html#aee9068453d0c16088eb120da65657903", null ],
-    [ "Register", "dd/dc8/a25111.html#ad87e455c7e09c040f574140921b4e406", null ],
-    [ "Validate", "dd/dc8/a25111.html#a1075a61443eba3609f4d0602fb4f1144", null ]
+    [ "CheckCast", "dd/dc8/a25111.html#a8ab8394c56201264ac4f2d859dd52092", null ],
+    [ "PrepareSpellScript", "dd/dc8/a25111.html#acc6d27c8d869ec80ee5794405f6c238a", null ],
+    [ "Register", "dd/dc8/a25111.html#a191085bc21ce6f5ce1d5b43d6d70f069", null ]
 ];

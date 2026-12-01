@@ -1,8 +1,8 @@
 var a27619 =
 [
-    [ "FilterTargets", "dc/d7c/a27619.html#a3766e5ed1f75c242f45b24c90eef7e11", null ],
-    [ "HandleDummy", "dc/d7c/a27619.html#a2214b10da042a3af2fd3311872cc5286", null ],
-    [ "PrepareSpellScript", "dc/d7c/a27619.html#a9959966856601f79a83931a7a7ecff91", null ],
-    [ "Register", "dc/d7c/a27619.html#a6ac1d4f1d82aabb39526aca92636a41f", null ],
-    [ "Validate", "dc/d7c/a27619.html#a67d4b92cc494b6081247a90e8d4c9628", null ]
+    [ "HandleDummy", "dc/d7c/a27619.html#a308880cf9c61c76de0fdee05fff2b463", null ],
+    [ "Load", "dc/d7c/a27619.html#acafb9d6ac4fde694dc44cbf13b7f97ad", null ],
+    [ "PrepareSpellScript", "dc/d7c/a27619.html#a3a2672c39f36229c0dd6cdea0fad3299", null ],
+    [ "Register", "dc/d7c/a27619.html#a1857b342ae34a57f079f45019645c688", null ],
+    [ "Validate", "dc/d7c/a27619.html#a121c30045281eab5fee4f65d38d1dfc3", null ]
 ];

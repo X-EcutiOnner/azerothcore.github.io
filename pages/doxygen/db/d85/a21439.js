@@ -1,7 +1,8 @@
 var a21439 =
 [
-    [ "FilterTargets", "db/d85/a21439.html#aacfc70299b20cfef5b2feac954779f1c", null ],
-    [ "HandleDamageCalc", "db/d85/a21439.html#ad95c61a3977d7fa1c47902fb0a0d3843", null ],
-    [ "PrepareSpellScript", "db/d85/a21439.html#a008a69c532a7bdaec9fd30c88bb7af90", null ],
-    [ "Register", "db/d85/a21439.html#aa1da58fb771b35b76dcf367b9caf66d2", null ]
+    [ "CheckProc", "db/d85/a21439.html#a93a45a442c2527468a5bfd4136bb53a0", null ],
+    [ "HandleProc", "db/d85/a21439.html#a8641ddd1b6722a30b167d170adb47fd8", null ],
+    [ "PrepareAuraScript", "db/d85/a21439.html#a55ce8f27fa326da9b68db7f4cd4bc334", null ],
+    [ "Register", "db/d85/a21439.html#a04df3b39b6a80592b6b2afe76e85a1e0", null ],
+    [ "Validate", "db/d85/a21439.html#ad4176f188412053b9205820fb6183d38", null ]
 ];

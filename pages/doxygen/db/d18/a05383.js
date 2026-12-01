@@ -1,8 +1,9 @@
 var a05383 =
 [
-    [ "LocationInfo", "db/d18/a05383.html#ae2e70dc65cd3b0379600a67dce7de6ba", null ],
-    [ "ground_Z", "db/d18/a05383.html#a0ffbfcfc677809dda6250855d9594ca5", null ],
-    [ "hitInstance", "db/d18/a05383.html#ab59b10bde437cca895b69c2035174b6d", null ],
-    [ "hitModel", "db/d18/a05383.html#a17eef5c7a0ebf9b9963740a10fca459f", null ],
-    [ "rootId", "db/d18/a05383.html#aae82d7d8518db5e131d6a327927c75a2", null ]
+    [ "DynamicTreeIntersectionCallback", "db/d18/a05383.html#a77d71c68e20f4d19059317b307c27441", null ],
+    [ "didHit", "db/d18/a05383.html#a616d15c3cce00574d604591bc8af4140", null ],
+    [ "operator()", "db/d18/a05383.html#a6235d0b9a1ebff77e0d16c90a9fb9b36", null ],
+    [ "_didHit", "db/d18/a05383.html#a1805d508be79660d90f991e4453c2c9a", null ],
+    [ "_ignoreFlags", "db/d18/a05383.html#a6559c66c8451c32078187a1c43b3a85e", null ],
+    [ "_phaseMask", "db/d18/a05383.html#a52e7470145db9cc4c2369024fbf7bbb8", null ]
 ];

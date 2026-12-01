@@ -1,9 +1,7 @@
 var a27343 =
 [
-    [ "CheckCast", "d6/d83/a27343.html#ae99a2b4b582c8a2c8921b8921400ffbe", null ],
-    [ "HandleActiveObject", "d6/d83/a27343.html#a79a51387f0a515ed07fcc1ac9e428290", null ],
-    [ "HandleDummy", "d6/d83/a27343.html#a39dd06ae92d04060ee41897318a701fd", null ],
-    [ "Load", "d6/d83/a27343.html#a76fff3a9d20f48e4814ee0f258be07b8", null ],
-    [ "PrepareSpellScript", "d6/d83/a27343.html#a016e480d7b2267c9bf824c9cb029f134", null ],
-    [ "Register", "d6/d83/a27343.html#aa05d48c35f748d93f5d8ff1defe2d3c9", null ]
+    [ "CheckTarget", "d6/d83/a27343.html#abaef73201d2e0bd1d6789309442019e0", null ],
+    [ "HandleScriptEffect", "d6/d83/a27343.html#a545196cd976bfabbd85ba48942012e1e", null ],
+    [ "PrepareSpellScript", "d6/d83/a27343.html#add5c1ecaa5a75af6e91a0df5d63bbc42", null ],
+    [ "Register", "d6/d83/a27343.html#a36563a197b7377660b7c3f9e85d478bd", null ]
 ];

@@ -1,9 +1,8 @@
 var a13395 =
 [
-    [ "go_blood_drenched_doorAI", "da/d2b/a13395.html#af431fff2778278cbd3e27b3906201373", null ],
-    [ "GossipHello", "da/d2b/a13395.html#aa3d9c4ee80d6fb42103a3f02abdd8d20", null ],
-    [ "UpdateAI", "da/d2b/a13395.html#a644ac9ce05242714d1b87150852539f3", null ],
-    [ "events", "da/d2b/a13395.html#a2c51ffa6a3992fe55c2e22cb783409c9", null ],
-    [ "mirkblood", "da/d2b/a13395.html#a07e1b098c31efe45e2df4f85f71109e4", null ],
-    [ "opener", "da/d2b/a13395.html#aa70272eb79e875ba7d7767a1bf82afe9", null ]
+    [ "HandleEffectRemove", "da/d2b/a13395.html#a5e5a218cb491b830ec8d50609a3d54ae", null ],
+    [ "if", "da/d2b/a13395.html#a9e9aec7bc2773270c1063b1a3c44c07a", null ],
+    [ "PrepareAuraScript", "da/d2b/a13395.html#a4055f781a914de631187b00ba7aefeef", null ],
+    [ "Register", "da/d2b/a13395.html#aefb4bbae43558abde871548088784613", null ],
+    [ "AuraEffectHandleModes", "da/d2b/a13395.html#a7d419ba41e68b70740a867a2265824bd", null ]
 ];

@@ -1,6 +1,8 @@
 var a16795 =
 [
-    [ "instance_ruby_sanctum_InstanceMapScript", "dc/dc7/a16799.html", "dc/dc7/a16799" ],
-    [ "instance_ruby_sanctum", "dd/d69/a16795.html#a9fc9d56cfcd7d0163f25f49e1ed0baeb", null ],
-    [ "GetInstanceScript", "dd/d69/a16795.html#ad0329f328d4be2c475d8bcd5ccefd4e1", null ]
+    [ "OnApply", "dd/d69/a16795.html#a96321003a002be0e4838901f03f8a5d8", null ],
+    [ "OnRemove", "dd/d69/a16795.html#af616afe7bf87eb7fdb44bf15e9ad85d4", null ],
+    [ "PrepareAuraScript", "dd/d69/a16795.html#ae5c880210cb50cf5320ee3595791eaa8", null ],
+    [ "Register", "dd/d69/a16795.html#aaa2a16cff2e9aae77cdc1bb75c38f26a", null ],
+    [ "Validate", "dd/d69/a16795.html#ad09a31813a7a03f8abf6dc9c151bb002", null ]
 ];

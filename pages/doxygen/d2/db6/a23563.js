@@ -1,8 +1,6 @@
 var a23563 =
 [
-    [ "boss_mekgineer_steamrigger", "d2/db6/a23563.html#a930dcbade7135d0c689bcc0718815547", null ],
-    [ "JustDied", "d2/db6/a23563.html#a79272c233bc0256cca62700fc7a01421", null ],
-    [ "JustEngagedWith", "d2/db6/a23563.html#aa75dea00ffd73b45ba5115ea1e48a006", null ],
-    [ "JustSummoned", "d2/db6/a23563.html#a7a55a9dffaf239e73962356eb0fa88ad", null ],
-    [ "KilledUnit", "d2/db6/a23563.html#a84374438458cb7e034f91d4b65cd22f1", null ]
+    [ "HandleEffectRemove", "d2/db6/a23563.html#a4000209ccbcbc62a51db3e7b672ea69d", null ],
+    [ "PrepareAuraScript", "d2/db6/a23563.html#adc6f982b0e3cc56039746f425cb09113", null ],
+    [ "Register", "d2/db6/a23563.html#a5ceecc2f9a9664755b5e492fda54a560", null ]
 ];

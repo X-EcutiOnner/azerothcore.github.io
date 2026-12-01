@@ -1,7 +1,8 @@
 var a15983 =
 [
-    [ "npc_webbed_creatureAI", "d7/ddb/a15983.html#a6b7507eda84c29d6bd557b1b424ee10a", null ],
-    [ "JustDied", "d7/ddb/a15983.html#a5b6d5acdc124cba74229b20b2628c3c3", null ],
-    [ "JustEngagedWith", "d7/ddb/a15983.html#ac52ad6512bcaee35932f856abdac80d4", null ],
-    [ "Reset", "d7/ddb/a15983.html#a459eaadd7f0145b7a1a6caf99d1e8a5d", null ]
+    [ "npc_obsidian_nullifier", "d7/ddb/a15983.html#a9dbb6d681e348057564750fcd7e8050a", null ],
+    [ "JustEngagedWith", "d7/ddb/a15983.html#ad3e30a214a9bcb6ea13d3a78716b5cb1", null ],
+    [ "Reset", "d7/ddb/a15983.html#a9897eab3b71dd0a6a2ea598951b095cd", null ],
+    [ "UpdateAI", "d7/ddb/a15983.html#a37cf1d335dd3735b262e82828c4f904a", null ],
+    [ "_targetGUIDs", "d7/ddb/a15983.html#aaf125742bf9d17ec0b605b78dee39c7c", null ]
 ];

@@ -1,7 +1,6 @@
 var a05331 =
 [
-    [ "LiquidInfo", "dc/d4e/a05331.html#a0caefac43d2f5c59446e2a9f7e565c11", null ],
-    [ "LiquidInfo", "dc/d4e/a05331.html#abfae4e75223a93b5b71840f60710afb9", null ],
-    [ "level", "dc/d4e/a05331.html#ade8f31cc9adc77ff82724134b5ebba24", null ],
-    [ "type", "dc/d4e/a05331.html#a46eda7aed64f2a5b0bd5ce1f88942c20", null ]
+    [ "Resolver", "dc/d4e/a05331.html#ad1a3a95744d64df722a6fb4b267316e6", null ],
+    [ "Resolve", "dc/d4e/a05331.html#ab190f885c84753fe65405db6fb04bf7c", null ],
+    [ "_impl", "dc/d4e/a05331.html#a08ed9183a6338606524c44f0fd5695a0", null ]
 ];

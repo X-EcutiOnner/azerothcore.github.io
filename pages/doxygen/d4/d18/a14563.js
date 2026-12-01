@@ -1,6 +1,7 @@
 var a14563 =
 [
-    [ "boss_gahzranka", "d4/d18/a14563.html#a82cc1a44a967f859039957e41f38dd77", null ],
-    [ "IsSummonedBy", "d4/d18/a14563.html#ad68be854f95c398dc5dd9e5b22f538a8", null ],
-    [ "JustEngagedWith", "d4/d18/a14563.html#ac1cc43194c00fda1729f8a068d4e8779", null ]
+    [ "spell", "d4/d18/a14563.html#a55423d09b2f1775dc386a36168ad764d", null ],
+    [ "spiritEntry", "d4/d18/a14563.html#a987f010c8577c193898fbfcc4a55c0ee", null ],
+    [ "text", "d4/d18/a14563.html#ab604ad9429083f2e94f6a8d026bc46a5", null ],
+    [ "unaura", "d4/d18/a14563.html#a1b71fc628793ccb9027687b31d9ebcb0", null ]
 ];

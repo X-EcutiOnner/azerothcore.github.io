@@ -1,5 +1,30 @@
 var a20811 =
 [
-    [ "npc_ulduar_flames_spread", "df/dbe/a20811.html#aea2856e8ea84dfb447017a4d8b2ab088", null ],
-    [ "SpellHit", "df/dbe/a20811.html#af8cad4be1736f377721b7a0a63cfafe7", null ]
+    [ "boss_mimiron", "df/dbe/a20811.html#acb08d1e24173014a7c443dc2eaea76ce", null ],
+    [ "AttackStart", "df/dbe/a20811.html#aee739c9b16ae36af6104b54bde9cf7f7", null ],
+    [ "CloseDoorAndButton", "df/dbe/a20811.html#ab5aa46f62dcb16febafb8bb081b1ec38", null ],
+    [ "EnterEvadeMode", "df/dbe/a20811.html#a9f39f9afa3f561115c4f7e630364f566", null ],
+    [ "GetActiveFlameCount", "df/dbe/a20811.html#a94aed57a03e4710e76338a1f7e20ea55", null ],
+    [ "GetData", "df/dbe/a20811.html#ab3aa6e8702c74ee27fa776c0a9bef77d", null ],
+    [ "JustEngagedWith", "df/dbe/a20811.html#ab9ce3920c2a06deb31bcf25f1b2947a8", null ],
+    [ "JustReachedHome", "df/dbe/a20811.html#a9e84d80c2e194c6d51b9d67d0c72db19", null ],
+    [ "MoveInLineOfSight", "df/dbe/a20811.html#a0b1497cf1fc3cca2db670b74eb4745ee", null ],
+    [ "RegisterFlame", "df/dbe/a20811.html#a879e2e2e8bd5662ec56ae68c9081e813", null ],
+    [ "Reset", "df/dbe/a20811.html#aec9cce9e0fcab78cfcf37e605cc6c08a", null ],
+    [ "ResetGameObjects", "df/dbe/a20811.html#ac3a10be85349fc62ef14ecd937159e61", null ],
+    [ "SetData", "df/dbe/a20811.html#aa9578fe08ab058a64e67935d262224ac", null ],
+    [ "SpellHit", "df/dbe/a20811.html#af4e88527fb72bcbc1dc0a57b6007a461", null ],
+    [ "UnregisterFlame", "df/dbe/a20811.html#a7605afe4b8a08512a7ea7b716e26ca25", null ],
+    [ "UpdateAI", "df/dbe/a20811.html#adea87e321b4c401109ab4c37e314aca2", null ],
+    [ "_achievBombBot", "df/dbe/a20811.html#a916517ab6ec6b4bfe0bcbb445312a9a0", null ],
+    [ "_achievProximityMine", "df/dbe/a20811.html#a1fe4524d60414c100e0489bb77396033", null ],
+    [ "_achievRocketStrike", "df/dbe/a20811.html#a406cf4b6b01e1fbd6e995173c5cade4a", null ],
+    [ "_activeFlames", "df/dbe/a20811.html#a92c7250287a9ba8d65cde3873189ff8d", null ],
+    [ "_allowedFlameSpreadTime", "df/dbe/a20811.html#a34e2409dc2384851746d04301b926fdb", null ],
+    [ "_berserk", "df/dbe/a20811.html#af85af0d10226de45a42a9d3317244e7a", null ],
+    [ "_changeAllowedFlameSpreadTime", "df/dbe/a20811.html#a7d56123e4cc29207b53c0673084ee79e", null ],
+    [ "_hardmode", "df/dbe/a20811.html#af4b21f8bb94becdd9082e39d81003a2b", null ],
+    [ "_isEvading", "df/dbe/a20811.html#aa46c9828cdd36bb353ae75bea6d205b3", null ],
+    [ "_minutesTalkNum", "df/dbe/a20811.html#a4dbed164732f74205cd248afbb2fb46e", null ],
+    [ "_outOfCombatTimer", "df/dbe/a20811.html#a73c2e0d120706ec09638bbc20bda81b6", null ]
 ];

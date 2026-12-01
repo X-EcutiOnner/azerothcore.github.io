@@ -1,7 +1,7 @@
 var a27219 =
 [
-    [ "CheckTarget", "dd/dd3/a27219.html#abaef73201d2e0bd1d6789309442019e0", null ],
-    [ "HandleScriptEffect", "dd/dd3/a27219.html#a545196cd976bfabbd85ba48942012e1e", null ],
-    [ "PrepareSpellScript", "dd/dd3/a27219.html#add5c1ecaa5a75af6e91a0df5d63bbc42", null ],
-    [ "Register", "dd/dd3/a27219.html#a36563a197b7377660b7c3f9e85d478bd", null ]
+    [ "HandleProc", "dd/dd3/a27219.html#ad5bf7ab28ac2f359c65606a1772a40d2", null ],
+    [ "PrepareAuraScript", "dd/dd3/a27219.html#af4fec7fb65e1327b1a74d48453b9fddd", null ],
+    [ "Register", "dd/dd3/a27219.html#a44a82b94d509eeb04f3520ded1d62891", null ],
+    [ "Validate", "dd/dd3/a27219.html#a7b222bba8f0c4ced50bf4945bf0423ca", null ]
 ];

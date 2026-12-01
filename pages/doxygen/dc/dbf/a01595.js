@@ -1,22 +1,15 @@
 var a01595 =
 [
-    [ "PlayerSetting", "de/daf/a09157.html", "de/daf/a09157" ],
-    [ "PlayerSettingMap", "dc/dbf/a01595.html#a03676554928fdf5649c8c7f77a128d04", null ],
-    [ "PlayerSettingVector", "dc/dbf/a01595.html#a5c88535ec12f87cc432b1c594bf05326", null ],
-    [ "AnnouncerFlags", "dc/dbf/a01595.html#a32dfba2d10d91879403874fc75b928fd", [
-      [ "ANNOUNCER_FLAG_DISABLE_BG_QUEUE", "dc/dbf/a01595.html#a32dfba2d10d91879403874fc75b928fdade902d5cd94d828fb33601d0d2461828", null ],
-      [ "ANNOUNCER_FLAG_DISABLE_ARENA_QUEUE", "dc/dbf/a01595.html#a32dfba2d10d91879403874fc75b928fda9135a4bbd55879aac0e222d69a6a1704", null ],
-      [ "ANNOUNCER_FLAG_DISABLE_AUTOBROADCAST", "dc/dbf/a01595.html#a32dfba2d10d91879403874fc75b928fda8cc308de4e117be878954235d6580c5e", null ],
-      [ "ANNOUNCER_FLAG_DISABLE_PVP_START", "dc/dbf/a01595.html#a32dfba2d10d91879403874fc75b928fdaaabbc4145ea320fcf6ebb06c038b6dcc", null ],
-      [ "ANNOUNCER_FLAG_DISABLE_PVP_ALL", "dc/dbf/a01595.html#a32dfba2d10d91879403874fc75b928fdafaecba0e49447ce6892d08d00ac781b1", null ]
-    ] ],
-    [ "CharacterSettingIndexes", "dc/dbf/a01595.html#acd2ee27596acf5e6804faaf9e7b6a1f5", [
-      [ "SETTING_ANNOUNCER_FLAGS", "dc/dbf/a01595.html#acd2ee27596acf5e6804faaf9e7b6a1f5a87ac7ec64e9a96e600fff40b442b4ca4", null ],
-      [ "MAX_CHAR_SETTINGS", "dc/dbf/a01595.html#acd2ee27596acf5e6804faaf9e7b6a1f5af9d926aa507c306441abf0cd93f9412c", null ]
-    ] ],
-    [ "ParseSettingsData", "dc/dbf/a01595.html#aeaa79bb46d98ab2f4f5f3674d52f6745", null ],
-    [ "PrepareReplaceStatement", "dc/dbf/a01595.html#a0d5c2c2c4a1dede6bfb6e9fb0763b641", null ],
-    [ "SerializeSettingsData", "dc/dbf/a01595.html#a2e2d73056f0c30ed8b22419fed1c3d6a", null ],
-    [ "UpdateSetting", "dc/dbf/a01595.html#ab725e991f09f03e0413ffe44fa807ead", null ],
-    [ "AzerothcorePSSource", "dc/dbf/a01595.html#a50fa156f5e934ed3fa7108da4c510f28", null ]
+    [ "TempSummonData", "d0/dbb/a08659.html", "d0/dbb/a08659" ],
+    [ "GameObjectSummonData", "d4/d78/a08663.html", "d4/d78/a08663" ],
+    [ "TempSummon", "d0/df5/a08667.html", "d0/df5/a08667" ],
+    [ "Minion", "db/d3b/a08671.html", "db/d3b/a08671" ],
+    [ "Guardian", "d5/d37/a08675.html", "d5/d37/a08675" ],
+    [ "Puppet", "d5/d41/a08679.html", "d5/d41/a08679" ],
+    [ "ForcedUnsummonDelayEvent", "de/d61/a08683.html", "de/d61/a08683" ],
+    [ "SummonerType", "dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188", [
+      [ "SUMMONER_TYPE_CREATURE", "dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188a13183f62876c427760b46d785c8dba3a", null ],
+      [ "SUMMONER_TYPE_GAMEOBJECT", "dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188aadd184039208a2f49a392958ca9a2347", null ],
+      [ "SUMMONER_TYPE_MAP", "dc/dbf/a01595.html#ac8a8d6d0515f6d559068f8aaae56e188a0550300777cb9771bd92e040ccef0270", null ]
+    ] ]
 ];

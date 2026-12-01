@@ -1,9 +1,5 @@
 var a10551 =
 [
-    [ "PathMovementBase", "dd/d0d/a10551.html#a6b76e1527ed69ff631d7a72c309f264a", null ],
-    [ "PathMovementBase", "dd/d0d/a10551.html#a953fcda0cf7764f659fc5a4a19408550", null ],
-    [ "~PathMovementBase", "dd/d0d/a10551.html#a33b2b53993fe897712a196bc4ad86bd1", null ],
-    [ "GetCurrentNode", "dd/d0d/a10551.html#a7ceb52928f2198392980c3926516fd82", null ],
-    [ "i_currentNode", "dd/d0d/a10551.html#a5420aef90d3529881ef41362ebb29934", null ],
-    [ "i_path", "dd/d0d/a10551.html#a3dbc5e41e0c6245f369afc7a24081c83", null ]
+    [ "IdleMovementFactory", "dd/d0d/a10551.html#af2bb5ef9fe67f3dda64d6ce44e825f52", null ],
+    [ "Create", "dd/d0d/a10551.html#a5e99eab3436482927bc83100f85581cd", null ]
 ];

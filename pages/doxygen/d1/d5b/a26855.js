@@ -1,9 +1,8 @@
 var a26855 =
 [
-    [ "CountTargets", "d1/d5b/a26855.html#a85a60a3ada7ea2b8c995bc156be36fe2", null ],
-    [ "HandleDummy", "d1/d5b/a26855.html#af51f59f6cb8e2a6d99b3c05cebfcfa89", null ],
-    [ "PrepareSpellScript", "d1/d5b/a26855.html#adfb7e3fbb52aa349573b95c457823900", null ],
-    [ "Register", "d1/d5b/a26855.html#a9180a01674a1f56c287d40bfbdf6d841", null ],
-    [ "Validate", "d1/d5b/a26855.html#a5dd09977efde2d3433aff4d35687d5e8", null ],
-    [ "_targetCount", "d1/d5b/a26855.html#aa9a0fb36eafd8535fcd2bddda56d7107", null ]
+    [ "CheckProc", "d1/d5b/a26855.html#acf866803e732855ab367583f772c2d59", null ],
+    [ "HandleProc", "d1/d5b/a26855.html#ad97e46373234f9d8c37fa7fb7c173cb9", null ],
+    [ "PrepareAuraScript", "d1/d5b/a26855.html#ae73a5ee751fa3645a374ba29f4ad6999", null ],
+    [ "Register", "d1/d5b/a26855.html#a12bf8fb23b5b27da1afe51d9d9e221e3", null ],
+    [ "Validate", "d1/d5b/a26855.html#ae23284150ca63c6a8c1766e4c3d8685b", null ]
 ];

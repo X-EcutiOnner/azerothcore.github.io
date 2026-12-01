@@ -1,5 +1,4 @@
 var a00008 =
 [
-    [ "WorldMock", "dc/d42/a29913.html", "dc/d42/a29913" ],
-    [ "AddScripts", "d4/dee/a00008.html#abb65cb085124c346fd32ac4b92f0baa9", null ]
+    [ "wdtGetPlainName", "d4/dee/a00008.html#aec756087655d9d993d4475947742ba56", null ]
 ];

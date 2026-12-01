@@ -1,6 +1,6 @@
 var a01721 =
 [
-    [ "RecoveryItem", "d1/df1/a08857.html", "d1/df1/a08857" ],
+    [ "RecoveryItem", "d8/d0c/a08895.html", "d8/d0c/a08895" ],
     [ "RecoveryItemLoot", "db/d66/a01721.html#a21a23fdc5e56f331543f56934db53954", null ],
     [ "RecoveryItemSource", "db/d66/a01721.html#a76cb790aeee9a1dba27c88d560467193", [
       [ "RECOVERY_ITEM_SOURCE_DESTROYED", "db/d66/a01721.html#a76cb790aeee9a1dba27c88d560467193a33c0bf11925bc8065b2c26f3f591c274", null ],

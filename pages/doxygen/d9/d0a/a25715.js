@@ -1,5 +1,6 @@
 var a25715 =
 [
-    [ "PrepareSpellScript", "d9/d0a/a25715.html#aa07fade62e79ccc8ad969de44b886332", null ],
-    [ "Register", "d9/d0a/a25715.html#a1c20e492be2655e8547d36fedb29cfdc", null ]
+    [ "CheckRequirement", "d9/d0a/a25715.html#adb3212ff52b5ad9ae2ce824dd1cf018a", null ],
+    [ "PrepareSpellScript", "d9/d0a/a25715.html#aebb88f5ea803a590a099e4e6427d8276", null ],
+    [ "Register", "d9/d0a/a25715.html#a18406f867561f9baf5a4cee8ce8ea59a", null ]
 ];

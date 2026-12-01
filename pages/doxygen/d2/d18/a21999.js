@@ -1,7 +1,12 @@
 var a21999 =
 [
-    [ "FilterTargets", "d2/d18/a21999.html#af62588a225f0b701a0f9321677ae22b8", null ],
-    [ "HandleScript", "d2/d18/a21999.html#ad68fad08b2613de096e504bb7dea61cd", null ],
-    [ "PrepareSpellScript", "d2/d18/a21999.html#a76ac3fe280585a4e2b2d599b4bcc7846", null ],
-    [ "Register", "d2/d18/a21999.html#a8fdbf1c7ab67c0ef094d738ec9a169d8", null ]
+    [ "npc_wintergarde_gryphon", "d2/d18/a21999.html#ada46ecdbc8c3a33a7b3ce09296c0db72", null ],
+    [ "getVillager", "d2/d18/a21999.html#a7f20f5e124e013ad8f57ca31b9fb86d7", null ],
+    [ "IsSummonedBy", "d2/d18/a21999.html#acd7cea6226034d53b854c5ed659ff949", null ],
+    [ "JustDied", "d2/d18/a21999.html#a6c87d55ef29e14b4b8b87a0321179542", null ],
+    [ "MovementInform", "d2/d18/a21999.html#a8f2faf49533d27d971110681e050c060", null ],
+    [ "PassengerBoarded", "d2/d18/a21999.html#a16c01d26aef06358f979f59fe68c09ca", null ],
+    [ "SpellHit", "d2/d18/a21999.html#acf64143ea83321556156fde30e1a34d4", null ],
+    [ "UpdateAI", "d2/d18/a21999.html#aa161f280e7a7370696cecc27c51ee55c", null ],
+    [ "villagerGUID", "d2/d18/a21999.html#a56a7973a05061197192111ecf55ef14a", null ]
 ];

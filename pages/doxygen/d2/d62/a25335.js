@@ -1,7 +1,6 @@
 var a25335 =
 [
-    [ "HandleScript", "d2/d62/a25335.html#a2e323378559d8f11cbdbcb76e86a25ca", null ],
-    [ "PrepareSpellScript", "d2/d62/a25335.html#ad511986b26dccd1be8206f01458c2b40", null ],
-    [ "Register", "d2/d62/a25335.html#aa8ea297d751913def150dc1e29d37664", null ],
-    [ "Validate", "d2/d62/a25335.html#a81222d8ac4f55175d1dc4d7c359cc331", null ]
+    [ "CheckProc", "d2/d62/a25335.html#a3c4f64fc51367ebb549282b068458f4c", null ],
+    [ "PrepareAuraScript", "d2/d62/a25335.html#a72dc7c7b8bc842a7feb6857cbec34d25", null ],
+    [ "Register", "d2/d62/a25335.html#ac84b357828094a42aab1c8bfee83d298", null ]
 ];

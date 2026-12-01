@@ -1,14 +1,6 @@
 var a24727 =
 [
-    [ "Absorb", "de/d7e/a24727.html#a401274543919a81efea81008f8020ed1", null ],
-    [ "CalculateAmount", "de/d7e/a24727.html#a837b0e3f0135f7b8393f1ee630d90c50", null ],
-    [ "HandleEffectApply", "de/d7e/a24727.html#a0acb2be86ed6da238e8769d4871526d3", null ],
-    [ "HandleEffectRemove", "de/d7e/a24727.html#a2b1e9dbb5d3543acd36f9253f224b9a7", null ],
-    [ "Load", "de/d7e/a24727.html#ab22271735c240c0d375324f54efc8313", null ],
-    [ "PrepareAuraScript", "de/d7e/a24727.html#af040fefa0f25f319f98340b9908bb85e", null ],
-    [ "Register", "de/d7e/a24727.html#af89379413ea3b10477ea267ac8e51004", null ],
-    [ "Trigger", "de/d7e/a24727.html#ae1704ed58255389c7483f75b5f0a227c", null ],
-    [ "Validate", "de/d7e/a24727.html#a58faaf03fc6a0974049da2af0fc70825", null ],
-    [ "absorbPct", "de/d7e/a24727.html#a3a9bd069cf4732f64990277227d71d0d", null ],
-    [ "hpPct", "de/d7e/a24727.html#a83ef3e3f9534366c24311f3281a8d0b8", null ]
+    [ "CheckProc", "de/d7e/a24727.html#a5c7245398c005a133576493366010e58", null ],
+    [ "PrepareAuraScript", "de/d7e/a24727.html#ac2a2d20470e7fa3df8491c7c81330a52", null ],
+    [ "Register", "de/d7e/a24727.html#a4f6bcdb58b02d351aee9efcd37af3492", null ]
 ];

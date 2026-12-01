@@ -1,8 +1,7 @@
 var a21619 =
 [
-    [ "boss_moragg", "dd/db5/a21619.html#a42d2508369286e5e635d47cce0b939f4", null ],
-    [ "EnterEvadeMode", "dd/db5/a21619.html#a0ac597810a43e30c2cffcc4c878a9998", null ],
-    [ "ExecuteEvent", "dd/db5/a21619.html#a945fbf776bb47484d7a4434ee3a630ed", null ],
-    [ "JustEngagedWith", "dd/db5/a21619.html#a29da7214373c1919b65f3512655c8bc3", null ],
-    [ "MoveInLineOfSight", "dd/db5/a21619.html#ab70b1a6d9c05e191880f0532b775c6f2", null ]
+    [ "HandleDummy", "dd/db5/a21619.html#af524c771ef3a314f3c1dbaacae4f4538", null ],
+    [ "PrepareSpellScript", "dd/db5/a21619.html#a2ad8abf39847c79ac5bc53093c487fc0", null ],
+    [ "Register", "dd/db5/a21619.html#a45a33c0b51ed6c1dfed8d52d2f99e239", null ],
+    [ "Validate", "dd/db5/a21619.html#a92f99501ee1582873586d2405b224f4f", null ]
 ];

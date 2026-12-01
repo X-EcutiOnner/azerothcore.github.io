@@ -1,5 +1,13 @@
 var a05823 =
 [
-    [ "Lock", "de/d27/a05823.html#a09c992e631ec8e778a238b38208d686b", null ],
-    [ "i_lock", "de/d27/a05823.html#a45314b9d141b17ba5bac603afb0ffbe0", null ]
+    [ "Logger", "de/d27/a05823.html#a79033d763c69dbfb95b1c591f1cc680b", null ],
+    [ "addAppender", "de/d27/a05823.html#aabacae0a84994e5567f9c87829909fdd", null ],
+    [ "delAppender", "de/d27/a05823.html#a1fb8747bf7b652b9dfbf9ee830a82c8b", null ],
+    [ "getLogLevel", "de/d27/a05823.html#aba945b0f037b7de27976d3a6e1a0fbbd", null ],
+    [ "getName", "de/d27/a05823.html#ae95167d7bb330ecc0a49779a5635d1e2", null ],
+    [ "setLogLevel", "de/d27/a05823.html#a00fdcdbeb39a2d5d4fb27cc36c35c101", null ],
+    [ "write", "de/d27/a05823.html#a3627f98e8676ee7b68a34a4d9439082e", null ],
+    [ "appenders", "de/d27/a05823.html#aa93931f2386ebc6dbf2464f536ed54f9", null ],
+    [ "level", "de/d27/a05823.html#a3b1d9dd7bd391ac7bed560918f82a03b", null ],
+    [ "name", "de/d27/a05823.html#ada299a7dd268085371557213e36695a9", null ]
 ];

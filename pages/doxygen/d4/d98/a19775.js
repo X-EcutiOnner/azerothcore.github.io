@@ -1,8 +1,8 @@
 var a19775 =
 [
-    [ "npc_teslaAI", "d4/d98/a19775.html#a7281220648af1357b1377d6f7874d663", null ],
-    [ "DamageTaken", "d4/d98/a19775.html#aa3ab570e86261bc3178e17109d76af12", null ],
-    [ "EnterEvadeMode", "d4/d98/a19775.html#acc8115216989b34593a9435eeb051eda", null ],
-    [ "JustEngagedWith", "d4/d98/a19775.html#add93f68bc96b3c93dc0a3271543711e6", null ],
-    [ "UpdateAI", "d4/d98/a19775.html#a962745569b07e368067ee483d2379840", null ]
+    [ "HandleEffect", "d4/d98/a19775.html#a00e14e6b51b4480d0eded71465ea37dc", null ],
+    [ "PrepareSpellScript", "d4/d98/a19775.html#a37626ed12400a5babaa9959bd367d5ff", null ],
+    [ "Register", "d4/d98/a19775.html#a47e569a1a4b42b7b91becd3995820632", null ],
+    [ "SelectTargets", "d4/d98/a19775.html#a50546612d60912fb4d22ef361f32a353", null ],
+    [ "Validate", "d4/d98/a19775.html#a031ed59c05133bec8d158ea597fa3723", null ]
 ];

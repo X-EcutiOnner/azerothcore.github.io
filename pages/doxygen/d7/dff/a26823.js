@@ -1,8 +1,6 @@
 var a26823 =
 [
-    [ "HandleEffectApply", "d7/dff/a26823.html#a1182bd57a03ad093b53e3864bdff127c", null ],
-    [ "HandleEffectRemove", "d7/dff/a26823.html#a6374ece2a04c3d5bc81bb31cc5bc78e1", null ],
-    [ "PrepareAuraScript", "d7/dff/a26823.html#acbe4a19f4f2502fc1ae4e13a2c8906ab", null ],
-    [ "Register", "d7/dff/a26823.html#ac3a9249da3071736026d66a9551ca16d", null ],
-    [ "Validate", "d7/dff/a26823.html#a0ebac0cb6933ac4c562c3c91e06614dd", null ]
+    [ "CalculateAmount", "d7/dff/a26823.html#a3491a0a1d2f00f76730ddc53a66c8179", null ],
+    [ "PrepareAuraScript", "d7/dff/a26823.html#a667883298cee173af941cfc07022f318", null ],
+    [ "Register", "d7/dff/a26823.html#a22514461b79f736e3ab595fa7fb48b68", null ]
 ];

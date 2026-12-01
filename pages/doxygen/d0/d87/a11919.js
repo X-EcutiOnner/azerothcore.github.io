@@ -1,9 +1,5 @@
 var a11919 =
 [
-    [ "SpellEvent", "d0/d87/a11919.html#abca64eb7d39df9788cef9df7e8634368", null ],
-    [ "~SpellEvent", "d0/d87/a11919.html#a01f8ea354ef70d0a2ee7b88b8dd9f68e", null ],
-    [ "Abort", "d0/d87/a11919.html#ac21656467ae71def45fd78b9d1fa1c30", null ],
-    [ "Execute", "d0/d87/a11919.html#ac8158bfbe916ff6207b2f6608308ae24", null ],
-    [ "IsDeletable", "d0/d87/a11919.html#a2ecd9b31bacc717cc509eb9bb69c3cb3", null ],
-    [ "m_Spell", "d0/d87/a11919.html#a22cce1d722f5086932ae3e97c58d2921", null ]
+    [ "amountCounter", "d0/d87/a11919.html#af652ffc837bde625aa39e913ec2e2eec", null ],
+    [ "lastReceiveTime", "d0/d87/a11919.html#ae0f3f2a90a24b48d239e3df3525f8fdc", null ]
 ];

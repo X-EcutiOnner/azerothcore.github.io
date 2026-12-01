@@ -1,7 +1,13 @@
 var a16751 =
 [
-    [ "TwilightCutterSelector", "d6/d9b/a16751.html#accea6e932c44d083fbb4dc41c5102b3d", null ],
-    [ "operator()", "d6/d9b/a16751.html#a6374425df156bdf202d53a2c73ef784c", null ],
-    [ "_caster", "d6/d9b/a16751.html#a784c95ef6472e711f4200f194222d179", null ],
-    [ "_cutterCaster", "d6/d9b/a16751.html#a7f713777a36a8d127c2865e4610b1288", null ]
+    [ "npc_onyx_flamecallerAI", "d6/d9b/a16751.html#aa0633855e57f6681cfc68a8dfee9a733", null ],
+    [ "AddWaypoints", "d6/d9b/a16751.html#a308b99ee4d07ed1de0cabd94dafd5dd8", null ],
+    [ "EnterEvadeMode", "d6/d9b/a16751.html#ac29163e2e69cffbf21249eb3828b5b72", null ],
+    [ "JustEngagedWith", "d6/d9b/a16751.html#a3cba2cd9a920816bee993ae2986639a0", null ],
+    [ "Reset", "d6/d9b/a16751.html#a756a44feb79eb56f443ee16995a2566d", null ],
+    [ "UpdateEscortAI", "d6/d9b/a16751.html#aab57193b332fdde2dd237a9cb15a06c1", null ],
+    [ "WaypointReached", "d6/d9b/a16751.html#a8b510bce47929e85741f5debd857de8d", null ],
+    [ "WaypointReached", "d6/d9b/a16751.html#a0d1122895c25211ca4c71cb651f13cef", null ],
+    [ "_events", "d6/d9b/a16751.html#a9280b604135308078860c20667da9819", null ],
+    [ "_lavaGoutCount", "d6/d9b/a16751.html#a1f46c988316c1870f506a66f2390e79b", null ]
 ];

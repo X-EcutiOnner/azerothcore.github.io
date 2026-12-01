@@ -1,13 +1,14 @@
 var a16023 =
 [
-    [ "npc_tharnarianAI", "d6/dde/a16023.html#a8e22d45f6420aa8079f8fb7150a2a53a", null ],
-    [ "Initialize", "d6/dde/a16023.html#ad1d89491b42a56406273a04045e7e91d", null ],
-    [ "Reset", "d6/dde/a16023.html#a7de1f46bee4e79effc5dbb405854a7da", null ],
-    [ "SetGUID", "d6/dde/a16023.html#a8717a30828b91853ceba1b5e62126f29", null ],
-    [ "sGossipSelect", "d6/dde/a16023.html#a33b5898def48e17ba27363b98f51849b", null ],
-    [ "UpdateAI", "d6/dde/a16023.html#a1e58a89064bdfb69e4445db72184d8b3", null ],
-    [ "_bearGUID", "d6/dde/a16023.html#af7a116b8226ddb51e9f0f118f2d8fa22", null ],
-    [ "_events", "d6/dde/a16023.html#aff73052a4b7407d760af3dde09fa8a07", null ],
-    [ "_facing", "d6/dde/a16023.html#ad2120fffc0ffa93d4fca1e9e8c0a4371", null ],
-    [ "_scriptRunning", "d6/dde/a16023.html#a5be50b02cc8ce2e7b4dd334e923a7c10", null ]
+    [ "npc_draenei_survivorAI", "d6/dde/a16023.html#a8766dcf9afd6d26d619bead82b549a8f", null ],
+    [ "JustEngagedWith", "d6/dde/a16023.html#a6d0b790ad7466b14bf0bba0aa37eebf2", null ],
+    [ "MoveInLineOfSight", "d6/dde/a16023.html#a2b3f0a595fde04ad1e054331a596e225", null ],
+    [ "Reset", "d6/dde/a16023.html#a3db19a846ce3b4810321eb02d314633f", null ],
+    [ "SpellHit", "d6/dde/a16023.html#a079789d2f6a03b1c7b0ac7dc43a2550a", null ],
+    [ "UpdateAI", "d6/dde/a16023.html#aa3fd8e3747fa69b5156e932fddaf6fa7", null ],
+    [ "CanSayHelp", "d6/dde/a16023.html#a6bf8c4eb06fe661da0c850424843bd42", null ],
+    [ "pCaster", "d6/dde/a16023.html#a35ad8350e51fd520b75cd0289f19cb09", null ],
+    [ "RunAwayTimer", "d6/dde/a16023.html#a233885b12615bfbc927d8845d0cff3fd", null ],
+    [ "SayHelpTimer", "d6/dde/a16023.html#a8d77b110c6af6615d5d39e0870cbe890", null ],
+    [ "SayThanksTimer", "d6/dde/a16023.html#a4f2d829af97d6fb5ef13e3922ebe99e8", null ]
 ];

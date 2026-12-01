@@ -1,14 +1,11 @@
 var a28715 =
 [
-    [ "npc_garments_of_questsAI", "d5/ddf/a28715.html#a079f719ca488ed6fde2783b5db4f328b", null ],
-    [ "JustEngagedWith", "d5/ddf/a28715.html#aa14c07eaaa8d6381e8a821eab7a3d421", null ],
-    [ "Reset", "d5/ddf/a28715.html#aaaaa3e41deae0057bd659be5c579d226", null ],
-    [ "SpellHit", "d5/ddf/a28715.html#ad22195dba70ced744b319bc1ad83c083", null ],
-    [ "UpdateAI", "d5/ddf/a28715.html#aadf1a807ff49bd83eb21fc38fb2ed81c", null ],
-    [ "WaypointReached", "d5/ddf/a28715.html#a9bd63db7774e77ce4af6cfa952bcfa6d", null ],
-    [ "WaypointReached", "d5/ddf/a28715.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "CanRun", "d5/ddf/a28715.html#a93c41781e4cb037b56773bbbf36181b7", null ],
-    [ "CasterGUID", "d5/ddf/a28715.html#ad2656e6a080b6407b57a3a1afeed12a0", null ],
-    [ "IsHealed", "d5/ddf/a28715.html#a96db66704eabf028362d5f8b5c424712", null ],
-    [ "RunAwayTimer", "d5/ddf/a28715.html#ac0a898f8938ea9b3721cc7440fac2da0", null ]
+    [ "npc_artoriusAI", "d5/ddf/a28715.html#a71056d1f537671a9f790ebbc1c2baf9c", null ],
+    [ "DamageTaken", "d5/ddf/a28715.html#acaa6f32e1cfba98ec4dd06245a41d321", null ],
+    [ "DoAction", "d5/ddf/a28715.html#abbfc9ee752d97f1694dbd739719843c2", null ],
+    [ "JustEngagedWith", "d5/ddf/a28715.html#ab5760ad8dc87f7ccbea615ff2eb809c8", null ],
+    [ "Reset", "d5/ddf/a28715.html#a862cc52a9251e2dfe486f1152dae9500", null ],
+    [ "SpellHit", "d5/ddf/a28715.html#ac6ce7235c4399a5a8f2e771f5cd652ba", null ],
+    [ "UpdateAI", "d5/ddf/a28715.html#afdd2821ce916b65ed33fe7ab75ef56a5", null ],
+    [ "events", "d5/ddf/a28715.html#a6c8adf35504caf0cfea9a353833d4c4e", null ]
 ];

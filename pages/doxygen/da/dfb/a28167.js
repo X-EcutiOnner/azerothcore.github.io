@@ -1,5 +1,7 @@
 var a28167 =
 [
-    [ "achievement_bg_sa_artillery", "da/dfb/a28167.html#aa81ae215bc91fd4598d7c9a1b02e3fcc", null ],
-    [ "OnCheck", "da/dfb/a28167.html#ac24f32f872ae32e90f06f642ea2dfebc", null ]
+    [ "OnProc", "da/dfb/a28167.html#a7ab183d734c543be2866c57f1e5cc508", null ],
+    [ "PrepareAuraScript", "da/dfb/a28167.html#a31118cda9f29318f4620caf38c09522a", null ],
+    [ "Register", "da/dfb/a28167.html#ac27f99aafa92ae85a247c6f25ece8c7b", null ],
+    [ "Validate", "da/dfb/a28167.html#aa193bddd2ba9efe70343c5501d737fa4", null ]
 ];

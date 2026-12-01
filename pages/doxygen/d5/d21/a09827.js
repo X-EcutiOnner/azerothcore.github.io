@@ -1,8 +1,8 @@
 var a09827 =
 [
-    [ "AnyUnfriendlyNoTotemUnitInObjectRangeCheck", "d5/d21/a09827.html#ac4378cfa8fedb3453c0e810d497cb99c", null ],
-    [ "operator()", "d5/d21/a09827.html#ad9e3486316cf297ba79a588c60b4ce15", null ],
-    [ "i_funit", "d5/d21/a09827.html#ace766830b26d8aae3ec673d2102a9969", null ],
-    [ "i_obj", "d5/d21/a09827.html#ae12f4176e49438cfa248345cfe7c9947", null ],
-    [ "i_range", "d5/d21/a09827.html#a8335ef8fd7376e7c920dfbca2318d646", null ]
+    [ "CreatureWorker", "d5/d21/a09827.html#a4b4dc219d034565cd83748c5f1cab2a5", null ],
+    [ "Visit", "d5/d21/a09827.html#ae67044250380c521055f80c55de0bba5", null ],
+    [ "Visit", "d5/d21/a09827.html#aa9a450b147aafe46a49135f5c5be668e", null ],
+    [ "i_do", "d5/d21/a09827.html#ac22f86d9a41701e7527d4840da256f11", null ],
+    [ "i_phaseMask", "d5/d21/a09827.html#adf514c89c894cdf2b44fc75d14c4f5b0", null ]
 ];

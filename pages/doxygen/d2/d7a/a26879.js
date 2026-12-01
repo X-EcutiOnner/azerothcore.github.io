@@ -1,6 +1,7 @@
 var a26879 =
 [
-    [ "CheckTarget", "d2/d7a/a26879.html#af1dae4f351ccaa7bc9b2ea315f0752c5", null ],
-    [ "PrepareSpellScript", "d2/d7a/a26879.html#a8f4075c80c7dcaa16f71bc1b396d005f", null ],
-    [ "Register", "d2/d7a/a26879.html#af4a27df3090a45ebd5db29c58e9ea47f", null ]
+    [ "HandleProc", "d2/d7a/a26879.html#a8ef5ced5c1078116dd4b4a1015798ccf", null ],
+    [ "PrepareAuraScript", "d2/d7a/a26879.html#a4dccd6d5422fa64a52103dad76c99b6b", null ],
+    [ "Register", "d2/d7a/a26879.html#a208025fdf008145564719bd3a0c35097", null ],
+    [ "Validate", "d2/d7a/a26879.html#a8bf0bbc831bbd6c476fc8f018402ec3c", null ]
 ];

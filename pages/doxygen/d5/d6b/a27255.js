@@ -1,6 +1,7 @@
 var a27255 =
 [
-    [ "HandleScriptEffect", "d5/d6b/a27255.html#a703b5a1725e05bfbfccc3b6ee5107d95", null ],
-    [ "PrepareSpellScript", "d5/d6b/a27255.html#ab2bb14aac4758dac46aae636ba09e50d", null ],
-    [ "Register", "d5/d6b/a27255.html#ae2fca7fde9af90dd7d461c2d046d9783", null ]
+    [ "HandleProc", "d5/d6b/a27255.html#af27f9408725ff9c7ec17e8ae352234a9", null ],
+    [ "PrepareAuraScript", "d5/d6b/a27255.html#a11c2e125d7a583966be3f8a64064a5ad", null ],
+    [ "Register", "d5/d6b/a27255.html#a283f05b3649e3c137679ab92386f7a84", null ],
+    [ "Validate", "d5/d6b/a27255.html#a4805c758dc85e065cdb9550a5856fe31", null ]
 ];

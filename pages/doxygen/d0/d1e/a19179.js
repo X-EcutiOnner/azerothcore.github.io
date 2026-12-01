@@ -1,6 +1,6 @@
 var a19179 =
 [
-    [ "npc_captain_grondelAI", "d0/d1e/a19179.html#afbc971fc03584b87229318309d51a2f5", null ],
-    [ "Reset", "d0/d1e/a19179.html#a7d3878822e77fba66891e87e23bd3740", null ],
-    [ "UpdateAI", "d0/d1e/a19179.html#a4af8548092b49653805224bd4c0ac0a2", null ]
+    [ "npc_rotting_frost_giantAI", "de/d20/a19183.html", "de/d20/a19183" ],
+    [ "npc_rotting_frost_giant", "d0/d1e/a19179.html#ad4440216e11a00d97af43dc5f3957e95", null ],
+    [ "GetAI", "d0/d1e/a19179.html#aabc388b3690f2d03e903c7f480d52842", null ]
 ];

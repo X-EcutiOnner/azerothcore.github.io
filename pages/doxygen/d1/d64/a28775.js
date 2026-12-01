@@ -1,13 +1,8 @@
 var a28775 =
 [
-    [ "npc_spring_rabbitAI", "d1/d64/a28775.html#a1211ab47dee4844b90a010c284c4f1a5", null ],
-    [ "DoAction", "d1/d64/a28775.html#a288ddb2f1ee0ab7113f1a1f34dc545c5", null ],
-    [ "JustEngagedWith", "d1/d64/a28775.html#a0c36f1dfc094007990f067544a940538", null ],
-    [ "Reset", "d1/d64/a28775.html#ac0f6b47044099016dd6453674b75b2c8", null ],
-    [ "UpdateAI", "d1/d64/a28775.html#af9da118068234755fa9219b84050d2a3", null ],
-    [ "bunnyTimer", "d1/d64/a28775.html#a99c2923194cf6a07bee8924abf98f470", null ],
-    [ "inLove", "d1/d64/a28775.html#aec8887aedf32fb4ebcc68c48f0ee0ea5", null ],
-    [ "jumpTimer", "d1/d64/a28775.html#a5c17e00187ac87b23482dfbabb89809b", null ],
-    [ "rabbitGUID", "d1/d64/a28775.html#af838b25c8442767aaef16e95022cb062", null ],
-    [ "searchTimer", "d1/d64/a28775.html#af1b82227dadf30c6c796e7b8c2abbe82", null ]
+    [ "npc_training_dummy", "d1/d64/a28775.html#a7cf3b633e444d67dfaea6308e3ed2dc1", null ],
+    [ "DamageTaken", "d1/d64/a28775.html#accd7c39cd7b22b30e654288b034f1319", null ],
+    [ "JustEnteredCombat", "d1/d64/a28775.html#a2dad51de23663e7b0bf6bcd2ce86a290", null ],
+    [ "UpdateAI", "d1/d64/a28775.html#abd6941fcfd3bdff557b38017bc74e83c", null ],
+    [ "_combatTimer", "d1/d64/a28775.html#a6e2ed26a35fecc3fe6e1957c3ed47124", null ]
 ];

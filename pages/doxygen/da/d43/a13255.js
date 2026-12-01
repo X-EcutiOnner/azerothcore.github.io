@@ -1,12 +1,8 @@
 var a13255 =
 [
-    [ "BoardCell", "da/d43/a13255.html#a1ecd0d14c1b4896f70caaee83e1c864d", null ],
-    [ "Reset", "da/d43/a13255.html#a22a71e9bd4a4dd9601aa0fffe978009c", null ],
-    [ "SetData", "da/d43/a13255.html#a0e57e888290cbe15b5dafa9788c3f86b", null ],
-    [ "SetPiece", "da/d43/a13255.html#ac919854a2e9d5fc2d1b68960e16cf79d", null ],
-    [ "col", "da/d43/a13255.html#a49707efa5b356ad0dc6f6ff16a652430", null ],
-    [ "pieceEntry", "da/d43/a13255.html#a7697506ccc800d38968e457c44bfa019", null ],
-    [ "pieceGUID", "da/d43/a13255.html#a74f494e406c56d4c61d79539acea684c", null ],
-    [ "row", "da/d43/a13255.html#a195c187e134be546f224cbb0eef8c844", null ],
-    [ "triggerGUID", "da/d43/a13255.html#a9cafdea50739b014a97e60611adcd3f1", null ]
+    [ "MajordomoAddData", "da/d43/a13255.html#aa068ada34e1275cbf97b21f74dfd2881", null ],
+    [ "MajordomoAddData", "da/d43/a13255.html#a9b8cc2b43ffbf268e470169e00e66671", null ],
+    [ "creatureEntry", "da/d43/a13255.html#ae3a0444e88158123f4d6359328e89a1d", null ],
+    [ "guid", "da/d43/a13255.html#a2f2b0aaace557361a21d1072f36933dc", null ],
+    [ "spawnPos", "da/d43/a13255.html#a31f8d24efb19c2d0e697f35b911e3237", null ]
 ];

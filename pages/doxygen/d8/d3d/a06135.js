@@ -1,8 +1,7 @@
 var a06135 =
 [
-    [ "DatabaseWorkerPoolAdapter", "d8/d3d/a06135.html#afaf15e7b5a8305b7766452f68b0e5763", null ],
-    [ "DirectExecute", "d8/d3d/a06135.html#a001df1f9dead46304cad902e1e7689d1", null ],
-    [ "GetConnectionInfo", "d8/d3d/a06135.html#ab823ad038f84c114cb85764320a3f546", null ],
-    [ "Query", "d8/d3d/a06135.html#abe05d7ef60e96d2a054c430af6913c3f", null ],
-    [ "_pool", "d8/d3d/a06135.html#acffa90573e6f9d4889d62f4c9d57b28b", null ]
+    [ "cmd", "d8/d3d/a06135.html#a91e8e56c304147b88db250259ff0a87c", null ],
+    [ "error", "d8/d3d/a06135.html#a0872e20a5adcd52a94036bdc6eddc6e6", null ],
+    [ "M2", "d8/d3d/a06135.html#a9bb7dca6b62d35ecae97197c4c9693b7", null ],
+    [ "unk2", "d8/d3d/a06135.html#a47d83719b502236fdad41e2d07b535a0", null ]
 ];

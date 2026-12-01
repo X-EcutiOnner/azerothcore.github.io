@@ -1,7 +1,8 @@
 var a19799 =
 [
-    [ "npc_naxxramas_trigger", "d3/d57/a19799.html#a62fd64468daf378fbe2e8f18b1f002f8", null ],
-    [ "Reset", "d3/d57/a19799.html#a5bf85ab6027ca5101df32cda6df29b28", null ],
-    [ "UpdateAI", "d3/d57/a19799.html#acd051dd7790aa37cd2375479433509cb", null ],
-    [ "_events", "d3/d57/a19799.html#a1ab25fd0b40f373d30b0f60462dd276b", null ]
+    [ "AfterApply", "d3/d57/a19799.html#a6d5324211677ab207b80ff09577db5b8", null ],
+    [ "AfterRemove", "d3/d57/a19799.html#af1c7ff4043308bcf4a9a959ca0d34893", null ],
+    [ "PrepareAuraScript", "d3/d57/a19799.html#ae6203cf12b7cf463c0ccde5bf9a91734", null ],
+    [ "Register", "d3/d57/a19799.html#ad649917b926214725a7f62ba5739f960", null ],
+    [ "Validate", "d3/d57/a19799.html#a4564ce7fd2605409699638172c8f62c3", null ]
 ];

@@ -1,10 +1,6 @@
 var a24347 =
 [
-    [ "npc_infernal_attackerAI", "d0/db6/a24347.html#ae04c4e026f22bd650bb33940b923df9a", null ],
-    [ "IsSummonedBy", "d0/db6/a24347.html#a926e6cd6772784872a905de7245007ac", null ],
-    [ "JustDied", "d0/db6/a24347.html#a1822131520f98dd5f1dd637282f20ae3", null ],
-    [ "Reset", "d0/db6/a24347.html#a6c871d05d4fd0a6f72f409285f012f9c", null ],
-    [ "SpellHit", "d0/db6/a24347.html#a956f3fb1e341519817599df08afc2589", null ],
-    [ "UpdateAI", "d0/db6/a24347.html#a458ba4c884a95080e1088a07a04a9cb9", null ],
-    [ "casterGUID", "d0/db6/a24347.html#ab2e791cc0a67012bc56c3b07e3f327e9", null ]
+    [ "npc_fel_guard_houndAI", "d2/daf/a24351.html", "d2/daf/a24351" ],
+    [ "npc_fel_guard_hound", "d0/db6/a24347.html#a324179695f04a31b233b0ce94a46634c", null ],
+    [ "GetAI", "d0/db6/a24347.html#a5f5c20ec379994e7d0b65133d772e18f", null ]
 ];

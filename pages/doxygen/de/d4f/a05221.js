@@ -1,12 +1,21 @@
 var a05221 =
 [
-    [ "InstanceLockResponse", "d5/dc9/a11401.html", "d5/dc9/a11401" ],
-    [ "InstanceReset", "df/d07/a11369.html", "df/d07/a11369" ],
-    [ "InstanceResetFailed", "d0/d5e/a11373.html", "d0/d5e/a11373" ],
-    [ "ResetFailedNotify", "d9/dab/a11385.html", "d9/dab/a11385" ],
-    [ "ResetInstances", "d6/d22/a11397.html", "d6/d22/a11397" ],
-    [ "SetDungeonDifficulty", "da/da4/a11377.html", "da/da4/a11377" ],
-    [ "SetDungeonDifficultyClient", "d2/d50/a11381.html", "d2/d50/a11381" ],
-    [ "SetRaidDifficulty", "d2/dbf/a11389.html", "d2/dbf/a11389" ],
-    [ "SetRaidDifficultyClient", "d7/d3b/a11393.html", "d7/d3b/a11393" ]
+    [ "Spell", "dc/d0c/a08687.html", "dc/d0c/a08687" ],
+    [ "Trainer", "db/d9f/a08691.html", "db/d9f/a08691" ],
+    [ "FailReason", "de/d4f/a05221.html#ae4935022d4e3c686a8b51cd68a4f2b66", [
+      [ "Unavailable", "de/d4f/a05221.html#ae4935022d4e3c686a8b51cd68a4f2b66a453e6aa38d87b28ccae545967c53004f", null ],
+      [ "NotEnoughMoney", "de/d4f/a05221.html#ae4935022d4e3c686a8b51cd68a4f2b66a261cca2ac483068d987c38cfa8fd6094", null ],
+      [ "NotEnoughSkill", "de/d4f/a05221.html#ae4935022d4e3c686a8b51cd68a4f2b66a5ba2f62395296316a2a2222477988264", null ]
+    ] ],
+    [ "SpellState", "de/d4f/a05221.html#a34dc7b354e539f94e4c8a4cbd0711758", [
+      [ "Available", "de/d4f/a05221.html#a34dc7b354e539f94e4c8a4cbd0711758a78945de8de090e90045d299651a68a9b", null ],
+      [ "Unavailable", "de/d4f/a05221.html#a34dc7b354e539f94e4c8a4cbd0711758a453e6aa38d87b28ccae545967c53004f", null ],
+      [ "Known", "de/d4f/a05221.html#a34dc7b354e539f94e4c8a4cbd0711758a2f5650e484fa195949ac6c8d11dca4fd", null ]
+    ] ],
+    [ "Type", "de/d4f/a05221.html#a636cc62a0635fc1566fb574ebe9941a9", [
+      [ "Class", "de/d4f/a05221.html#a636cc62a0635fc1566fb574ebe9941a9a9bd81329febf6efe22788e03ddeaf0af", null ],
+      [ "Mount", "de/d4f/a05221.html#a636cc62a0635fc1566fb574ebe9941a9aeace16d66cdd93ad876c620db7456077", null ],
+      [ "Tradeskill", "de/d4f/a05221.html#a636cc62a0635fc1566fb574ebe9941a9a7f36331b1b83871b2bd2773a286f54cd", null ],
+      [ "Pet", "de/d4f/a05221.html#a636cc62a0635fc1566fb574ebe9941a9a7c986af4cf8f6e55a1f846dc498ce91d", null ]
+    ] ]
 ];

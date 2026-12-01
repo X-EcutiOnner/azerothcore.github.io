@@ -1,19 +1,9 @@
 var a14455 =
 [
-    [ "boss_nalorakk", "db/d57/a14455.html#a4dd18b28685e3dac2406c4e3d8be95aa", null ],
-    [ "CheckAnyEvadeGroup", "db/d57/a14455.html#a2ef7e2a115b8f2292580c88ff55bb797", null ],
-    [ "CheckFullyDeadGroup", "db/d57/a14455.html#a0754b8a39fd26f5fb026f9460faa17aa", null ],
-    [ "GroupedAttack", "db/d57/a14455.html#a249f35697e422a7e7e8a583f85cc97b1", null ],
-    [ "JustDied", "db/d57/a14455.html#a6f79e518e3a356e0f6093afa8c438fe5", null ],
-    [ "JustEngagedWith", "db/d57/a14455.html#a1d3c302161e8666c0343d449727c35a9", null ],
-    [ "MoveInLineOfSight", "db/d57/a14455.html#a3455e91061cfb9ea03712b8006d298df", null ],
-    [ "Reset", "db/d57/a14455.html#a85093d79b866ceff41357dde22e06867", null ],
-    [ "ShapeShift", "db/d57/a14455.html#a78b12658138455ccddd9c62b6c7e26dd", null ],
-    [ "UpdateAI", "db/d57/a14455.html#a4cf5656619dd9339000236ed6b006c90", null ],
-    [ "_active", "db/d57/a14455.html#a8825e186d58b8f6bbd39976e013ee114", null ],
-    [ "_bearForm", "db/d57/a14455.html#aa76da1d9912aaa97242f5d27e567e895", null ],
-    [ "_introScheduler", "db/d57/a14455.html#ac654307d732ac59155321008418f8c90", null ],
-    [ "_phase", "db/d57/a14455.html#a390142234210027d37f5e4ec7cea84ae", null ],
-    [ "_ranIntro", "db/d57/a14455.html#a78bd5a9970ab205d9553ed5746a42066", null ],
-    [ "_waveList", "db/d57/a14455.html#a6093dac3b1353a047174e5aae98c13d6", null ]
+    [ "npc_thrall_bfuAI", "d7/d85/a14459.html", "d7/d85/a14459" ],
+    [ "npc_thrall_bfu", "db/d57/a14455.html#a43eb37b9a0cf06be0e2cb6180730b09f", null ],
+    [ "GetAI", "db/d57/a14455.html#a28b4030d189e4d967a1b16f3464c14ba", null ],
+    [ "OnGossipHello", "db/d57/a14455.html#a71a7108464de9245879c8a1c08932e2a", null ],
+    [ "OnGossipSelect", "db/d57/a14455.html#aea62ed8489bea23772a52ddefbf9c60e", null ],
+    [ "OnQuestReward", "db/d57/a14455.html#aee56e54615e2696dcd0e7299e4f416b5", null ]
 ];

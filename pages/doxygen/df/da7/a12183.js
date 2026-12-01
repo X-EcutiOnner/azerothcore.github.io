@@ -1,6 +1,7 @@
 var a12183 =
 [
-    [ "EffectAbsorbHandler", "df/da7/a12183.html#a29bb773b8271acf651b08f33ce358720", null ],
-    [ "Call", "df/da7/a12183.html#a56bfb0fd0d860678920445d1182c09ef", null ],
-    [ "pEffectHandlerScript", "df/da7/a12183.html#a519489b8d951173a806e86cfe075faf1", null ]
+    [ "CategoryRecoveryTime", "df/da7/a12183.html#a5a089aa55b5db1f3e3d3fa0ff61bbfdd", null ],
+    [ "RecoveryTime", "df/da7/a12183.html#ac0e514cfe760baf23f4f05d871e6779a", null ],
+    [ "StartRecoveryCategory", "df/da7/a12183.html#abb7ca704f04612ddcec3e2e52470ca77", null ],
+    [ "StartRecoveryTime", "df/da7/a12183.html#a3155069a4ef8d87d4c952f92df2ec42d", null ]
 ];

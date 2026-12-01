@@ -1,20 +1,7 @@
 var a23735 =
 [
-    [ "instance_blood_furnace_InstanceMapScript", "de/dca/a23735.html#adb0173cb42642836f7734d8b0fb3e98f", null ],
-    [ "ActivateCell", "de/dca/a23735.html#abd718216778850455c758d79a5866958", null ],
-    [ "ActivatePrisoners", "de/dca/a23735.html#a18488afb78747a35ce7e3b4b9a2468b5", null ],
-    [ "GetGuidData", "de/dca/a23735.html#af7f6acc97bf16f4d31236dcbb2d94007", null ],
-    [ "Initialize", "de/dca/a23735.html#a3441a24486ec686d42b7320e6f105139", null ],
-    [ "OnCreatureCreate", "de/dca/a23735.html#ac58da5acec155e596791464c48f29773", null ],
-    [ "OnGameObjectCreate", "de/dca/a23735.html#a3894ce1d0dff79cee2ff0df51d19e1ea", null ],
-    [ "OnUnitDeath", "de/dca/a23735.html#a78b07bfe30c7f329046ff572f783c4b9", null ],
-    [ "PrisonerDied", "de/dca/a23735.html#a16315f7921b1960c7720f855cdddee96", null ],
-    [ "ResetPrisoner", "de/dca/a23735.html#a57f58c502b5fb2064307adb8c4976979", null ],
-    [ "ResetPrisoners", "de/dca/a23735.html#ac46b0ed98e69ac0d5b8582bb21a81dc8", null ],
-    [ "ResetPrisons", "de/dca/a23735.html#a728bbc185bb91cf024f8ff3bd878a10e", null ],
-    [ "SetBossState", "de/dca/a23735.html#aad428e00762795d8f817d6cfa25505fe", null ],
-    [ "StorePrisoner", "de/dca/a23735.html#ade72b3e7a2129b8a4f722990aef5ac5f", null ],
-    [ "_prisonerCounter", "de/dca/a23735.html#a50c371edc425191f610a0e8a6b44d2ab", null ],
-    [ "_prisonersCell", "de/dca/a23735.html#a3492a327f4c0d637fd5701f3997c1887", null ],
-    [ "_prisonGUIDs", "de/dca/a23735.html#a9a737e495b638ec65fbd306c6aa0267c", null ]
+    [ "HandleScript", "de/dca/a23735.html#a359ccbdf47c9b6a1df23e6f775d5ffa8", null ],
+    [ "PrepareSpellScript", "de/dca/a23735.html#ac1193881ad39e7ea7cb1f8f1b6627c60", null ],
+    [ "Register", "de/dca/a23735.html#afb83fdd384a430e572a7959f81cdf2cb", null ],
+    [ "Validate", "de/dca/a23735.html#af8587f9dff4b71b7cce8ec6d70f94927", null ]
 ];

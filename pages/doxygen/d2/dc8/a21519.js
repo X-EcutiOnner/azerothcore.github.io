@@ -1,11 +1,8 @@
 var a21519 =
 [
-    [ "boss_archavonAI", "d2/dc8/a21519.html#a101518193c0fb6bbd6892362a6f09b9c", null ],
-    [ "AttackStart", "d2/dc8/a21519.html#ac9f82f61ee7fe945cb3fba23a69e704c", null ],
-    [ "JustDied", "d2/dc8/a21519.html#a3974065a80dedf3e673452e7f6f8e449", null ],
-    [ "JustEngagedWith", "d2/dc8/a21519.html#ace4a10f62eaa21ecd997ad1dbe15f3c8", null ],
-    [ "Reset", "d2/dc8/a21519.html#a7d101626f39947dd54b574491a5e6d72", null ],
-    [ "UpdateAI", "d2/dc8/a21519.html#a5abb4c2b4149172d2e7bf0d539237323", null ],
-    [ "events", "d2/dc8/a21519.html#a8d7fef6dfcdc5be20f0531c34b09fc13", null ],
-    [ "pInstance", "d2/dc8/a21519.html#ab51f09b76054d8bdb13f3c27396db87e", null ]
+    [ "FilterTargets", "d2/dc8/a21519.html#a028ef84c884536a28650ace1e56f8061", null ],
+    [ "HandleScript", "d2/dc8/a21519.html#a16466b4c07c06c57493082b0e84b3c66", null ],
+    [ "PrepareSpellScript", "d2/dc8/a21519.html#ad43892487ca38342a61522548b34cd2c", null ],
+    [ "Register", "d2/dc8/a21519.html#a90470761baccdcf8c5430006004abf29", null ],
+    [ "Validate", "d2/dc8/a21519.html#a1664dcb92887f6974e1750472c02d168", null ]
 ];

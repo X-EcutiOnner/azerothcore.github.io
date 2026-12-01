@@ -1,7 +1,6 @@
 var a11739 =
 [
-    [ "UpdateWorldState", "d1/d7f/a11739.html#a1ccdf24be9a20c824b479af014f4fcb0", null ],
-    [ "Write", "d1/d7f/a11739.html#a76a4c5d6a06ce8d86a2d3f04f68e838d", null ],
-    [ "Value", "d1/d7f/a11739.html#a51fa2401d8af4c1c7848b423cb6f056f", null ],
-    [ "VariableID", "d1/d7f/a11739.html#aa73278b324822f509f48e6edcdaed457", null ]
+    [ "QuestUpdateComplete", "d1/d7f/a11739.html#a1e6d102e4063facad1230b55d4048702", null ],
+    [ "Write", "d1/d7f/a11739.html#a2ec714ac25e784446e8a614587bd79b3", null ],
+    [ "QuestId", "d1/d7f/a11739.html#ac44a95d88d2970ee3e8bf0a8c57d578d", null ]
 ];

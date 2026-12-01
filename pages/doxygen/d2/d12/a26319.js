@@ -1,6 +1,7 @@
 var a26319 =
 [
-    [ "HandleDummy", "d2/d12/a26319.html#a9530db7f75987879285d224fb8381c2b", null ],
-    [ "PrepareSpellScript", "d2/d12/a26319.html#ad1c1bdb577739f769802127960aaf9e5", null ],
-    [ "Register", "d2/d12/a26319.html#ae3a340132caf3f8839631c92015d47a0", null ]
+    [ "HandleScript", "d2/d12/a26319.html#a7c7f92d21898322c501f582a524f4052", null ],
+    [ "Load", "d2/d12/a26319.html#a600eb87e8bbedd3504e3d259f89e3785", null ],
+    [ "PrepareSpellScript", "d2/d12/a26319.html#a8ae826705bd1a1f1da3160be73926d7b", null ],
+    [ "Register", "d2/d12/a26319.html#abda715e38cf19fa7276ec4f4a12d3b63", null ]
 ];

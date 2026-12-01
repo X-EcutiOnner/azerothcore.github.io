@@ -1,7 +1,6 @@
 var a19851 =
 [
-    [ "FilterTargets", "d7/df7/a19851.html#a6beccd163ab8442a1ed39c553716cb73", null ],
-    [ "Load", "d7/df7/a19851.html#a5df67c2dbd14a75435f68939240daae6", null ],
-    [ "PrepareSpellScript", "d7/df7/a19851.html#a5be9bf364ae2dece862ed1eee93f9294", null ],
-    [ "Register", "d7/df7/a19851.html#ac4cb1dd6dcc9f55a3e908961c5f0d88e", null ]
+    [ "DespawnTime", "d7/df7/a19851.html#ae14c357137f16666c74e5f7e3f77aed5", null ],
+    [ "End", "d7/df7/a19851.html#ac87ea314ccf946eb1fa35985e35c81fd", null ],
+    [ "Start", "d7/df7/a19851.html#a985271de503fa704a58abe3e64c3b268", null ]
 ];

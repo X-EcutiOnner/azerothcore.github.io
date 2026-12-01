@@ -1,9 +1,9 @@
 var a11527 =
 [
-    [ "TrainerList", "dc/d47/a11527.html#aebb173d4f46d00f383c4ed62e8b130a7", null ],
-    [ "Write", "dc/d47/a11527.html#a4d44b3310c3733ae56ffce9a84eff8d1", null ],
-    [ "Greeting", "dc/d47/a11527.html#ad88c53405b38f276815e0f013ce5261f", null ],
-    [ "Spells", "dc/d47/a11527.html#a6b3a33adeeab2c09ac83e7e430312158", null ],
-    [ "TrainerGUID", "dc/d47/a11527.html#ab5e93d6c38efd311c701401ec03f7958", null ],
-    [ "TrainerType", "dc/d47/a11527.html#a56a96a12b526f0e0cf89a6472c6a206b", null ]
+    [ "Weather", "dc/d47/a11527.html#aa404c94fec05b825454a7309827767c6", null ],
+    [ "Weather", "dc/d47/a11527.html#a28f45d81441d2dde6917380978dfb4d0", null ],
+    [ "Write", "dc/d47/a11527.html#a641c7de3e527dcdff07b3f602880b5c8", null ],
+    [ "Abrupt", "dc/d47/a11527.html#a0abe1fcb36d21ac246174cdc98c0e261", null ],
+    [ "Intensity", "dc/d47/a11527.html#ac37cee2364921a50e2b1ec1b19ed69b7", null ],
+    [ "WeatherID", "dc/d47/a11527.html#a32e56458b1e562c124cfc0288a578134", null ]
 ];

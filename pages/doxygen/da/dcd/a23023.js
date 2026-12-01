@@ -1,7 +1,5 @@
 var a23023 =
 [
-    [ "boss_lady_malande", "da/dcd/a23023.html#a8cb693d203463dcba809e7ffc23c6868", null ],
-    [ "AttackStart", "da/dcd/a23023.html#ad5cf6e7b0000c7f96d8606088fb13d31", null ],
-    [ "JustEngagedWith", "da/dcd/a23023.html#af4b5f376e387851e15517de03636acde", null ],
-    [ "UpdateAI", "da/dcd/a23023.html#a6d9d09a49fc87bbbda02387f78bb3739", null ]
+    [ "ChargeTargetSelector", "da/dcd/a23023.html#a064e7d9008bfc85b7c636490c7aaf714", null ],
+    [ "operator()", "da/dcd/a23023.html#a596223da822f5a08281fe709cca95909", null ]
 ];

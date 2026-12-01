@@ -1,6 +1,7 @@
 var a16791 =
 [
-    [ "HandleScript", "d2/df1/a16791.html#a647f39eb125537cd7545ab4115be1091", null ],
-    [ "PrepareSpellScript", "d2/df1/a16791.html#a55dec84643f9bd536c7c73b5909ab303", null ],
-    [ "Register", "d2/df1/a16791.html#a0077abbe11092b9636c3bb7b5c367946", null ]
+    [ "HandleDummy", "d2/df1/a16791.html#ad0782bfbd977954aac6170ee9111aef6", null ],
+    [ "PrepareSpellScript", "d2/df1/a16791.html#ac456524856c4a3c4913423693a8fd50c", null ],
+    [ "Register", "d2/df1/a16791.html#a82d88c5dac164eb9dee9883a91edd0df", null ],
+    [ "Validate", "d2/df1/a16791.html#a2cf4ee02293cee5e383e99efe14e0008", null ]
 ];

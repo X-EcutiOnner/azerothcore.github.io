@@ -1,16 +1,8 @@
 var a10059 =
 [
-    [ "BankMoveItemData", "d3/dab/a10059.html#a9edb987f4866e8bc473fe853597bebae", null ],
-    [ "_ReserveSpace", "d3/dab/a10059.html#a109e8d55108b005426110626815ba866", null ],
-    [ "_StoreItem", "d3/dab/a10059.html#aa11267f5d6202753310da567c0be0e57", null ],
-    [ "CanStore", "d3/dab/a10059.html#ade47c73460329ca1af752921173ca75e", null ],
-    [ "CanStoreItemInTab", "d3/dab/a10059.html#a5ca7975887e5583466d066c86b3a205f", null ],
-    [ "HasStoreRights", "d3/dab/a10059.html#acd684824cab9ccb4d8fd9cbb1f1782e1", null ],
-    [ "HasWithdrawRights", "d3/dab/a10059.html#ae9d8f497b4459c982ac73ee8b5742aad", null ],
-    [ "InitItem", "d3/dab/a10059.html#a69d6b28ccdda7790f821f5181da0db96", null ],
-    [ "IsBank", "d3/dab/a10059.html#a6f1787e15918092ba000ee8bd0852b09", null ],
-    [ "LogAction", "d3/dab/a10059.html#a4f23cdffba39ffa78c38851ff7aa7d0c", null ],
-    [ "LogBankEvent", "d3/dab/a10059.html#a054ca0f7eecfd404651c11b886d106bf", null ],
-    [ "RemoveItem", "d3/dab/a10059.html#abd15e25136ec2a00bcddbc0e81978a78", null ],
-    [ "StoreItem", "d3/dab/a10059.html#a9367b938768eefcaf5bb88e74dde9aa3", null ]
+    [ "LocalizedPacketDo", "d3/dab/a10059.html#a9b7700f2a4958b91a67375ec9a40072c", null ],
+    [ "~LocalizedPacketDo", "d3/dab/a10059.html#a4296260b2011e1f7c300987073863ca9", null ],
+    [ "operator()", "d3/dab/a10059.html#a43449bdf0302e426b8cb4341326196b1", null ],
+    [ "i_builder", "d3/dab/a10059.html#a2c794905898feb502bfc5d3760f962b8", null ],
+    [ "i_data_cache", "d3/dab/a10059.html#a2bbff655e1a5268981c48e3ee028b104", null ]
 ];

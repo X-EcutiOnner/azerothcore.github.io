@@ -1,7 +1,7 @@
 var a25147 =
 [
-    [ "if", "df/d0b/a25147.html#a6b9c0d513b24e9a5c0eef8307b2eb3a8", null ],
-    [ "PrepareAuraScript", "df/d0b/a25147.html#a01d974333043452a37ec3124d23b49f2", null ],
-    [ "Register", "df/d0b/a25147.html#aeb6c695819e894aad8b210a237e6d315", null ],
-    [ "AuraEffectHandleModes", "df/d0b/a25147.html#a9b235517305f9b2fcf2d31eb3a4edbd2", null ]
+    [ "FilterTargets", "df/d0b/a25147.html#a9abf4baaba572636dba3980e5ae777c5", null ],
+    [ "Load", "df/d0b/a25147.html#a812e4e461c0ebed6f7c4cc36e88a3367", null ],
+    [ "PrepareSpellScript", "df/d0b/a25147.html#a4e98fbf669c030263ed2e5759a5bd6e8", null ],
+    [ "Register", "df/d0b/a25147.html#a2d72f5771d6563260a6e81122e4a2be5", null ]
 ];

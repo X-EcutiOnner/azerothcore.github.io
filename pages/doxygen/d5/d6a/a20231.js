@@ -1,7 +1,6 @@
 var a20231 =
 [
-    [ "HandlePeriodic", "d5/d6a/a20231.html#a14fd25f78c9e2bfbdaeb07f3233628b6", null ],
-    [ "PrepareAuraScript", "d5/d6a/a20231.html#ad78b06733a8609dd39e885db2f23edba", null ],
-    [ "Register", "d5/d6a/a20231.html#ac9ae9be546964752869163896c4045dd", null ],
-    [ "Validate", "d5/d6a/a20231.html#afcca84d03b29ef7569c03f973a6c191b", null ]
+    [ "HandleApplyTouch", "d5/d6a/a20231.html#a0c46c506f78f46f17c0de6caae774316", null ],
+    [ "PrepareSpellScript", "d5/d6a/a20231.html#a2f32b735a8a72a6ef52744d3ce8ada8b", null ],
+    [ "Register", "d5/d6a/a20231.html#a70382055564e4ead8b5da0d6bd20c67f", null ]
 ];

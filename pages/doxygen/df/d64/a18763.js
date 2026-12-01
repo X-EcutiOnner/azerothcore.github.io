@@ -1,6 +1,5 @@
 var a18763 =
 [
-    [ "HandleScript", "df/d64/a18763.html#a6f9b2c00cdc050ff25ec37f5b7610c71", null ],
-    [ "PrepareSpellScript", "df/d64/a18763.html#a5405e4547ec6cbc05acceb72d1b16530", null ],
-    [ "Register", "df/d64/a18763.html#a172490b953b958df354394e947b7cfd0", null ]
+    [ "FrozenThroneResetWorker", "df/d64/a18763.html#afd21e9c1449d4e391713256e197bc92b", null ],
+    [ "operator()", "df/d64/a18763.html#a7119548d30d760ae817a87cacf712cf6", null ]
 ];

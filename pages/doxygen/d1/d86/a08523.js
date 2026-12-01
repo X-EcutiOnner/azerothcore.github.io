@@ -1,18 +1,13 @@
 var a08523 =
 [
-    [ "CreatureData", "d1/d86/a08523.html#a0d796f16134182d2c66d60e950ec570c", null ],
-    [ "curhealth", "d1/d86/a08523.html#a8d792fe1be63517b89beeb7dc16bc59e", null ],
-    [ "curmana", "d1/d86/a08523.html#a9282b4137e892574d3326273c19b7333", null ],
-    [ "currentwaypoint", "d1/d86/a08523.html#ac58e514339c9c60ce78876a7c1ef50f1", null ],
-    [ "displayid", "d1/d86/a08523.html#a51bd5a47d052accca3944095253d0d7a", null ],
-    [ "dynamicflags", "d1/d86/a08523.html#a25d7752e9510c8019469b8a09ce1b059", null ],
-    [ "equipmentId", "d1/d86/a08523.html#ac2d910ad95ea363dbe0a685d5db6cc79", null ],
-    [ "id", "d1/d86/a08523.html#a2e2c3a5008f3d5aba0b6903586d3f83e", null ],
-    [ "id2", "d1/d86/a08523.html#a7632a7510b2a868b926a6ea21bf07e7f", null ],
-    [ "id3", "d1/d86/a08523.html#a934d70093ff85a859a80f672c96888b2", null ],
-    [ "movementType", "d1/d86/a08523.html#a5574b3c7c3976325c72f2d49a91d1ef3", null ],
-    [ "npcflag", "d1/d86/a08523.html#a3de7f5eeb02d6c90c2ef4da7752ea87e", null ],
-    [ "spawntimesecs", "d1/d86/a08523.html#a1f0910de3138ea16397173c9821acf35", null ],
-    [ "unit_flags", "d1/d86/a08523.html#a6dc0af68922ece07d5a0d86e361ce51e", null ],
-    [ "wander_distance", "d1/d86/a08523.html#a05ac0d5358ba012c40155efee608772e", null ]
+    [ "LfgQueueData", "d1/d86/a08523.html#a1d0b74e82f50dc6baaf6b5a79b0af0cd", null ],
+    [ "LfgQueueData", "d1/d86/a08523.html#a363aa2cc53bce304893335ca93755103", null ],
+    [ "bestCompatible", "d1/d86/a08523.html#a10fe592a7d0b3fc53701d1946d55f0af", null ],
+    [ "dps", "d1/d86/a08523.html#ab78711eaf7285a5d4821e52354124646", null ],
+    [ "dungeons", "d1/d86/a08523.html#a6b115f3a5e0ff996279db044f47f5823", null ],
+    [ "healers", "d1/d86/a08523.html#a8b2049474102332ddca53f0892565216", null ],
+    [ "joinTime", "d1/d86/a08523.html#a240fcc11f3fd9d27fa913f80828522f2", null ],
+    [ "lastRefreshTime", "d1/d86/a08523.html#a727d35760b716270c5f326f343106d0c", null ],
+    [ "roles", "d1/d86/a08523.html#a20218584ba5c3dbaf9ff7ae520eba9a3", null ],
+    [ "tanks", "d1/d86/a08523.html#a500f93175d7a25f7c2e0dc0f3943e639", null ]
 ];

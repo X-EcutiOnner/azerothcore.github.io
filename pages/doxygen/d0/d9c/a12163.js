@@ -1,6 +1,14 @@
 var a12163 =
 [
-    [ "EffectUpdatePeriodicHandler", "d0/d9c/a12163.html#a6b18a259aa84c847bcc064c5243eb590", null ],
-    [ "Call", "d0/d9c/a12163.html#a38802863e7859453cbbe58ad91018c67", null ],
-    [ "pEffectHandlerScript", "d0/d9c/a12163.html#a0e51245e089fcd9532d5789056ab944c", null ]
+    [ "IsFitToRequirements", "d0/d9c/a12163.html#af1585273701356a591bf9d9483e996a3", null ],
+    [ "areaId", "d0/d9c/a12163.html#af7e6f7b027388447a1f99e759975ca09", null ],
+    [ "auraSpell", "d0/d9c/a12163.html#adaf2f6f7c56701fe42a2674aca74fba0", null ],
+    [ "autocast", "d0/d9c/a12163.html#a38b42b82e4a588e102eb393cc907cd27", null ],
+    [ "gender", "d0/d9c/a12163.html#af4314cba9c91fd1e2c09905c17c67d22", null ],
+    [ "questEnd", "d0/d9c/a12163.html#a075cc2bc4d8c9663b2bdb2cf8ba77f5f", null ],
+    [ "questEndStatus", "d0/d9c/a12163.html#ac6c7ed326628642da138bb3835db9a1d", null ],
+    [ "questStart", "d0/d9c/a12163.html#afc99b14a3724fef7c5dd70e976a479a8", null ],
+    [ "questStartStatus", "d0/d9c/a12163.html#a7f4466dfd9ab56850a36d0d09ff84798", null ],
+    [ "raceMask", "d0/d9c/a12163.html#a402373ff841bd2aa47b4b36a581624cc", null ],
+    [ "spellId", "d0/d9c/a12163.html#a8a299d901e2c13cdc3c00d6cf0a856d3", null ]
 ];

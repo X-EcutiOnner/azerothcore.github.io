@@ -1,5 +1,7 @@
 var a20739 =
 [
-    [ "achievement_kologarn_with_open_arms", "dc/d30/a20739.html#a94af961be5bbdf7783925148731ce7e4", null ],
-    [ "OnCheck", "dc/d30/a20739.html#a03c1fb5f141a15f8f63e28700b98f9b5", null ]
+    [ "HandleEffectPeriodic", "dc/d30/a20739.html#a8d2e75ee2869dc135fe83c782ec6e223", null ],
+    [ "PrepareAuraScript", "dc/d30/a20739.html#a0996c661dbc4e9a4bd35c1368247c7eb", null ],
+    [ "Register", "dc/d30/a20739.html#aed86a298340cc05fbe2a8a68396423bb", null ],
+    [ "Validate", "dc/d30/a20739.html#a1c3ecaebf11d1040fde4ce5cb80f315c", null ]
 ];

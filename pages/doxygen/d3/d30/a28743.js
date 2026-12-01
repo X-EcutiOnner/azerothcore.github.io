@@ -1,7 +1,8 @@
 var a28743 =
 [
-    [ "npc_wormholeAI", "d3/d30/a28743.html#a75c28ce9bcbb5ef6fb4213d000d5596a", null ],
-    [ "GetData", "d3/d30/a28743.html#ad4c9f2265f126c7f2b5538bab6b75cb3", null ],
-    [ "InitializeAI", "d3/d30/a28743.html#aa0a903014ec7243036604ffcc67e0a36", null ],
-    [ "_showUnderground", "d3/d30/a28743.html#a6a2fbf623b8fc55cfd48a12e2c515134", null ]
+    [ "npc_franklinAI", "d9/d39/a28747.html", "d9/d39/a28747" ],
+    [ "npc_franklin", "d3/d30/a28743.html#aab059dfa69e52083892e3170c8838e0a", null ],
+    [ "GetAI", "d3/d30/a28743.html#a10933878afe9d0cc78fa1113341fd522", null ],
+    [ "OnGossipHello", "d3/d30/a28743.html#a318d512914b135800caabe0efbb1c467", null ],
+    [ "OnGossipSelect", "d3/d30/a28743.html#a8c37ff7ff15cc9ac49dadabd1650964d", null ]
 ];

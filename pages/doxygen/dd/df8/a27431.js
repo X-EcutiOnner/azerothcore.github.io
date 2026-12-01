@@ -1,6 +1,6 @@
 var a27431 =
 [
-    [ "HandleScript", "dd/df8/a27431.html#acde0ae837d0cd3af0f38481027200291", null ],
-    [ "PrepareSpellScript", "dd/df8/a27431.html#ac1237e0af7f88f75ebc551af52fc301c", null ],
-    [ "Register", "dd/df8/a27431.html#a2dc2628984358628afe7d9b62ced7794", null ]
+    [ "HandleEffectApply", "dd/df8/a27431.html#a111ce5c9e70ed563bc7b9c2ec8e79b76", null ],
+    [ "PrepareAuraScript", "dd/df8/a27431.html#a707504eccf42af77f6e6e927d208bc8c", null ],
+    [ "Register", "dd/df8/a27431.html#a7aeaa28997bbe966274a738cf45323ed", null ]
 ];

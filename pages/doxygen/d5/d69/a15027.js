@@ -1,5 +1,5 @@
 var a15027 =
 [
-    [ "go_pumpkin_shrine", "d5/d69/a15027.html#ab9b05caa7ef7d740a0c46171c2160a19", null ],
-    [ "OnGossipSelect", "d5/d69/a15027.html#a35763a67d39c1d68974a9602ce26b699", null ]
+    [ "npc_grizzlemaw_cw_triggerAI", "d5/d69/a15027.html#a40207493c75d8a63284e08f1f75d56c4", null ],
+    [ "MoveInLineOfSight", "d5/d69/a15027.html#aef49ccdae1aff20fc469f0aa2663d8af", null ]
 ];

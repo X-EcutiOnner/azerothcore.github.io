@@ -1,12 +1,9 @@
 var a15547 =
 [
-    [ "instance_razorfen_downs_InstanceMapScript", "db/d5f/a15547.html#a04d36b66a5570d03bb95ef2225a5c902", null ],
-    [ "GetData", "db/d5f/a15547.html#a3d1611870945cd0c8cd7d4e7728cfd84", null ],
-    [ "Initialize", "db/d5f/a15547.html#aed9ab9542badb0296ca0660c39541cb8", null ],
-    [ "OnGameObjectCreate", "db/d5f/a15547.html#a567ac5d9a17514ede5b84c5d78204072", null ],
-    [ "ReadSaveDataMore", "db/d5f/a15547.html#a7d6fefed563b0b9763b9c63136c65952", null ],
-    [ "SetData", "db/d5f/a15547.html#a1dfd39d65b16bb6e1373fe83ba4053c5", null ],
-    [ "WriteSaveDataMore", "db/d5f/a15547.html#ae5cd5cf84e8db976f3006dc52bb5fab4", null ],
-    [ "_firesState", "db/d5f/a15547.html#a74809429d3d2b1db5374dacf34d8a1b7", null ],
-    [ "_gongPhase", "db/d5f/a15547.html#a23485a35f0aa2f2ffad53398882d163a", null ]
+    [ "boss_chrono_lord_deja", "db/d5f/a15547.html#a85f82d4bde99b7e1d05fba82177916e6", null ],
+    [ "JustDied", "db/d5f/a15547.html#a68eb4941364f9fac121aa3d610d45f48", null ],
+    [ "JustEngagedWith", "db/d5f/a15547.html#a9dc85fab6199d269d0d776d624bce330", null ],
+    [ "KilledUnit", "db/d5f/a15547.html#a02c279fb1cfccd38dc60ba7c610cf859", null ],
+    [ "MoveInLineOfSight", "db/d5f/a15547.html#a535c0c157c60804188ad8c4413c277dd", null ],
+    [ "OwnTalk", "db/d5f/a15547.html#acdef53bd447c30d87bd15af3bf4200bc", null ]
 ];

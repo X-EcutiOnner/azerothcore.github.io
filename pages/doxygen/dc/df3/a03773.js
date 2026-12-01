@@ -1,6 +1,10 @@
 var a03773 =
 [
-    [ "fireworkShowGameobjectSilvermoon", "dc/df3/a03773.html#a6e36b6efb126a2fe4d53b641a9084409", null ],
-    [ "fireworkShowScheduleSilvermoon", "dc/df3/a03773.html#af7d182f04e0fa03858c410b014e3f161", null ],
-    [ "fireworkShowSilvermoon", "dc/df3/a03773.html#accc2d205eed4478e8e14ed4d88aeeb02", null ]
+    [ "spell_razelikh_teleport_group", "df/d95/a14159.html", "df/d95/a14159" ],
+    [ "DeathlyUsher", "dc/df3/a03773.html#aaff0e89586a03a5c2b80f93a4fe0ded7", [
+      [ "SPELL_TELEPORT_SINGLE", "dc/df3/a03773.html#aaff0e89586a03a5c2b80f93a4fe0ded7a3cdd675db7120b3a968f19df07485e7d", null ],
+      [ "SPELL_TELEPORT_SINGLE_IN_GROUP", "dc/df3/a03773.html#aaff0e89586a03a5c2b80f93a4fe0ded7a138ccf86c6441c7347a973d3e04c62a5", null ],
+      [ "SPELL_TELEPORT_GROUP", "dc/df3/a03773.html#aaff0e89586a03a5c2b80f93a4fe0ded7a3efb41f1943511af5c5c1abbced10dcc", null ]
+    ] ],
+    [ "AddSC_blasted_lands", "dc/df3/a03773.html#a8c45aaff0bee880d1bac07d32d1747f1", null ]
 ];

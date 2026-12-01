@@ -1,6 +1,6 @@
 var a30215 =
 [
-    [ "RunStatisticalTest", "d7/d6f/a30215.html#a5dadc645a4cae9bf9e9ed990616118be", null ],
-    [ "SetUp", "d7/d6f/a30215.html#afa15552d260ab744d178e1c1b7ed23bb", null ],
-    [ "TearDown", "d7/d6f/a30215.html#a894d832a3ee006179de45e944d25a732", null ]
+    [ "TestDestructGroupScript", "d7/d6f/a30215.html#ab9610abc650275135161e4491c0bdf28", null ],
+    [ "OnDestructGroup", "d7/d6f/a30215.html#ae4267dafbf2157fd55e11e1c75825ee8", null ],
+    [ "CallCount", "d7/d6f/a30215.html#aa4741f1c2d75bb7e5ad1e4f11ce62909", null ]
 ];

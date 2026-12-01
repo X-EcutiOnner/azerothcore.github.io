@@ -1,7 +1,8 @@
 var a26827 =
 [
-    [ "CheckAreaTarget", "dc/de7/a26827.html#a2d240518259d2452d263fc436de5056e", null ],
-    [ "PrepareAuraScript", "dc/de7/a26827.html#a0b97b273f13805f027e5f5113d4a8e40", null ],
-    [ "Register", "dc/de7/a26827.html#a50406feea1b2cf34ad101a3b1fd25d7c", null ],
-    [ "Validate", "dc/de7/a26827.html#adfd1ccae4029680415409df737aa2533", null ]
+    [ "CheckProc", "dc/de7/a26827.html#a23dc61d8a007832a37ab7da71c36537d", null ],
+    [ "HandleProc", "dc/de7/a26827.html#a613182c741769d0983206bdfa89242f6", null ],
+    [ "PrepareAuraScript", "dc/de7/a26827.html#a4f614fe81d829d8a1ceb7500f9557948", null ],
+    [ "Register", "dc/de7/a26827.html#acd807de02a83a97a78572d672fb16027", null ],
+    [ "Validate", "dc/de7/a26827.html#a3d2d6f1a00825ac66f507a790f468198", null ]
 ];

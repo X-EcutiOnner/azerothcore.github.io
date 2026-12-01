@@ -1,7 +1,6 @@
 var a14847 =
 [
-    [ "npc_direbrew_minion", "d7/d9a/a14847.html#aaac7d1b1a464ea7ff1ec18ace11d54b7", null ],
-    [ "IsSummonedBy", "d7/d9a/a14847.html#a78d40e0f2a285b0b9c257f12876eabeb", null ],
-    [ "Reset", "d7/d9a/a14847.html#a21fb7a778e9025ca4185951460a96d08", null ],
-    [ "_instance", "d7/d9a/a14847.html#aeea9f455c014afa347ce0c3f106ebdb6", null ]
+    [ "boss_wushoolayAI", "d3/d9c/a14851.html", "d3/d9c/a14851" ],
+    [ "boss_wushoolay", "d7/d9a/a14847.html#a68359ee086bb4e86c3c16c4a03e54893", null ],
+    [ "GetAI", "d7/d9a/a14847.html#a70b476358956fd05d6effb75517e2b3d", null ]
 ];

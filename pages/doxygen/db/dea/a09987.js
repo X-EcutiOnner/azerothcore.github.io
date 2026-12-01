@@ -1,21 +1,8 @@
 var a09987 =
 [
-    [ "PlayerVote", "db/dea/a09987.html#a9b86264db334335ec202909fc7130b77", null ],
-    [ "Roll", "db/dea/a09987.html#abffce9339088167e812f51481c336bf7", null ],
-    [ "~Roll", "db/dea/a09987.html#a843879734a9c86a97d7f26b672f37f2a", null ],
-    [ "getLoot", "db/dea/a09987.html#af0c8c87b3fa9cd45cf51e774123d3b58", null ],
-    [ "setLoot", "db/dea/a09987.html#a34869ee15d87708859cd51262ad160fc", null ],
-    [ "targetObjectBuildLink", "db/dea/a09987.html#a2dc422a05158521f857caf7dce005f72", null ],
-    [ "itemCount", "db/dea/a09987.html#a5fd409d3f3748d38aefc9731544e7257", null ],
-    [ "itemGUID", "db/dea/a09987.html#af4877388e7efe95452541a3d2788fa7f", null ],
-    [ "itemid", "db/dea/a09987.html#a7b40118e2d489177a268301636b9994f", null ],
-    [ "itemRandomPropId", "db/dea/a09987.html#a5154a19624a6e0d9657a697f9b235491", null ],
-    [ "itemRandomSuffix", "db/dea/a09987.html#acfd3e2d5fb152a9848e6e4fe47111bad", null ],
-    [ "itemSlot", "db/dea/a09987.html#a6e170a8296949cd76baa7992f30a61d6", null ],
-    [ "playerVote", "db/dea/a09987.html#aff97626c4d749bf0acbd165f289b5a57", null ],
-    [ "rollVoteMask", "db/dea/a09987.html#a9c86d54397c4ce46d691e77cc476ffe6", null ],
-    [ "totalGreed", "db/dea/a09987.html#a6187dd03a275f9e51d489709c9cf6d13", null ],
-    [ "totalNeed", "db/dea/a09987.html#ae02ba19cfd317143e839cd4a3751a3eb", null ],
-    [ "totalPass", "db/dea/a09987.html#aeeac3fb83c410a3d256c0cbf45f48e95", null ],
-    [ "totalPlayersRolling", "db/dea/a09987.html#a6a6ea6885bc68272520c018a83b2106f", null ]
+    [ "NearestPlayerInObjectRangeCheck", "db/dea/a09987.html#ae8e57c69baf8bdaf0448864d4afbb1a4", null ],
+    [ "NearestPlayerInObjectRangeCheck", "db/dea/a09987.html#aac3d406d10a036b92a55bcd955411165", null ],
+    [ "operator()", "db/dea/a09987.html#a5d7ed3141c03d2209d5a3b1a689d1668", null ],
+    [ "i_obj", "db/dea/a09987.html#a9cd17091269bcfc2b48fefc12ac9b127", null ],
+    [ "i_range", "db/dea/a09987.html#ab55f93d7c5d6ca3461bcbe49010fcb83", null ]
 ];

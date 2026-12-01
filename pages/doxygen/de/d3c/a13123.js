@@ -1,7 +1,7 @@
 var a13123 =
 [
-    [ "HandleHit", "de/d3c/a13123.html#a18f86449945ade16140ee934a7d8703e", null ],
-    [ "PrepareSpellScript", "de/d3c/a13123.html#abaf09043858db27b05fbe544d7a15a8f", null ],
-    [ "Register", "de/d3c/a13123.html#abe0733be2e32ff616c48acaeeb1d39e9", null ],
-    [ "Validate", "de/d3c/a13123.html#abc970a8b4a8f27f81f392cebf81dc574", null ]
+    [ "ClassCallSelector", "de/d3c/a13123.html#a223895c97121b0727aac258c12c89e0b", null ],
+    [ "operator()", "de/d3c/a13123.html#ab0d2ab1d94d72c6a202ed0cb2900dd2e", null ],
+    [ "_me", "de/d3c/a13123.html#a5347a24609a21ae0a342682104b1dc14", null ],
+    [ "_targetClass", "de/d3c/a13123.html#a7ce861956ec8d216d2f8cba82c69ea50", null ]
 ];

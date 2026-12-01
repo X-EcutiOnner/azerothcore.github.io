@@ -1,7 +1,9 @@
 var a27603 =
 [
-    [ "CheckProc", "d7/d45/a27603.html#aa03bd8b92debda29f0b236fdbef73f16", null ],
-    [ "HandleProc", "d7/d45/a27603.html#a91ee1b654a3a26e027407635a45b80b3", null ],
-    [ "PrepareAuraScript", "d7/d45/a27603.html#ad2796a924fbe36dc9cd1c9de60eb9b16", null ],
-    [ "Register", "d7/d45/a27603.html#ab06a732203303d5533bdc4b217640d2d", null ]
+    [ "HandleAfterHit", "d7/d45/a27603.html#a05341e7a67f50c6ced4bf4bd3892f39a", null ],
+    [ "HandleBeforeHit", "d7/d45/a27603.html#a7ca0fe15f6679c73aa77818ef3d94eed", null ],
+    [ "Load", "d7/d45/a27603.html#a6b2a1f378c0f5a2762ce1d34740d310e", null ],
+    [ "PrepareSpellScript", "d7/d45/a27603.html#a496c27472579be3b8989868765ec19ef", null ],
+    [ "Register", "d7/d45/a27603.html#a133e338413e960c442446a2a4a13b85b", null ],
+    [ "_stackAmount", "d7/d45/a27603.html#a3aa304a5386f6c0ee4aa428bf4ed12bb", null ]
 ];

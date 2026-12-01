@@ -1,10 +1,11 @@
 var a08615 =
 [
-    [ "IsCastable", "db/dd6/a08615.html#a677b21866e24d2c94de28d96db07aafd", null ],
-    [ "MoneyCost", "db/dd6/a08615.html#af20caa962ba1f5edb376b78b6b35b119", null ],
-    [ "ReqAbility", "db/dd6/a08615.html#a101686190208be6fb46a46768ca779f9", null ],
-    [ "ReqLevel", "db/dd6/a08615.html#a45e87439b1ae356ccb9ff381f58f942e", null ],
-    [ "ReqSkillLine", "db/dd6/a08615.html#a008ff0df36f2e19534a5fda97616f14f", null ],
-    [ "ReqSkillRank", "db/dd6/a08615.html#aa151d559cb276797a39dd203fd1b24c2", null ],
-    [ "SpellId", "db/dd6/a08615.html#ac289744925387c199fde756867bbfc57", null ]
+    [ "AddItem", "db/dd6/a08615.html#a46f6533323fd15632c3f9a8b96ef6f3f", null ],
+    [ "Clear", "db/dd6/a08615.html#a70c7400c4bc60923fd538890774445de", null ],
+    [ "Empty", "db/dd6/a08615.html#ab55fa73ab327294de2c5f6906fc1fbdb", null ],
+    [ "FindItemCostPair", "db/dd6/a08615.html#a61dc4394afdd3a360559ffec1655c343", null ],
+    [ "GetItem", "db/dd6/a08615.html#aa764da5b4647c84813e3aa6b46de7593", null ],
+    [ "GetItemCount", "db/dd6/a08615.html#ae80634592ce705c77c5aa53960f89c24", null ],
+    [ "RemoveItem", "db/dd6/a08615.html#a974925f2979910348a0af795893b310b", null ],
+    [ "m_items", "db/dd6/a08615.html#aa16668e54fce8fffe8651644cdef4335", null ]
 ];

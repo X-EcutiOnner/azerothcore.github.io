@@ -1,9 +1,6 @@
 var a15647 =
 [
-    [ "go_ossirian_crystalAI", "d3/dfb/a15647.html#ae4d3c0c2cff08bd9fe86cbfee2cbb980", null ],
-    [ "DoAction", "d3/dfb/a15647.html#a581436335d190466520c07fde56ad441", null ],
-    [ "GossipHello", "d3/dfb/a15647.html#ad1aff0e18d8f4ef7fe5d4cfa7ef17875", null ],
-    [ "SetGUID", "d3/dfb/a15647.html#a9b4af48363a6d3194a22312fafa48587", null ],
-    [ "_instance", "d3/dfb/a15647.html#aa2c83296cbe8d49de7bc7262b792e8b3", null ],
-    [ "_triggerGUID", "d3/dfb/a15647.html#abd96d9b4f2c5f41e4a85606b22e1b0cf", null ]
+    [ "npc_belnistraszAI", "d3/dac/a15651.html", "d3/dac/a15651" ],
+    [ "npc_belnistrasz", "d3/dfb/a15647.html#a7aa0e9bfcfaf74febe67cbcb94c01ddb", null ],
+    [ "GetAI", "d3/dfb/a15647.html#aac9d4389ec1c88be9afb6b9a828da511", null ]
 ];

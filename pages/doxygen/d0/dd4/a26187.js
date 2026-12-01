@@ -1,6 +1,6 @@
 var a26187 =
 [
-    [ "HandleScript", "d0/dd4/a26187.html#a382dd0eb5ebc2f5da70561eaaf1f8d3d", null ],
-    [ "PrepareSpellScript", "d0/dd4/a26187.html#a4f0f4d29231ef1976d726b66f6277ca8", null ],
-    [ "Register", "d0/dd4/a26187.html#ad75843039e582b64da28b4818f48aeb3", null ]
+    [ "PrepareSpellScript", "d0/dd4/a26187.html#a3a77016a3a8314969ce41cc6483761ec", null ],
+    [ "Register", "d0/dd4/a26187.html#ae1fa8b9e4a11c884d10b1f4cc0afd09e", null ],
+    [ "SetDest", "d0/dd4/a26187.html#a724217c09faa57ec2e6dad034e8709ed", null ]
 ];

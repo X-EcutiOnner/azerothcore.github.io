@@ -1,11 +1,14 @@
 var a24127 =
 [
-    [ "boss_pathaleon_the_calculator", "d2/d68/a24127.html#a679dc3ccc23c6def44e0f0669822e146", null ],
-    [ "CanAIAttack", "d2/d68/a24127.html#abcbb5f1236ebfbec680241ae8c5cbb00", null ],
-    [ "DoAction", "d2/d68/a24127.html#a814cb56cc18277cb4adbd7dc8a82b06d", null ],
-    [ "JustDied", "d2/d68/a24127.html#a0224d47bc85fe54c0cfded69b55e57b3", null ],
-    [ "JustEngagedWith", "d2/d68/a24127.html#a3ba024e86ceb83ebb26afcc11a75791d", null ],
-    [ "KilledUnit", "d2/d68/a24127.html#a899fd2e1e01ac1347e43bcb290babc5b", null ],
-    [ "Reset", "d2/d68/a24127.html#adc48067c3656bf768c3013ff266565c0", null ],
-    [ "_isEnraged", "d2/d68/a24127.html#ab875fb787d71eaf008b7267c81a2a4df", null ]
+    [ "advisor_baseAI", "d2/d68/a24127.html#a3c68b7ee961af2d9dabb15c7e054d45b", null ],
+    [ "DamageTaken", "d2/d68/a24127.html#a678d09ec3b3d5a4d922a0fc117192349", null ],
+    [ "JustDied", "d2/d68/a24127.html#a8da09edce761f1f1e1b7eb96ec7a529b", null ],
+    [ "JustEngagedWith", "d2/d68/a24127.html#a1e4b1ff264f4c1586515f56531b77dea", null ],
+    [ "JustRespawned", "d2/d68/a24127.html#a6491439ac2fd4acec3379a17be92251e", null ],
+    [ "Reset", "d2/d68/a24127.html#a008c30414ecebf4e2996d06b81539255", null ],
+    [ "ScheduleEvents", "d2/d68/a24127.html#a24d22ccec834770bc5bcf44119fb0045", null ],
+    [ "SpellHit", "d2/d68/a24127.html#a4fc41f3985244b6baf25b3417f67054e", null ],
+    [ "UpdateAI", "d2/d68/a24127.html#aa89d3479b2e0bd8dd18572135aa45235", null ],
+    [ "_feigning", "d2/d68/a24127.html#ae1c2011ba993c8d589bf6fe45602ac41", null ],
+    [ "_preventDeath", "d2/d68/a24127.html#ab6c4a3f241fa5417f0a1d450ddb811ca", null ]
 ];

@@ -1,4 +1,5 @@
 var a00542 =
 [
-    [ "RefMgr< TO, FROM >", "d9/d24/a05661.html", "d9/d24/a05661" ]
+    [ "Appender", "d5/d41/a05803.html", "d5/d41/a05803" ],
+    [ "InvalidAppenderArgsException", "d2/dcf/a05807.html", "d2/dcf/a05807" ]
 ];

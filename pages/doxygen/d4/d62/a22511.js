@@ -1,7 +1,6 @@
 var a22511 =
 [
-    [ "HandleScript", "d4/d62/a22511.html#ad38771460ddf0f95783718775690d1f0", null ],
-    [ "PrepareSpellScript", "d4/d62/a22511.html#a9d3b65b251cc9680352bbf056bb74f05", null ],
-    [ "Register", "d4/d62/a22511.html#a3ba23fd54c35c2d2866db647811c948d", null ],
-    [ "Validate", "d4/d62/a22511.html#a6a58808356785c25032c2befd429ff2b", null ]
+    [ "HandleScript", "d4/d62/a22511.html#acb343eafcfddf6fedcdef26c9b86e0ec", null ],
+    [ "PrepareSpellScript", "d4/d62/a22511.html#a5a4ce9453638d61fe52514240f0a9384", null ],
+    [ "Register", "d4/d62/a22511.html#a889f931aaa37d3a283f4d585b384a68e", null ]
 ];

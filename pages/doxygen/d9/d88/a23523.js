@@ -1,7 +1,9 @@
 var a23523 =
 [
-    [ "HandleProc", "d9/d88/a23523.html#a03b2be5894d489a6021aff2744aee0e0", null ],
-    [ "PrepareAuraScript", "d9/d88/a23523.html#a0ff401cd6d8e32ff458b7383b76a92a1", null ],
-    [ "Register", "d9/d88/a23523.html#a804e1bc3d570d28cb2e06155054f3169", null ],
-    [ "Validate", "d9/d88/a23523.html#a8d18e9ed9fa851f1c4d36c1f0bed8fcb", null ]
+    [ "CalcPeriodic", "d9/d88/a23523.html#a5cd39919a088cab2fd160ea6e16ee7c8", null ],
+    [ "HandleEffectApply", "d9/d88/a23523.html#adb983cc531fa666648bbdb432684ff1d", null ],
+    [ "HandleEffectRemove", "d9/d88/a23523.html#a99c1bfc5aa4b67318bb3572589a42b1a", null ],
+    [ "OnPeriodic", "d9/d88/a23523.html#aecefab535157dbe8e42aff3b23cd685b", null ],
+    [ "PrepareAuraScript", "d9/d88/a23523.html#ad9ecc1fd4bcf1a2ecb5e2d1ec2ea37f7", null ],
+    [ "Register", "d9/d88/a23523.html#a3771abcc829883ba0cbae9587adbe751", null ]
 ];

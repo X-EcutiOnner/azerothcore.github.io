@@ -1,6 +1,8 @@
 var a27435 =
 [
-    [ "PrepareAuraScript", "d5/de2/a27435.html#a059fe9aa1ea5ea4d0fa797e70a146fc5", null ],
-    [ "Register", "d5/de2/a27435.html#a91f4b2b8796c7efab2f622893a393619", null ],
-    [ "AuraEffectHandleModes", "d5/de2/a27435.html#ab93d08a85de86b0efdec59006ebbdf97", null ]
+    [ "Load", "d5/de2/a27435.html#a510f81e77597ef55a87b4f77fa324b2b", null ],
+    [ "OnRemove", "d5/de2/a27435.html#a8b3a3678d1864e630173ab8eb4d504da", null ],
+    [ "PrepareAuraScript", "d5/de2/a27435.html#a1a98b0d8059d5ae47688c2c9bd0486bd", null ],
+    [ "Register", "d5/de2/a27435.html#ae7ed739883e30015e99b6ab5d6cb3f39", null ],
+    [ "Validate", "d5/de2/a27435.html#a3820e716d20809896c84c1ca781af4d1", null ]
 ];

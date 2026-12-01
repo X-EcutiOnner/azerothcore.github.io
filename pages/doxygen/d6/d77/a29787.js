@@ -1,7 +1,5 @@
 var a29787 =
 [
-    [ "flatModifier", "d6/d77/a29787.html#a781485dfaede63716eddba66971600e3", null ],
-    [ "hasSpellModOwner", "d6/d77/a29787.html#aa80132f8b5cb980a4a703810fe3fa1a4", null ],
-    [ "hasSpellProto", "d6/d77/a29787.html#a96607da311b5774eeaa01674d32ab22e", null ],
-    [ "pctModifier", "d6/d77/a29787.html#aaf5a1e1118b0dcd155529978bdc172db", null ]
+    [ "ByteBufferSourceException", "d6/d77/a29787.html#ad021dff8a62dfc170ef0233294b707f6", null ],
+    [ "~ByteBufferSourceException", "d6/d77/a29787.html#afaf57c545141703ffbe696cfbee6de0f", null ]
 ];

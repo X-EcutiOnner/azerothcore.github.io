@@ -1,20 +1,15 @@
 var a13595 =
 [
-    [ "boss_darkmaster_gandlingAI", "dd/d92/a13595.html#a1fbd651c6f5ad3630ae450c6a523360c", null ],
-    [ "FindRoom", "dd/d92/a13595.html#a7ca1847b3223c82f7c190546809c49bc", null ],
-    [ "GetData", "dd/d92/a13595.html#a06e03e66d7a99a98ba915057c0082217", null ],
-    [ "JustDied", "dd/d92/a13595.html#afaac9e6939e0d873f576129546560fba", null ],
-    [ "JustEngagedWith", "dd/d92/a13595.html#aa71a73d3804187c6b89566ec3d1cd6ed", null ],
-    [ "JustSummoned", "dd/d92/a13595.html#a24e4031367eb59ad7a9ea352bd0b4ccd", null ],
-    [ "OpenAllGates", "dd/d92/a13595.html#ab28b7d97956c21515c9872d8f9122f18", null ],
-    [ "Reset", "dd/d92/a13595.html#a8244b7b91de9a0413193001f41288f7f", null ],
-    [ "SetData", "dd/d92/a13595.html#a1b7ed8e98d4a271dfd8df76738cc0072", null ],
-    [ "SetGate", "dd/d92/a13595.html#a32fbc731852f46fbdd36b36764dd2303", null ],
-    [ "SpawnMobsInRoom", "dd/d92/a13595.html#a68adf734efff345529dbb74bebe15798", null ],
-    [ "SpellHitTarget", "dd/d92/a13595.html#ae98715a31cd22febb1725977556a48aa", null ],
-    [ "SummonedCreatureDespawn", "dd/d92/a13595.html#aa0abb31ac1a05c4a99e4b8079410867a", null ],
-    [ "UpdateAI", "dd/d92/a13595.html#a2c525445ad39ddc47366f3f632014d89", null ],
-    [ "current_room", "dd/d92/a13595.html#a597f7ee62ee41ff6a1a12a6c9dd7cd93", null ],
-    [ "Guardians", "dd/d92/a13595.html#a3681da718192f0f961282fa4f655355e", null ],
-    [ "summons", "dd/d92/a13595.html#a745d411fc485892529cb4cc6f06ba3af", null ]
+    [ "npc_image_of_medivhAI", "dd/d92/a13595.html#a1afe3245dc18db3c0bf6801b5ca20d31", null ],
+    [ "JustEngagedWith", "dd/d92/a13595.html#a1013be426b3567d8cbd1c45debc914c5", null ],
+    [ "NextStep", "dd/d92/a13595.html#a87160b37ba61af4866fe3f410813fe9f", null ],
+    [ "Reset", "dd/d92/a13595.html#af2e7dd7f1038bb5662fe7375a7e052c4", null ],
+    [ "UpdateAI", "dd/d92/a13595.html#a321d689d645b4630e2e93e6251d5130c", null ],
+    [ "ArcanagosGUID", "dd/d92/a13595.html#a877c693b6ac736aa874926d8efe0d79a", null ],
+    [ "ATimer", "dd/d92/a13595.html#a28aef0767b6adb0ccf0479dd50dc11a8", null ],
+    [ "EventStarted", "dd/d92/a13595.html#a9a662b435218a3e13ca58eb4a6b3af86", null ],
+    [ "instance", "dd/d92/a13595.html#a2e02aa8d441426aa51f46121eec0becb", null ],
+    [ "MTimer", "dd/d92/a13595.html#a16c3f6d5bd1cc288590bd096233e0bfb", null ],
+    [ "Step", "dd/d92/a13595.html#a9d7b9bdcf9e185284dba5251a0deb0b3", null ],
+    [ "YellTimer", "dd/d92/a13595.html#a34ad7cabe4cb86e23deb30ca0ce77db0", null ]
 ];

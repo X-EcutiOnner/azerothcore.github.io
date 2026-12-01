@@ -1,7 +1,8 @@
 var a11539 =
 [
-    [ "TrainerBuySucceeded", "d0/d04/a11539.html#ae00367a55429030c107fc8f6bb7db288", null ],
-    [ "Write", "d0/d04/a11539.html#a76c6af8b27ad75cb1f4944f8f44ba5d7", null ],
-    [ "SpellID", "d0/d04/a11539.html#acb2b774859531ccf04fe6ba1d013e85d", null ],
-    [ "TrainerGUID", "d0/d04/a11539.html#a4354c559764d2aa6b5d98bb51ee076fe", null ]
+    [ "PlayObjectSound", "d0/d04/a11539.html#ab322044d36abddeb2fafbf99261bb70b", null ],
+    [ "PlayObjectSound", "d0/d04/a11539.html#a2c4d15099e991a9c2ddc5295536aa28e", null ],
+    [ "Write", "d0/d04/a11539.html#a1162715dd557a9f7b7c25a0331bc3b74", null ],
+    [ "SoundKitID", "d0/d04/a11539.html#a5e794706b8793d164a1189e9a6918735", null ],
+    [ "SourceObjectGUID", "d0/d04/a11539.html#a82b226eba66e569c1f377f529e511361", null ]
 ];

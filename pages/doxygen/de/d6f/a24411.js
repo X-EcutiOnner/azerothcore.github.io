@@ -1,5 +1,5 @@
 var a24411 =
 [
-    [ "go_crystal_prison", "de/d6f/a24411.html#a0faca8b76f9650ee5cc7825b90463365", null ],
-    [ "OnQuestAccept", "de/d6f/a24411.html#ad19d8bdf8361d5d7fca2917a6bf0977a", null ]
+    [ "at_commander_dawnforge", "de/d6f/a24411.html#a1dfd7eb69ae515a59887c313001e4a4e", null ],
+    [ "OnTrigger", "de/d6f/a24411.html#a240a2a8a3de913c840c0a14fa4427e7e", null ]
 ];

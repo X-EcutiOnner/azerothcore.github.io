@@ -1,6 +1,7 @@
 var a25599 =
 [
-    [ "CheckRequirement", "d8/d0a/a25599.html#adb3212ff52b5ad9ae2ce824dd1cf018a", null ],
-    [ "PrepareSpellScript", "d8/d0a/a25599.html#aebb88f5ea803a590a099e4e6427d8276", null ],
-    [ "Register", "d8/d0a/a25599.html#a18406f867561f9baf5a4cee8ce8ea59a", null ]
+    [ "HandleScriptEffect", "d8/d0a/a25599.html#a4444d5f146e875bae40edbcc8ed408cb", null ],
+    [ "PrepareSpellScript", "d8/d0a/a25599.html#af4320dd6567d8c9cb2a1492095a98459", null ],
+    [ "Register", "d8/d0a/a25599.html#ab9360c3a883dd5a7df9836306d9762ec", null ],
+    [ "Validate", "d8/d0a/a25599.html#a51ebef5e7fff9dfaab553ecae7be732f", null ]
 ];

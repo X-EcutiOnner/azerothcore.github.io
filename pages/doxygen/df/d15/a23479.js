@@ -1,13 +1,6 @@
 var a23479 =
 [
-    [ "npc_ahune_bunny", "df/d15/a23479.html#ae28e0d2dbaab082488d5582b75cd8482", null ],
-    [ "DoAction", "df/d15/a23479.html#ad071787c47254f603ba7692889733202", null ],
-    [ "JustDied", "df/d15/a23479.html#a8733a3e495ebf69df4f9d1213df50170", null ],
-    [ "JustSummoned", "df/d15/a23479.html#a2c5c97b497cd15a1453bbd21d279a29b", null ],
-    [ "ResetFlameCallers", "df/d15/a23479.html#a60a74aabbf42116079081134a332a100", null ],
-    [ "UpdateAI", "df/d15/a23479.html#aa8dff40dde7820b1ce4e06c8d27e4ecb", null ],
-    [ "_events", "df/d15/a23479.html#af84154fff16cbdb15586b3b07223e010", null ],
-    [ "_instance", "df/d15/a23479.html#a9be0d062379e5a3dfa19af1eb1a4243e", null ],
-    [ "_submerged", "df/d15/a23479.html#a15fdcc2fda18e118f398ccc055f52942", null ],
-    [ "_summons", "df/d15/a23479.html#a8f9e25f0d8a66b18e887b061592c6950", null ]
+    [ "HandleEffectRemove", "df/d15/a23479.html#ae31aae4e762b3c19e7df0c1d3a3733c3", null ],
+    [ "PrepareAuraScript", "df/d15/a23479.html#a3758550ba42e01aff3a1e23c624a84b9", null ],
+    [ "Register", "df/d15/a23479.html#a6fb7aec222f9282b0300b0d2f309d47e", null ]
 ];

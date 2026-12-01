@@ -1,6 +1,6 @@
 var a02810 =
 [
-    [ "PointMovementGenerator< T >", "d0/d0d/a10573.html", "d0/d0d/a10573" ],
-    [ "AssistanceMovementGenerator", "d2/d02/a10577.html", "d2/d02/a10577" ],
-    [ "EffectMovementGenerator", "d3/d0e/a10581.html", "d3/d0e/a10581" ]
+    [ "SpellHistory", "d3/d60/a12091.html", "d3/d60/a12091" ],
+    [ "SpellHistory::CooldownEntry", "da/d08/a12095.html", "da/d08/a12095" ],
+    [ "SpellHistory::PersistenceHelper< T >", "dd/dfe/a12099.html", null ]
 ];

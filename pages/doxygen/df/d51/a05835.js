@@ -1,13 +1,10 @@
 var a05835 =
 [
-    [ "Node", "dd/d49/a05839.html", "dd/d49/a05839" ],
-    [ "StringType", "df/d51/a05835.html#a190468425cf4a0621df5dc11462a005d", null ],
-    [ "StringViewType", "df/d51/a05835.html#a3bffdd73d3b80a5709bab0c14d510b76", null ],
-    [ "AhoCorasick", "df/d51/a05835.html#a4dc282eb219843ea3ec64802a0a99397", null ],
-    [ "Build", "df/d51/a05835.html#acadbe68a1fac7c78d834e3e41e90c03c", null ],
-    [ "Clear", "df/d51/a05835.html#a2a1f1025a714e141f17031bdcc5014ab", null ],
-    [ "ContainsAny", "df/d51/a05835.html#adc4ef2a2b7484c5f7423c5227391166d", null ],
-    [ "Empty", "df/d51/a05835.html#a776d8978db1f9fe958bd271d51ad7cf6", null ],
-    [ "Insert", "df/d51/a05835.html#a1a08a72b3dcb19b69dff27f570352249", null ],
-    [ "_nodes", "df/d51/a05835.html#a8454549daa1da98e8e0579acac2f4915", null ]
+    [ "Category", "df/d51/a05835.html#a6a7956fedac99271428968ba339f464f", null ],
+    [ "Tags", "df/d51/a05835.html#ac22787b2dadd4d3991f72f6ccab5c225", null ],
+    [ "Text", "df/d51/a05835.html#ab63598f64896186fde81048550767b28", null ],
+    [ "Timestamp", "df/d51/a05835.html#a8248a27d920ca431493750e3f2dec48b", null ],
+    [ "Title", "df/d51/a05835.html#a857d2d4843480b9967334f079351292a", null ],
+    [ "Type", "df/d51/a05835.html#af9962592650ba24fd9b3c0ee9ce06f7f", null ],
+    [ "Value", "df/d51/a05835.html#a09832a09e989c3851e72f4ec198f0e20", null ]
 ];

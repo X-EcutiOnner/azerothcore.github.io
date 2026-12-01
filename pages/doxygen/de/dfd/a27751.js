@@ -1,7 +1,8 @@
 var a27751 =
 [
-    [ "HandleProc", "de/dfd/a27751.html#a2cb0b7d662333dc469d9062ca243d496", null ],
-    [ "PrepareAuraScript", "de/dfd/a27751.html#a2a82d54427fdc223a6b22a88eb3372e1", null ],
-    [ "Register", "de/dfd/a27751.html#af7e6f88f43af835920778f8c99775cfb", null ],
-    [ "Validate", "de/dfd/a27751.html#a734b46af5b2e9b6566f64aafbe8d4d51", null ]
+    [ "ApplyDebuff", "de/dfd/a27751.html#ac22ae27019de6bd951bb00262c6df9a3", null ],
+    [ "PrepareSpellScript", "de/dfd/a27751.html#aa37525d089348f58e3d871830caa3417", null ],
+    [ "Register", "de/dfd/a27751.html#ac37a48d9742ab6b07c5e6a8dd7f23bd9", null ],
+    [ "RemoveInvalidTargets", "de/dfd/a27751.html#a0451b75aa962065a01a5806992e01b16", null ],
+    [ "Validate", "de/dfd/a27751.html#ac69d777fdf7a2d3c527621dee256690c", null ]
 ];

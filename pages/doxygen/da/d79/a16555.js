@@ -1,7 +1,7 @@
 var a16555 =
 [
-    [ "OnRemove", "da/d79/a16555.html#afb0821bc8774e634eefdd87efe6af945", null ],
-    [ "PrepareAuraScript", "da/d79/a16555.html#a54b1de501bdf3193cdb89125bc1ceb0e", null ],
-    [ "Register", "da/d79/a16555.html#a985ad6d7eca06fbaf869e591136f46a3", null ],
-    [ "Validate", "da/d79/a16555.html#aa794b76c4d9590b867dda57f02724d95", null ]
+    [ "HandleScript", "da/d79/a16555.html#ae9939f2795b8ba428277c7d658af715c", null ],
+    [ "PrepareSpellScript", "da/d79/a16555.html#aabe244008103ff317e3fc1e26b04115a", null ],
+    [ "Register", "da/d79/a16555.html#a4f492bdd96ef190354f37c95217bb696", null ],
+    [ "Validate", "da/d79/a16555.html#a4a3a5e83b66d0ae3f6f95bcead932f55", null ]
 ];

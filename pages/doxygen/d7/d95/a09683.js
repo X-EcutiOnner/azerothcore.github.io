@@ -1,13 +1,7 @@
 var a09683 =
 [
-    [ "MessageDistDelivererToHostile", "d7/d95/a09683.html#a4e1642660288eeb46867d4e19944cc78", null ],
-    [ "SendPacket", "d7/d95/a09683.html#aced79e7b19918408fa4d81667fbeb7f0", null ],
-    [ "Visit", "d7/d95/a09683.html#af9c5269b0266e9e28a70118e62d25e58", null ],
-    [ "Visit", "d7/d95/a09683.html#a224eeb339614d7a9f5e43d498b245958", null ],
-    [ "Visit", "d7/d95/a09683.html#a304c0be3c55bd2817abeaa1d53563a27", null ],
-    [ "Visit", "d7/d95/a09683.html#ae2a44055a4363eeff81a799b8a93d74d", null ],
-    [ "i_distSq", "d7/d95/a09683.html#a0fc7e00f191801869c3fd8eeae032af8", null ],
-    [ "i_message", "d7/d95/a09683.html#ae10ac98c489ec48ed49daf835e7a361d", null ],
-    [ "i_phaseMask", "d7/d95/a09683.html#a0a932cd193e847ee0cfddae0946e39d1", null ],
-    [ "i_source", "d7/d95/a09683.html#a174aade6dc85233e8481a452f800ec0e", null ]
+    [ "flags", "d7/d95/a09683.html#a2faab5766bd3cbc09ed4e541be7e7f94", null ],
+    [ "fourcc", "d7/d95/a09683.html#a93b48dd741d13ff036eac8a77df9f916", null ],
+    [ "gridHeight", "d7/d95/a09683.html#a3fbdc02ff4769b6f2eacbdc02ba4d370", null ],
+    [ "gridMaxHeight", "d7/d95/a09683.html#a1146dfae7dc4f89dddc94cda5deb7a4c", null ]
 ];

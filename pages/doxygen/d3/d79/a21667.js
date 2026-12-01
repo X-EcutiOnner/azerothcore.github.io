@@ -1,7 +1,11 @@
 var a21667 =
 [
-    [ "npc_azure_raider", "d3/d79/a21667.html#a841b0fb8a0ca5ca82f3183835281d0e7", null ],
-    [ "Reset", "d3/d79/a21667.html#a3579986a1769467cb17d3b15242e0551", null ],
-    [ "UpdateAI", "d3/d79/a21667.html#a7aa0c785e976167ef384d7c4dac3294f", null ],
-    [ "_events", "d3/d79/a21667.html#a8d25c785974cb8c50b55b547b982b06f", null ]
+    [ "boss_erekem", "d3/d79/a21667.html#a32a7d3b83f201bd77423da1a98e742ae", null ],
+    [ "EnterEvadeMode", "d3/d79/a21667.html#a3d946004c120c6daec6565e7ba815fa1", null ],
+    [ "ExecuteEvent", "d3/d79/a21667.html#a24100918d900f974144f94f399e429b3", null ],
+    [ "GetChainHealTargetGuid", "d3/d79/a21667.html#a809a25ac441f1ef1c60273ac1094a3b2", null ],
+    [ "JustDied", "d3/d79/a21667.html#a23ce09bbe023ebab5dbe1bf26cd84c7a", null ],
+    [ "JustEngagedWith", "d3/d79/a21667.html#a82faaeb00a41745d331f97037e5b4800", null ],
+    [ "KilledUnit", "d3/d79/a21667.html#acaa92e69b5d4ff536d8a0a3e965a93d5", null ],
+    [ "MoveInLineOfSight", "d3/d79/a21667.html#ad89c95919671fd1ae2656ed468ee022a", null ]
 ];

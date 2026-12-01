@@ -1,9 +1,6 @@
 var a15455 =
 [
-    [ "boss_temporus", "d3/d2f/a15455.html#ab9f1495b18fe2c0ee33e9c238483ce0d", null ],
-    [ "JustDied", "d3/d2f/a15455.html#a9186e51d240aff2ffaab99e3b423ded9", null ],
-    [ "JustEngagedWith", "d3/d2f/a15455.html#abe7f18497c1c8b31693980e98b1d1859", null ],
-    [ "KilledUnit", "d3/d2f/a15455.html#a89c2a229b56b3a7dcb9e5a495ac6dbd7", null ],
-    [ "MoveInLineOfSight", "d3/d2f/a15455.html#a18a0279036324498a9daf8c7d0296ffc", null ],
-    [ "OwnTalk", "d3/d2f/a15455.html#a99356589a048debbc308b8431259da5c", null ]
+    [ "boss_salrammAI", "df/d7e/a15459.html", "df/d7e/a15459" ],
+    [ "boss_salramm", "d3/d2f/a15455.html#a62c629a03f0c7ca7f3bf14b5209342d1", null ],
+    [ "GetAI", "d3/d2f/a15455.html#ab6b400f0d329d4def074d012de47f53d", null ]
 ];

@@ -1,5 +1,6 @@
 var a28183 =
 [
-    [ "achievement_bg_av_perfection", "d5/d7a/a28183.html#a8a0ef996bdb1244026268922b301184c", null ],
-    [ "OnCheck", "d5/d7a/a28183.html#a17e700c17b5144b571f2aeed92a77749", null ]
+    [ "HandleHeal", "d5/d7a/a28183.html#a03afbdbdc8555fc2d558a5e48f7340a0", null ],
+    [ "PrepareSpellScript", "d5/d7a/a28183.html#a61a601108cd59e5d87634c02b002e20d", null ],
+    [ "Register", "d5/d7a/a28183.html#ae46c965fc77aa61aaa3c426c8ecc585c", null ]
 ];

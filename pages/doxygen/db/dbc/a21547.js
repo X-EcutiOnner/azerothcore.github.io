@@ -1,12 +1,5 @@
 var a21547 =
 [
-    [ "boss_koralonAI", "db/dbc/a21547.html#a3f5bc42a141011e543d1215eac09dc74", null ],
-    [ "AttackStart", "db/dbc/a21547.html#aa84e6e9a302172e134163cd07ca57864", null ],
-    [ "JustDied", "db/dbc/a21547.html#a102c10792d9e7df61d920b5a43f58e51", null ],
-    [ "JustEngagedWith", "db/dbc/a21547.html#aa7503618dd09e0aebac44394595f4715", null ],
-    [ "Reset", "db/dbc/a21547.html#a0e57ee42e45e55b1a69ac7cb0f1d2666", null ],
-    [ "UpdateAI", "db/dbc/a21547.html#aa944aad2eb68adc917cba743d1e530c7", null ],
-    [ "events", "db/dbc/a21547.html#abc8b9a8759b0e3e95d66c16615f621f5", null ],
-    [ "pInstance", "db/dbc/a21547.html#a4bdea1a9d7e46d4ef71cd43ce969e59c", null ],
-    [ "rotateTimer", "db/dbc/a21547.html#ad4b766094f28e940b0b7971d6dadc277", null ]
+    [ "npc_ritual_channelerAI", "db/dbc/a21547.html#aa770f8f2b9dd5fca86f9e63de7b4000f", null ],
+    [ "AttackStart", "db/dbc/a21547.html#aff09fbdc1e701853c9953882ca73ce2a", null ]
 ];

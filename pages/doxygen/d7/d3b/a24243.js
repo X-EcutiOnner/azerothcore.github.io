@@ -1,6 +1,11 @@
 var a24243 =
 [
-    [ "go_beaconAI", "d7/d3b/a24243.html#a95f0f62d4e34da650c22a7ce796fc85f", null ],
-    [ "OnStateChanged", "d7/d3b/a24243.html#a10bd78bf6c2451fe95163eb9083bdf44", null ],
-    [ "_whelpGUIDs", "d7/d3b/a24243.html#a083094ececd327c833649da6a755c635", null ]
+    [ "boss_pathaleon_the_calculator", "d7/d3b/a24243.html#a679dc3ccc23c6def44e0f0669822e146", null ],
+    [ "CanAIAttack", "d7/d3b/a24243.html#abcbb5f1236ebfbec680241ae8c5cbb00", null ],
+    [ "DoAction", "d7/d3b/a24243.html#a814cb56cc18277cb4adbd7dc8a82b06d", null ],
+    [ "JustDied", "d7/d3b/a24243.html#a0224d47bc85fe54c0cfded69b55e57b3", null ],
+    [ "JustEngagedWith", "d7/d3b/a24243.html#ac096873d1c84f6d1c979362b1df5835b", null ],
+    [ "KilledUnit", "d7/d3b/a24243.html#a899fd2e1e01ac1347e43bcb290babc5b", null ],
+    [ "Reset", "d7/d3b/a24243.html#adc48067c3656bf768c3013ff266565c0", null ],
+    [ "_isEnraged", "d7/d3b/a24243.html#ab875fb787d71eaf008b7267c81a2a4df", null ]
 ];

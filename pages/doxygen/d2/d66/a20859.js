@@ -1,12 +1,9 @@
 var a20859 =
 [
-    [ "npc_expedition_engineer", "d2/d66/a20859.html#a4466b777c0018535ab36101a0ac15c1f", null ],
-    [ "DoAction", "d2/d66/a20859.html#a3d6ae901e36064d9530c53a81f3283c4", null ],
-    [ "IsEast", "d2/d66/a20859.html#aaad4dea3d9d22df71cb0aa9a362ee89d", null ],
-    [ "Reset", "d2/d66/a20859.html#a52036cb7114c752dee00a0eeab247c1c", null ],
-    [ "UpdateAI", "d2/d66/a20859.html#a0d28f6c2705414fbed53db59f49d31c1", null ],
-    [ "_harpoonGUID", "d2/d66/a20859.html#a658a071b9b9db16d59aadcf7345545be", null ],
-    [ "_instance", "d2/d66/a20859.html#aeb8e60ec32b8701e5e38f95665dc6651", null ],
-    [ "_state", "d2/d66/a20859.html#aa5d58d052539fc5705cdafc30a86433e", null ],
-    [ "_timer", "d2/d66/a20859.html#aedd930cbb62c28f73c68823493bb35bd", null ]
+    [ "OnApply", "d2/d66/a20859.html#aaf6e89fc5d101b1622666a6fe15f20e7", null ],
+    [ "OnRemove", "d2/d66/a20859.html#a9bfdefb3e212cca086dec752687e2b93", null ],
+    [ "OnRemoveSelf", "d2/d66/a20859.html#a3076446d6761263fdb7f973f01be3cf2", null ],
+    [ "PrepareAuraScript", "d2/d66/a20859.html#a685d6c0ffcc258f9d6857242cb28f6a8", null ],
+    [ "Register", "d2/d66/a20859.html#a1369972dfbf969cb39efa88075fc13df", null ],
+    [ "Validate", "d2/d66/a20859.html#ada8c858f70beb71765fd0f796209677b", null ]
 ];

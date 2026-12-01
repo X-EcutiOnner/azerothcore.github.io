@@ -1,6 +1,6 @@
 var a25307 =
 [
-    [ "CheckAreaTarget", "db/d8e/a25307.html#a90761b0145ea9d4178e77eb5e15a8ba6", null ],
-    [ "PrepareAuraScript", "db/d8e/a25307.html#afbc45652033397067a439b45afd2e90e", null ],
-    [ "Register", "db/d8e/a25307.html#aa24679e1243470056f74249e1b26767d", null ]
+    [ "CalculateAmount", "db/d8e/a25307.html#a9e54ae3e90ee8bf0fab966a497f761b3", null ],
+    [ "PrepareAuraScript", "db/d8e/a25307.html#a51f9c0f92100c02e1fe7d127fecd902f", null ],
+    [ "Register", "db/d8e/a25307.html#a5c89e7e53a7f41665ff25d57df8f7afb", null ]
 ];

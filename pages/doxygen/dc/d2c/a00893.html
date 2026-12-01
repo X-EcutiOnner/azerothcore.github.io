@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.5"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AzerothCore: azerothcore-wotlk/src/server/game/Spells/SpellScript.h File Reference</title>
+<title>AzerothCore: azerothcore-wotlk/src/server/apps/authserver/Authentication/AuthCodes.h File Reference</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -105,1433 +105,324 @@ $(document).ready(function(){initNavTree('dc/d2c/a00893.html','../../'); initRes
 
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#define-members">Macros</a> &#124;
-<a href="#enum-members">Enumerations</a>  </div>
-  <div class="headertitle"><div class="title">SpellScript.h File Reference</div></div>
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#func-members">Functions</a>  </div>
+  <div class="headertitle"><div class="title">AuthCodes.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Spell.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">SpellAuraDefines.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../">Util.h</a>&quot;</code><br />
-<code>#include &lt;stack&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d9f/a12137.html">_SpellScript</a></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:d4/ddd/a05199"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ddd/a05199.html">AuthHelper</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d6a/a12141.html">_SpellScript::EffectHook</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/db2/a12145.html">_SpellScript::EffectNameCheck</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9b/a12149.html">_SpellScript::EffectAuraNameCheck</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/dcf/a12153.html">SpellScript</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d4d/a12157.html">SpellScript::CastHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d19/a12161.html">SpellScript::CheckCastHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d41/a12165.html">SpellScript::EffectHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/db0/a12169.html">SpellScript::BeforeHitHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3b/a12173.html">SpellScript::HitHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d34/a12177.html">SpellScript::TargetHook</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d37/a12181.html">SpellScript::ObjectAreaTargetSelectHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d4d/a12185.html">SpellScript::ObjectTargetSelectHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dcf/a12189.html">SpellScript::DestinationTargetSelectHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d18/a12193.html">AuraScript</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d6b/a12197.html">AuraScript::CheckAreaTargetHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df3/a12201.html">AuraScript::AuraDispelHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/ddc/a12205.html">AuraScript::EffectBase</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d8c/a12209.html">AuraScript::EffectPeriodicHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dfd/a12213.html">AuraScript::EffectUpdatePeriodicHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6e/a12217.html">AuraScript::EffectCalcAmountHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d20/a12221.html">AuraScript::EffectCalcPeriodicHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da2/a12225.html">AuraScript::EffectCalcSpellModHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dd6/a12229.html">AuraScript::EffectApplyHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dc7/a12233.html">AuraScript::EffectAbsorbHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/dbf/a12237.html">AuraScript::EffectManaShieldHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d5b/a12241.html">AuraScript::EffectSplitHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d35/a12245.html">AuraScript::CheckProcHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/da7/a12249.html">AuraScript::CheckEffectProcHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d4c/a12253.html">AuraScript::AuraProcHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dd4/a12257.html">AuraScript::EffectProcHandler</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d72/a12261.html">AuraScript::ScriptStateStore</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
-Macros</h2></td></tr>
-<tr class="memitem:ab6f3711ba6eb0532447359165e60172a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ab6f3711ba6eb0532447359165e60172a">SPELL_EFFECT_ANY</a>&#160;&#160;&#160;(<a class="el" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>)-1</td></tr>
-<tr class="separator:ab6f3711ba6eb0532447359165e60172a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adc2aca3aa7cbad44c23b542d6bc0162a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#adc2aca3aa7cbad44c23b542d6bc0162a">SPELL_AURA_ANY</a>&#160;&#160;&#160;(<a class="el" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>)-1</td></tr>
-<tr class="separator:adc2aca3aa7cbad44c23b542d6bc0162a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa2cf0491996ccd3cb179b432d34e07cd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aa2cf0491996ccd3cb179b432d34e07cd">SPELL_SCRIPT_STATE_END</a>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036">SPELL_SCRIPT_STATE_UNLOADING</a> + 1</td></tr>
-<tr class="separator:aa2cf0491996ccd3cb179b432d34e07cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a74c28613619bc48006209c76f168f833"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a74c28613619bc48006209c76f168f833">HOOK_SPELL_HIT_START</a>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8">SPELL_SCRIPT_HOOK_EFFECT_HIT</a></td></tr>
-<tr class="separator:a74c28613619bc48006209c76f168f833"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9bb1763d44f533712264a39e14b1b11a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a9bb1763d44f533712264a39e14b1b11a">HOOK_SPELL_HIT_END</a>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a">SPELL_SCRIPT_HOOK_AFTER_HIT</a> + 1</td></tr>
-<tr class="separator:a9bb1763d44f533712264a39e14b1b11a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa9ce4c0ac71f3efe6030048f5f3ed594"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aa9ce4c0ac71f3efe6030048f5f3ed594">HOOK_SPELL_START</a>&#160;&#160;&#160;SPELL_SCRIPT_HOOK_EFFECT</td></tr>
-<tr class="separator:aa9ce4c0ac71f3efe6030048f5f3ed594"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab24744c26952374d9a93b53f91de4fb7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ab24744c26952374d9a93b53f91de4fb7">HOOK_SPELL_END</a>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb">SPELL_SCRIPT_HOOK_CHECK_CAST</a> + 1</td></tr>
-<tr class="separator:ab24744c26952374d9a93b53f91de4fb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aecb97d532499a4b7bfaccc898401260c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aecb97d532499a4b7bfaccc898401260c">HOOK_SPELL_COUNT</a>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#ab24744c26952374d9a93b53f91de4fb7">HOOK_SPELL_END</a> - <a class="el" href="../../dc/d2c/a00893.html#aa9ce4c0ac71f3efe6030048f5f3ed594">HOOK_SPELL_START</a></td></tr>
-<tr class="separator:aecb97d532499a4b7bfaccc898401260c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4d0f0c5676f83a543e55577ac5622ce0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a4d0f0c5676f83a543e55577ac5622ce0">SPELLSCRIPT_FUNCTION_TYPE_DEFINES</a>(CLASSNAME)</td></tr>
-<tr class="separator:a4d0f0c5676f83a543e55577ac5622ce0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6045b67b4ca9d1c16bfcd1b2376f5349"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a6045b67b4ca9d1c16bfcd1b2376f5349">SPELLSCRIPT_FUNCTION_CAST_DEFINES</a>(CLASSNAME)</td></tr>
-<tr class="separator:a6045b67b4ca9d1c16bfcd1b2376f5349"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a34719dcb751e4fcbcd8071ff6daa720a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a34719dcb751e4fcbcd8071ff6daa720a">PrepareSpellScript</a>(CLASSNAME)&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a4d0f0c5676f83a543e55577ac5622ce0">SPELLSCRIPT_FUNCTION_TYPE_DEFINES</a>(CLASSNAME) <a class="el" href="../../dc/d2c/a00893.html#a6045b67b4ca9d1c16bfcd1b2376f5349">SPELLSCRIPT_FUNCTION_CAST_DEFINES</a>(CLASSNAME)</td></tr>
-<tr class="separator:a34719dcb751e4fcbcd8071ff6daa720a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa0eb707cdfb0f2fafeafd6ab32274654"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aa0eb707cdfb0f2fafeafd6ab32274654">SpellCastFn</a>(F)&#160;&#160;&#160;CastHandlerFunction(&amp;F)</td></tr>
-<tr class="separator:aa0eb707cdfb0f2fafeafd6ab32274654"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a44cc78b7e05a8f3b83e430f5115a2183"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a44cc78b7e05a8f3b83e430f5115a2183">SpellCheckCastFn</a>(F)&#160;&#160;&#160;CheckCastHandlerFunction(&amp;F)</td></tr>
-<tr class="separator:a44cc78b7e05a8f3b83e430f5115a2183"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a551b0adb8eaf82985a7e55cef0695dcb"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a551b0adb8eaf82985a7e55cef0695dcb">SpellEffectFn</a>(F,  I,  N)&#160;&#160;&#160;EffectHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a551b0adb8eaf82985a7e55cef0695dcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1c689e0b0dba326dd700a7ad62303d26"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a1c689e0b0dba326dd700a7ad62303d26">BeforeSpellHitFn</a>(F)&#160;&#160;&#160;BeforeHitHandlerFunction(&amp;F)</td></tr>
-<tr class="separator:a1c689e0b0dba326dd700a7ad62303d26"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad33ae6ff74ef32eb5ec79707ff0ab5b1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ad33ae6ff74ef32eb5ec79707ff0ab5b1">SpellHitFn</a>(F)&#160;&#160;&#160;HitHandlerFunction(&amp;F)</td></tr>
-<tr class="separator:ad33ae6ff74ef32eb5ec79707ff0ab5b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a623f49512c3d12eceb55ca05cd53c4f2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a623f49512c3d12eceb55ca05cd53c4f2">SpellObjectAreaTargetSelectFn</a>(F,  I,  N)&#160;&#160;&#160;ObjectAreaTargetSelectHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a623f49512c3d12eceb55ca05cd53c4f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1e2662636123cae835d18e21b9c24db2"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a1e2662636123cae835d18e21b9c24db2">SpellObjectTargetSelectFn</a>(F,  I,  N)&#160;&#160;&#160;ObjectTargetSelectHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a1e2662636123cae835d18e21b9c24db2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa25d575ee7dc16898562e3906eb3ca1b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aa25d575ee7dc16898562e3906eb3ca1b">SpellDestinationTargetSelectFn</a>(F,  I,  N)&#160;&#160;&#160;DestinationTargetSelectHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:aa25d575ee7dc16898562e3906eb3ca1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3101f4f4902188b1fc7c024f151b638b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a3101f4f4902188b1fc7c024f151b638b">AURASCRIPT_FUNCTION_TYPE_DEFINES</a>(CLASSNAME)</td></tr>
-<tr class="separator:a3101f4f4902188b1fc7c024f151b638b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a45a9e92ccb7a7baba9e6f1839a334872"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a45a9e92ccb7a7baba9e6f1839a334872">AURASCRIPT_FUNCTION_CAST_DEFINES</a>(CLASSNAME)</td></tr>
-<tr class="separator:a45a9e92ccb7a7baba9e6f1839a334872"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac30b78d7dfb666e2634098493fb1b117"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ac30b78d7dfb666e2634098493fb1b117">PrepareAuraScript</a>(CLASSNAME)&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3101f4f4902188b1fc7c024f151b638b">AURASCRIPT_FUNCTION_TYPE_DEFINES</a>(CLASSNAME) <a class="el" href="../../dc/d2c/a00893.html#a45a9e92ccb7a7baba9e6f1839a334872">AURASCRIPT_FUNCTION_CAST_DEFINES</a>(CLASSNAME)</td></tr>
-<tr class="separator:ac30b78d7dfb666e2634098493fb1b117"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae48944a76973e5072df96136a9e79826"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ae48944a76973e5072df96136a9e79826">AuraCheckAreaTargetFn</a>(F)&#160;&#160;&#160;CheckAreaTargetFunction(&amp;F)</td></tr>
-<tr class="separator:ae48944a76973e5072df96136a9e79826"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af2fd7627b33028274141d6e790134ccc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#af2fd7627b33028274141d6e790134ccc">AuraDispelFn</a>(F)&#160;&#160;&#160;AuraDispelFunction(&amp;F)</td></tr>
-<tr class="separator:af2fd7627b33028274141d6e790134ccc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac47070c5a13a5436cc5d204a1445c993"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ac47070c5a13a5436cc5d204a1445c993">AuraEffectApplyFn</a>(F,  I,  N,  M)&#160;&#160;&#160;EffectApplyHandlerFunction(&amp;F, I, N, M)</td></tr>
-<tr class="separator:ac47070c5a13a5436cc5d204a1445c993"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af8f20adad60abdb901d6e7310afea31b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#af8f20adad60abdb901d6e7310afea31b">AuraEffectRemoveFn</a>(F,  I,  N,  M)&#160;&#160;&#160;EffectApplyHandlerFunction(&amp;F, I, N, M)</td></tr>
-<tr class="separator:af8f20adad60abdb901d6e7310afea31b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a63dd33eaa91292bfb53b1d9f2b0eba29"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a63dd33eaa91292bfb53b1d9f2b0eba29">AuraEffectPeriodicFn</a>(F,  I,  N)&#160;&#160;&#160;EffectPeriodicHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a63dd33eaa91292bfb53b1d9f2b0eba29"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a715640892166108a23f30ed68346d395"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a715640892166108a23f30ed68346d395">AuraEffectUpdatePeriodicFn</a>(F,  I,  N)&#160;&#160;&#160;EffectUpdatePeriodicHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a715640892166108a23f30ed68346d395"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5f7926ca012466d6b220655a1bb6e912"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a5f7926ca012466d6b220655a1bb6e912">AuraEffectCalcAmountFn</a>(F,  I,  N)&#160;&#160;&#160;EffectCalcAmountHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a5f7926ca012466d6b220655a1bb6e912"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab8d87844aaddbc3842b2cd99266fbd6f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ab8d87844aaddbc3842b2cd99266fbd6f">AuraEffectCalcPeriodicFn</a>(F,  I,  N)&#160;&#160;&#160;EffectCalcPeriodicHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:ab8d87844aaddbc3842b2cd99266fbd6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae0e218d3b7359beb034b0a6f929ced84"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ae0e218d3b7359beb034b0a6f929ced84">AuraEffectCalcSpellModFn</a>(F,  I,  N)&#160;&#160;&#160;EffectCalcSpellModHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:ae0e218d3b7359beb034b0a6f929ced84"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab4a9285b03a1956f599d7ee5f955373a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ab4a9285b03a1956f599d7ee5f955373a">AuraEffectAbsorbFn</a>(F,  I)&#160;&#160;&#160;EffectAbsorbFunction(&amp;F, I)</td></tr>
-<tr class="separator:ab4a9285b03a1956f599d7ee5f955373a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a29d8ce7ca907de8163969c300a1f2db0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a29d8ce7ca907de8163969c300a1f2db0">AuraEffectManaShieldFn</a>(F,  I)&#160;&#160;&#160;EffectManaShieldFunction(&amp;F, I)</td></tr>
-<tr class="separator:a29d8ce7ca907de8163969c300a1f2db0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ace2ab8300271d6f69779aed40a237b8f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ace2ab8300271d6f69779aed40a237b8f">AuraEffectSplitFn</a>(F,  I)&#160;&#160;&#160;EffectSplitFunction(&amp;F, I)</td></tr>
-<tr class="separator:ace2ab8300271d6f69779aed40a237b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad25bcd0c3aa73ba267fa87ea50bc1780"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#ad25bcd0c3aa73ba267fa87ea50bc1780">AuraCheckProcFn</a>(F)&#160;&#160;&#160;CheckProcHandlerFunction(&amp;F)</td></tr>
-<tr class="separator:ad25bcd0c3aa73ba267fa87ea50bc1780"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a713b066aec82ebd7a48b58703e6d9691"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a713b066aec82ebd7a48b58703e6d9691">AuraCheckEffectProcFn</a>(F,  I,  N)&#160;&#160;&#160;CheckEffectProcHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a713b066aec82ebd7a48b58703e6d9691"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a05a51498d234bccc0ab35a047edc3417"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a05a51498d234bccc0ab35a047edc3417">AuraProcFn</a>(F)&#160;&#160;&#160;AuraProcHandlerFunction(&amp;F)</td></tr>
-<tr class="separator:a05a51498d234bccc0ab35a047edc3417"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a477ed5ca0e8da0b293428f4596802c0b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a477ed5ca0e8da0b293428f4596802c0b">AuraEffectProcFn</a>(F,  I,  N)&#160;&#160;&#160;EffectProcHandlerFunction(&amp;F, I, N)</td></tr>
-<tr class="separator:a477ed5ca0e8da0b293428f4596802c0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a34a30288cb2dc9cf4c558b61eef526ff"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ff">SpellScriptState</a> { <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c">SPELL_SCRIPT_STATE_NONE</a> = 0
+<tr class="memitem:a87ba9bd5edfd749f4729620dbadd5fce"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fce">AuthResult</a> { <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea17cfb08be7c0da21b3a4ec0fb76ed688">WOW_SUCCESS</a> = 0x00
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3b2b2277b8f41cba6c2bf7d969c0495d">SPELL_SCRIPT_STATE_REGISTRATION</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea550e2d0697129df245f04a9c28454630">WOW_FAIL_BANNED</a> = 0x03
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa10ff698fcd9cd1e8d81871901e427b6b">SPELL_SCRIPT_STATE_LOADING</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea4614f07045c585583364e857c3421114">WOW_FAIL_UNKNOWN_ACCOUNT</a> = 0x04
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036">SPELL_SCRIPT_STATE_UNLOADING</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea435627e6ceddf5214798b0ffee9379f3">WOW_FAIL_INCORRECT_PASSWORD</a> = 0x05
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea71848ab60dcf958e95af1caaa1060a5c">WOW_FAIL_ALREADY_ONLINE</a> = 0x06
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceac6b47ed0785815782ffcaa9ddcc61f34">WOW_FAIL_NO_TIME</a> = 0x07
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea8a6d51e1086aa22c9409807b01e8db96">WOW_FAIL_DB_BUSY</a> = 0x08
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaf7e9abc937534a7f909fcb07b744942d">WOW_FAIL_VERSION_INVALID</a> = 0x09
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea6ff71ce07c1a0c0d5321d82cd9803aae">WOW_FAIL_VERSION_UPDATE</a> = 0x0A
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceae2aacd0fb4634fa66489baa619e4955d">WOW_FAIL_INVALID_SERVER</a> = 0x0B
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea2686cc24f58e96f7956d5d6ef9f18e04">WOW_FAIL_SUSPENDED</a> = 0x0C
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea7335fc931139834357fb93d3fdde0ee8">WOW_FAIL_FAIL_NOACCESS</a> = 0x0D
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea664860e55648321e7ef00ffd2b26013a">WOW_SUCCESS_SURVEY</a> = 0x0E
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea5e8d5fb949ecfd0cafdc81cee3b7f81d">WOW_FAIL_PARENTCONTROL</a> = 0x0F
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea18dcd4a3797de3f107178a0a6d6389b3">WOW_FAIL_LOCKED_ENFORCED</a> = 0x10
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea22f7a1ff157487225ffc1261a977a3a6">WOW_FAIL_TRIAL_ENDED</a> = 0x11
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea8ed1410eefb917a04764590ea82b447c">WOW_FAIL_USE_BATTLENET</a> = 0x12
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea6a965940cfced1a61d60b74e87f083c3">WOW_FAIL_ANTI_INDULGENCE</a> = 0x13
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaaa299fabdc18e5c6c89cf53c18f039b9">WOW_FAIL_EXPIRED</a> = 0x14
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea3fc06700ec90ca46aa67b5b0d5facfdf">WOW_FAIL_NO_GAME_ACCOUNT</a> = 0x15
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea38ff8e9b9d3dee3d43ab419735a83a05">WOW_FAIL_CHARGEBACK</a> = 0x16
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa30377fa80b0edb3b9826f7294c009d9">WOW_FAIL_INTERNET_GAME_ROOM_WITHOUT_BNET</a> = 0x17
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea3cb53338783b02f6f4adbd6d4cf8de55">WOW_FAIL_GAME_ACCOUNT_LOCKED</a> = 0x18
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa49aaf129ee38c581c43adac5e0dc47e">WOW_FAIL_UNLOCKABLE_LOCK</a> = 0x19
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa57c56a0afc1fe774f661feddaaa1739">WOW_FAIL_CONVERSION_REQUIRED</a> = 0x20
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea45adfe6f21bb136d789120fb4ade5d65">WOW_FAIL_DISCONNECTED</a> = 0xFF
 <br />
  }</td></tr>
-<tr class="separator:a34a30288cb2dc9cf4c558b61eef526ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa99392f191e38f2fafd72f7def07860f"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860f">SpellScriptHookType</a> { <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa346f064c3b486b5c91a13159bb911e8b">SPELL_SCRIPT_HOOK_EFFECT_LAUNCH</a> = SPELL_SCRIPT_STATE_END
+<tr class="separator:a87ba9bd5edfd749f4729620dbadd5fce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b6904b8a00ed8f7a67396dee6e9aef5"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5">LoginResult</a> { <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9da8cbfbe2c1a4f3ebd3d44a961adabb">LOGIN_OK</a> = 0x00
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa73ad5947d65fd1d430e999de97221744">SPELL_SCRIPT_HOOK_EFFECT_LAUNCH_TARGET</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5ad57e6995e0b5105bfeb9bde15ed0a7a0">LOGIN_FAILED</a> = 0x01
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8">SPELL_SCRIPT_HOOK_EFFECT_HIT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a501cd3d3224142afdb0ddd84933f7b56">LOGIN_FAILED2</a> = 0x02
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fae0d7d51c9d7459f34b9132554d87e33c">SPELL_SCRIPT_HOOK_EFFECT_HIT_TARGET</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5abd5993385d5cc24dd420523a27166005">LOGIN_BANNED</a> = 0x03
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa58b6e103af0376dcc7a3cfa06057f4c9">SPELL_SCRIPT_HOOK_BEFORE_HIT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a09d810ee618be6b94e3f65997504e6b3">LOGIN_UNKNOWN_ACCOUNT</a> = 0x04
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fab3d8974f84ad4ecf86404cae1bf61024">SPELL_SCRIPT_HOOK_HIT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9cd182cb4b751e7fb72928ec376b15bc">LOGIN_UNKNOWN_ACCOUNT3</a> = 0x05
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a">SPELL_SCRIPT_HOOK_AFTER_HIT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9a53be7e776883d12703dcbb4ed651e5">LOGIN_ALREADYONLINE</a> = 0x06
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa39c7d07c41533d0fff31020c6e90d435">SPELL_SCRIPT_HOOK_OBJECT_AREA_TARGET_SELECT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a2ce8ce1e836148b73775ad265ab0f342">LOGIN_NOTIME</a> = 0x07
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fad5c7af45fe4960a23200d52bfb5ad241">SPELL_SCRIPT_HOOK_OBJECT_TARGET_SELECT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5af4f0024867276f532e675c24aadcfce8">LOGIN_DBBUSY</a> = 0x08
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860facf37b9c7baf4ab04275776bffe085399">SPELL_SCRIPT_HOOK_DESTINATION_TARGET_SELECT</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5ae585e165f05e752918e316544b78a91c">LOGIN_BADVERSION</a> = 0x09
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb">SPELL_SCRIPT_HOOK_CHECK_CAST</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a37d9b65d118199e570e0dbfc227bd309">LOGIN_DOWNLOAD_FILE</a> = 0x0A
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fab8aade3a3668f67ef35515fd71d5d2c8">SPELL_SCRIPT_HOOK_BEFORE_CAST</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5af97075f074e84f11375e22e912235aa3">LOGIN_FAILED3</a> = 0x0B
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fae5262614edabcbf24c1fec8e4b5651b9">SPELL_SCRIPT_HOOK_ON_CAST</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a401d988d19cea26726562ab92417060b">LOGIN_SUSPENDED</a> = 0x0C
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa027178b0dc60649571d720d9903ad7b1">SPELL_SCRIPT_HOOK_AFTER_CAST</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a09338db3247d56c3cc7e41d4de1ed06e">LOGIN_FAILED4</a> = 0x0D
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a1bbff3f5057ee056e293eb7ca46968ae">LOGIN_CONNECTED</a> = 0x0E
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5afcb2d09c101442419ef3262095e9b860">LOGIN_PARENTALCONTROL</a> = 0x0F
+, <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a683788d94491faa7b0ce45a64e0a2c02">LOGIN_LOCKED_ENFORCED</a> = 0x10
 <br />
  }</td></tr>
-<tr class="separator:aa99392f191e38f2fafd72f7def07860f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0106a0551a3a660c390c8335a1655236"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236">AuraScriptHookType</a> { <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c">AURA_SCRIPT_HOOK_EFFECT_APPLY</a> = SPELL_SCRIPT_STATE_END
+<tr class="separator:a3b6904b8a00ed8f7a67396dee6e9aef5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4677c9d14c49d7eb90bf81f278756e2"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2">ExpansionFlags</a> { <br />
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2ac848c9323f3ff5625ac2122c586c09bb">POST_BC_EXP_FLAG</a> = 0x2
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a3d296fe0adb2f6f3c0ae690ef48e0626">AURA_SCRIPT_HOOK_EFFECT_AFTER_APPLY</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2aeee886490e199b04b3ef987de2fefb64">PRE_BC_EXP_FLAG</a> = 0x1
 , <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a1794d2594c7b6dfe59a79a48aba6f142">AURA_SCRIPT_HOOK_EFFECT_REMOVE</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a419d135d3d232ceabcb89fba6b5cc2b1">AURA_SCRIPT_HOOK_EFFECT_AFTER_REMOVE</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01">AURA_SCRIPT_HOOK_EFFECT_PERIODIC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352">AURA_SCRIPT_HOOK_EFFECT_UPDATE_PERIODIC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a12c382920aa6890efbc36805fc32e25a">AURA_SCRIPT_HOOK_EFFECT_CALC_AMOUNT</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a01bccb65044d0e5ccab470539e8a71a3">AURA_SCRIPT_HOOK_EFFECT_CALC_PERIODIC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ad09bca933a358610ff271989afdc2f9a">AURA_SCRIPT_HOOK_EFFECT_CALC_SPELLMOD</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3">AURA_SCRIPT_HOOK_EFFECT_ABSORB</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9">AURA_SCRIPT_HOOK_EFFECT_AFTER_ABSORB</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de">AURA_SCRIPT_HOOK_EFFECT_MANASHIELD</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a2ef312bd29f036eb8b15fedd4d2bc082">AURA_SCRIPT_HOOK_EFFECT_AFTER_MANASHIELD</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aca91b48c557565055039bb70ba1fd2eb">AURA_SCRIPT_HOOK_EFFECT_SPLIT</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262">AURA_SCRIPT_HOOK_CHECK_AREA_TARGET</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2">AURA_SCRIPT_HOOK_DISPEL</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236adc21054212f2fda577059533337ff63a">AURA_SCRIPT_HOOK_AFTER_DISPEL</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420">AURA_SCRIPT_HOOK_CHECK_PROC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a0905d7f2def92251e0ebe8ab5bdc4221">AURA_SCRIPT_HOOK_CHECK_EFFECT_PROC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a35f3fc9519440c5f846a1cb2789706df">AURA_SCRIPT_HOOK_PREPARE_PROC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726">AURA_SCRIPT_HOOK_PROC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ac81ead411b37d2496c7a9993f339a39d">AURA_SCRIPT_HOOK_EFFECT_PROC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c">AURA_SCRIPT_HOOK_EFFECT_AFTER_PROC</a>
-, <br />
-&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a4bfd62ef873930a2ed1f6da09b85296d">AURA_SCRIPT_HOOK_AFTER_PROC</a>
+&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2ad8e812d2ea9331912047df7fce86831d">NO_VALID_EXP_FLAG</a> = 0x0
 <br />
  }</td></tr>
-<tr class="separator:a0106a0551a3a660c390c8335a1655236"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:aa4677c9d14c49d7eb90bf81f278756e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a50a906b5a3fdca3508aee0997881a717"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ddd/a05199.html#a50a906b5a3fdca3508aee0997881a717">AuthHelper::IsAcceptedClientBuild</a> (<a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> build)</td></tr>
+<tr class="separator:a50a906b5a3fdca3508aee0997881a717"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4f22daf9d88367d90d92416f470a28c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ddd/a05199.html#ad4f22daf9d88367d90d92416f470a28c">AuthHelper::IsPostBCAcceptedClientBuild</a> (<a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> build)</td></tr>
+<tr class="separator:ad4f22daf9d88367d90d92416f470a28c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96896fc9dad2c304f681a24776f6726b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ddd/a05199.html#a96896fc9dad2c304f681a24776f6726b">AuthHelper::IsPreBCAcceptedClientBuild</a> (<a class="el" href="../../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> build)</td></tr>
+<tr class="separator:a96896fc9dad2c304f681a24776f6726b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Macro Definition Documentation</h2>
-<a id="ae48944a76973e5072df96136a9e79826" name="ae48944a76973e5072df96136a9e79826"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae48944a76973e5072df96136a9e79826">&#9670;&#160;</a></span>AuraCheckAreaTargetFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraCheckAreaTargetFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;CheckAreaTargetFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a713b066aec82ebd7a48b58703e6d9691" name="a713b066aec82ebd7a48b58703e6d9691"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a713b066aec82ebd7a48b58703e6d9691">&#9670;&#160;</a></span>AuraCheckEffectProcFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraCheckEffectProcFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;CheckEffectProcHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ad25bcd0c3aa73ba267fa87ea50bc1780" name="ad25bcd0c3aa73ba267fa87ea50bc1780"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad25bcd0c3aa73ba267fa87ea50bc1780">&#9670;&#160;</a></span>AuraCheckProcFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraCheckProcFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;CheckProcHandlerFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="af2fd7627b33028274141d6e790134ccc" name="af2fd7627b33028274141d6e790134ccc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af2fd7627b33028274141d6e790134ccc">&#9670;&#160;</a></span>AuraDispelFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraDispelFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;AuraDispelFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ab4a9285b03a1956f599d7ee5f955373a" name="ab4a9285b03a1956f599d7ee5f955373a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab4a9285b03a1956f599d7ee5f955373a">&#9670;&#160;</a></span>AuraEffectAbsorbFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectAbsorbFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectAbsorbFunction(&amp;F, I)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac47070c5a13a5436cc5d204a1445c993" name="ac47070c5a13a5436cc5d204a1445c993"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac47070c5a13a5436cc5d204a1445c993">&#9670;&#160;</a></span>AuraEffectApplyFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectApplyFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">M&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectApplyHandlerFunction(&amp;F, I, N, M)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a5f7926ca012466d6b220655a1bb6e912" name="a5f7926ca012466d6b220655a1bb6e912"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f7926ca012466d6b220655a1bb6e912">&#9670;&#160;</a></span>AuraEffectCalcAmountFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectCalcAmountFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectCalcAmountHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ab8d87844aaddbc3842b2cd99266fbd6f" name="ab8d87844aaddbc3842b2cd99266fbd6f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab8d87844aaddbc3842b2cd99266fbd6f">&#9670;&#160;</a></span>AuraEffectCalcPeriodicFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectCalcPeriodicFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectCalcPeriodicHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ae0e218d3b7359beb034b0a6f929ced84" name="ae0e218d3b7359beb034b0a6f929ced84"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0e218d3b7359beb034b0a6f929ced84">&#9670;&#160;</a></span>AuraEffectCalcSpellModFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectCalcSpellModFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectCalcSpellModHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a29d8ce7ca907de8163969c300a1f2db0" name="a29d8ce7ca907de8163969c300a1f2db0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a29d8ce7ca907de8163969c300a1f2db0">&#9670;&#160;</a></span>AuraEffectManaShieldFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectManaShieldFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectManaShieldFunction(&amp;F, I)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a63dd33eaa91292bfb53b1d9f2b0eba29" name="a63dd33eaa91292bfb53b1d9f2b0eba29"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a63dd33eaa91292bfb53b1d9f2b0eba29">&#9670;&#160;</a></span>AuraEffectPeriodicFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectPeriodicFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectPeriodicHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a477ed5ca0e8da0b293428f4596802c0b" name="a477ed5ca0e8da0b293428f4596802c0b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a477ed5ca0e8da0b293428f4596802c0b">&#9670;&#160;</a></span>AuraEffectProcFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectProcFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectProcHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="af8f20adad60abdb901d6e7310afea31b" name="af8f20adad60abdb901d6e7310afea31b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af8f20adad60abdb901d6e7310afea31b">&#9670;&#160;</a></span>AuraEffectRemoveFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectRemoveFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">M&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectApplyHandlerFunction(&amp;F, I, N, M)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ace2ab8300271d6f69779aed40a237b8f" name="ace2ab8300271d6f69779aed40a237b8f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace2ab8300271d6f69779aed40a237b8f">&#9670;&#160;</a></span>AuraEffectSplitFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectSplitFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectSplitFunction(&amp;F, I)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a715640892166108a23f30ed68346d395" name="a715640892166108a23f30ed68346d395"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a715640892166108a23f30ed68346d395">&#9670;&#160;</a></span>AuraEffectUpdatePeriodicFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraEffectUpdatePeriodicFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectUpdatePeriodicHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a05a51498d234bccc0ab35a047edc3417" name="a05a51498d234bccc0ab35a047edc3417"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a05a51498d234bccc0ab35a047edc3417">&#9670;&#160;</a></span>AuraProcFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AuraProcFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;AuraProcHandlerFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a45a9e92ccb7a7baba9e6f1839a334872" name="a45a9e92ccb7a7baba9e6f1839a334872"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a45a9e92ccb7a7baba9e6f1839a334872">&#9670;&#160;</a></span>AURASCRIPT_FUNCTION_CAST_DEFINES</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AURASCRIPT_FUNCTION_CAST_DEFINES</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">CLASSNAME</td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">        <span class="keyword">class </span>CheckAreaTargetFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d9/d6b/a12197.html">AuraScript::CheckAreaTargetHandler</a> { <span class="keyword">public</span>: CheckAreaTargetFunction(AuraCheckAreaTargetFnType _pHandlerScript) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::CheckAreaTargetHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraCheckAreaTargetFnType)_pHandlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>AuraDispelFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d2/df3/a12201.html">AuraScript::AuraDispelHandler</a> { <span class="keyword">public</span>: AuraDispelFunction(AuraDispelFnType _pHandlerScript) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraDispelHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraDispelFnType)_pHandlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectPeriodicHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d5/d8c/a12209.html">AuraScript::EffectPeriodicHandler</a> { <span class="keyword">public</span>: EffectPeriodicHandlerFunction(AuraEffectPeriodicFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectPeriodicHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectPeriodicFnType)_pEffectHandlerScript, _effIndex, _effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectUpdatePeriodicHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d9/dfd/a12213.html">AuraScript::EffectUpdatePeriodicHandler</a> { <span class="keyword">public</span>: EffectUpdatePeriodicHandlerFunction(AuraEffectUpdatePeriodicFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectUpdatePeriodicHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectUpdatePeriodicFnType)_pEffectHandlerScript, _effIndex, _effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectCalcAmountHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d4/d6e/a12217.html">AuraScript::EffectCalcAmountHandler</a> { <span class="keyword">public</span>: EffectCalcAmountHandlerFunction(AuraEffectCalcAmountFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectCalcAmountHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectCalcAmountFnType)_pEffectHandlerScript, _effIndex, _effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectCalcPeriodicHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d1/d20/a12221.html">AuraScript::EffectCalcPeriodicHandler</a> { <span class="keyword">public</span>: EffectCalcPeriodicHandlerFunction(AuraEffectCalcPeriodicFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectCalcPeriodicHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectCalcPeriodicFnType)_pEffectHandlerScript, _effIndex, _effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectCalcSpellModHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d9/da2/a12225.html">AuraScript::EffectCalcSpellModHandler</a> { <span class="keyword">public</span>: EffectCalcSpellModHandlerFunction(AuraEffectCalcSpellModFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectCalcSpellModHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectCalcSpellModFnType)_pEffectHandlerScript, _effIndex, _effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectApplyHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d5/dd6/a12229.html">AuraScript::EffectApplyHandler</a> { <span class="keyword">public</span>: EffectApplyHandlerFunction(AuraEffectApplicationModeFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName, <a class="code hl_enumeration" href="../../d3/dd1/a00914.html#a82ebee9e3cf7eaf2ab892a6eb7796288">AuraEffectHandleModes</a> _mode) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectApplyHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectApplicationModeFnType)_pEffectHandlerScript, _effIndex, _effName, _mode) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectAbsorbFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d6/dc7/a12233.html">AuraScript::EffectAbsorbHandler</a> { <span class="keyword">public</span>: EffectAbsorbFunction(AuraEffectAbsorbFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectAbsorbHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectAbsorbFnType)_pEffectHandlerScript, _effIndex) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectManaShieldFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d0/dbf/a12237.html">AuraScript::EffectManaShieldHandler</a> { <span class="keyword">public</span>: EffectManaShieldFunction(AuraEffectAbsorbFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectManaShieldHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectAbsorbFnType)_pEffectHandlerScript, _effIndex) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectSplitFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d9/d5b/a12241.html">AuraScript::EffectSplitHandler</a> { <span class="keyword">public</span>: EffectSplitFunction(AuraEffectSplitFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectSplitHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectSplitFnType)_pEffectHandlerScript, _effIndex) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>CheckProcHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d1/d35/a12245.html">AuraScript::CheckProcHandler</a> { <span class="keyword">public</span>: CheckProcHandlerFunction(AuraCheckProcFnType handlerScript) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::CheckProcHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraCheckProcFnType)handlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>CheckEffectProcHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../df/da7/a12249.html">AuraScript::CheckEffectProcHandler</a> { <span class="keyword">public</span>: CheckEffectProcHandlerFunction(AuraCheckEffectProcFnType handlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::CheckEffectProcHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraCheckEffectProcFnType)handlerScript, effIndex, effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>AuraProcHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d6/d4c/a12253.html">AuraScript::AuraProcHandler</a> { <span class="keyword">public</span>: AuraProcHandlerFunction(AuraProcFnType handlerScript) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraProcHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraProcFnType)handlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectProcHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../df/dd4/a12257.html">AuraScript::EffectProcHandler</a> { <span class="keyword">public</span>: EffectProcHandlerFunction(AuraEffectProcFnType effectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> effName) : <a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::EffectProcHandler((<a class="code hl_class" href="../../d8/d18/a12193.html">AuraScript</a>::AuraEffectProcFnType)effectHandlerScript, effIndex, effName) {} }; \</div>
-<div class="ttc" id="aa00383_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition:</b> Define.h:109</div></div>
-<div class="ttc" id="aa00383_html_ad9c79638db63f1dfe2b085743b5cbf7b"><div class="ttname"><a href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a></div><div class="ttdeci">std::uint16_t uint16</div><div class="ttdef"><b>Definition:</b> Define.h:108</div></div>
-<div class="ttc" id="aa00914_html_a82ebee9e3cf7eaf2ab892a6eb7796288"><div class="ttname"><a href="../../d3/dd1/a00914.html#a82ebee9e3cf7eaf2ab892a6eb7796288">AuraEffectHandleModes</a></div><div class="ttdeci">AuraEffectHandleModes</div><div class="ttdef"><b>Definition:</b> SpellAuraDefines.h:40</div></div>
-<div class="ttc" id="aa12193_html"><div class="ttname"><a href="../../d8/d18/a12193.html">AuraScript</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:525</div></div>
-<div class="ttc" id="aa12197_html"><div class="ttname"><a href="../../d9/d6b/a12197.html">AuraScript::CheckAreaTargetHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:548</div></div>
-<div class="ttc" id="aa12201_html"><div class="ttname"><a href="../../d2/df3/a12201.html">AuraScript::AuraDispelHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:556</div></div>
-<div class="ttc" id="aa12209_html"><div class="ttname"><a href="../../d5/d8c/a12209.html">AuraScript::EffectPeriodicHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:571</div></div>
-<div class="ttc" id="aa12213_html"><div class="ttname"><a href="../../d9/dfd/a12213.html">AuraScript::EffectUpdatePeriodicHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:579</div></div>
-<div class="ttc" id="aa12217_html"><div class="ttname"><a href="../../d4/d6e/a12217.html">AuraScript::EffectCalcAmountHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:587</div></div>
-<div class="ttc" id="aa12221_html"><div class="ttname"><a href="../../d1/d20/a12221.html">AuraScript::EffectCalcPeriodicHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:595</div></div>
-<div class="ttc" id="aa12225_html"><div class="ttname"><a href="../../d9/da2/a12225.html">AuraScript::EffectCalcSpellModHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:603</div></div>
-<div class="ttc" id="aa12229_html"><div class="ttname"><a href="../../d5/dd6/a12229.html">AuraScript::EffectApplyHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:611</div></div>
-<div class="ttc" id="aa12233_html"><div class="ttname"><a href="../../d6/dc7/a12233.html">AuraScript::EffectAbsorbHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:620</div></div>
-<div class="ttc" id="aa12237_html"><div class="ttname"><a href="../../d0/dbf/a12237.html">AuraScript::EffectManaShieldHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:628</div></div>
-<div class="ttc" id="aa12241_html"><div class="ttname"><a href="../../d9/d5b/a12241.html">AuraScript::EffectSplitHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:636</div></div>
-<div class="ttc" id="aa12245_html"><div class="ttname"><a href="../../d1/d35/a12245.html">AuraScript::CheckProcHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:644</div></div>
-<div class="ttc" id="aa12249_html"><div class="ttname"><a href="../../df/da7/a12249.html">AuraScript::CheckEffectProcHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:652</div></div>
-<div class="ttc" id="aa12253_html"><div class="ttname"><a href="../../d6/d4c/a12253.html">AuraScript::AuraProcHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:660</div></div>
-<div class="ttc" id="aa12257_html"><div class="ttname"><a href="../../df/dd4/a12257.html">AuraScript::EffectProcHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:668</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a3101f4f4902188b1fc7c024f151b638b" name="a3101f4f4902188b1fc7c024f151b638b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3101f4f4902188b1fc7c024f151b638b">&#9670;&#160;</a></span>AURASCRIPT_FUNCTION_TYPE_DEFINES</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define AURASCRIPT_FUNCTION_TYPE_DEFINES</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">CLASSNAME</td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">        <span class="keyword">typedef</span> bool(CLASSNAME::*AuraCheckAreaTargetFnType)(<a class="code hl_class" href="../../da/dd9/a09273.html">Unit</a>* target); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraDispelFnType)(<a class="code hl_class" href="../../da/d3c/a09229.html">DispelInfo</a>* dispelInfo); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectApplicationModeFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*, <a class="code hl_enumeration" href="../../d3/dd1/a00914.html#a82ebee9e3cf7eaf2ab892a6eb7796288">AuraEffectHandleModes</a>); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectPeriodicFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectUpdatePeriodicFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a>*); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectCalcAmountFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*, <a class="code hl_typedef" href="../../da/dee/a00383.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> &amp;, <span class="keywordtype">bool</span> &amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectCalcPeriodicFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*, <span class="keywordtype">bool</span> &amp;, <a class="code hl_typedef" href="../../da/dee/a00383.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a> &amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectCalcSpellModFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*, <a class="code hl_struct" href="../../da/d68/a09041.html">SpellModifier</a>* &amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectAbsorbFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a>*, <a class="code hl_class" href="../../dc/d34/a09237.html">DamageInfo</a> &amp;, <a class="code hl_typedef" href="../../da/dee/a00383.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectSplitFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a>*, <a class="code hl_class" href="../../dc/d34/a09237.html">DamageInfo</a> &amp;, <a class="code hl_typedef" href="../../da/dee/a00383.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> &amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> bool(CLASSNAME::*AuraCheckProcFnType)(<a class="code hl_class" href="../../d7/df6/a09245.html">ProcEventInfo</a>&amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> bool(CLASSNAME::*AuraCheckEffectProcFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*, <a class="code hl_class" href="../../d7/df6/a09245.html">ProcEventInfo</a>&amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraProcFnType)(<a class="code hl_class" href="../../d7/df6/a09245.html">ProcEventInfo</a>&amp;); \</div>
-<div class="line">        <span class="keyword">typedef</span> void(CLASSNAME::*AuraEffectProcFnType)(<a class="code hl_class" href="../../d1/d63/a11945.html">AuraEffect</a> <span class="keyword">const</span>*, <a class="code hl_class" href="../../d7/df6/a09245.html">ProcEventInfo</a>&amp;); \</div>
-<div class="ttc" id="aa00383_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/dee/a00383.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition:</b> Define.h:103</div></div>
-<div class="ttc" id="aa00383_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/dee/a00383.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition:</b> Define.h:107</div></div>
-<div class="ttc" id="aa09041_html"><div class="ttname"><a href="../../da/d68/a09041.html">SpellModifier</a></div><div class="ttdef"><b>Definition:</b> Player.h:182</div></div>
-<div class="ttc" id="aa09229_html"><div class="ttname"><a href="../../da/d3c/a09229.html">DispelInfo</a></div><div class="ttdef"><b>Definition:</b> Unit.h:310</div></div>
-<div class="ttc" id="aa09237_html"><div class="ttname"><a href="../../dc/d34/a09237.html">DamageInfo</a></div><div class="ttdef"><b>Definition:</b> Unit.h:344</div></div>
-<div class="ttc" id="aa09245_html"><div class="ttname"><a href="../../d7/df6/a09245.html">ProcEventInfo</a></div><div class="ttdef"><b>Definition:</b> Unit.h:450</div></div>
-<div class="ttc" id="aa09273_html"><div class="ttname"><a href="../../da/dd9/a09273.html">Unit</a></div><div class="ttdef"><b>Definition:</b> Unit.h:670</div></div>
-<div class="ttc" id="aa11945_html"><div class="ttname"><a href="../../d1/d63/a11945.html">AuraEffect</a></div><div class="ttdef"><b>Definition:</b> SpellAuraEffects.h:39</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a1c689e0b0dba326dd700a7ad62303d26" name="a1c689e0b0dba326dd700a7ad62303d26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c689e0b0dba326dd700a7ad62303d26">&#9670;&#160;</a></span>BeforeSpellHitFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define BeforeSpellHitFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;BeforeHitHandlerFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aecb97d532499a4b7bfaccc898401260c" name="aecb97d532499a4b7bfaccc898401260c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aecb97d532499a4b7bfaccc898401260c">&#9670;&#160;</a></span>HOOK_SPELL_COUNT</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define HOOK_SPELL_COUNT&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#ab24744c26952374d9a93b53f91de4fb7">HOOK_SPELL_END</a> - <a class="el" href="../../dc/d2c/a00893.html#aa9ce4c0ac71f3efe6030048f5f3ed594">HOOK_SPELL_START</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ab24744c26952374d9a93b53f91de4fb7" name="ab24744c26952374d9a93b53f91de4fb7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab24744c26952374d9a93b53f91de4fb7">&#9670;&#160;</a></span>HOOK_SPELL_END</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define HOOK_SPELL_END&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb">SPELL_SCRIPT_HOOK_CHECK_CAST</a> + 1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a9bb1763d44f533712264a39e14b1b11a" name="a9bb1763d44f533712264a39e14b1b11a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9bb1763d44f533712264a39e14b1b11a">&#9670;&#160;</a></span>HOOK_SPELL_HIT_END</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define HOOK_SPELL_HIT_END&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a">SPELL_SCRIPT_HOOK_AFTER_HIT</a> + 1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a74c28613619bc48006209c76f168f833" name="a74c28613619bc48006209c76f168f833"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a74c28613619bc48006209c76f168f833">&#9670;&#160;</a></span>HOOK_SPELL_HIT_START</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define HOOK_SPELL_HIT_START&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8">SPELL_SCRIPT_HOOK_EFFECT_HIT</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa9ce4c0ac71f3efe6030048f5f3ed594" name="aa9ce4c0ac71f3efe6030048f5f3ed594"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa9ce4c0ac71f3efe6030048f5f3ed594">&#9670;&#160;</a></span>HOOK_SPELL_START</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define HOOK_SPELL_START&#160;&#160;&#160;SPELL_SCRIPT_HOOK_EFFECT</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac30b78d7dfb666e2634098493fb1b117" name="ac30b78d7dfb666e2634098493fb1b117"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac30b78d7dfb666e2634098493fb1b117">&#9670;&#160;</a></span>PrepareAuraScript</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define PrepareAuraScript</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">CLASSNAME</td><td>)</td>
-          <td>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a3101f4f4902188b1fc7c024f151b638b">AURASCRIPT_FUNCTION_TYPE_DEFINES</a>(CLASSNAME) <a class="el" href="../../dc/d2c/a00893.html#a45a9e92ccb7a7baba9e6f1839a334872">AURASCRIPT_FUNCTION_CAST_DEFINES</a>(CLASSNAME)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a34719dcb751e4fcbcd8071ff6daa720a" name="a34719dcb751e4fcbcd8071ff6daa720a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a34719dcb751e4fcbcd8071ff6daa720a">&#9670;&#160;</a></span>PrepareSpellScript</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define PrepareSpellScript</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">CLASSNAME</td><td>)</td>
-          <td>&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a4d0f0c5676f83a543e55577ac5622ce0">SPELLSCRIPT_FUNCTION_TYPE_DEFINES</a>(CLASSNAME) <a class="el" href="../../dc/d2c/a00893.html#a6045b67b4ca9d1c16bfcd1b2376f5349">SPELLSCRIPT_FUNCTION_CAST_DEFINES</a>(CLASSNAME)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="adc2aca3aa7cbad44c23b542d6bc0162a" name="adc2aca3aa7cbad44c23b542d6bc0162a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adc2aca3aa7cbad44c23b542d6bc0162a">&#9670;&#160;</a></span>SPELL_AURA_ANY</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SPELL_AURA_ANY&#160;&#160;&#160;(<a class="el" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>)-1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ab6f3711ba6eb0532447359165e60172a" name="ab6f3711ba6eb0532447359165e60172a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6f3711ba6eb0532447359165e60172a">&#9670;&#160;</a></span>SPELL_EFFECT_ANY</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SPELL_EFFECT_ANY&#160;&#160;&#160;(<a class="el" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>)-1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa2cf0491996ccd3cb179b432d34e07cd" name="aa2cf0491996ccd3cb179b432d34e07cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa2cf0491996ccd3cb179b432d34e07cd">&#9670;&#160;</a></span>SPELL_SCRIPT_STATE_END</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SPELL_SCRIPT_STATE_END&#160;&#160;&#160;<a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036">SPELL_SCRIPT_STATE_UNLOADING</a> + 1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa0eb707cdfb0f2fafeafd6ab32274654" name="aa0eb707cdfb0f2fafeafd6ab32274654"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa0eb707cdfb0f2fafeafd6ab32274654">&#9670;&#160;</a></span>SpellCastFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellCastFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;CastHandlerFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a44cc78b7e05a8f3b83e430f5115a2183" name="a44cc78b7e05a8f3b83e430f5115a2183"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a44cc78b7e05a8f3b83e430f5115a2183">&#9670;&#160;</a></span>SpellCheckCastFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellCheckCastFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;CheckCastHandlerFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa25d575ee7dc16898562e3906eb3ca1b" name="aa25d575ee7dc16898562e3906eb3ca1b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa25d575ee7dc16898562e3906eb3ca1b">&#9670;&#160;</a></span>SpellDestinationTargetSelectFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellDestinationTargetSelectFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;DestinationTargetSelectHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a551b0adb8eaf82985a7e55cef0695dcb" name="a551b0adb8eaf82985a7e55cef0695dcb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a551b0adb8eaf82985a7e55cef0695dcb">&#9670;&#160;</a></span>SpellEffectFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellEffectFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;EffectHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ad33ae6ff74ef32eb5ec79707ff0ab5b1" name="ad33ae6ff74ef32eb5ec79707ff0ab5b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad33ae6ff74ef32eb5ec79707ff0ab5b1">&#9670;&#160;</a></span>SpellHitFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellHitFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F</td><td>)</td>
-          <td>&#160;&#160;&#160;HitHandlerFunction(&amp;F)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a623f49512c3d12eceb55ca05cd53c4f2" name="a623f49512c3d12eceb55ca05cd53c4f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a623f49512c3d12eceb55ca05cd53c4f2">&#9670;&#160;</a></span>SpellObjectAreaTargetSelectFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellObjectAreaTargetSelectFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;ObjectAreaTargetSelectHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a1e2662636123cae835d18e21b9c24db2" name="a1e2662636123cae835d18e21b9c24db2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1e2662636123cae835d18e21b9c24db2">&#9670;&#160;</a></span>SpellObjectTargetSelectFn</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SpellObjectTargetSelectFn</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">F, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">I, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">N&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;ObjectTargetSelectHandlerFunction(&amp;F, I, N)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a6045b67b4ca9d1c16bfcd1b2376f5349" name="a6045b67b4ca9d1c16bfcd1b2376f5349"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6045b67b4ca9d1c16bfcd1b2376f5349">&#9670;&#160;</a></span>SPELLSCRIPT_FUNCTION_CAST_DEFINES</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SPELLSCRIPT_FUNCTION_CAST_DEFINES</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">CLASSNAME</td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">        <span class="keyword">class </span>CastHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d6/d4d/a12157.html">SpellScript::CastHandler</a> { <span class="keyword">public</span>: CastHandlerFunction(SpellCastFnType _pCastHandlerScript) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::CastHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellCastFnType)_pCastHandlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>CheckCastHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d1/d19/a12161.html">SpellScript::CheckCastHandler</a> { <span class="keyword">public</span>: CheckCastHandlerFunction(SpellCheckCastFnType _checkCastHandlerScript) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::CheckCastHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellCheckCastFnType)_checkCastHandlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>EffectHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../db/d41/a12165.html">SpellScript::EffectHandler</a> { <span class="keyword">public</span>: EffectHandlerFunction(SpellEffectFnType _pEffectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _effName) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::EffectHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellEffectFnType)_pEffectHandlerScript, _effIndex, _effName) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>BeforeHitHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d9/db0/a12169.html">SpellScript::BeforeHitHandler</a> { <span class="keyword">public</span>: <span class="keyword">explicit</span> BeforeHitHandlerFunction(SpellBeforeHitFnType pBeforeHitHandlerScript) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::BeforeHitHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellBeforeHitFnType)pBeforeHitHandlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>HitHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../dd/d3b/a12173.html">SpellScript::HitHandler</a> { <span class="keyword">public</span>: HitHandlerFunction(SpellHitFnType _pHitHandlerScript) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::HitHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellHitFnType)_pHitHandlerScript) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>ObjectAreaTargetSelectHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../d3/d37/a12181.html">SpellScript::ObjectAreaTargetSelectHandler</a> { <span class="keyword">public</span>: ObjectAreaTargetSelectHandlerFunction(SpellObjectAreaTargetSelectFnType _pObjectAreaTargetSelectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _targetType) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::ObjectAreaTargetSelectHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellObjectAreaTargetSelectFnType)_pObjectAreaTargetSelectHandlerScript, _effIndex, _targetType) {} }; \</div>
-<div class="line">        <span class="keyword">class </span>ObjectTargetSelectHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../de/d4d/a12185.html">SpellScript::ObjectTargetSelectHandler</a> { <span class="keyword">public</span>: ObjectTargetSelectHandlerFunction(SpellObjectTargetSelectFnType _pObjectTargetSelectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _targetType) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::ObjectTargetSelectHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellObjectTargetSelectFnType)_pObjectTargetSelectHandlerScript, _effIndex, _targetType) { } }; \</div>
-<div class="line">        <span class="keyword">class </span>DestinationTargetSelectHandlerFunction : <span class="keyword">public</span> <a class="code hl_class" href="../../df/dcf/a12189.html">SpellScript::DestinationTargetSelectHandler</a> { <span class="keyword">public</span>: DestinationTargetSelectHandlerFunction(SpellDestinationTargetSelectFnType _DestinationTargetSelectHandlerScript, <a class="code hl_typedef" href="../../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> _effIndex, <a class="code hl_typedef" href="../../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a> _targetType) : <a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::DestinationTargetSelectHandler((<a class="code hl_class" href="../../d0/dcf/a12153.html">SpellScript</a>::SpellDestinationTargetSelectFnType)_DestinationTargetSelectHandlerScript, _effIndex, _targetType) { } };</div>
-<div class="ttc" id="aa12153_html"><div class="ttname"><a href="../../d0/dcf/a12153.html">SpellScript</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:182</div></div>
-<div class="ttc" id="aa12157_html"><div class="ttname"><a href="../../d6/d4d/a12157.html">SpellScript::CastHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:199</div></div>
-<div class="ttc" id="aa12161_html"><div class="ttname"><a href="../../d1/d19/a12161.html">SpellScript::CheckCastHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:208</div></div>
-<div class="ttc" id="aa12165_html"><div class="ttname"><a href="../../db/d41/a12165.html">SpellScript::EffectHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:217</div></div>
-<div class="ttc" id="aa12169_html"><div class="ttname"><a href="../../d9/db0/a12169.html">SpellScript::BeforeHitHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:228</div></div>
-<div class="ttc" id="aa12173_html"><div class="ttname"><a href="../../dd/d3b/a12173.html">SpellScript::HitHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:238</div></div>
-<div class="ttc" id="aa12181_html"><div class="ttname"><a href="../../d3/d37/a12181.html">SpellScript::ObjectAreaTargetSelectHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:260</div></div>
-<div class="ttc" id="aa12185_html"><div class="ttname"><a href="../../de/d4d/a12185.html">SpellScript::ObjectTargetSelectHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:269</div></div>
-<div class="ttc" id="aa12189_html"><div class="ttname"><a href="../../df/dcf/a12189.html">SpellScript::DestinationTargetSelectHandler</a></div><div class="ttdef"><b>Definition:</b> SpellScript.h:278</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a4d0f0c5676f83a543e55577ac5622ce0" name="a4d0f0c5676f83a543e55577ac5622ce0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4d0f0c5676f83a543e55577ac5622ce0">&#9670;&#160;</a></span>SPELLSCRIPT_FUNCTION_TYPE_DEFINES</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define SPELLSCRIPT_FUNCTION_TYPE_DEFINES</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">CLASSNAME</td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">            <span class="keyword">typedef</span> <a class="code hl_enumeration" href="../../d3/d8f/a05099.html#ade9b4e913a84079f5311c2817e3de9da">SpellCastResult</a>(CLASSNAME::*SpellCheckCastFnType)(); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellEffectFnType)(<a class="code hl_enumeration" href="../../d3/d8f/a05099.html#a091a832125de330a1d2fb91d57c0e1ff">SpellEffIndex</a>); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellBeforeHitFnType)(<a class="code hl_enumeration" href="../../d3/d8f/a05099.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a> missInfo); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellHitFnType)(); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellCastFnType)(); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellObjectAreaTargetSelectFnType)(std::list&lt;WorldObject*&gt;&amp;); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellObjectTargetSelectFnType)(<a class="code hl_class" href="../../dc/d04/a08929.html">WorldObject</a>*&amp;); \</div>
-<div class="line">            <span class="keyword">typedef</span> void(CLASSNAME::*SpellDestinationTargetSelectFnType)(<a class="code hl_struct" href="../../dd/d5c/a11973.html">SpellDestination</a>&amp;);</div>
-<div class="ttc" id="aa05099_html_a091a832125de330a1d2fb91d57c0e1ff"><div class="ttname"><a href="../../d3/d8f/a05099.html#a091a832125de330a1d2fb91d57c0e1ff">SpellEffIndex</a></div><div class="ttdeci">SpellEffIndex</div><div class="ttdef"><b>Definition:</b> SharedDefines.h:30</div></div>
-<div class="ttc" id="aa05099_html_ac42174a036914cd9ca25c52e98bef65a"><div class="ttname"><a href="../../d3/d8f/a05099.html#ac42174a036914cd9ca25c52e98bef65a">SpellMissInfo</a></div><div class="ttdeci">SpellMissInfo</div><div class="ttdef"><b>Definition:</b> SharedDefines.h:1522</div></div>
-<div class="ttc" id="aa05099_html_ade9b4e913a84079f5311c2817e3de9da"><div class="ttname"><a href="../../d3/d8f/a05099.html#ade9b4e913a84079f5311c2817e3de9da">SpellCastResult</a></div><div class="ttdeci">SpellCastResult</div><div class="ttdef"><b>Definition:</b> SharedDefines.h:936</div></div>
-<div class="ttc" id="aa08929_html"><div class="ttname"><a href="../../dc/d04/a08929.html">WorldObject</a></div><div class="ttdef"><b>Definition:</b> Object.h:482</div></div>
-<div class="ttc" id="aa11973_html"><div class="ttname"><a href="../../dd/d5c/a11973.html">SpellDestination</a></div><div class="ttdef"><b>Definition:</b> Spell.h:106</div></div>
-</div><!-- fragment -->
-</div>
-</div>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="a0106a0551a3a660c390c8335a1655236" name="a0106a0551a3a660c390c8335a1655236"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0106a0551a3a660c390c8335a1655236">&#9670;&#160;</a></span>AuraScriptHookType</h2>
+<a id="a87ba9bd5edfd749f4729620dbadd5fce" name="a87ba9bd5edfd749f4729620dbadd5fce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87ba9bd5edfd749f4729620dbadd5fce">&#9670;&#160;</a></span>AuthResult</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236">AuraScriptHookType</a></td>
+          <td class="memname">enum <a class="el" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fce">AuthResult</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c" name="a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c"></a>AURA_SCRIPT_HOOK_EFFECT_APPLY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a3d296fe0adb2f6f3c0ae690ef48e0626" name="a0106a0551a3a660c390c8335a1655236a3d296fe0adb2f6f3c0ae690ef48e0626"></a>AURA_SCRIPT_HOOK_EFFECT_AFTER_APPLY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a1794d2594c7b6dfe59a79a48aba6f142" name="a0106a0551a3a660c390c8335a1655236a1794d2594c7b6dfe59a79a48aba6f142"></a>AURA_SCRIPT_HOOK_EFFECT_REMOVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a419d135d3d232ceabcb89fba6b5cc2b1" name="a0106a0551a3a660c390c8335a1655236a419d135d3d232ceabcb89fba6b5cc2b1"></a>AURA_SCRIPT_HOOK_EFFECT_AFTER_REMOVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01" name="a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01"></a>AURA_SCRIPT_HOOK_EFFECT_PERIODIC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352" name="a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352"></a>AURA_SCRIPT_HOOK_EFFECT_UPDATE_PERIODIC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a12c382920aa6890efbc36805fc32e25a" name="a0106a0551a3a660c390c8335a1655236a12c382920aa6890efbc36805fc32e25a"></a>AURA_SCRIPT_HOOK_EFFECT_CALC_AMOUNT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a01bccb65044d0e5ccab470539e8a71a3" name="a0106a0551a3a660c390c8335a1655236a01bccb65044d0e5ccab470539e8a71a3"></a>AURA_SCRIPT_HOOK_EFFECT_CALC_PERIODIC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236ad09bca933a358610ff271989afdc2f9a" name="a0106a0551a3a660c390c8335a1655236ad09bca933a358610ff271989afdc2f9a"></a>AURA_SCRIPT_HOOK_EFFECT_CALC_SPELLMOD&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3" name="a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3"></a>AURA_SCRIPT_HOOK_EFFECT_ABSORB&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9" name="a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9"></a>AURA_SCRIPT_HOOK_EFFECT_AFTER_ABSORB&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de" name="a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de"></a>AURA_SCRIPT_HOOK_EFFECT_MANASHIELD&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a2ef312bd29f036eb8b15fedd4d2bc082" name="a0106a0551a3a660c390c8335a1655236a2ef312bd29f036eb8b15fedd4d2bc082"></a>AURA_SCRIPT_HOOK_EFFECT_AFTER_MANASHIELD&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236aca91b48c557565055039bb70ba1fd2eb" name="a0106a0551a3a660c390c8335a1655236aca91b48c557565055039bb70ba1fd2eb"></a>AURA_SCRIPT_HOOK_EFFECT_SPLIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262" name="a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262"></a>AURA_SCRIPT_HOOK_CHECK_AREA_TARGET&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2" name="a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2"></a>AURA_SCRIPT_HOOK_DISPEL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236adc21054212f2fda577059533337ff63a" name="a0106a0551a3a660c390c8335a1655236adc21054212f2fda577059533337ff63a"></a>AURA_SCRIPT_HOOK_AFTER_DISPEL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420" name="a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420"></a>AURA_SCRIPT_HOOK_CHECK_PROC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a0905d7f2def92251e0ebe8ab5bdc4221" name="a0106a0551a3a660c390c8335a1655236a0905d7f2def92251e0ebe8ab5bdc4221"></a>AURA_SCRIPT_HOOK_CHECK_EFFECT_PROC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a35f3fc9519440c5f846a1cb2789706df" name="a0106a0551a3a660c390c8335a1655236a35f3fc9519440c5f846a1cb2789706df"></a>AURA_SCRIPT_HOOK_PREPARE_PROC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726" name="a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726"></a>AURA_SCRIPT_HOOK_PROC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236ac81ead411b37d2496c7a9993f339a39d" name="a0106a0551a3a660c390c8335a1655236ac81ead411b37d2496c7a9993f339a39d"></a>AURA_SCRIPT_HOOK_EFFECT_PROC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c" name="a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c"></a>AURA_SCRIPT_HOOK_EFFECT_AFTER_PROC&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a0106a0551a3a660c390c8335a1655236a4bfd62ef873930a2ed1f6da09b85296d" name="a0106a0551a3a660c390c8335a1655236a4bfd62ef873930a2ed1f6da09b85296d"></a>AURA_SCRIPT_HOOK_AFTER_PROC&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea17cfb08be7c0da21b3a4ec0fb76ed688" name="a87ba9bd5edfd749f4729620dbadd5fcea17cfb08be7c0da21b3a4ec0fb76ed688"></a>WOW_SUCCESS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea550e2d0697129df245f04a9c28454630" name="a87ba9bd5edfd749f4729620dbadd5fcea550e2d0697129df245f04a9c28454630"></a>WOW_FAIL_BANNED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea4614f07045c585583364e857c3421114" name="a87ba9bd5edfd749f4729620dbadd5fcea4614f07045c585583364e857c3421114"></a>WOW_FAIL_UNKNOWN_ACCOUNT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea435627e6ceddf5214798b0ffee9379f3" name="a87ba9bd5edfd749f4729620dbadd5fcea435627e6ceddf5214798b0ffee9379f3"></a>WOW_FAIL_INCORRECT_PASSWORD&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea71848ab60dcf958e95af1caaa1060a5c" name="a87ba9bd5edfd749f4729620dbadd5fcea71848ab60dcf958e95af1caaa1060a5c"></a>WOW_FAIL_ALREADY_ONLINE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceac6b47ed0785815782ffcaa9ddcc61f34" name="a87ba9bd5edfd749f4729620dbadd5fceac6b47ed0785815782ffcaa9ddcc61f34"></a>WOW_FAIL_NO_TIME&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea8a6d51e1086aa22c9409807b01e8db96" name="a87ba9bd5edfd749f4729620dbadd5fcea8a6d51e1086aa22c9409807b01e8db96"></a>WOW_FAIL_DB_BUSY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceaf7e9abc937534a7f909fcb07b744942d" name="a87ba9bd5edfd749f4729620dbadd5fceaf7e9abc937534a7f909fcb07b744942d"></a>WOW_FAIL_VERSION_INVALID&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea6ff71ce07c1a0c0d5321d82cd9803aae" name="a87ba9bd5edfd749f4729620dbadd5fcea6ff71ce07c1a0c0d5321d82cd9803aae"></a>WOW_FAIL_VERSION_UPDATE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceae2aacd0fb4634fa66489baa619e4955d" name="a87ba9bd5edfd749f4729620dbadd5fceae2aacd0fb4634fa66489baa619e4955d"></a>WOW_FAIL_INVALID_SERVER&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea2686cc24f58e96f7956d5d6ef9f18e04" name="a87ba9bd5edfd749f4729620dbadd5fcea2686cc24f58e96f7956d5d6ef9f18e04"></a>WOW_FAIL_SUSPENDED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea7335fc931139834357fb93d3fdde0ee8" name="a87ba9bd5edfd749f4729620dbadd5fcea7335fc931139834357fb93d3fdde0ee8"></a>WOW_FAIL_FAIL_NOACCESS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea664860e55648321e7ef00ffd2b26013a" name="a87ba9bd5edfd749f4729620dbadd5fcea664860e55648321e7ef00ffd2b26013a"></a>WOW_SUCCESS_SURVEY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea5e8d5fb949ecfd0cafdc81cee3b7f81d" name="a87ba9bd5edfd749f4729620dbadd5fcea5e8d5fb949ecfd0cafdc81cee3b7f81d"></a>WOW_FAIL_PARENTCONTROL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea18dcd4a3797de3f107178a0a6d6389b3" name="a87ba9bd5edfd749f4729620dbadd5fcea18dcd4a3797de3f107178a0a6d6389b3"></a>WOW_FAIL_LOCKED_ENFORCED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea22f7a1ff157487225ffc1261a977a3a6" name="a87ba9bd5edfd749f4729620dbadd5fcea22f7a1ff157487225ffc1261a977a3a6"></a>WOW_FAIL_TRIAL_ENDED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea8ed1410eefb917a04764590ea82b447c" name="a87ba9bd5edfd749f4729620dbadd5fcea8ed1410eefb917a04764590ea82b447c"></a>WOW_FAIL_USE_BATTLENET&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea6a965940cfced1a61d60b74e87f083c3" name="a87ba9bd5edfd749f4729620dbadd5fcea6a965940cfced1a61d60b74e87f083c3"></a>WOW_FAIL_ANTI_INDULGENCE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceaaa299fabdc18e5c6c89cf53c18f039b9" name="a87ba9bd5edfd749f4729620dbadd5fceaaa299fabdc18e5c6c89cf53c18f039b9"></a>WOW_FAIL_EXPIRED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea3fc06700ec90ca46aa67b5b0d5facfdf" name="a87ba9bd5edfd749f4729620dbadd5fcea3fc06700ec90ca46aa67b5b0d5facfdf"></a>WOW_FAIL_NO_GAME_ACCOUNT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea38ff8e9b9d3dee3d43ab419735a83a05" name="a87ba9bd5edfd749f4729620dbadd5fcea38ff8e9b9d3dee3d43ab419735a83a05"></a>WOW_FAIL_CHARGEBACK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceaa30377fa80b0edb3b9826f7294c009d9" name="a87ba9bd5edfd749f4729620dbadd5fceaa30377fa80b0edb3b9826f7294c009d9"></a>WOW_FAIL_INTERNET_GAME_ROOM_WITHOUT_BNET&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea3cb53338783b02f6f4adbd6d4cf8de55" name="a87ba9bd5edfd749f4729620dbadd5fcea3cb53338783b02f6f4adbd6d4cf8de55"></a>WOW_FAIL_GAME_ACCOUNT_LOCKED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceaa49aaf129ee38c581c43adac5e0dc47e" name="a87ba9bd5edfd749f4729620dbadd5fceaa49aaf129ee38c581c43adac5e0dc47e"></a>WOW_FAIL_UNLOCKABLE_LOCK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fceaa57c56a0afc1fe774f661feddaaa1739" name="a87ba9bd5edfd749f4729620dbadd5fceaa57c56a0afc1fe774f661feddaaa1739"></a>WOW_FAIL_CONVERSION_REQUIRED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a87ba9bd5edfd749f4729620dbadd5fcea45adfe6f21bb136d789120fb4ade5d65" name="a87ba9bd5edfd749f4729620dbadd5fcea45adfe6f21bb136d789120fb4ade5d65"></a>WOW_FAIL_DISCONNECTED&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">  490</span>{</div>
-<div class="line"><span class="lineno">  491</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c">AURA_SCRIPT_HOOK_EFFECT_APPLY</a> = <a class="code hl_define" href="../../dc/d2c/a00893.html#aa2cf0491996ccd3cb179b432d34e07cd">SPELL_SCRIPT_STATE_END</a>,</div>
-<div class="line"><span class="lineno">  492</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a3d296fe0adb2f6f3c0ae690ef48e0626">AURA_SCRIPT_HOOK_EFFECT_AFTER_APPLY</a>,</div>
-<div class="line"><span class="lineno">  493</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a1794d2594c7b6dfe59a79a48aba6f142">AURA_SCRIPT_HOOK_EFFECT_REMOVE</a>,</div>
-<div class="line"><span class="lineno">  494</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a419d135d3d232ceabcb89fba6b5cc2b1">AURA_SCRIPT_HOOK_EFFECT_AFTER_REMOVE</a>,</div>
-<div class="line"><span class="lineno">  495</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01">AURA_SCRIPT_HOOK_EFFECT_PERIODIC</a>,</div>
-<div class="line"><span class="lineno">  496</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352">AURA_SCRIPT_HOOK_EFFECT_UPDATE_PERIODIC</a>,</div>
-<div class="line"><span class="lineno">  497</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a12c382920aa6890efbc36805fc32e25a">AURA_SCRIPT_HOOK_EFFECT_CALC_AMOUNT</a>,</div>
-<div class="line"><span class="lineno">  498</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a01bccb65044d0e5ccab470539e8a71a3">AURA_SCRIPT_HOOK_EFFECT_CALC_PERIODIC</a>,</div>
-<div class="line"><span class="lineno">  499</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ad09bca933a358610ff271989afdc2f9a">AURA_SCRIPT_HOOK_EFFECT_CALC_SPELLMOD</a>,</div>
-<div class="line"><span class="lineno">  500</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3">AURA_SCRIPT_HOOK_EFFECT_ABSORB</a>,</div>
-<div class="line"><span class="lineno">  501</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9">AURA_SCRIPT_HOOK_EFFECT_AFTER_ABSORB</a>,</div>
-<div class="line"><span class="lineno">  502</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de">AURA_SCRIPT_HOOK_EFFECT_MANASHIELD</a>,</div>
-<div class="line"><span class="lineno">  503</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a2ef312bd29f036eb8b15fedd4d2bc082">AURA_SCRIPT_HOOK_EFFECT_AFTER_MANASHIELD</a>,</div>
-<div class="line"><span class="lineno">  504</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aca91b48c557565055039bb70ba1fd2eb">AURA_SCRIPT_HOOK_EFFECT_SPLIT</a>,</div>
-<div class="line"><span class="lineno">  505</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262">AURA_SCRIPT_HOOK_CHECK_AREA_TARGET</a>,</div>
-<div class="line"><span class="lineno">  506</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2">AURA_SCRIPT_HOOK_DISPEL</a>,</div>
-<div class="line"><span class="lineno">  507</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236adc21054212f2fda577059533337ff63a">AURA_SCRIPT_HOOK_AFTER_DISPEL</a>,</div>
-<div class="line"><span class="lineno">  508</span>    <span class="comment">// Spell Proc Hooks</span></div>
-<div class="line"><span class="lineno">  509</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420">AURA_SCRIPT_HOOK_CHECK_PROC</a>,</div>
-<div class="line"><span class="lineno">  510</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a0905d7f2def92251e0ebe8ab5bdc4221">AURA_SCRIPT_HOOK_CHECK_EFFECT_PROC</a>,</div>
-<div class="line"><span class="lineno">  511</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a35f3fc9519440c5f846a1cb2789706df">AURA_SCRIPT_HOOK_PREPARE_PROC</a>,</div>
-<div class="line"><span class="lineno">  512</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726">AURA_SCRIPT_HOOK_PROC</a>,</div>
-<div class="line"><span class="lineno">  513</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ac81ead411b37d2496c7a9993f339a39d">AURA_SCRIPT_HOOK_EFFECT_PROC</a>,</div>
-<div class="line"><span class="lineno">  514</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c">AURA_SCRIPT_HOOK_EFFECT_AFTER_PROC</a>,</div>
-<div class="line"><span class="lineno">  515</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a4bfd62ef873930a2ed1f6da09b85296d">AURA_SCRIPT_HOOK_AFTER_PROC</a>,</div>
-<div class="line"><span class="lineno">  516</span>    <span class="comment">/*AURA_SCRIPT_HOOK_APPLY,</span></div>
-<div class="line"><span class="lineno">  517</span><span class="comment">    AURA_SCRIPT_HOOK_REMOVE, */</span></div>
-<div class="line"><span class="lineno">  518</span>};</div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a01bccb65044d0e5ccab470539e8a71a3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a01bccb65044d0e5ccab470539e8a71a3">AURA_SCRIPT_HOOK_EFFECT_CALC_PERIODIC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_CALC_PERIODIC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:498</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a0905d7f2def92251e0ebe8ab5bdc4221"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a0905d7f2def92251e0ebe8ab5bdc4221">AURA_SCRIPT_HOOK_CHECK_EFFECT_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_CHECK_EFFECT_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:510</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a12c382920aa6890efbc36805fc32e25a"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a12c382920aa6890efbc36805fc32e25a">AURA_SCRIPT_HOOK_EFFECT_CALC_AMOUNT</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_CALC_AMOUNT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:497</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a1794d2594c7b6dfe59a79a48aba6f142"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a1794d2594c7b6dfe59a79a48aba6f142">AURA_SCRIPT_HOOK_EFFECT_REMOVE</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_REMOVE</div><div class="ttdef"><b>Definition:</b> SpellScript.h:493</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a2ef312bd29f036eb8b15fedd4d2bc082"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a2ef312bd29f036eb8b15fedd4d2bc082">AURA_SCRIPT_HOOK_EFFECT_AFTER_MANASHIELD</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_AFTER_MANASHIELD</div><div class="ttdef"><b>Definition:</b> SpellScript.h:503</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a35f3fc9519440c5f846a1cb2789706df"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a35f3fc9519440c5f846a1cb2789706df">AURA_SCRIPT_HOOK_PREPARE_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_PREPARE_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:511</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a3d296fe0adb2f6f3c0ae690ef48e0626"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a3d296fe0adb2f6f3c0ae690ef48e0626">AURA_SCRIPT_HOOK_EFFECT_AFTER_APPLY</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_AFTER_APPLY</div><div class="ttdef"><b>Definition:</b> SpellScript.h:492</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a419d135d3d232ceabcb89fba6b5cc2b1"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a419d135d3d232ceabcb89fba6b5cc2b1">AURA_SCRIPT_HOOK_EFFECT_AFTER_REMOVE</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_AFTER_REMOVE</div><div class="ttdef"><b>Definition:</b> SpellScript.h:494</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a4bfd62ef873930a2ed1f6da09b85296d"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a4bfd62ef873930a2ed1f6da09b85296d">AURA_SCRIPT_HOOK_AFTER_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_AFTER_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:515</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a59cf037b8b521ba0958c29e7a8a4c262">AURA_SCRIPT_HOOK_CHECK_AREA_TARGET</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_CHECK_AREA_TARGET</div><div class="ttdef"><b>Definition:</b> SpellScript.h:505</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a67050daee69746f58a49b0f131a4a4de">AURA_SCRIPT_HOOK_EFFECT_MANASHIELD</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_MANASHIELD</div><div class="ttdef"><b>Definition:</b> SpellScript.h:502</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a7ab83bc59e26f2a76b49c41feebe0726">AURA_SCRIPT_HOOK_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:512</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a9bab1f8dcc1dccde2a98e7f492c9d5a9">AURA_SCRIPT_HOOK_EFFECT_AFTER_ABSORB</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_AFTER_ABSORB</div><div class="ttdef"><b>Definition:</b> SpellScript.h:501</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236a9c2d093615242927901d1c4c256212b2">AURA_SCRIPT_HOOK_DISPEL</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_DISPEL</div><div class="ttdef"><b>Definition:</b> SpellScript.h:506</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aa70d783c590006f1a8cbf2b3d144e94c">AURA_SCRIPT_HOOK_EFFECT_APPLY</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_APPLY</div><div class="ttdef"><b>Definition:</b> SpellScript.h:491</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aaf214dbb6995dfa6ae911fa471484b01">AURA_SCRIPT_HOOK_EFFECT_PERIODIC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_PERIODIC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:495</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ab303f97a56ee2f3d7ecd4e7a7950236c">AURA_SCRIPT_HOOK_EFFECT_AFTER_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_AFTER_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:514</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ac1dc8a3040268f42f5fbce32d51c71e3">AURA_SCRIPT_HOOK_EFFECT_ABSORB</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_ABSORB</div><div class="ttdef"><b>Definition:</b> SpellScript.h:500</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236ac81ead411b37d2496c7a9993f339a39d"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ac81ead411b37d2496c7a9993f339a39d">AURA_SCRIPT_HOOK_EFFECT_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:513</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236aca91b48c557565055039bb70ba1fd2eb"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aca91b48c557565055039bb70ba1fd2eb">AURA_SCRIPT_HOOK_EFFECT_SPLIT</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_SPLIT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:504</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236ad09bca933a358610ff271989afdc2f9a"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236ad09bca933a358610ff271989afdc2f9a">AURA_SCRIPT_HOOK_EFFECT_CALC_SPELLMOD</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_CALC_SPELLMOD</div><div class="ttdef"><b>Definition:</b> SpellScript.h:499</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236adc21054212f2fda577059533337ff63a"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236adc21054212f2fda577059533337ff63a">AURA_SCRIPT_HOOK_AFTER_DISPEL</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_AFTER_DISPEL</div><div class="ttdef"><b>Definition:</b> SpellScript.h:507</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236add4f24c7c71aa1892b4f7aa25f162420">AURA_SCRIPT_HOOK_CHECK_PROC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_CHECK_PROC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:509</div></div>
-<div class="ttc" id="aa00893_html_a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352"><div class="ttname"><a href="../../dc/d2c/a00893.html#a0106a0551a3a660c390c8335a1655236aef9114d2ad5df80081d2e5fce725a352">AURA_SCRIPT_HOOK_EFFECT_UPDATE_PERIODIC</a></div><div class="ttdeci">@ AURA_SCRIPT_HOOK_EFFECT_UPDATE_PERIODIC</div><div class="ttdef"><b>Definition:</b> SpellScript.h:496</div></div>
-<div class="ttc" id="aa00893_html_aa2cf0491996ccd3cb179b432d34e07cd"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa2cf0491996ccd3cb179b432d34e07cd">SPELL_SCRIPT_STATE_END</a></div><div class="ttdeci">#define SPELL_SCRIPT_STATE_END</div><div class="ttdef"><b>Definition:</b> SpellScript.h:52</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="aa99392f191e38f2fafd72f7def07860f" name="aa99392f191e38f2fafd72f7def07860f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa99392f191e38f2fafd72f7def07860f">&#9670;&#160;</a></span>SpellScriptHookType</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860f">SpellScriptHookType</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa346f064c3b486b5c91a13159bb911e8b" name="aa99392f191e38f2fafd72f7def07860fa346f064c3b486b5c91a13159bb911e8b"></a>SPELL_SCRIPT_HOOK_EFFECT_LAUNCH&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa73ad5947d65fd1d430e999de97221744" name="aa99392f191e38f2fafd72f7def07860fa73ad5947d65fd1d430e999de97221744"></a>SPELL_SCRIPT_HOOK_EFFECT_LAUNCH_TARGET&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8" name="aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8"></a>SPELL_SCRIPT_HOOK_EFFECT_HIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fae0d7d51c9d7459f34b9132554d87e33c" name="aa99392f191e38f2fafd72f7def07860fae0d7d51c9d7459f34b9132554d87e33c"></a>SPELL_SCRIPT_HOOK_EFFECT_HIT_TARGET&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa58b6e103af0376dcc7a3cfa06057f4c9" name="aa99392f191e38f2fafd72f7def07860fa58b6e103af0376dcc7a3cfa06057f4c9"></a>SPELL_SCRIPT_HOOK_BEFORE_HIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fab3d8974f84ad4ecf86404cae1bf61024" name="aa99392f191e38f2fafd72f7def07860fab3d8974f84ad4ecf86404cae1bf61024"></a>SPELL_SCRIPT_HOOK_HIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a" name="aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a"></a>SPELL_SCRIPT_HOOK_AFTER_HIT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa39c7d07c41533d0fff31020c6e90d435" name="aa99392f191e38f2fafd72f7def07860fa39c7d07c41533d0fff31020c6e90d435"></a>SPELL_SCRIPT_HOOK_OBJECT_AREA_TARGET_SELECT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fad5c7af45fe4960a23200d52bfb5ad241" name="aa99392f191e38f2fafd72f7def07860fad5c7af45fe4960a23200d52bfb5ad241"></a>SPELL_SCRIPT_HOOK_OBJECT_TARGET_SELECT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860facf37b9c7baf4ab04275776bffe085399" name="aa99392f191e38f2fafd72f7def07860facf37b9c7baf4ab04275776bffe085399"></a>SPELL_SCRIPT_HOOK_DESTINATION_TARGET_SELECT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb" name="aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb"></a>SPELL_SCRIPT_HOOK_CHECK_CAST&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fab8aade3a3668f67ef35515fd71d5d2c8" name="aa99392f191e38f2fafd72f7def07860fab8aade3a3668f67ef35515fd71d5d2c8"></a>SPELL_SCRIPT_HOOK_BEFORE_CAST&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fae5262614edabcbf24c1fec8e4b5651b9" name="aa99392f191e38f2fafd72f7def07860fae5262614edabcbf24c1fec8e4b5651b9"></a>SPELL_SCRIPT_HOOK_ON_CAST&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="aa99392f191e38f2fafd72f7def07860fa027178b0dc60649571d720d9903ad7b1" name="aa99392f191e38f2fafd72f7def07860fa027178b0dc60649571d720d9903ad7b1"></a>SPELL_SCRIPT_HOOK_AFTER_CAST&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">  158</span>{</div>
-<div class="line"><span class="lineno">  159</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa346f064c3b486b5c91a13159bb911e8b">SPELL_SCRIPT_HOOK_EFFECT_LAUNCH</a> = <a class="code hl_define" href="../../dc/d2c/a00893.html#aa2cf0491996ccd3cb179b432d34e07cd">SPELL_SCRIPT_STATE_END</a>,</div>
-<div class="line"><span class="lineno">  160</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa73ad5947d65fd1d430e999de97221744">SPELL_SCRIPT_HOOK_EFFECT_LAUNCH_TARGET</a>,</div>
-<div class="line"><span class="lineno">  161</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8">SPELL_SCRIPT_HOOK_EFFECT_HIT</a>,</div>
-<div class="line"><span class="lineno">  162</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fae0d7d51c9d7459f34b9132554d87e33c">SPELL_SCRIPT_HOOK_EFFECT_HIT_TARGET</a>,</div>
-<div class="line"><span class="lineno">  163</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa58b6e103af0376dcc7a3cfa06057f4c9">SPELL_SCRIPT_HOOK_BEFORE_HIT</a>,</div>
-<div class="line"><span class="lineno">  164</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fab3d8974f84ad4ecf86404cae1bf61024">SPELL_SCRIPT_HOOK_HIT</a>,</div>
-<div class="line"><span class="lineno">  165</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a">SPELL_SCRIPT_HOOK_AFTER_HIT</a>,</div>
-<div class="line"><span class="lineno">  166</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa39c7d07c41533d0fff31020c6e90d435">SPELL_SCRIPT_HOOK_OBJECT_AREA_TARGET_SELECT</a>,</div>
-<div class="line"><span class="lineno">  167</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fad5c7af45fe4960a23200d52bfb5ad241">SPELL_SCRIPT_HOOK_OBJECT_TARGET_SELECT</a>,</div>
-<div class="line"><span class="lineno">  168</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860facf37b9c7baf4ab04275776bffe085399">SPELL_SCRIPT_HOOK_DESTINATION_TARGET_SELECT</a>,</div>
-<div class="line"><span class="lineno">  169</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb">SPELL_SCRIPT_HOOK_CHECK_CAST</a>,</div>
-<div class="line"><span class="lineno">  170</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fab8aade3a3668f67ef35515fd71d5d2c8">SPELL_SCRIPT_HOOK_BEFORE_CAST</a>,</div>
-<div class="line"><span class="lineno">  171</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fae5262614edabcbf24c1fec8e4b5651b9">SPELL_SCRIPT_HOOK_ON_CAST</a>,</div>
-<div class="line"><span class="lineno">  172</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa027178b0dc60649571d720d9903ad7b1">SPELL_SCRIPT_HOOK_AFTER_CAST</a>,</div>
-<div class="line"><span class="lineno">  173</span>};</div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa027178b0dc60649571d720d9903ad7b1"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa027178b0dc60649571d720d9903ad7b1">SPELL_SCRIPT_HOOK_AFTER_CAST</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_AFTER_CAST</div><div class="ttdef"><b>Definition:</b> SpellScript.h:172</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa0c3922027b6c91a7af5c7ce2a43165e8">SPELL_SCRIPT_HOOK_EFFECT_HIT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_EFFECT_HIT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:161</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa15a67f429a3e8c0311b578808ee2507a">SPELL_SCRIPT_HOOK_AFTER_HIT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_AFTER_HIT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:165</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa346f064c3b486b5c91a13159bb911e8b"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa346f064c3b486b5c91a13159bb911e8b">SPELL_SCRIPT_HOOK_EFFECT_LAUNCH</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_EFFECT_LAUNCH</div><div class="ttdef"><b>Definition:</b> SpellScript.h:159</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa39c7d07c41533d0fff31020c6e90d435"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa39c7d07c41533d0fff31020c6e90d435">SPELL_SCRIPT_HOOK_OBJECT_AREA_TARGET_SELECT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_OBJECT_AREA_TARGET_SELECT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:166</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa58b6e103af0376dcc7a3cfa06057f4c9"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa58b6e103af0376dcc7a3cfa06057f4c9">SPELL_SCRIPT_HOOK_BEFORE_HIT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_BEFORE_HIT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:163</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa70615c96fc6a9b58230f57a3de92ebdb">SPELL_SCRIPT_HOOK_CHECK_CAST</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_CHECK_CAST</div><div class="ttdef"><b>Definition:</b> SpellScript.h:169</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fa73ad5947d65fd1d430e999de97221744"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fa73ad5947d65fd1d430e999de97221744">SPELL_SCRIPT_HOOK_EFFECT_LAUNCH_TARGET</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_EFFECT_LAUNCH_TARGET</div><div class="ttdef"><b>Definition:</b> SpellScript.h:160</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fab3d8974f84ad4ecf86404cae1bf61024"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fab3d8974f84ad4ecf86404cae1bf61024">SPELL_SCRIPT_HOOK_HIT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_HIT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:164</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fab8aade3a3668f67ef35515fd71d5d2c8"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fab8aade3a3668f67ef35515fd71d5d2c8">SPELL_SCRIPT_HOOK_BEFORE_CAST</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_BEFORE_CAST</div><div class="ttdef"><b>Definition:</b> SpellScript.h:170</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860facf37b9c7baf4ab04275776bffe085399"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860facf37b9c7baf4ab04275776bffe085399">SPELL_SCRIPT_HOOK_DESTINATION_TARGET_SELECT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_DESTINATION_TARGET_SELECT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:168</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fad5c7af45fe4960a23200d52bfb5ad241"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fad5c7af45fe4960a23200d52bfb5ad241">SPELL_SCRIPT_HOOK_OBJECT_TARGET_SELECT</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_OBJECT_TARGET_SELECT</div><div class="ttdef"><b>Definition:</b> SpellScript.h:167</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fae0d7d51c9d7459f34b9132554d87e33c"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fae0d7d51c9d7459f34b9132554d87e33c">SPELL_SCRIPT_HOOK_EFFECT_HIT_TARGET</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_EFFECT_HIT_TARGET</div><div class="ttdef"><b>Definition:</b> SpellScript.h:162</div></div>
-<div class="ttc" id="aa00893_html_aa99392f191e38f2fafd72f7def07860fae5262614edabcbf24c1fec8e4b5651b9"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa99392f191e38f2fafd72f7def07860fae5262614edabcbf24c1fec8e4b5651b9">SPELL_SCRIPT_HOOK_ON_CAST</a></div><div class="ttdeci">@ SPELL_SCRIPT_HOOK_ON_CAST</div><div class="ttdef"><b>Definition:</b> SpellScript.h:171</div></div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a34a30288cb2dc9cf4c558b61eef526ff" name="a34a30288cb2dc9cf4c558b61eef526ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a34a30288cb2dc9cf4c558b61eef526ff">&#9670;&#160;</a></span>SpellScriptState</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ff">SpellScriptState</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c" name="a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c"></a>SPELL_SCRIPT_STATE_NONE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a30288cb2dc9cf4c558b61eef526ffa3b2b2277b8f41cba6c2bf7d969c0495d" name="a34a30288cb2dc9cf4c558b61eef526ffa3b2b2277b8f41cba6c2bf7d969c0495d"></a>SPELL_SCRIPT_STATE_REGISTRATION&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a30288cb2dc9cf4c558b61eef526ffa10ff698fcd9cd1e8d81871901e427b6b" name="a34a30288cb2dc9cf4c558b61eef526ffa10ff698fcd9cd1e8d81871901e427b6b"></a>SPELL_SCRIPT_STATE_LOADING&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036" name="a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036"></a>SPELL_SCRIPT_STATE_UNLOADING&#160;</td><td class="fielddoc"></td></tr>
-</table>
-<div class="fragment"><div class="line"><span class="lineno">   46</span>{</div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c">SPELL_SCRIPT_STATE_NONE</a> = 0,</div>
-<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3b2b2277b8f41cba6c2bf7d969c0495d">SPELL_SCRIPT_STATE_REGISTRATION</a>,</div>
-<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa10ff698fcd9cd1e8d81871901e427b6b">SPELL_SCRIPT_STATE_LOADING</a>,</div>
-<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036">SPELL_SCRIPT_STATE_UNLOADING</a>,</div>
+<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
+<div class="line"><span class="lineno">   25</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea17cfb08be7c0da21b3a4ec0fb76ed688">WOW_SUCCESS</a>                                  = 0x00,</div>
+<div class="line"><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea550e2d0697129df245f04a9c28454630">WOW_FAIL_BANNED</a>                              = 0x03,</div>
+<div class="line"><span class="lineno">   27</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea4614f07045c585583364e857c3421114">WOW_FAIL_UNKNOWN_ACCOUNT</a>                     = 0x04,</div>
+<div class="line"><span class="lineno">   28</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea435627e6ceddf5214798b0ffee9379f3">WOW_FAIL_INCORRECT_PASSWORD</a>                  = 0x05,</div>
+<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea71848ab60dcf958e95af1caaa1060a5c">WOW_FAIL_ALREADY_ONLINE</a>                      = 0x06,</div>
+<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceac6b47ed0785815782ffcaa9ddcc61f34">WOW_FAIL_NO_TIME</a>                             = 0x07,</div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea8a6d51e1086aa22c9409807b01e8db96">WOW_FAIL_DB_BUSY</a>                             = 0x08,</div>
+<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaf7e9abc937534a7f909fcb07b744942d">WOW_FAIL_VERSION_INVALID</a>                     = 0x09,</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea6ff71ce07c1a0c0d5321d82cd9803aae">WOW_FAIL_VERSION_UPDATE</a>                      = 0x0A,</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceae2aacd0fb4634fa66489baa619e4955d">WOW_FAIL_INVALID_SERVER</a>                      = 0x0B,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea2686cc24f58e96f7956d5d6ef9f18e04">WOW_FAIL_SUSPENDED</a>                           = 0x0C,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea7335fc931139834357fb93d3fdde0ee8">WOW_FAIL_FAIL_NOACCESS</a>                       = 0x0D,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea664860e55648321e7ef00ffd2b26013a">WOW_SUCCESS_SURVEY</a>                           = 0x0E,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea5e8d5fb949ecfd0cafdc81cee3b7f81d">WOW_FAIL_PARENTCONTROL</a>                       = 0x0F,</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea18dcd4a3797de3f107178a0a6d6389b3">WOW_FAIL_LOCKED_ENFORCED</a>                     = 0x10,</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea22f7a1ff157487225ffc1261a977a3a6">WOW_FAIL_TRIAL_ENDED</a>                         = 0x11,</div>
+<div class="line"><span class="lineno">   41</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea8ed1410eefb917a04764590ea82b447c">WOW_FAIL_USE_BATTLENET</a>                       = 0x12,</div>
+<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea6a965940cfced1a61d60b74e87f083c3">WOW_FAIL_ANTI_INDULGENCE</a>                     = 0x13,</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaaa299fabdc18e5c6c89cf53c18f039b9">WOW_FAIL_EXPIRED</a>                             = 0x14,</div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea3fc06700ec90ca46aa67b5b0d5facfdf">WOW_FAIL_NO_GAME_ACCOUNT</a>                     = 0x15,</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea38ff8e9b9d3dee3d43ab419735a83a05">WOW_FAIL_CHARGEBACK</a>                          = 0x16,</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa30377fa80b0edb3b9826f7294c009d9">WOW_FAIL_INTERNET_GAME_ROOM_WITHOUT_BNET</a>     = 0x17,</div>
+<div class="line"><span class="lineno">   47</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea3cb53338783b02f6f4adbd6d4cf8de55">WOW_FAIL_GAME_ACCOUNT_LOCKED</a>                 = 0x18,</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa49aaf129ee38c581c43adac5e0dc47e">WOW_FAIL_UNLOCKABLE_LOCK</a>                     = 0x19,</div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa57c56a0afc1fe774f661feddaaa1739">WOW_FAIL_CONVERSION_REQUIRED</a>                 = 0x20,</div>
+<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea45adfe6f21bb136d789120fb4ade5d65">WOW_FAIL_DISCONNECTED</a>                        = 0xFF</div>
 <div class="line"><span class="lineno">   51</span>};</div>
-<div class="ttc" id="aa00893_html_a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c"><div class="ttname"><a href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa0af3aaacab516cfb17149875844cfd1c">SPELL_SCRIPT_STATE_NONE</a></div><div class="ttdeci">@ SPELL_SCRIPT_STATE_NONE</div><div class="ttdef"><b>Definition:</b> SpellScript.h:47</div></div>
-<div class="ttc" id="aa00893_html_a34a30288cb2dc9cf4c558b61eef526ffa10ff698fcd9cd1e8d81871901e427b6b"><div class="ttname"><a href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa10ff698fcd9cd1e8d81871901e427b6b">SPELL_SCRIPT_STATE_LOADING</a></div><div class="ttdeci">@ SPELL_SCRIPT_STATE_LOADING</div><div class="ttdef"><b>Definition:</b> SpellScript.h:49</div></div>
-<div class="ttc" id="aa00893_html_a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036"><div class="ttname"><a href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3617846a2487234e3dcfd0db94991036">SPELL_SCRIPT_STATE_UNLOADING</a></div><div class="ttdeci">@ SPELL_SCRIPT_STATE_UNLOADING</div><div class="ttdef"><b>Definition:</b> SpellScript.h:50</div></div>
-<div class="ttc" id="aa00893_html_a34a30288cb2dc9cf4c558b61eef526ffa3b2b2277b8f41cba6c2bf7d969c0495d"><div class="ttname"><a href="../../dc/d2c/a00893.html#a34a30288cb2dc9cf4c558b61eef526ffa3b2b2277b8f41cba6c2bf7d969c0495d">SPELL_SCRIPT_STATE_REGISTRATION</a></div><div class="ttdeci">@ SPELL_SCRIPT_STATE_REGISTRATION</div><div class="ttdef"><b>Definition:</b> SpellScript.h:48</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea17cfb08be7c0da21b3a4ec0fb76ed688"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea17cfb08be7c0da21b3a4ec0fb76ed688">WOW_SUCCESS</a></div><div class="ttdeci">@ WOW_SUCCESS</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:25</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea18dcd4a3797de3f107178a0a6d6389b3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea18dcd4a3797de3f107178a0a6d6389b3">WOW_FAIL_LOCKED_ENFORCED</a></div><div class="ttdeci">@ WOW_FAIL_LOCKED_ENFORCED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:39</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea22f7a1ff157487225ffc1261a977a3a6"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea22f7a1ff157487225ffc1261a977a3a6">WOW_FAIL_TRIAL_ENDED</a></div><div class="ttdeci">@ WOW_FAIL_TRIAL_ENDED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:40</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea2686cc24f58e96f7956d5d6ef9f18e04"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea2686cc24f58e96f7956d5d6ef9f18e04">WOW_FAIL_SUSPENDED</a></div><div class="ttdeci">@ WOW_FAIL_SUSPENDED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:35</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea38ff8e9b9d3dee3d43ab419735a83a05"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea38ff8e9b9d3dee3d43ab419735a83a05">WOW_FAIL_CHARGEBACK</a></div><div class="ttdeci">@ WOW_FAIL_CHARGEBACK</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:45</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea3cb53338783b02f6f4adbd6d4cf8de55"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea3cb53338783b02f6f4adbd6d4cf8de55">WOW_FAIL_GAME_ACCOUNT_LOCKED</a></div><div class="ttdeci">@ WOW_FAIL_GAME_ACCOUNT_LOCKED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:47</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea3fc06700ec90ca46aa67b5b0d5facfdf"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea3fc06700ec90ca46aa67b5b0d5facfdf">WOW_FAIL_NO_GAME_ACCOUNT</a></div><div class="ttdeci">@ WOW_FAIL_NO_GAME_ACCOUNT</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:44</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea435627e6ceddf5214798b0ffee9379f3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea435627e6ceddf5214798b0ffee9379f3">WOW_FAIL_INCORRECT_PASSWORD</a></div><div class="ttdeci">@ WOW_FAIL_INCORRECT_PASSWORD</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:28</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea45adfe6f21bb136d789120fb4ade5d65"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea45adfe6f21bb136d789120fb4ade5d65">WOW_FAIL_DISCONNECTED</a></div><div class="ttdeci">@ WOW_FAIL_DISCONNECTED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:50</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea4614f07045c585583364e857c3421114"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea4614f07045c585583364e857c3421114">WOW_FAIL_UNKNOWN_ACCOUNT</a></div><div class="ttdeci">@ WOW_FAIL_UNKNOWN_ACCOUNT</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:27</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea550e2d0697129df245f04a9c28454630"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea550e2d0697129df245f04a9c28454630">WOW_FAIL_BANNED</a></div><div class="ttdeci">@ WOW_FAIL_BANNED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:26</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea5e8d5fb949ecfd0cafdc81cee3b7f81d"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea5e8d5fb949ecfd0cafdc81cee3b7f81d">WOW_FAIL_PARENTCONTROL</a></div><div class="ttdeci">@ WOW_FAIL_PARENTCONTROL</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:38</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea664860e55648321e7ef00ffd2b26013a"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea664860e55648321e7ef00ffd2b26013a">WOW_SUCCESS_SURVEY</a></div><div class="ttdeci">@ WOW_SUCCESS_SURVEY</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:37</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea6a965940cfced1a61d60b74e87f083c3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea6a965940cfced1a61d60b74e87f083c3">WOW_FAIL_ANTI_INDULGENCE</a></div><div class="ttdeci">@ WOW_FAIL_ANTI_INDULGENCE</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:42</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea6ff71ce07c1a0c0d5321d82cd9803aae"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea6ff71ce07c1a0c0d5321d82cd9803aae">WOW_FAIL_VERSION_UPDATE</a></div><div class="ttdeci">@ WOW_FAIL_VERSION_UPDATE</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:33</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea71848ab60dcf958e95af1caaa1060a5c"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea71848ab60dcf958e95af1caaa1060a5c">WOW_FAIL_ALREADY_ONLINE</a></div><div class="ttdeci">@ WOW_FAIL_ALREADY_ONLINE</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:29</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea7335fc931139834357fb93d3fdde0ee8"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea7335fc931139834357fb93d3fdde0ee8">WOW_FAIL_FAIL_NOACCESS</a></div><div class="ttdeci">@ WOW_FAIL_FAIL_NOACCESS</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:36</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea8a6d51e1086aa22c9409807b01e8db96"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea8a6d51e1086aa22c9409807b01e8db96">WOW_FAIL_DB_BUSY</a></div><div class="ttdeci">@ WOW_FAIL_DB_BUSY</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:31</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fcea8ed1410eefb917a04764590ea82b447c"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fcea8ed1410eefb917a04764590ea82b447c">WOW_FAIL_USE_BATTLENET</a></div><div class="ttdeci">@ WOW_FAIL_USE_BATTLENET</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:41</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceaa30377fa80b0edb3b9826f7294c009d9"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa30377fa80b0edb3b9826f7294c009d9">WOW_FAIL_INTERNET_GAME_ROOM_WITHOUT_BNET</a></div><div class="ttdeci">@ WOW_FAIL_INTERNET_GAME_ROOM_WITHOUT_BNET</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:46</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceaa49aaf129ee38c581c43adac5e0dc47e"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa49aaf129ee38c581c43adac5e0dc47e">WOW_FAIL_UNLOCKABLE_LOCK</a></div><div class="ttdeci">@ WOW_FAIL_UNLOCKABLE_LOCK</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:48</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceaa57c56a0afc1fe774f661feddaaa1739"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaa57c56a0afc1fe774f661feddaaa1739">WOW_FAIL_CONVERSION_REQUIRED</a></div><div class="ttdeci">@ WOW_FAIL_CONVERSION_REQUIRED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:49</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceaaa299fabdc18e5c6c89cf53c18f039b9"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaaa299fabdc18e5c6c89cf53c18f039b9">WOW_FAIL_EXPIRED</a></div><div class="ttdeci">@ WOW_FAIL_EXPIRED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:43</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceac6b47ed0785815782ffcaa9ddcc61f34"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceac6b47ed0785815782ffcaa9ddcc61f34">WOW_FAIL_NO_TIME</a></div><div class="ttdeci">@ WOW_FAIL_NO_TIME</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:30</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceae2aacd0fb4634fa66489baa619e4955d"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceae2aacd0fb4634fa66489baa619e4955d">WOW_FAIL_INVALID_SERVER</a></div><div class="ttdeci">@ WOW_FAIL_INVALID_SERVER</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:34</div></div>
+<div class="ttc" id="aa00893_html_a87ba9bd5edfd749f4729620dbadd5fceaf7e9abc937534a7f909fcb07b744942d"><div class="ttname"><a href="../../dc/d2c/a00893.html#a87ba9bd5edfd749f4729620dbadd5fceaf7e9abc937534a7f909fcb07b744942d">WOW_FAIL_VERSION_INVALID</a></div><div class="ttdeci">@ WOW_FAIL_VERSION_INVALID</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:32</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aa4677c9d14c49d7eb90bf81f278756e2" name="aa4677c9d14c49d7eb90bf81f278756e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4677c9d14c49d7eb90bf81f278756e2">&#9670;&#160;</a></span>ExpansionFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2">ExpansionFlags</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa4677c9d14c49d7eb90bf81f278756e2ac848c9323f3ff5625ac2122c586c09bb" name="aa4677c9d14c49d7eb90bf81f278756e2ac848c9323f3ff5625ac2122c586c09bb"></a>POST_BC_EXP_FLAG&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa4677c9d14c49d7eb90bf81f278756e2aeee886490e199b04b3ef987de2fefb64" name="aa4677c9d14c49d7eb90bf81f278756e2aeee886490e199b04b3ef987de2fefb64"></a>PRE_BC_EXP_FLAG&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa4677c9d14c49d7eb90bf81f278756e2ad8e812d2ea9331912047df7fce86831d" name="aa4677c9d14c49d7eb90bf81f278756e2ad8e812d2ea9331912047df7fce86831d"></a>NO_VALID_EXP_FLAG&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   75</span>{</div>
+<div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2ac848c9323f3ff5625ac2122c586c09bb">POST_BC_EXP_FLAG</a>                            = 0x2,</div>
+<div class="line"><span class="lineno">   77</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2aeee886490e199b04b3ef987de2fefb64">PRE_BC_EXP_FLAG</a>                             = 0x1,</div>
+<div class="line"><span class="lineno">   78</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2ad8e812d2ea9331912047df7fce86831d">NO_VALID_EXP_FLAG</a>                           = 0x0</div>
+<div class="line"><span class="lineno">   79</span>};</div>
+<div class="ttc" id="aa00893_html_aa4677c9d14c49d7eb90bf81f278756e2ac848c9323f3ff5625ac2122c586c09bb"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2ac848c9323f3ff5625ac2122c586c09bb">POST_BC_EXP_FLAG</a></div><div class="ttdeci">@ POST_BC_EXP_FLAG</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:76</div></div>
+<div class="ttc" id="aa00893_html_aa4677c9d14c49d7eb90bf81f278756e2ad8e812d2ea9331912047df7fce86831d"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2ad8e812d2ea9331912047df7fce86831d">NO_VALID_EXP_FLAG</a></div><div class="ttdeci">@ NO_VALID_EXP_FLAG</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:78</div></div>
+<div class="ttc" id="aa00893_html_aa4677c9d14c49d7eb90bf81f278756e2aeee886490e199b04b3ef987de2fefb64"><div class="ttname"><a href="../../dc/d2c/a00893.html#aa4677c9d14c49d7eb90bf81f278756e2aeee886490e199b04b3ef987de2fefb64">PRE_BC_EXP_FLAG</a></div><div class="ttdeci">@ PRE_BC_EXP_FLAG</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:77</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a3b6904b8a00ed8f7a67396dee6e9aef5" name="a3b6904b8a00ed8f7a67396dee6e9aef5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b6904b8a00ed8f7a67396dee6e9aef5">&#9670;&#160;</a></span>LoginResult</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5">LoginResult</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a9da8cbfbe2c1a4f3ebd3d44a961adabb" name="a3b6904b8a00ed8f7a67396dee6e9aef5a9da8cbfbe2c1a4f3ebd3d44a961adabb"></a>LOGIN_OK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5ad57e6995e0b5105bfeb9bde15ed0a7a0" name="a3b6904b8a00ed8f7a67396dee6e9aef5ad57e6995e0b5105bfeb9bde15ed0a7a0"></a>LOGIN_FAILED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a501cd3d3224142afdb0ddd84933f7b56" name="a3b6904b8a00ed8f7a67396dee6e9aef5a501cd3d3224142afdb0ddd84933f7b56"></a>LOGIN_FAILED2&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5abd5993385d5cc24dd420523a27166005" name="a3b6904b8a00ed8f7a67396dee6e9aef5abd5993385d5cc24dd420523a27166005"></a>LOGIN_BANNED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a09d810ee618be6b94e3f65997504e6b3" name="a3b6904b8a00ed8f7a67396dee6e9aef5a09d810ee618be6b94e3f65997504e6b3"></a>LOGIN_UNKNOWN_ACCOUNT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a9cd182cb4b751e7fb72928ec376b15bc" name="a3b6904b8a00ed8f7a67396dee6e9aef5a9cd182cb4b751e7fb72928ec376b15bc"></a>LOGIN_UNKNOWN_ACCOUNT3&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a9a53be7e776883d12703dcbb4ed651e5" name="a3b6904b8a00ed8f7a67396dee6e9aef5a9a53be7e776883d12703dcbb4ed651e5"></a>LOGIN_ALREADYONLINE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a2ce8ce1e836148b73775ad265ab0f342" name="a3b6904b8a00ed8f7a67396dee6e9aef5a2ce8ce1e836148b73775ad265ab0f342"></a>LOGIN_NOTIME&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5af4f0024867276f532e675c24aadcfce8" name="a3b6904b8a00ed8f7a67396dee6e9aef5af4f0024867276f532e675c24aadcfce8"></a>LOGIN_DBBUSY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5ae585e165f05e752918e316544b78a91c" name="a3b6904b8a00ed8f7a67396dee6e9aef5ae585e165f05e752918e316544b78a91c"></a>LOGIN_BADVERSION&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a37d9b65d118199e570e0dbfc227bd309" name="a3b6904b8a00ed8f7a67396dee6e9aef5a37d9b65d118199e570e0dbfc227bd309"></a>LOGIN_DOWNLOAD_FILE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5af97075f074e84f11375e22e912235aa3" name="a3b6904b8a00ed8f7a67396dee6e9aef5af97075f074e84f11375e22e912235aa3"></a>LOGIN_FAILED3&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a401d988d19cea26726562ab92417060b" name="a3b6904b8a00ed8f7a67396dee6e9aef5a401d988d19cea26726562ab92417060b"></a>LOGIN_SUSPENDED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a09338db3247d56c3cc7e41d4de1ed06e" name="a3b6904b8a00ed8f7a67396dee6e9aef5a09338db3247d56c3cc7e41d4de1ed06e"></a>LOGIN_FAILED4&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a1bbff3f5057ee056e293eb7ca46968ae" name="a3b6904b8a00ed8f7a67396dee6e9aef5a1bbff3f5057ee056e293eb7ca46968ae"></a>LOGIN_CONNECTED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5afcb2d09c101442419ef3262095e9b860" name="a3b6904b8a00ed8f7a67396dee6e9aef5afcb2d09c101442419ef3262095e9b860"></a>LOGIN_PARENTALCONTROL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3b6904b8a00ed8f7a67396dee6e9aef5a683788d94491faa7b0ce45a64e0a2c02" name="a3b6904b8a00ed8f7a67396dee6e9aef5a683788d94491faa7b0ce45a64e0a2c02"></a>LOGIN_LOCKED_ENFORCED&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>{</div>
+<div class="line"><span class="lineno">   55</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9da8cbfbe2c1a4f3ebd3d44a961adabb">LOGIN_OK</a>                                     = 0x00,</div>
+<div class="line"><span class="lineno">   56</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5ad57e6995e0b5105bfeb9bde15ed0a7a0">LOGIN_FAILED</a>                                 = 0x01,</div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a501cd3d3224142afdb0ddd84933f7b56">LOGIN_FAILED2</a>                                = 0x02,</div>
+<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5abd5993385d5cc24dd420523a27166005">LOGIN_BANNED</a>                                 = 0x03,</div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a09d810ee618be6b94e3f65997504e6b3">LOGIN_UNKNOWN_ACCOUNT</a>                        = 0x04,</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9cd182cb4b751e7fb72928ec376b15bc">LOGIN_UNKNOWN_ACCOUNT3</a>                       = 0x05,</div>
+<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9a53be7e776883d12703dcbb4ed651e5">LOGIN_ALREADYONLINE</a>                          = 0x06,</div>
+<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a2ce8ce1e836148b73775ad265ab0f342">LOGIN_NOTIME</a>                                 = 0x07,</div>
+<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5af4f0024867276f532e675c24aadcfce8">LOGIN_DBBUSY</a>                                 = 0x08,</div>
+<div class="line"><span class="lineno">   64</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5ae585e165f05e752918e316544b78a91c">LOGIN_BADVERSION</a>                             = 0x09,</div>
+<div class="line"><span class="lineno">   65</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a37d9b65d118199e570e0dbfc227bd309">LOGIN_DOWNLOAD_FILE</a>                          = 0x0A,</div>
+<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5af97075f074e84f11375e22e912235aa3">LOGIN_FAILED3</a>                                = 0x0B,</div>
+<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a401d988d19cea26726562ab92417060b">LOGIN_SUSPENDED</a>                              = 0x0C,</div>
+<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a09338db3247d56c3cc7e41d4de1ed06e">LOGIN_FAILED4</a>                                = 0x0D,</div>
+<div class="line"><span class="lineno">   69</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a1bbff3f5057ee056e293eb7ca46968ae">LOGIN_CONNECTED</a>                              = 0x0E,</div>
+<div class="line"><span class="lineno">   70</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5afcb2d09c101442419ef3262095e9b860">LOGIN_PARENTALCONTROL</a>                        = 0x0F,</div>
+<div class="line"><span class="lineno">   71</span>    <a class="code hl_enumvalue" href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a683788d94491faa7b0ce45a64e0a2c02">LOGIN_LOCKED_ENFORCED</a>                        = 0x10</div>
+<div class="line"><span class="lineno">   72</span>};</div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a09338db3247d56c3cc7e41d4de1ed06e"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a09338db3247d56c3cc7e41d4de1ed06e">LOGIN_FAILED4</a></div><div class="ttdeci">@ LOGIN_FAILED4</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:68</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a09d810ee618be6b94e3f65997504e6b3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a09d810ee618be6b94e3f65997504e6b3">LOGIN_UNKNOWN_ACCOUNT</a></div><div class="ttdeci">@ LOGIN_UNKNOWN_ACCOUNT</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:59</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a1bbff3f5057ee056e293eb7ca46968ae"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a1bbff3f5057ee056e293eb7ca46968ae">LOGIN_CONNECTED</a></div><div class="ttdeci">@ LOGIN_CONNECTED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:69</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a2ce8ce1e836148b73775ad265ab0f342"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a2ce8ce1e836148b73775ad265ab0f342">LOGIN_NOTIME</a></div><div class="ttdeci">@ LOGIN_NOTIME</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:62</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a37d9b65d118199e570e0dbfc227bd309"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a37d9b65d118199e570e0dbfc227bd309">LOGIN_DOWNLOAD_FILE</a></div><div class="ttdeci">@ LOGIN_DOWNLOAD_FILE</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:65</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a401d988d19cea26726562ab92417060b"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a401d988d19cea26726562ab92417060b">LOGIN_SUSPENDED</a></div><div class="ttdeci">@ LOGIN_SUSPENDED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:67</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a501cd3d3224142afdb0ddd84933f7b56"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a501cd3d3224142afdb0ddd84933f7b56">LOGIN_FAILED2</a></div><div class="ttdeci">@ LOGIN_FAILED2</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:57</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a683788d94491faa7b0ce45a64e0a2c02"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a683788d94491faa7b0ce45a64e0a2c02">LOGIN_LOCKED_ENFORCED</a></div><div class="ttdeci">@ LOGIN_LOCKED_ENFORCED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:71</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a9a53be7e776883d12703dcbb4ed651e5"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9a53be7e776883d12703dcbb4ed651e5">LOGIN_ALREADYONLINE</a></div><div class="ttdeci">@ LOGIN_ALREADYONLINE</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:61</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a9cd182cb4b751e7fb72928ec376b15bc"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9cd182cb4b751e7fb72928ec376b15bc">LOGIN_UNKNOWN_ACCOUNT3</a></div><div class="ttdeci">@ LOGIN_UNKNOWN_ACCOUNT3</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:60</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5a9da8cbfbe2c1a4f3ebd3d44a961adabb"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5a9da8cbfbe2c1a4f3ebd3d44a961adabb">LOGIN_OK</a></div><div class="ttdeci">@ LOGIN_OK</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:55</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5abd5993385d5cc24dd420523a27166005"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5abd5993385d5cc24dd420523a27166005">LOGIN_BANNED</a></div><div class="ttdeci">@ LOGIN_BANNED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:58</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5ad57e6995e0b5105bfeb9bde15ed0a7a0"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5ad57e6995e0b5105bfeb9bde15ed0a7a0">LOGIN_FAILED</a></div><div class="ttdeci">@ LOGIN_FAILED</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:56</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5ae585e165f05e752918e316544b78a91c"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5ae585e165f05e752918e316544b78a91c">LOGIN_BADVERSION</a></div><div class="ttdeci">@ LOGIN_BADVERSION</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:64</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5af4f0024867276f532e675c24aadcfce8"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5af4f0024867276f532e675c24aadcfce8">LOGIN_DBBUSY</a></div><div class="ttdeci">@ LOGIN_DBBUSY</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:63</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5af97075f074e84f11375e22e912235aa3"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5af97075f074e84f11375e22e912235aa3">LOGIN_FAILED3</a></div><div class="ttdeci">@ LOGIN_FAILED3</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:66</div></div>
+<div class="ttc" id="aa00893_html_a3b6904b8a00ed8f7a67396dee6e9aef5afcb2d09c101442419ef3262095e9b860"><div class="ttname"><a href="../../dc/d2c/a00893.html#a3b6904b8a00ed8f7a67396dee6e9aef5afcb2d09c101442419ef3262095e9b860">LOGIN_PARENTALCONTROL</a></div><div class="ttdeci">@ LOGIN_PARENTALCONTROL</div><div class="ttdef"><b>Definition:</b> AuthCodes.h:70</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1540,8 +431,8 @@ Enumerations</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_355661791026b33f9301c754e4db8b50.html">game</a></li><li class="navelem"><a class="el" href="../../dir_ef7aca743453a8310aabb86ba904b3f6.html">Spells</a></li><li class="navelem"><a class="el" href="../../dc/d2c/a00893.html">SpellScript.h</a></li>
-    <li class="footer">Generated on Tue Nov 24 2026 04:57:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+    <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c8498b4bff487486cc5ffdac4c412cf7.html">apps</a></li><li class="navelem"><a class="el" href="../../dir_5048a8ff141d56662c703e95f88ef858.html">authserver</a></li><li class="navelem"><a class="el" href="../../dir_9cb3b0d623cd4274c7a9c8ac2a66c533.html">Authentication</a></li><li class="navelem"><a class="el" href="../../dc/d2c/a00893.html">AuthCodes.h</a></li>
+    <li class="footer">Generated on Tue Dec 1 2026 09:32:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
   </ul>
 </div>
 </body>

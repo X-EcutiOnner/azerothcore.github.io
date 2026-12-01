@@ -9,6 +9,7 @@ var namespacemembers_eval =
     [ "m", "namespacemembers_eval_m.html", null ],
     [ "p", "namespacemembers_eval_p.html", null ],
     [ "r", "namespacemembers_eval_r.html", null ],
+    [ "s", "namespacemembers_eval_s.html", null ],
     [ "t", "namespacemembers_eval_t.html", null ],
     [ "v", "namespacemembers_eval_v.html", null ]
 ];

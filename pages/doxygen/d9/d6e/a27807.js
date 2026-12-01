@@ -1,6 +1,7 @@
 var a27807 =
 [
-    [ "PeriodicTick", "d9/d6e/a27807.html#a14e79a7bb4a5b11ddc74ab366e79a907", null ],
-    [ "PrepareAuraScript", "d9/d6e/a27807.html#a0448cdf379053396f8649946e52ce690", null ],
-    [ "Register", "d9/d6e/a27807.html#a2dab21ddb3c33341d560643d27042402", null ]
+    [ "HandleProc", "d9/d6e/a27807.html#a46726e3e05e386892ea86d74d161e8d0", null ],
+    [ "PrepareAuraScript", "d9/d6e/a27807.html#acda7b1b6e91a433b72c2a5dd0e165685", null ],
+    [ "Register", "d9/d6e/a27807.html#a33cd336a6ca68e66e6046cfdac776fee", null ],
+    [ "Validate", "d9/d6e/a27807.html#a5f2c7d754a37e6ae02d4aaec758841e5", null ]
 ];

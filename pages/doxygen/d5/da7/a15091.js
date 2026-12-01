@@ -1,7 +1,6 @@
 var a15091 =
 [
-    [ "HandleEffectApply", "d5/da7/a15091.html#a404f2134734e1d21201033b3f26e611e", null ],
-    [ "HandleEffectPeriodic", "d5/da7/a15091.html#a8ce6799e01cf8b7849386fbdd2edddb8", null ],
-    [ "PrepareAuraScript", "d5/da7/a15091.html#a1707f92d77a3ed7beefd499adc7f4a95", null ],
-    [ "Register", "d5/da7/a15091.html#ad239472c15ca0c73b053d112f538ecff", null ]
+    [ "npc_soh_fire_trigger", "d5/da7/a15091.html#a8bddde264f4848c9a8ed83dcad190223", null ],
+    [ "Reset", "d5/da7/a15091.html#acbec442907a8b40ae04496c53f210aa2", null ],
+    [ "SpellHit", "d5/da7/a15091.html#a6b96cc998d38c9fbf0ce93e0529c0f4c", null ]
 ];

@@ -1,9 +1,5 @@
 var a08427 =
 [
-    [ "cancelTime", "db/dec/a08427.html#ac1d5edf075556c488aff36799ee6cb96", null ],
-    [ "dungeons", "db/dec/a08427.html#a1e6c1deaf47dc835bbab7a1741a57fe2", null ],
-    [ "leader", "db/dec/a08427.html#ad92b0bd391dae5f934b7d6f8a39351d8", null ],
-    [ "rDungeonId", "db/dec/a08427.html#af07fdfed0b56211af723db06959013f6", null ],
-    [ "roles", "db/dec/a08427.html#a3759dc8140194b09be842365dc0053d7", null ],
-    [ "state", "db/dec/a08427.html#aa70ef2d83084359af7bcc9e2de60ce77", null ]
+    [ "flags", "db/dec/a08427.html#ac55cea8114883b0000fb9fd195910f65", null ],
+    [ "params", "db/dec/a08427.html#a5426d7accbe5734016fed99e632ea313", null ]
 ];

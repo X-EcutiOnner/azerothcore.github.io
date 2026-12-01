@@ -1,12 +1,7 @@
 var a13783 =
 [
-    [ "boss_sacrolash", "d3/d33/a13783.html#a6e251340b2ba8a8300611cf229b93095", null ],
-    [ "CheckInRoom", "d3/d33/a13783.html#ae650b6019d2f9191e1b532176159804d", null ],
-    [ "DoAction", "d3/d33/a13783.html#adbcbd24a90549978032d31d1beeaa4e6", null ],
-    [ "JustDied", "d3/d33/a13783.html#a17c995220572cf803c36470ca80840e2", null ],
-    [ "JustEngagedWith", "d3/d33/a13783.html#a822576bf8588d4e45f1532e1980cc7c7", null ],
-    [ "JustSummoned", "d3/d33/a13783.html#a94214bc45414f61ff53102d6136b7b5c", null ],
-    [ "KilledUnit", "d3/d33/a13783.html#a4d99da498db0e5a60c7c25fcb91e5270", null ],
-    [ "Reset", "d3/d33/a13783.html#aa3128dae87d181e7ab93cf3a13723982", null ],
-    [ "_isSisterDead", "d3/d33/a13783.html#a248d37df91c82069321fc5ea8b1e885d", null ]
+    [ "HandleScript", "d3/d33/a13783.html#acbff60b24bd0239880378b48cb97b6a4", null ],
+    [ "PrepareSpellScript", "d3/d33/a13783.html#a2f72b76ced4443a8eb1dfcf7bf6a4ac5", null ],
+    [ "Register", "d3/d33/a13783.html#a132d35555f1d589caa65ecd3728976d5", null ],
+    [ "Validate", "d3/d33/a13783.html#a503ce41357f8195837c9b14f2468fb5b", null ]
 ];

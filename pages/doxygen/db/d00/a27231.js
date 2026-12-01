@@ -1,6 +1,8 @@
 var a27231 =
 [
-    [ "CheckRequirement", "db/d00/a27231.html#acaae3858de4d56028e3cb4581a57450c", null ],
-    [ "PrepareSpellScript", "db/d00/a27231.html#aa1013bb1b09aae7b691b6325c8e7a405", null ],
-    [ "Register", "db/d00/a27231.html#aa490168c69f9ba5c12db3171516dd8ac", null ]
+    [ "CheckProc", "db/d00/a27231.html#ae73e9e1681eb191bb7e90a09c89b6c0d", null ],
+    [ "HandleProc", "db/d00/a27231.html#a3e6027433902a5f8b4955c766cca51b4", null ],
+    [ "PrepareAuraScript", "db/d00/a27231.html#a843b376abe1439d8431df9a70f40deb6", null ],
+    [ "Register", "db/d00/a27231.html#a0dcd926eaf184ad5758f833b1c185e33", null ],
+    [ "Validate", "db/d00/a27231.html#af13ff5845ea9121ceac37a4d93914f23", null ]
 ];

@@ -1,6 +1,6 @@
 var a23787 =
 [
-    [ "HandleScriptEffect", "da/d08/a23787.html#af0841e5c67c981b792a8d8f0d0d18edc", null ],
-    [ "PrepareSpellScript", "da/d08/a23787.html#a287bff28e57a86f0176921500de78fa9", null ],
-    [ "Register", "da/d08/a23787.html#ad5fb101794dfdef0c08551dd9397b965", null ]
+    [ "CalculateDamage", "da/d08/a23787.html#a170fb61e3a7358d42cc6506067fb978a", null ],
+    [ "PrepareSpellScript", "da/d08/a23787.html#a197fce87e22a3e4055cabbb925b13aa1", null ],
+    [ "Register", "da/d08/a23787.html#aac3c6a6b34af795cb08fc299e763f6a8", null ]
 ];

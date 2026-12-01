@@ -1,6 +1,6 @@
 var a26115 =
 [
-    [ "CheckProc", "da/d4e/a26115.html#acac962ba1cb72615772fe8bc81d24f9d", null ],
-    [ "PrepareAuraScript", "da/d4e/a26115.html#aebe1c8083ba09c21125c47843b2949da", null ],
-    [ "Register", "da/d4e/a26115.html#adde6dada6b3012c2650ba9173c6616a0", null ]
+    [ "OnBaseRemove", "da/d4e/a26115.html#aa6d10399bba721ff7a3651508fcdf449", null ],
+    [ "PrepareAuraScript", "da/d4e/a26115.html#a34ad4890c7ce30427537e36980057e57", null ],
+    [ "Register", "da/d4e/a26115.html#a713e694cad6f1cf533d45f5d633da36e", null ]
 ];

@@ -1,9 +1,19 @@
 var a14831 =
 [
-    [ "npc_brew_bubble", "d0/db5/a14831.html#a188d1b68bb939d518e72e844e53e9a7d", null ],
-    [ "DoAction", "d0/db5/a14831.html#a7223d3397b32cf2969ea628c06ac2f19", null ],
-    [ "MoveInLineOfSight", "d0/db5/a14831.html#aea01d2c0f9ac883a8a8668164f16f932", null ],
-    [ "Reset", "d0/db5/a14831.html#aa3ab8e07323b47751f72c5ebab24a1bb", null ],
-    [ "UpdateAI", "d0/db5/a14831.html#a25018deaa206620f6e98ba722f689b8d", null ],
-    [ "timer", "d0/db5/a14831.html#a4bee73add756ba4b3137818b2dacd27f", null ]
+    [ "boss_thekal", "d0/db5/a14831.html#a91e8fd9ba169d5096fd06471f8bd16e9", null ],
+    [ "CheckPhaseTransition", "d0/db5/a14831.html#a95aeb81565f5863eec67106ae1118ac4", null ],
+    [ "DamageTaken", "d0/db5/a14831.html#a98be9a4d815f6fdc01acbfaa916b721c", null ],
+    [ "DoAction", "d0/db5/a14831.html#aa3d81738fbb42d5575dd8e5b30d84563", null ],
+    [ "Initialize", "d0/db5/a14831.html#aec365f330eed69513e988f895ec780e7", null ],
+    [ "JustDied", "d0/db5/a14831.html#a79bc19df134cbeb17f0941865461bd0d", null ],
+    [ "JustEngagedWith", "d0/db5/a14831.html#a41f62cb8f99c0f21e900655f01dc0ac2", null ],
+    [ "Reset", "d0/db5/a14831.html#a684bf1fc087970a41cf79959ba57b31b", null ],
+    [ "ReviveZealot", "d0/db5/a14831.html#aab84b3390cf8cc95dc8a2067ed38b4ab", null ],
+    [ "SetData", "d0/db5/a14831.html#a586805c5f8d20a35055cf12a3c9f673f", null ],
+    [ "UpdateAI", "d0/db5/a14831.html#a4b5e7dae10900a197d047b6ea32c33ed", null ],
+    [ "UpdateZealotStatus", "d0/db5/a14831.html#ac69068240dfc1ecf30f37e36c3e51353", null ],
+    [ "_enraged", "d0/db5/a14831.html#aba5ac2c4cdac1d4a0e37e9d6cd3b1422", null ],
+    [ "_lorkhanDied", "d0/db5/a14831.html#a0f84ad2f224fe29fc4ddde3258200e10", null ],
+    [ "_wasDead", "d0/db5/a14831.html#aec4eea1f0d8ebffb1bbc2646e986f300", null ],
+    [ "_zathDied", "d0/db5/a14831.html#ae3df1561ee3dcb3887f6e646b6277b29", null ]
 ];

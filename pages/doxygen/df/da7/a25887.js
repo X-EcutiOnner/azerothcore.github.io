@@ -1,8 +1,7 @@
 var a25887 =
 [
-    [ "HandleFinish", "df/da7/a25887.html#aac1981a16cbb61bfaf20c865bcfaf6a8", null ],
-    [ "PrepareSpellScript", "df/da7/a25887.html#a73865997890d4f58cc09d54c2c4e5243", null ],
-    [ "Register", "df/da7/a25887.html#a106cf5d53956b66f8f548caceda41dc8", null ],
-    [ "SelectTarget", "df/da7/a25887.html#ab33513df20e942ba354932df5082efa8", null ],
-    [ "_target", "df/da7/a25887.html#af25d11fc93423ee6e1678ebb5dcf1276", null ]
+    [ "HandleProc", "df/da7/a25887.html#a107d4e1650c6044b60ab711b01c607f6", null ],
+    [ "PrepareAuraScript", "df/da7/a25887.html#ad14fb132bbbcb7d378521530372a5a7c", null ],
+    [ "Register", "df/da7/a25887.html#ad49679e2b6966ddcd70bb48c44927bad", null ],
+    [ "Validate", "df/da7/a25887.html#adfd2e27d6f40356bfacf7cad424e7e4d", null ]
 ];

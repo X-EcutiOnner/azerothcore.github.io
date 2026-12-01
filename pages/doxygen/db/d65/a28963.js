@@ -1,6 +1,8 @@
 var a28963 =
 [
-    [ "ID", "db/d65/a28963.html#a7d40e334785d96a2e57d28f87a59778a", null ],
-    [ "maxCount", "db/d65/a28963.html#a5edc6442e026b12dae654fa86440a11a", null ],
-    [ "mode", "db/d65/a28963.html#a76553ecf9f880a5e5967f818123742fd", null ]
+    [ "npc_cultist_engineer", "db/d65/a28963.html#a02675a96d20902d147b0370fa1715d81", null ],
+    [ "JustDied", "db/d65/a28963.html#a4b4d561f827553998caa204e0e1b9e54", null ],
+    [ "Reset", "db/d65/a28963.html#a6f84d224a959c06fbb7a48197dd4cbdd", null ],
+    [ "sGossipSelect", "db/d65/a28963.html#ab26d124cbfdc4d649fef6058e9637845", null ],
+    [ "UpdateAI", "db/d65/a28963.html#a47b1b08959b8cd02ba92fcf3a55e32d2", null ]
 ];

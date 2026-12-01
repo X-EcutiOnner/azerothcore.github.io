@@ -1,8 +1,6 @@
 var a24135 =
 [
-    [ "instance_mechanar_InstanceMapScript", "dc/d16/a24135.html#a728d427162c0f56e7d229c55ff88bfbd", null ],
-    [ "OnCreatureCreate", "dc/d16/a24135.html#aa0c6a84a6ace9299b18f0cc54263b398", null ],
-    [ "OnGameObjectCreate", "dc/d16/a24135.html#a236a8c67ca57ffc7d2161c00e8acbd64", null ],
-    [ "OnGameObjectRemove", "dc/d16/a24135.html#ac79c4f1dad7f2caf1278e242ec8fadc9", null ],
-    [ "_pathaleonGUID", "dc/d16/a24135.html#aaf5c80af5ba2ba46b3c53ccffaaa1d3b", null ]
+    [ "npc_capernian", "dc/d16/a24135.html#a0acb568664c777797eeb7104f454699d", null ],
+    [ "AttackStart", "dc/d16/a24135.html#a81e89eacbae30a1229fda5e9fe924e2b", null ],
+    [ "ScheduleEvents", "dc/d16/a24135.html#a6bd26f5584a1c960b84b574abd723ad1", null ]
 ];

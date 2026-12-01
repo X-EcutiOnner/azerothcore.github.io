@@ -1,6 +1,10 @@
 var a12107 =
 [
-    [ "CastHandler", "da/d2e/a12107.html#aad22cf4791a20b9cb6704712ec3d9339", null ],
-    [ "Call", "da/d2e/a12107.html#afdbd455bd010bd93e84c334fe3987bf1", null ],
-    [ "pCastHandlerScript", "da/d2e/a12107.html#a091c494c18bc81968a386bc5f2565905", null ]
+    [ "ApplyHarmfulAuraImmuneMask", "da/d2e/a12107.html#afb005a71205a573357afae14481cf5a4", null ],
+    [ "AuraTypeImmune", "da/d2e/a12107.html#ad585a49cd0b72b84e2146b8d6acdb2fc", null ],
+    [ "DamageSchoolMask", "da/d2e/a12107.html#a0917b0bacb75c03a527e170ef08f0811", null ],
+    [ "DispelImmuneMask", "da/d2e/a12107.html#a142a794d2927b25592fece914f7a40fa", null ],
+    [ "MechanicImmuneMask", "da/d2e/a12107.html#ad001d68adbf9c985f26476dda31898ad", null ],
+    [ "SchoolImmuneMask", "da/d2e/a12107.html#a4b4b786ef6fe3bb4247eff61416d3400", null ],
+    [ "SpellEffectImmune", "da/d2e/a12107.html#afd9f307ea408ac6f88fae8bcde2f1ce7", null ]
 ];

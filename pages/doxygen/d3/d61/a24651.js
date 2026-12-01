@@ -1,6 +1,5 @@
 var a24651 =
 [
-    [ "PrepareSpellScript", "d3/d61/a24651.html#a2585b06bbebf291d170df58daf6fdd4e", null ],
-    [ "RecalculateDamage", "d3/d61/a24651.html#a1fe9f9d4892b0ca8cb6699b555fb9268", null ],
-    [ "Register", "d3/d61/a24651.html#a834484683d2d782b4f4c027091108172", null ]
+    [ "npc_pet_dk_dancing_rune_weapon", "d3/d61/a24651.html#ac838b907d56c97a911d7c7454c65e180", null ],
+    [ "InitializeAI", "d3/d61/a24651.html#aafeac4a22f366591d6d66b6150e099e2", null ]
 ];

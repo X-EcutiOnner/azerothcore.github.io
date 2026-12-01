@@ -1,7 +1,13 @@
 var a15883 =
 [
-    [ "npc_anubisath_warder", "d8/d7e/a15883.html#aebe14673e5c31000a9626e39d87c6775", null ],
-    [ "JustEngagedWith", "d8/d7e/a15883.html#a579318fa519eb669573b2cea78c2fee3", null ],
-    [ "Reset", "d8/d7e/a15883.html#aea0fac8f1eb28591b141ace55c49beeb", null ],
-    [ "UpdateAI", "d8/d7e/a15883.html#aba428f1f1a016191aa4f168c616c3a29", null ]
+    [ "npc_dirt_mound", "d8/d7e/a15883.html#add7daefa1c96fb9d843248f8ca4796f6", null ],
+    [ "ChaseNewTarget", "d8/d7e/a15883.html#a16656fb7ad8cda5916e8da0002cf0292", null ],
+    [ "EnterEvadeMode", "d8/d7e/a15883.html#ac5fdeea9dc5553b689d3a8a9b0b73d34", null ],
+    [ "JustEngagedWith", "d8/d7e/a15883.html#abf39fb8d63325eea7928b88b2b486ad2", null ],
+    [ "JustSummoned", "d8/d7e/a15883.html#a5da17256d0cd4f6cb0e1256afe4b6539", null ],
+    [ "Reset", "d8/d7e/a15883.html#ae1662eb73f21351e07d00a717421de68", null ],
+    [ "SetData", "d8/d7e/a15883.html#a4faa65dd3260104202e4bdd34bc0b67d", null ],
+    [ "UpdateAI", "d8/d7e/a15883.html#a88447191070cf8b84df96db565eef48d", null ],
+    [ "_instance", "d8/d7e/a15883.html#ac9f138567a4367aeb5d7b1f6caea90c6", null ],
+    [ "_ouroHealth", "d8/d7e/a15883.html#ac83391fa5069ae4574748f82d15e833d", null ]
 ];

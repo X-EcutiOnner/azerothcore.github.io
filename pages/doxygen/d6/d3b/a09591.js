@@ -1,5 +1,6 @@
 var a09591 =
 [
-    [ "asChar", "d6/d3b/a09591.html#a3c1546425a9287498d23753f51e27de2", null ],
-    [ "asUInt", "d6/d3b/a09591.html#a87b4e38a5c10dba382bd0761b70c2234", null ]
+    [ "Conditions", "d6/d3b/a09591.html#a93edc2f0d71164b683c844b713befa85", null ],
+    [ "MenuID", "d6/d3b/a09591.html#a732aa82f621c312745ddbd6fe2e3e906", null ],
+    [ "TextID", "d6/d3b/a09591.html#a6ec8df5fcc5126bdee656ca08c0a5edc", null ]
 ];

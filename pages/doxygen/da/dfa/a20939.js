@@ -1,7 +1,6 @@
 var a20939 =
 [
-    [ "boss_thorim_trap", "da/dfa/a20939.html#a793ce64835292b63f81cbb7140b3c6f9", null ],
-    [ "Reset", "da/dfa/a20939.html#a841cd9769b0875d01c2e65dddce0d1ef", null ],
-    [ "UpdateAI", "da/dfa/a20939.html#abd5ae669c1b1ecaaa567eedb7feaad16", null ],
-    [ "_checkTimer", "da/dfa/a20939.html#acb5ba7af429c9c0bdb8bed7cd411c655", null ]
+    [ "npc_razorscale_devouring_flame", "da/dfa/a20939.html#a86c3d4cdf0d9757612264f62fd9e283e", null ],
+    [ "EnterEvadeMode", "da/dfa/a20939.html#a7d32fe90b53b3d681627d84bf3825bc2", null ],
+    [ "Reset", "da/dfa/a20939.html#adb6acc83d528f71a69e854e46b2405c3", null ]
 ];

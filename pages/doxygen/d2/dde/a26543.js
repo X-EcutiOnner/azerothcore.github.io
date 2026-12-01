@@ -1,7 +1,6 @@
 var a26543 =
 [
-    [ "HandleProc", "d2/dde/a26543.html#a8a2e79509451ab5f0d05daa80ebd55ac", null ],
-    [ "PrepareAuraScript", "d2/dde/a26543.html#a331d005fdb7ec53b49c1edc46209d8ea", null ],
-    [ "Register", "d2/dde/a26543.html#a8a1afed2a17841f52c355214ab49b3af", null ],
-    [ "Validate", "d2/dde/a26543.html#af9e07a3f65285bc82126b21b030a69e8", null ]
+    [ "OnRemove", "d2/dde/a26543.html#a3803e6bbdb17e9a848376481581c993d", null ],
+    [ "PrepareAuraScript", "d2/dde/a26543.html#a6f1340b824af4604e310666e89d05b7a", null ],
+    [ "Register", "d2/dde/a26543.html#a3b361a478f1c035b706ac2e17499fb37", null ]
 ];

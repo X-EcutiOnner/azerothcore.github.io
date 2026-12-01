@@ -1,9 +1,6 @@
 var a11419 =
 [
-    [ "WrapItem", "dc/d62/a11419.html#a7de705fe4ac1b4d71a6487533f40f2aa", null ],
-    [ "Read", "dc/d62/a11419.html#adcd87a65cc32bc0096b650a705de9a55", null ],
-    [ "GiftBag", "dc/d62/a11419.html#a45ebce1daa3de00eca9ff7fb352a9063", null ],
-    [ "GiftSlot", "dc/d62/a11419.html#acd6da351e2ad9108921e2d9c7b13e82b", null ],
-    [ "ItemBag", "dc/d62/a11419.html#a577a588900d74f22cfe67a1fbe82424b", null ],
-    [ "ItemSlot", "dc/d62/a11419.html#a6a4bd31c0d4b97a019caca716a79c073", null ]
+    [ "ResetFailedNotify", "dc/d62/a11419.html#a82e12a0f207590b6176253cf36a22d2f", null ],
+    [ "Write", "dc/d62/a11419.html#af03055514ef0e1e97f24c66d2cd94185", null ],
+    [ "MapId", "dc/d62/a11419.html#a17f065fc6d5438d74f38bde67a841be7", null ]
 ];

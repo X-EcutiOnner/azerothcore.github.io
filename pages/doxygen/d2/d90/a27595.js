@@ -1,6 +1,10 @@
 var a27595 =
 [
-    [ "HandleAfterCast", "d2/d90/a27595.html#a6f21938e84e45848fad74a16f1f52c48", null ],
-    [ "PrepareSpellScript", "d2/d90/a27595.html#ac7abeee05c117595696faf1ec55e11bd", null ],
-    [ "Register", "d2/d90/a27595.html#a9e90a6fa037627ac682f4ea050f557de", null ]
+    [ "CheckProc", "d2/d90/a27595.html#a5971c42af47d1cc8045a130deb218a04", null ],
+    [ "HandleProc", "d2/d90/a27595.html#a45aaf5afebc2fa533240fcf8233430ed", null ],
+    [ "Load", "d2/d90/a27595.html#a7664b0f67c9e3b14841ed9e30447544d", null ],
+    [ "PrepareAuraScript", "d2/d90/a27595.html#a291fcf1af497d1e83a31209cd01a360d", null ],
+    [ "Register", "d2/d90/a27595.html#af16d0517ad07a454145da0b92c051740", null ],
+    [ "Validate", "d2/d90/a27595.html#ac768a5f4738dee9ad7d885fa6136785e", null ],
+    [ "_procTargetGUID", "d2/d90/a27595.html#a13976d069846f29d2f744f3f03502787", null ]
 ];

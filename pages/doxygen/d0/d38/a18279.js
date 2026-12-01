@@ -1,6 +1,6 @@
 var a18279 =
 [
-    [ "npc_vengeful_shadeAI", "d7/df5/a18283.html", "d7/df5/a18283" ],
-    [ "npc_vengeful_shade", "d0/d38/a18279.html#a99c535efd94fbd5bded8fd9555bb6eaf", null ],
-    [ "GetAI", "d0/d38/a18279.html#afa2c672015b43d83bd55050ed020f7e5", null ]
+    [ "IgbArtilleryCheck", "d0/d38/a18279.html#a78b65928551ed799cf3f446f0603c50e", null ],
+    [ "operator()", "d0/d38/a18279.html#ac083bfb9a5fa2b9888c4e31254baada6", null ],
+    [ "_entry", "d0/d38/a18279.html#a98a6a0836414da82c288e372e982f69f", null ]
 ];

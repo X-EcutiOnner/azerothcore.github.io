@@ -1,7 +1,8 @@
 var a18003 =
 [
-    [ "npc_icc_blood_beastAI", "d6/d31/a18003.html#af52eff9f66451444c5acba6930c1bff6", null ],
-    [ "DoAction", "d6/d31/a18003.html#a5de6e46fd21fd073fde2f0aaa5dc947a", null ],
-    [ "UpdateAI", "d6/d31/a18003.html#ac9da073c33dd33097f03ca35d36ea15e", null ],
-    [ "timer1", "d6/d31/a18003.html#a1074059162f818088808795119f081be", null ]
+    [ "npc_high_overlord_saurfangAI", "dc/d9f/a18007.html", "dc/d9f/a18007" ],
+    [ "npc_high_overlord_saurfang_icc", "d6/d31/a18003.html#ac02fe80550572e142406c2d80c0392df", null ],
+    [ "GetAI", "d6/d31/a18003.html#a21c04ab5b8d747c28c7355cc483ac6e3", null ],
+    [ "OnGossipHello", "d6/d31/a18003.html#a515a87f751527412222cfdd968febe7c", null ],
+    [ "OnGossipSelect", "d6/d31/a18003.html#a39c33a3b2e7037ca6f0f40ba65cb55db", null ]
 ];

@@ -1,12 +1,6 @@
 var a14495 =
 [
-    [ "npc_forest_frog", "dc/dbb/a14495.html#a6a5e24a11f8d2add6a3e9d71e2e647bb", null ],
-    [ "DoSpawnRandom", "dc/dbb/a14495.html#aac140826b8c4b7ce55925b5abeee936e", null ],
-    [ "JustEngagedWith", "dc/dbb/a14495.html#aa22c4eb7eb3a84db94ce8eb38afd18f5", null ],
-    [ "MovementInform", "dc/dbb/a14495.html#a8260157062b3e4ef48ad47b4f9bf66ac", null ],
-    [ "SpellHit", "dc/dbb/a14495.html#a9501955507e1f236bb48384928fd6a32", null ],
-    [ "UpdateAI", "dc/dbb/a14495.html#a5e6785d71bfb7f1d7b915723898a99fc", null ],
-    [ "eventTimer", "dc/dbb/a14495.html#ac6bf7433f79a9c2803072e7b5370a1c7", null ],
-    [ "instance", "dc/dbb/a14495.html#a6294f89eccdb9e5f9edbe8bccb164690", null ],
-    [ "PlayerGUID", "dc/dbb/a14495.html#a3544a83bb22e12d247e562ef32e378c0", null ]
+    [ "npc_tapoke_slim_jahnAI", "d4/d66/a14499.html", "d4/d66/a14499" ],
+    [ "npc_tapoke_slim_jahn", "dc/dbb/a14495.html#a61e36b57f8ba78c371d454efb1512579", null ],
+    [ "GetAI", "dc/dbb/a14495.html#a397629742eace1b96dfd9d4a2e55cc32", null ]
 ];

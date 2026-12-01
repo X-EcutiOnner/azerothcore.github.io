@@ -1,12 +1,7 @@
 var a25579 =
 [
-    [ "EtherealSoulTrader", "d3/dec/a25579.html#a8fd600957c21bdd8a1c1793e36ea3953", [
-      [ "NPC_ETHEREAL_SOUL_TRADER", "d3/dec/a25579.html#a8fd600957c21bdd8a1c1793e36ea3953af260b92af2c0a22e3d0de607611f3673", null ],
-      [ "SPELL_OWNER_KILLED_INFORM", "d3/dec/a25579.html#a8fd600957c21bdd8a1c1793e36ea3953a0ece3b3d2fa217b809d77915cc6f30d2", null ],
-      [ "SPELL_STEAL_ESSENCE_VISUAL", "d3/dec/a25579.html#a8fd600957c21bdd8a1c1793e36ea3953aa4a66122509fdf013a6c6b3a5edbbba7", null ]
-    ] ],
-    [ "CheckProc", "d3/dec/a25579.html#a59752617fc790359fdb13cc88aaed15e", null ],
-    [ "HandleProc", "d3/dec/a25579.html#ab52656d4827f3fe980edd281e82debd5", null ],
-    [ "PrepareAuraScript", "d3/dec/a25579.html#a49a6a07b66e5b99c67d4fcef13aeb933", null ],
-    [ "Register", "d3/dec/a25579.html#a16d9e04ba3bc3144cd539033a5053d1a", null ]
+    [ "HandleScript", "d3/dec/a25579.html#a8b20e2ffed94ec9438dc9b756ba76693", null ],
+    [ "PrepareSpellScript", "d3/dec/a25579.html#a9e29ea947d5415471d991a4e1cd699ac", null ],
+    [ "Register", "d3/dec/a25579.html#aa4bc27415893009581b317637599a85a", null ],
+    [ "Validate", "d3/dec/a25579.html#a77ed10819633ae2bc381023da0feb31b", null ]
 ];

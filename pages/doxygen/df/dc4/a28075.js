@@ -1,6 +1,8 @@
 var a28075 =
 [
-    [ "HandleScript", "df/dc4/a28075.html#ab2bad52272a5cd7167a7601fdfa02b1d", null ],
-    [ "PrepareSpellScript", "df/dc4/a28075.html#a60454f2c1ba8d1ea160350b5e02bf56d", null ],
-    [ "Register", "df/dc4/a28075.html#a22b9877e2cd27c925ae7b351d3d6f41b", null ]
+    [ "ApplyEffect", "df/dc4/a28075.html#ad29ed182a00516e736bb8d1381f4ac84", null ],
+    [ "HandleEffectPeriodicUpdate", "df/dc4/a28075.html#ad5319328c018dbb3ddbd58bfc08589c4", null ],
+    [ "PrepareAuraScript", "df/dc4/a28075.html#a7673ff384e88fa76efa52ecb60b97d9b", null ],
+    [ "Register", "df/dc4/a28075.html#ade5af0ec82bc43d89919ceaaa31bce20", null ],
+    [ "_tick_amount", "df/dc4/a28075.html#a33d9f114efa50a2fdfe7a17852a474f7", null ]
 ];

@@ -1,14 +1,10 @@
 var a12527 =
 [
-    [ "deserter_commandscript", "df/d5d/a12527.html#aebaaf99b9c5959f3f3418e13e252fb95", null ],
-    [ "GetCommands", "df/d5d/a12527.html#ab5b48b9dde89c9215c51560f26324649", null ],
-    [ "HandleDeserterAdd", "df/d5d/a12527.html#abe8c428ec09d341bb9f49882b7c071e2", null ],
-    [ "HandleDeserterBGAdd", "df/d5d/a12527.html#a11fba09d369e7244244887947a91369e", null ],
-    [ "HandleDeserterBGRemove", "df/d5d/a12527.html#a9bf4e146ef0f4f0cb2508c4953f8a647", null ],
-    [ "HandleDeserterBGRemoveAll", "df/d5d/a12527.html#a419d404315e91b6cac1bfd3ac225a8fd", null ],
-    [ "HandleDeserterInstanceAdd", "df/d5d/a12527.html#aabd2b23e2dc61fac10890077b41d8179", null ],
-    [ "HandleDeserterInstanceRemove", "df/d5d/a12527.html#a3197e5228284ba50da7f3a31b3e76060", null ],
-    [ "HandleDeserterInstanceRemoveAll", "df/d5d/a12527.html#adc6ad2f406fcb58ba64d2b6fd47281e2", null ],
-    [ "HandleDeserterRemove", "df/d5d/a12527.html#a210dc9a7eddede6fe976157d6b22b683", null ],
-    [ "HandleDeserterRemoveAll", "df/d5d/a12527.html#a6274f79b9884586069f94137b44d89e9", null ]
+    [ "WorldPacketList", "df/d5d/a12527.html#ac02e770af167d14f978954cf5ac74487", null ],
+    [ "WorldWorldTextBuilder", "df/d5d/a12527.html#ad5e85ced19572dcd5ae75caa7e50cbf6", null ],
+    [ "do_helper", "df/d5d/a12527.html#ae8b58ec72a6c87aee46e9fe693deab32", null ],
+    [ "lineFromMessage", "df/d5d/a12527.html#a3a71edb992528d81471d370ba3d8d211", null ],
+    [ "operator()", "df/d5d/a12527.html#ae08f4d73e048b351ae4326cc63278ae6", null ],
+    [ "i_args", "df/d5d/a12527.html#ac2ae2ce8dc49ce7469142383e6e097d4", null ],
+    [ "i_textId", "df/d5d/a12527.html#ab246baa9a8ce259d8190ac1c8318c75d", null ]
 ];

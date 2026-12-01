@@ -1,5 +1,5 @@
 var a05096 =
 [
-    [ "AsyncAcceptor", "dd/d45/a29693.html", "dd/d45/a29693" ],
-    [ "ACORE_MAX_LISTEN_CONNECTIONS", "db/d29/a05096.html#af747a74d5d7546f9c862f3516a0c028f", null ]
+    [ "OutdoorPvP_grizzly_hills", "d3/df9/a22803.html", "d3/df9/a22803" ],
+    [ "AddSC_outdoorpvp_gh", "db/d29/a05096.html#a04eaa29ec2e34f71e4f7addacc0405c0", null ]
 ];

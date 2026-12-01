@@ -1,6 +1,9 @@
 var a27767 =
 [
-    [ "HandleProc", "d4/df0/a27767.html#a933975b17f340d9f458dc95b77aa43ac", null ],
-    [ "PrepareAuraScript", "d4/df0/a27767.html#ad9df49f481d936068ebee0d2f6179e9f", null ],
-    [ "Register", "d4/df0/a27767.html#a54dd9a2a6646282897cabec00f092525", null ]
+    [ "CalculateAmount", "d4/df0/a27767.html#a55d778b049e26c28bfa9d2e08d7920a8", null ],
+    [ "CheckProc", "d4/df0/a27767.html#aa0144f9a0260a74010ced913dd8cadbd", null ],
+    [ "HandleProc", "d4/df0/a27767.html#a741570ba77f70d90b437198f63e565f3", null ],
+    [ "PrepareAuraScript", "d4/df0/a27767.html#af4e49e2362994f247c119c16c013e4b3", null ],
+    [ "Register", "d4/df0/a27767.html#a06a3c11618cbdf15427bbaa6ac8a4273", null ],
+    [ "Validate", "d4/df0/a27767.html#a939d6815bcaee9b9d2b062313aac912a", null ]
 ];

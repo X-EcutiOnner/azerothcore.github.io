@@ -1,6 +1,7 @@
 var a11819 =
 [
-    [ "WorldSessionFilter", "dc/dc9/a11819.html#aba91eb2dfd56201534743b2d458fa111", null ],
-    [ "~WorldSessionFilter", "dc/dc9/a11819.html#a5de22e3a331e0ab17fe60f34c5b9b3fa", null ],
-    [ "Process", "dc/dc9/a11819.html#a0f0acf4ed9e61bf8aeb77ee7fb310660", null ]
+    [ "UpdateWorldState", "dc/dc9/a11819.html#a1ccdf24be9a20c824b479af014f4fcb0", null ],
+    [ "Write", "dc/dc9/a11819.html#a76a4c5d6a06ce8d86a2d3f04f68e838d", null ],
+    [ "Value", "dc/dc9/a11819.html#a51fa2401d8af4c1c7848b423cb6f056f", null ],
+    [ "VariableID", "dc/dc9/a11819.html#aa73278b324822f509f48e6edcdaed457", null ]
 ];

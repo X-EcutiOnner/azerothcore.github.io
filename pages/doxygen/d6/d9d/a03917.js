@@ -1,6 +1,14 @@
 var a03917 =
 [
-    [ "instance_the_stockade", "d1/d19/a14065.html", "d1/d19/a14065" ],
-    [ "instance_the_stockade::instance_the_stockade_InstanceMapScript", "dd/d99/a14069.html", "dd/d99/a14069" ],
-    [ "AddSC_instance_the_stockade", "d6/d9d/a03917.html#a185a86af6f910845f0f833704f0101af", null ]
+    [ "npc_tapoke_slim_jahn", "dc/dbb/a14495.html", "dc/dbb/a14495" ],
+    [ "npc_tapoke_slim_jahn::npc_tapoke_slim_jahnAI", "d4/d66/a14499.html", "d4/d66/a14499" ],
+    [ "npc_mikhail", "db/d01/a14503.html", "db/d01/a14503" ],
+    [ "TapokeSlim", "d6/d9d/a03917.html#ad5b3ef2d2393f509f0cbf4e70303fab9", [
+      [ "QUEST_MISSING_DIPLO_PT11", "d6/d9d/a03917.html#ad5b3ef2d2393f509f0cbf4e70303fab9afdacf3720ad6627ab1c120619b4628a2", null ],
+      [ "SPELL_STEALTH", "d6/d9d/a03917.html#ad5b3ef2d2393f509f0cbf4e70303fab9ab05b1ff486cc81800d4e40014eae5576", null ],
+      [ "SPELL_CALL_FRIENDS", "d6/d9d/a03917.html#ad5b3ef2d2393f509f0cbf4e70303fab9a6cc72f5b401e64cbeb4986e9dc90c779", null ],
+      [ "NPC_SLIMS_FRIEND", "d6/d9d/a03917.html#ad5b3ef2d2393f509f0cbf4e70303fab9afc7e4b6611738777f37002c70bb946c1", null ],
+      [ "NPC_TAPOKE_SLIM_JAHN", "d6/d9d/a03917.html#ad5b3ef2d2393f509f0cbf4e70303fab9a2853dfe2482cee57da6a01e6bc030bda", null ]
+    ] ],
+    [ "AddSC_wetlands", "d6/d9d/a03917.html#a96be3075a4a99658d93ffe3d69ba369a", null ]
 ];

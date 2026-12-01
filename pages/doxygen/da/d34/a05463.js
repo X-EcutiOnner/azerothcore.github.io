@@ -1,8 +1,10 @@
 var a05463 =
 [
-    [ "MeshTriangle", "da/d34/a05463.html#af99ecf0b02af73e6727095df1dce8422", null ],
-    [ "MeshTriangle", "da/d34/a05463.html#a36109fc79a9ca9c6bf19959fd1493e60", null ],
-    [ "idx0", "da/d34/a05463.html#aed1048a2b6745215a7b8f70dec378371", null ],
-    [ "idx1", "da/d34/a05463.html#a560bb163f63ff7202aade4d115f31664", null ],
-    [ "idx2", "da/d34/a05463.html#ac939c5e66526c67c067288b9d6484cac", null ]
+    [ "AreaInfo", "da/d34/a05463.html#a1f45e5e030aaf5b16fb6c58097fa8b14", null ],
+    [ "adtId", "da/d34/a05463.html#a95c1c986b14dfeba867fa55e77553499", null ],
+    [ "flags", "da/d34/a05463.html#a780bdbb606fe694941d2105e14a29d70", null ],
+    [ "ground_Z", "da/d34/a05463.html#aca4fada3b2062f74cf66cd34a63c0c86", null ],
+    [ "groupId", "da/d34/a05463.html#a76ac6ccec6ff67f16689a6735e644e07", null ],
+    [ "result", "da/d34/a05463.html#ab9e9a7658d5fb76be208835f786036b0", null ],
+    [ "rootId", "da/d34/a05463.html#a6f60501d22be8c1d374a46e598d0f2e3", null ]
 ];

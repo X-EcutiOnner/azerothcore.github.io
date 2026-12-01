@@ -1,7 +1,6 @@
 var a24987 =
 [
-    [ "CalculateAmount", "db/d59/a24987.html#a2ed00d02a1685bc8b66e9cdfd430d1ad", null ],
-    [ "Load", "db/d59/a24987.html#a7ba8da2fdc3bf18cd9925b280e60affa", null ],
-    [ "PrepareAuraScript", "db/d59/a24987.html#a93df43072a344485c389160306b1fecd", null ],
-    [ "Register", "db/d59/a24987.html#a6766b6ebbba04bc595373145e4eaaa7a", null ]
+    [ "HandleEffectCalcSpellMod", "db/d59/a24987.html#afbeb38535f9330cb1e74345f0c3a833a", null ],
+    [ "PrepareAuraScript", "db/d59/a24987.html#a911a292f535abda7b56d837a05c66d0d", null ],
+    [ "Register", "db/d59/a24987.html#a46493bf3521a0427a63596734d592c61", null ]
 ];

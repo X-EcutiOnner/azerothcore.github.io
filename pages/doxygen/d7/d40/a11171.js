@@ -1,8 +1,10 @@
 var a11171 =
 [
-    [ "OtherGUID", "d7/d40/a11171.html#a3f7486a2e4e07fef318414eaaa9037da", null ],
-    [ "PlayerGUID", "d7/d40/a11171.html#ae3d1217ddbfccd601fcbc57b78739a94", null ],
-    [ "RankID", "d7/d40/a11171.html#a1aebcb39f85c2b44101a311a6ccefdfd", null ],
-    [ "TransactionDate", "d7/d40/a11171.html#a4a8054876b35134e5dfe2cf84887e66f", null ],
-    [ "TransactionType", "d7/d40/a11171.html#aa48b69aa9078fb150470d66201b34786", null ]
+    [ "EnvironmentalDamageLog", "d7/d40/a11171.html#ab4311f6516d9b7491abf5cb2ba9a0ee0", null ],
+    [ "Write", "d7/d40/a11171.html#af7d49b8d57100cf2c3048d5415a4edc7", null ],
+    [ "Absorbed", "d7/d40/a11171.html#a443df04be3afe2021532716140ffb099", null ],
+    [ "Amount", "d7/d40/a11171.html#a073e22176d44f5806313c2a4bd3e263a", null ],
+    [ "Resisted", "d7/d40/a11171.html#ad20a9730af3088d93ac56d89b6f66b12", null ],
+    [ "Type", "d7/d40/a11171.html#a51df177d9ce6a8459bc8fa41f80cdb7a", null ],
+    [ "Victim", "d7/d40/a11171.html#a020fffe9517d30e965a4d6f6602dd05f", null ]
 ];

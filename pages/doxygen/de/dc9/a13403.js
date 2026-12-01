@@ -1,11 +1,6 @@
 var a13403 =
 [
-    [ "npc_demon_chain", "de/dc9/a13403.html#ac234e729422925bd773bcdbc45f9e1b5", null ],
-    [ "AttackStart", "de/dc9/a13403.html#a745fa194ca5ad30c96e85b3f9daad2ad", null ],
-    [ "IsSummonedBy", "de/dc9/a13403.html#a27007fdff0d685b0a38a0b98820b95fb", null ],
-    [ "JustDied", "de/dc9/a13403.html#a35d1b7de8612f11cdf61b9d663990686", null ],
-    [ "JustEngagedWith", "de/dc9/a13403.html#a9743ebc31c5159a03889bfd40b09d749", null ],
-    [ "MoveInLineOfSight", "de/dc9/a13403.html#a9ffa6ed6faa21c9596f7a0c2ceb1cc05", null ],
-    [ "Reset", "de/dc9/a13403.html#ad531f82511e5156d3b9891dd4095b0d5", null ],
-    [ "sacrificeGUID", "de/dc9/a13403.html#a5572e39fcf3d807ef462f5c16ff703f1", null ]
+    [ "HandleDummy", "de/dc9/a13403.html#a9551867737eea27a9acf2d3d475e9b3c", null ],
+    [ "PrepareSpellScript", "de/dc9/a13403.html#a3e14dd6a6f26a163282846f714e2ffb5", null ],
+    [ "Register", "de/dc9/a13403.html#a7be884a657889e1b18d1499c8a053c18", null ]
 ];

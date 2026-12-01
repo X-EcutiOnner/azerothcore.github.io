@@ -1,6 +1,6 @@
 var a12271 =
 [
-    [ "cooldown", "d9/d24/a12271.html#affc13f6cd029447df6cb1db56df42147", null ],
-    [ "playerOnly", "d9/d24/a12271.html#a183ae9fd6863cbc9afe1f690c87f54e2", null ],
-    [ "triggerChance", "d9/d24/a12271.html#a3430fbb945b281cb5c2820130d4444a8", null ]
+    [ "EffectCalcAmountHandler", "d9/d24/a12271.html#a4fe66bbf0433e80b602683a278e3a709", null ],
+    [ "Call", "d9/d24/a12271.html#a4b5af2593dcb80930c6a45b7035767ca", null ],
+    [ "pEffectHandlerScript", "d9/d24/a12271.html#aa52c8c780dcc157e16d11f8222706f7a", null ]
 ];

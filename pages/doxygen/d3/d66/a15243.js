@@ -1,6 +1,6 @@
 var a15243 =
 [
-    [ "HandleHit", "d3/d66/a15243.html#aec32d6b45bdcfe3a6a32c2fb7558edd1", null ],
-    [ "PrepareSpellScript", "d3/d66/a15243.html#a31fdc4d630a4a6647d2a9b1100aecdad", null ],
-    [ "Register", "d3/d66/a15243.html#a64a861b5c25df5780390aa55899393d7", null ]
+    [ "HandleDummy", "d3/d66/a15243.html#aa75140309e66c28590a64e10676356da", null ],
+    [ "PrepareSpellScript", "d3/d66/a15243.html#a21c4872e16c18c2918dfbea366e61df3", null ],
+    [ "Register", "d3/d66/a15243.html#a841c9277224cbae878946deb288b87a1", null ]
 ];

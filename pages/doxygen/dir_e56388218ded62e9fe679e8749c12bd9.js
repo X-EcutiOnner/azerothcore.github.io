@@ -1,8 +1,8 @@
 var dir_e56388218ded62e9fe679e8749c12bd9 =
 [
-    [ "boss_nexusprince_shaffar.cpp", "d5/dda/a03560.html", "d5/dda/a03560" ],
-    [ "boss_pandemonius.cpp", "d4/dbd/a03563.html", "d4/dbd/a03563" ],
-    [ "boss_tavarok.cpp", "dd/d87/a03569.html", "dd/d87/a03569" ],
-    [ "instance_mana_tombs.cpp", "d2/d6e/a03566.html", "d2/d6e/a03566" ],
-    [ "mana_tombs.h", "d8/db0/a03572.html", "d8/db0/a03572" ]
+    [ "boss_nexusprince_shaffar.cpp", "d8/d3a/a04439.html", "d8/d3a/a04439" ],
+    [ "boss_pandemonius.cpp", "d9/d8d/a04442.html", "d9/d8d/a04442" ],
+    [ "boss_tavarok.cpp", "d0/d73/a04451.html", "d0/d73/a04451" ],
+    [ "instance_mana_tombs.cpp", "d5/d8e/a04448.html", "d5/d8e/a04448" ],
+    [ "mana_tombs.h", "d6/d70/a04445.html", "d6/d70/a04445" ]
 ];

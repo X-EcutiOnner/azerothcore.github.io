@@ -1,4 +1,5 @@
 var a30083 =
 [
-    [ "MakeConfig", "d2/d38/a30083.html#af13a52623068599431891319a5a9e417", null ]
+    [ "SetUp", "d2/d38/a30083.html#ae5842e5b3c254af015d2232902d01536", null ],
+    [ "TearDown", "d2/d38/a30083.html#a689588bbf5aef06487c9f8d729e254f4", null ]
 ];

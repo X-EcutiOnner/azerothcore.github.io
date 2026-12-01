@@ -1,6 +1,6 @@
 var a27335 =
 [
-    [ "HandleDummy", "de/d30/a27335.html#aa530b0e27c9b9ba1978a80fd4a47f68d", null ],
-    [ "PrepareSpellScript", "de/d30/a27335.html#a22adac71d2693d17313e506f1d12532f", null ],
-    [ "Register", "de/d30/a27335.html#a2680afcbe3d7e95404c614e2f0f93bf4", null ]
+    [ "HandleScriptEffect", "de/d30/a27335.html#a7dc7cb2dcdd6518a253a459e2e711c89", null ],
+    [ "PrepareSpellScript", "de/d30/a27335.html#a9c41ae2e7ef1947c11c16d8abb48ec56", null ],
+    [ "Register", "de/d30/a27335.html#a5b2a218cca68177209ca42be9dfbc8ea", null ]
 ];

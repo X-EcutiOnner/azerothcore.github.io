@@ -1,5 +1,6 @@
 var a28239 =
 [
-    [ "AreaTrigger_at_last_rites", "d0/dd2/a28239.html#a30d1930c76920ab12cf4f9b04fd5f0e4", null ],
-    [ "OnTrigger", "d0/dd2/a28239.html#a48f6e2041cda24812a165fa0fb62f1b6", null ]
+    [ "HandleProc", "d0/dd2/a28239.html#a6b321d6ee3002f32b546aeaed0925183", null ],
+    [ "PrepareAuraScript", "d0/dd2/a28239.html#a4186315ab8fa250fd108c2de1c650f9e", null ],
+    [ "Register", "d0/dd2/a28239.html#a3817a49fbcac2d70ded5a39b3cce8ea7", null ]
 ];

@@ -1,8 +1,9 @@
 var a09743 =
 [
-    [ "CreatureListSearcher", "dd/df2/a09743.html#a7b16bf9b7a847a08fa6582b81b607e20", null ],
-    [ "Visit", "dd/df2/a09743.html#a48c084b8fbcbf7db7c051d1aa2aff523", null ],
-    [ "Visit", "dd/df2/a09743.html#a91fcbdcfb08964ebaacec8acae13476b", null ],
-    [ "i_check", "dd/df2/a09743.html#a985d622243d5c7c6c91eb01377b0f91b", null ],
-    [ "i_phaseMask", "dd/df2/a09743.html#a10e4e1fb5749d2b1065dd6a1245783d0", null ]
+    [ "VisibleChangesNotifier", "dd/df2/a09743.html#aacb0239ed44c9705eeeebf5ab198f7e0", null ],
+    [ "Visit", "dd/df2/a09743.html#abfc60c91aaa823cb99cdfc17a287e23e", null ],
+    [ "Visit", "dd/df2/a09743.html#aaf1dab341f34f75e56da63370af0ecd3", null ],
+    [ "Visit", "dd/df2/a09743.html#a103a8ef30ce4c0753913b6ecb6cf4e92", null ],
+    [ "Visit", "dd/df2/a09743.html#a6e856249a08d0a90b9d19f2449f30fba", null ],
+    [ "i_object", "dd/df2/a09743.html#a496b982d081957cfc288f29b99b8739d", null ]
 ];

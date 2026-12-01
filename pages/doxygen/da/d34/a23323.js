@@ -1,13 +1,7 @@
 var a23323 =
 [
-    [ "boss_fathomguard_caribdis", "da/d34/a23323.html#a9172b9717e5137ddde7df38bb237478c", null ],
-    [ "EnterEvadeMode", "da/d34/a23323.html#aa666a491a776b12a042ee140aedc95eb", null ],
-    [ "JustDied", "da/d34/a23323.html#ab821365b35a48f70a11c6033fe2ca714", null ],
-    [ "JustEngagedWith", "da/d34/a23323.html#a5503519998f51f475420ada2210f32f0", null ],
-    [ "JustSummoned", "da/d34/a23323.html#a39ca45ec0de50b7d7a5ec866c4017a8a", null ],
-    [ "Reset", "da/d34/a23323.html#a0d2a3403d5934e86a897b3417ed2214a", null ],
-    [ "UpdateAI", "da/d34/a23323.html#af4a544f37d178de21d84f2544f24431e", null ],
-    [ "_instance", "da/d34/a23323.html#a73f567f2269aeca1435af82e1c6880e9", null ],
-    [ "_scheduler", "da/d34/a23323.html#a08b01e9735e421d8d5bbc2b552217762", null ],
-    [ "_summons", "da/d34/a23323.html#ac8b53cb81547a2423a13c997badb77e3", null ]
+    [ "FilterTargets", "da/d34/a23323.html#a3e71f9280d4e1581db25edf84a02d120", null ],
+    [ "HandleDummy", "da/d34/a23323.html#a85cbe85873c5f04c8fb94ad52e94afda", null ],
+    [ "PrepareSpellScript", "da/d34/a23323.html#ae483ea2ecc541f52f37456f6e9d4b380", null ],
+    [ "Register", "da/d34/a23323.html#a972574075c86c32593982add71dc893f", null ]
 ];

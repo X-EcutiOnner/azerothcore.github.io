@@ -1,8 +1,7 @@
 var a24595 =
 [
-    [ "npc_pet_darting_hatchling", "d6/df6/a24595.html#a7ae5973061068396bf382dc21e88cd44", null ],
-    [ "SpellHit", "d6/df6/a24595.html#a29ea5438bab7e606175c02165a607f9b", null ],
-    [ "UpdateAI", "d6/df6/a24595.html#a23196d05aebe5fa4a65455c55368820a", null ],
-    [ "checkTimer", "d6/df6/a24595.html#a3539276158abb5fd183ed1aa03a8ead8", null ],
-    [ "goFast", "d6/df6/a24595.html#aaf80b40200f2b8eb2861c69b1dbd2dde", null ]
+    [ "HandleSendEvent", "d6/df6/a24595.html#a8b32db78a3b4d5a01be230968fda3a8d", null ],
+    [ "PrepareSpellScript", "d6/df6/a24595.html#a0adf10b63735dbdf1cb3d49c73f7da1d", null ],
+    [ "Register", "d6/df6/a24595.html#ad6aedfed88d4a921122fdc7a8b501f0e", null ],
+    [ "Validate", "d6/df6/a24595.html#a9b72b16ac81c53aaa7936640e5149e6c", null ]
 ];

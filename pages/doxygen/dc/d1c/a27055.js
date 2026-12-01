@@ -1,6 +1,8 @@
 var a27055 =
 [
-    [ "FilterTargets", "dc/d1c/a27055.html#a23c7b977f7e213322b3702367d6a28c7", null ],
-    [ "PrepareSpellScript", "dc/d1c/a27055.html#a7000b2fd940c914933c486e847932b62", null ],
-    [ "Register", "dc/d1c/a27055.html#a870ee08d0341f6640710a87c97a6b98b", null ]
+    [ "CheckProc", "dc/d1c/a27055.html#a2e7c3b219786c4328c6f5de2b4e6b684", null ],
+    [ "HandleProc", "dc/d1c/a27055.html#ac564fc88a0cfe410b7caaeed639b5258", null ],
+    [ "PrepareAuraScript", "dc/d1c/a27055.html#ab8c2f9f3f3750419ad62d72e284bf3b1", null ],
+    [ "Register", "dc/d1c/a27055.html#ac5bb4e949f4a7b86b41861777f86bd7a", null ],
+    [ "Validate", "dc/d1c/a27055.html#af67336b40e69f72f8cd5aa1776490bad", null ]
 ];

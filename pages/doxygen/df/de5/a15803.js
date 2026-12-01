@@ -1,6 +1,5 @@
 var a15803 =
 [
-    [ "FilterTargets", "df/de5/a15803.html#a1ceb8f97a19b7c0434c430b388d0f76b", null ],
-    [ "PrepareSpellScript", "df/de5/a15803.html#a4a376e2a30c79ee2819c695e72535c0a", null ],
-    [ "Register", "df/de5/a15803.html#aaf7b4fba94d94331f6b35add2b836061", null ]
+    [ "boss_yauj", "df/de5/a15803.html#a15ab7b6b35d29fb1552b11586163320e", null ],
+    [ "JustEngagedWith", "df/de5/a15803.html#a94a2fa960e6924bde9ba6934a56ed684", null ]
 ];

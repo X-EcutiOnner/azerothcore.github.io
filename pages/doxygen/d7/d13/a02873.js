@@ -1,10 +1,15 @@
 var a02873 =
 [
-    [ "OutdoorPvP_nagrand", "df/d51/a22765.html", "df/d51/a22765" ],
-    [ "outdoorpvp_na_halaa_creatures", "d3/d75/a22769.html", "d3/d75/a22769" ],
-    [ "AddSC_outdoorpvp_na", "d7/d13/a02873.html#a03015585e7619177355fefd05f85e1c7", null ],
-    [ "FlagPlayerPvP", "d7/d13/a02873.html#ab1d33448696056a0951a0c306a511f1e", null ],
-    [ "UpdateCreatureHalaa", "d7/d13/a02873.html#a37af66c813e135cc11bd1dc663b35697", null ],
-    [ "halaaNPCAlly", "d7/d13/a02873.html#a3428675268608e5372767fc629259d5c", null ],
-    [ "halaaNPCHorde", "d7/d13/a02873.html#a531a4e8a5291c048ad0f3b0fc64b29d9", null ]
+    [ "Path", "d7/d13/a02873.html#a46d4fe7df18a42b31a3e2c1d50288507", null ],
+    [ "Apply", "d7/d13/a02873.html#a60aa8fdb745a17f1b3c03e87caf89cd5", null ],
+    [ "ApplyFile", "d7/d13/a02873.html#a38e70e24d58d7876f42d954d769852b2", null ],
+    [ "ApplyFile", "d7/d13/a02873.html#a1335aaca4f7fbac6a07960fa8d9c8e62", null ],
+    [ "CreateDatabase", "d7/d13/a02873.html#a23cdd10a64e2e376416e93949b5644ea", null ],
+    [ "PopulateDatabase", "d7/d13/a02873.html#a656a0a6d93f58d7d4cc2b1f99edb0c44", null ],
+    [ "Retrieve", "d7/d13/a02873.html#a3d6c6331ddb1b77d420f04cdb0d47c17", null ],
+    [ "UpdateDatabase", "d7/d13/a02873.html#abb1541bb142924d077074a145a6dc9d1", null ],
+    [ "UpdateDatabase", "d7/d13/a02873.html#ad9151ad93918459d42b5b2e92f5240c4", null ],
+    [ "DBUpdater< CharacterDatabaseConnection >", "d7/d13/a02873.html#a753e207671f7af3815a056247f2de3ce", null ],
+    [ "DBUpdater< LoginDatabaseConnection >", "d7/d13/a02873.html#a16a33693c8570aff221401b100547fb7", null ],
+    [ "DBUpdater< WorldDatabaseConnection >", "d7/d13/a02873.html#ace05c45d1df6cb7f16487ef1aa8bc9f7", null ]
 ];

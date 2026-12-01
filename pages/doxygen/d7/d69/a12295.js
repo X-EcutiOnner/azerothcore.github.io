@@ -1,11 +1,6 @@
 var a12295 =
 [
-    [ "WorldUpdateTime", "d7/d69/a12295.html#a97552c4ce99bd40919f199c17fe203ed", null ],
-    [ "LoadFromConfig", "d7/d69/a12295.html#acb2b9d56504fc760e7df1c93621ab788", null ],
-    [ "RecordUpdateTime", "d7/d69/a12295.html#a88d773c8029cebeab6b99444c25c8379", null ],
-    [ "RecordUpdateTimeDuration", "d7/d69/a12295.html#a3ae299cfba6adcbb4e38af40313428fc", null ],
-    [ "SetRecordUpdateTimeInterval", "d7/d69/a12295.html#ada81050229ccacc49d5b6a9f6101174c", null ],
-    [ "_lastRecordTime", "d7/d69/a12295.html#a7bc68a1a700deb4bc4d19992edf3ffa7", null ],
-    [ "_recordUpdateTimeInverval", "d7/d69/a12295.html#a5486477b0a604f0207336e423f42c2b1", null ],
-    [ "_recordUpdateTimeMin", "d7/d69/a12295.html#a6b8a8d1b61f9ecec591165fa334972fc", null ]
+    [ "EffectSplitHandler", "d7/d69/a12295.html#a1e31c0f06961aba66f6737c4b4aca7f6", null ],
+    [ "Call", "d7/d69/a12295.html#ae0ef79af01cce82ed3cbe208d98b325a", null ],
+    [ "pEffectHandlerScript", "d7/d69/a12295.html#a181c0f987789f3725e7ba7e023cfc4e7", null ]
 ];

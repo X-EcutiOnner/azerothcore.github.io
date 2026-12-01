@@ -1,6 +1,6 @@
 var a28459 =
 [
-    [ "go_fel_crystalforge", "d0/da5/a28459.html#aa44708a617edd51651da49918ab776e5", null ],
-    [ "OnGossipHello", "d0/da5/a28459.html#aae9f4beff251efb7b29e1988ddd51eaf", null ],
-    [ "OnGossipSelect", "d0/da5/a28459.html#a97450cce5f547e28ea84fa6a6f8ab79e", null ]
+    [ "go_witherbark_totem_bundleAI", "d8/db1/a28463.html", "d8/db1/a28463" ],
+    [ "go_witherbark_totem_bundle", "d0/da5/a28459.html#affcdff7ec6894add0acec842028efd2e", null ],
+    [ "GetAI", "d0/da5/a28459.html#a5ac2b3b572d67fdcc587f242f3d50f97", null ]
 ];

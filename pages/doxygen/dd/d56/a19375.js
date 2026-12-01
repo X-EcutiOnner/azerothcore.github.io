@@ -1,9 +1,5 @@
 var a19375 =
 [
-    [ "npc_icc_skybreaker_vicarAI", "dd/d56/a19375.html#ae74a306850b328f536b55e5c24c040ab", null ],
-    [ "AttackStart", "dd/d56/a19375.html#a52b753e1f599eb02385d980a78cd3c78", null ],
-    [ "JustEngagedWith", "dd/d56/a19375.html#afdb4215cd0578de7342b152783666ed6", null ],
-    [ "Reset", "dd/d56/a19375.html#aeb11687534fa7c1e76ea22cc07deb73d", null ],
-    [ "UpdateAI", "dd/d56/a19375.html#af1726169fe63eb3ff1ed95eb0e10d2f0", null ],
-    [ "events", "dd/d56/a19375.html#a711d9571b4edb87f77eeebbd12e248b3", null ]
+    [ "at_icc_shutdown_traps", "dd/d56/a19375.html#aa13f5d78d3032e8114e9978f42468f64", null ],
+    [ "OnTrigger", "dd/d56/a19375.html#abb31b3f6d0b159b625d731ac47127005", null ]
 ];

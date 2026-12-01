@@ -1,7 +1,8 @@
 var a20363 =
 [
-    [ "npc_storm_beacon_spawn", "dc/d09/a20363.html#a999b6421a0ef6eec2987716a60352a5e", null ],
-    [ "UpdateAI", "dc/d09/a20363.html#a93dbd7a26d6333f18329142280cc743d", null ],
-    [ "_amount", "dc/d09/a20363.html#acb5d1f2b6590da32f36882339729c4e9", null ],
-    [ "_checkTimer", "dc/d09/a20363.html#a9717b52f26045707fd852b955d29a5e6", null ]
+    [ "CatsTargetSelector", "dc/d09/a20363.html#a48068e5fb4d835303d1d0fbbc4a7e66e", null ],
+    [ "operator()", "dc/d09/a20363.html#a86e65be219bb8f1fdbebba21ba16884a", null ],
+    [ "_maxDist", "dc/d09/a20363.html#a569a1fc697a16c55ef0d087993461a01", null ],
+    [ "_me", "dc/d09/a20363.html#a510937836db06bf70f2bd3737efa4369", null ],
+    [ "_minDist", "dc/d09/a20363.html#a28f5ca413d51073294888cfc97c21b04", null ]
 ];

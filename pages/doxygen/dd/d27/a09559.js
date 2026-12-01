@@ -1,8 +1,10 @@
 var a09559 =
 [
-    [ "V8Type", "dd/d27/a09559.html#a004cbcd4de33cc555da6f6036d735dc0", null ],
-    [ "V9Type", "dd/d27/a09559.html#a3ec26bc3c9f2e579bf920bf169f3a223", null ],
-    [ "gridIntHeightMultiplier", "dd/d27/a09559.html#a626b7ad6821722d17bab6e21db618615", null ],
-    [ "v8", "dd/d27/a09559.html#a8b352fc11c1e705277f8d81b512e3103", null ],
-    [ "v9", "dd/d27/a09559.html#a37d2628b9fd45b5d5a12baa9eb6efc3c", null ]
+    [ "PetLevelInfo", "dd/d27/a09559.html#ad8e757abeae500063e963ffef5469809", null ],
+    [ "armor", "dd/d27/a09559.html#ab7097f75cf86bd6f135f21dace61a89e", null ],
+    [ "health", "dd/d27/a09559.html#a322dcab3af8f98726aa6addf38e8891b", null ],
+    [ "mana", "dd/d27/a09559.html#a27352e73d6ed3945e398e0634dee1e96", null ],
+    [ "max_dmg", "dd/d27/a09559.html#a092f2600f64f2af885142b2e96d1fe64", null ],
+    [ "min_dmg", "dd/d27/a09559.html#a299d1c7f4c28893e09de79cd816afa95", null ],
+    [ "stats", "dd/d27/a09559.html#a897aabacdbe9cbc4afcc40ab059c12be", null ]
 ];

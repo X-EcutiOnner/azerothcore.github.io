@@ -1,18 +1,10 @@
 var a09127 =
 [
-    [ "PlayerSocialMap", "d3/d88/a09127.html#abfb2167fc86ea41b8cf66eebdaa95ceb", null ],
-    [ "PlayerSocial", "d3/d88/a09127.html#ad505f01fad548b70cf070a86dce40278", null ],
-    [ "_checkContact", "d3/d88/a09127.html#a1c94f00cd1955a8c93dea5d4e67f166a", null ],
-    [ "AddToSocialList", "d3/d88/a09127.html#af7bf3dd0cddc41715d5122829aa5f281", null ],
-    [ "GetNumberOfSocialsWithFlag", "d3/d88/a09127.html#ad4b6d7563aa448307c71fd01d0b748c3", null ],
-    [ "GetPlayerGUID", "d3/d88/a09127.html#a253736ece6f1b1ec6617929ca92d2e77", null ],
-    [ "HasFriend", "d3/d88/a09127.html#a8c5e3e13b6e912de5048c6a1d6e4003a", null ],
-    [ "HasIgnore", "d3/d88/a09127.html#afdda7de77a9c5b48730b9b7fca36b080", null ],
-    [ "RemoveFromSocialList", "d3/d88/a09127.html#a422b92edba3d2b3a7eaa5749dbceea4f", null ],
-    [ "SendSocialList", "d3/d88/a09127.html#aa31ca078f363c5d5f6cfabcc4126fa9b", null ],
-    [ "SetFriendNote", "d3/d88/a09127.html#ace28c99a43b6c9645550d0c30f8184df", null ],
-    [ "SetPlayerGUID", "d3/d88/a09127.html#a1206fafb9f3ea29ee954e4f7684e0051", null ],
-    [ "SocialMgr", "d3/d88/a09127.html#ac90a13e772eca1f96d98f76cfc8bf396", null ],
-    [ "m_playerGUID", "d3/d88/a09127.html#accf6a40286cca75dd9d5eed8cc3c6790", null ],
-    [ "m_playerSocialMap", "d3/d88/a09127.html#a608444605a276e67a868b7ceac94a954", null ]
+    [ "DuelInfo", "d3/d88/a09127.html#a183f336e52fe7cdaa34dbb43991d0c39", null ],
+    [ "Initiator", "d3/d88/a09127.html#ae1a6667f934c88ad8f0b160e6a8b1190", null ],
+    [ "IsMounted", "d3/d88/a09127.html#ad80e3507a7bdfc8f7dbebd07697c464f", null ],
+    [ "Opponent", "d3/d88/a09127.html#a2765770367c839ad28f804e2df3205cb", null ],
+    [ "OutOfBoundsTime", "d3/d88/a09127.html#a8ff9ae1c990674b6ac0cd929f5114f23", null ],
+    [ "StartTime", "d3/d88/a09127.html#a1b8b4c373b2e4243f8e33a391821528f", null ],
+    [ "State", "d3/d88/a09127.html#ae8492a9857d819fcec56a10cfd5051e2", null ]
 ];

@@ -1,6 +1,7 @@
 var a16691 =
 [
-    [ "npc_orb_carrierAI", "d3/d47/a16695.html", "d3/d47/a16695" ],
-    [ "npc_orb_carrier", "dc/d12/a16691.html#a69fdd8cb2f0cdf7cf6cf0bdabbc0cd03", null ],
-    [ "GetAI", "dc/d12/a16691.html#ab5b7bbffc43b840c686dc889805ea401", null ]
+    [ "HandleHit", "dc/d12/a16691.html#abd59d91ab50eb8945a4a00157d9d5564", null ],
+    [ "PrepareSpellScript", "dc/d12/a16691.html#a27549f3cacc1732bbc1e61209e0f4905", null ],
+    [ "Register", "dc/d12/a16691.html#af132eee38064c5123f4e01d52efb9314", null ],
+    [ "Validate", "dc/d12/a16691.html#accad8dfdf29a1475b6f272259f1ed9bf", null ]
 ];

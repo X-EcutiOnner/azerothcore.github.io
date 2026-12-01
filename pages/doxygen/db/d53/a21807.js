@@ -1,7 +1,7 @@
 var a21807 =
 [
-    [ "HandleScriptEffect", "db/d53/a21807.html#adc89459d7b6c073b8a60e08a9e3281cf", null ],
-    [ "PrepareSpellScript", "db/d53/a21807.html#a8f15bf27d9e54c1ee6c84f99f1f83d48", null ],
-    [ "Register", "db/d53/a21807.html#a86ef787e1db46e578a10ca25ac84ba87", null ],
-    [ "Validate", "db/d53/a21807.html#abeb8baf7dabf2d3acea4df79535770d2", null ]
+    [ "HandleScriptEffect", "db/d53/a21807.html#a23d220613a4133e01fb3d7cbacb3aa1c", null ],
+    [ "PrepareSpellScript", "db/d53/a21807.html#a73b5af95ee4f593337c3803574d190db", null ],
+    [ "Register", "db/d53/a21807.html#a930de2343532feb50b86304f32269e4c", null ],
+    [ "Validate", "db/d53/a21807.html#ae9bfedf7e89487217ad927459e259c04", null ]
 ];

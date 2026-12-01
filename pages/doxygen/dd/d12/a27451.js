@@ -1,6 +1,7 @@
 var a27451 =
 [
-    [ "HandleSendEvent", "dd/d12/a27451.html#a8126102215aa6eedd638b89d1a6b7110", null ],
-    [ "PrepareSpellScript", "dd/d12/a27451.html#abc57ba05637e2c51bf2d1fb918a93667", null ],
-    [ "Register", "dd/d12/a27451.html#ac37abad48c398bdb22529c1a44327d34", null ]
+    [ "HandleDummy", "dd/d12/a27451.html#a1abe1e04be6b6c410e0ff273d8aa15c9", null ],
+    [ "Load", "dd/d12/a27451.html#a249e9c3c74bcc20ea2c0d5ce63fbd88c", null ],
+    [ "PrepareSpellScript", "dd/d12/a27451.html#aeffcc8db6125a35227545911fa03a850", null ],
+    [ "Register", "dd/d12/a27451.html#a1de981482ebb05b8507b308dba7a426b", null ]
 ];

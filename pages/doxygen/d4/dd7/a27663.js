@@ -1,8 +1,8 @@
 var a27663 =
 [
-    [ "CheckFireTotem", "d4/dd7/a27663.html#a9d6b4368f5c72b95c25415ea87575fce", null ],
-    [ "HandleDummy", "d4/dd7/a27663.html#a179d07e7090cec396a7845754e545e8e", null ],
-    [ "PrepareSpellScript", "d4/dd7/a27663.html#a8311cc106da26267e90acd98698cb737", null ],
-    [ "Register", "d4/dd7/a27663.html#abae5a4961888e6ba2d876e450307e362", null ],
-    [ "Validate", "d4/dd7/a27663.html#a2048b0e43dbe2df6e4dfc42d912a74a7", null ]
+    [ "AfterApply", "d4/dd7/a27663.html#a3299de0703ca1e14760e9f33b124ac44", null ],
+    [ "PeriodicTick", "d4/dd7/a27663.html#a34f2fd8d142083705101f8265297c20e", null ],
+    [ "PrepareAuraScript", "d4/dd7/a27663.html#a79c80876d5788a20a9f686548b70fd64", null ],
+    [ "Register", "d4/dd7/a27663.html#a58fc81f4c270a1a8a2ec07a374ced4fd", null ],
+    [ "Validate", "d4/dd7/a27663.html#a9ec4d4488bce0acfc725d8c04c81ec41", null ]
 ];

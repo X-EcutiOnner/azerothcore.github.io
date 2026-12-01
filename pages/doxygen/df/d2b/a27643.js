@@ -1,9 +1,6 @@
 var a27643 =
 [
-    [ "CalculateAmount", "df/d2b/a27643.html#a55d778b049e26c28bfa9d2e08d7920a8", null ],
-    [ "CheckProc", "df/d2b/a27643.html#aa0144f9a0260a74010ced913dd8cadbd", null ],
-    [ "HandleProc", "df/d2b/a27643.html#a741570ba77f70d90b437198f63e565f3", null ],
-    [ "PrepareAuraScript", "df/d2b/a27643.html#af4e49e2362994f247c119c16c013e4b3", null ],
-    [ "Register", "df/d2b/a27643.html#a06a3c11618cbdf15427bbaa6ac8a4273", null ],
-    [ "Validate", "df/d2b/a27643.html#a939d6815bcaee9b9d2b062313aac912a", null ]
+    [ "HandleRemove", "df/d2b/a27643.html#a92eb5e02c8b165caa877d368a456e5b2", null ],
+    [ "PrepareAuraScript", "df/d2b/a27643.html#a132193c0c13a2f89b9b29391d524023a", null ],
+    [ "Register", "df/d2b/a27643.html#a246294a7b9a128a9ec464562846332fc", null ]
 ];

@@ -1,7 +1,10 @@
 var a20767 =
 [
-    [ "FilterTargets", "d6/daf/a20767.html#a16f739f70b052f71293846903aab8fdd", null ],
-    [ "HandleDummy", "d6/daf/a20767.html#a4290c0e73254fead6e0f1e4abf7d39f4", null ],
-    [ "PrepareSpellScript", "d6/daf/a20767.html#a430d44a79daa53fd492a0f9506bbbcc7", null ],
-    [ "Register", "d6/daf/a20767.html#af3a1324237de67b4fa507e626def7743", null ]
+    [ "boss_kologarn_eyebeam", "d6/daf/a20767.html#ae51ea98b22b3a0734347825b3a0346be", null ],
+    [ "DamageDealt", "d6/daf/a20767.html#ab5dfd2cd38ee64a2cd94d8dec28ccc0d", null ],
+    [ "IsSummonedBy", "d6/daf/a20767.html#a1640ef2ca2a58803786a6c675191676c", null ],
+    [ "UpdateAI", "d6/daf/a20767.html#a7c64f096f0c9eb4c1bb9f63a0cf907a3", null ],
+    [ "_damaged", "d6/daf/a20767.html#a62d025ceaa080f78e587ee08c6f780ef", null ],
+    [ "_instance", "d6/daf/a20767.html#a600467b5bb551022d7e0b12ce739b672", null ],
+    [ "_timer", "d6/daf/a20767.html#a0d324467d4d02d7bd204f66fcadc52ea", null ]
 ];

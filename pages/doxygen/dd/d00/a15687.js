@@ -1,8 +1,7 @@
 var a15687 =
 [
-    [ "npc_obsidian_destroyer", "dd/d00/a15687.html#abd8b1614a9da9fbe9c9898246b0822b8", null ],
-    [ "JustDied", "dd/d00/a15687.html#adc54ac02383f5e5bf6af980f5ba301e8", null ],
-    [ "JustEngagedWith", "dd/d00/a15687.html#aaf95dd2c92a5d1745311e4162aee8dbc", null ],
-    [ "Reset", "dd/d00/a15687.html#a08c6b9ec0e2f4207d48f95eedf2c26ab", null ],
-    [ "UpdateAI", "dd/d00/a15687.html#a79ba48d421a636f99ea65c0e34d084e1", null ]
+    [ "HandleScript", "dd/d00/a15687.html#ad1654a408e94012a0ac2ade09d61a63e", null ],
+    [ "PrepareSpellScript", "dd/d00/a15687.html#a53e1a8632ca51beefe4fc97a3e471ad7", null ],
+    [ "Register", "dd/d00/a15687.html#aff966352a2babe6e6daed91f02e1190a", null ],
+    [ "Validate", "dd/d00/a15687.html#a6ffcf81642f31ee93f3ec213cdc8f92e", null ]
 ];

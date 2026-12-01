@@ -1,14 +1,6 @@
 var a23439 =
 [
-    [ "instance_serpentshrine_cavern_InstanceMapScript", "de/d08/a23439.html#a3e83985648f2951ee33d440c9c98bf72", null ],
-    [ "GetData", "de/d08/a23439.html#a9ea722d45efe2ee4eff041e480ff1c79", null ],
-    [ "Initialize", "de/d08/a23439.html#a8a2214e169acace8578c1863daf0a04c", null ],
-    [ "OnCreatureCreate", "de/d08/a23439.html#ae5f77169c337420852962fe7ddba3006", null ],
-    [ "OnCreatureRemove", "de/d08/a23439.html#a921442812da891a6651ddd235d4a98f9", null ],
-    [ "OnGameObjectCreate", "de/d08/a23439.html#a9aeb7b25aa1446fff655b4c8fd6c47ad", null ],
-    [ "SetBossState", "de/d08/a23439.html#ad2863bc954ae25a5d96d06db0250cda3", null ],
-    [ "SetData", "de/d08/a23439.html#af3ca65eef9902a029f5b836d0b6fd58a", null ],
-    [ "_aliveKeepersCount", "de/d08/a23439.html#a71f3a72d3aa47b267e3b8a7d1c90b6ff", null ],
-    [ "_frenzyCount", "de/d08/a23439.html#acdba0cea9bdbe929a30bd2f790a613f9", null ],
-    [ "_shieldGeneratorGUID", "de/d08/a23439.html#a570b73c8ecd0e1ab6ac2889405be6ef0", null ]
+    [ "OnPeriodic", "de/d08/a23439.html#a4d3d6350a06b6c7382792670c04e38e1", null ],
+    [ "PrepareAuraScript", "de/d08/a23439.html#ac9231c238adf7e733d55bc6098daddc0", null ],
+    [ "Register", "de/d08/a23439.html#aa6aa32b3adc89ac405f071fa9b804778", null ]
 ];

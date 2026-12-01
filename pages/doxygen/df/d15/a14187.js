@@ -1,6 +1,12 @@
 var a14187 =
 [
-    [ "npc_lord_gregor_lescovarAI", "da/d9e/a14191.html", "da/d9e/a14191" ],
-    [ "npc_lord_gregor_lescovar", "df/d15/a14187.html#a6164425b7bb6bc8aa95a6665b7d1c55c", null ],
-    [ "GetAI", "df/d15/a14187.html#a4cf39729bb687c7db3538575a799283e", null ]
+    [ "npc_cameron", "df/d15/a14187.html#a45e47ec5c9dadc6f0899e83ac2e19cff", null ],
+    [ "MoveTheChildren", "df/d15/a14187.html#a85ae436f19f69ffb853330f01ee152a0", null ],
+    [ "PathEndReached", "df/d15/a14187.html#a0bf53f40eeb4fe3ed7d62988bee0a912", null ],
+    [ "sOnGameEvent", "df/d15/a14187.html#ab22841871cfcdc926b28296a5b4e440c", null ],
+    [ "SoundPicker", "df/d15/a14187.html#a2ad97aaac0bd759921e0b75cfc88d07d", null ],
+    [ "UpdateAI", "df/d15/a14187.html#a32a2dd2be2c06700fb81f4072a364ce2", null ],
+    [ "_childrenGUIDs", "df/d15/a14187.html#ad260466902e8fb1a2e02998cc4549695", null ],
+    [ "_events", "df/d15/a14187.html#ad6c58f433520c4ed55f43ef3604dde28", null ],
+    [ "_started", "df/d15/a14187.html#a985d0590eedde340a3923e299d4dffd8", null ]
 ];

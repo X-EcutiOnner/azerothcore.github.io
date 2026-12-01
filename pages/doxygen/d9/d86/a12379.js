@@ -1,15 +1,9 @@
 var a12379 =
 [
-    [ "SunsReachReclamationData", "d9/d86/a12379.html#a840eb2024ae39f2f60f819e884db80b3", null ],
-    [ "GetData", "d9/d86/a12379.html#ae7ef124f28f2bc8230b4234652734994", null ],
-    [ "GetPhasePercentage", "d9/d86/a12379.html#a215cec505dd74695704ae7961161e195", null ],
-    [ "GetSubPhasePercentage", "d9/d86/a12379.html#aaee292336c57d967842d63f55e69bf0f", null ],
-    [ "GetSunwellGatePercentage", "d9/d86/a12379.html#a9b5de26596e174f9a94e019fcb998f9e", null ],
-    [ "m_gate", "d9/d86/a12379.html#a35755bcf3f67cfb2ebc77dcb36fa4dfb", null ],
-    [ "m_gateCounters", "d9/d86/a12379.html#a76b38d6f571386c1d818752e12a66f66", null ],
-    [ "m_phase", "d9/d86/a12379.html#a67711cd7d43f481161b8f98690d67fe3", null ],
-    [ "m_subphaseMask", "d9/d86/a12379.html#a0a94a3b69ac5ccfcfae35af007ed375c", null ],
-    [ "m_sunsReachReclamationCounters", "d9/d86/a12379.html#a14253084085c114aa2cfeefdebb0257d", null ],
-    [ "m_sunsReachReclamationMutex", "d9/d86/a12379.html#a0ef2835b702469482926ec4942d0f786", null ],
-    [ "m_sunsReachReclamationPlayers", "d9/d86/a12379.html#a72780ba8e17ccf5513d104eb228b3411", null ]
+    [ "CreatureTextLocalizer", "d9/d86/a12379.html#a799f1007b9977224d71da1451c3454e1", null ],
+    [ "~CreatureTextLocalizer", "d9/d86/a12379.html#a1a03d45dfd3c6c5f6f4995d5efe238a5", null ],
+    [ "operator()", "d9/d86/a12379.html#ab2c364aa9d45ca2267db2641b26821f7", null ],
+    [ "_builder", "d9/d86/a12379.html#a1d8d97d3e423810d044a8155b182899d", null ],
+    [ "_msgType", "d9/d86/a12379.html#adf9260955b0141e85ff47c66350244e2", null ],
+    [ "_packetCache", "d9/d86/a12379.html#a660b352a1c1855f4b10a8aebef88133f", null ]
 ];

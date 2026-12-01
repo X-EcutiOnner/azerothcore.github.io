@@ -1,7 +1,8 @@
 var a20063 =
 [
-    [ "OnRemove", "d0/dab/a20063.html#adf6b3d56199ad5a4545ce3874d1223db", null ],
-    [ "PrepareAuraScript", "d0/dab/a20063.html#a2d278e60b34870110dab188896109e24", null ],
-    [ "Register", "d0/dab/a20063.html#ac15847527cc4d162b3b34b8ca8628864", null ],
-    [ "Validate", "d0/dab/a20063.html#ac573e5bd171c97af1905b4a57a45e1f4", null ]
+    [ "npc_centrifuge_constructAI", "d0/dab/a20063.html#a9219f4955ae82ca7f401ea1c63f66b09", null ],
+    [ "DamageTaken", "d0/dab/a20063.html#aa568418de267a99108698e79baa1b3f4", null ],
+    [ "JustEngagedWith", "d0/dab/a20063.html#ac6ecbb17624c2747253c68a50b93c40f", null ],
+    [ "Reset", "d0/dab/a20063.html#a2f7750cea2f59d794c85e20b703370af", null ],
+    [ "UpdateAI", "d0/dab/a20063.html#a28316416ad6c56d83c9e878511256445", null ]
 ];

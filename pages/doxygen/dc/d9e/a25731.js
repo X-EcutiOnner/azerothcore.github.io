@@ -1,5 +1,7 @@
 var a25731 =
 [
-    [ "PrepareSpellScript", "dc/d9e/a25731.html#a800936a311c05236dbd0c9c2f0edd5d9", null ],
-    [ "Register", "dc/d9e/a25731.html#ae176a1f643797b5367a593bbb2acc506", null ]
+    [ "ModDest", "dc/d9e/a25731.html#afe0fb68de61a657ce6900e71973e4d77", null ],
+    [ "ModifyCookingSkill", "dc/d9e/a25731.html#a42dea7b58aed704a6aacd5d0aa0028d4", null ],
+    [ "PrepareSpellScript", "dc/d9e/a25731.html#a7b0446133750fce7eda19dbde5abb3b1", null ],
+    [ "Register", "dc/d9e/a25731.html#a6919079b43a816eb601a68c51ad39794", null ]
 ];

@@ -1,6 +1,6 @@
 var a24459 =
 [
-    [ "PrepareSpellScript", "d3/d51/a24459.html#a6b5c1227e2d12ee5f2040dc6dacd60ac", null ],
-    [ "Register", "d3/d51/a24459.html#ac57aee08a131bcf7db11bc105f32242c", null ],
-    [ "SetDest", "d3/d51/a24459.html#a26362c4873890bb60c2526bf07058746", null ]
+    [ "npc_infernal_attackerAI", "d6/d2a/a24463.html", "d6/d2a/a24463" ],
+    [ "npc_infernal_attacker", "d3/d51/a24459.html#ac6fbfcf8fc918b48d6b9416a71cfe3fa", null ],
+    [ "GetAI", "d3/d51/a24459.html#ad1d9186c186de36efbe102a07fe89de4", null ]
 ];

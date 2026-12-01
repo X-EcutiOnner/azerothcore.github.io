@@ -1,11 +1,17 @@
 var a19615 =
 [
-    [ "boss_grobbulusAI", "d9/d51/a19615.html#ad9e7cd519e30eded06f76bcc69189117", null ],
-    [ "JustEngagedWith", "d9/d51/a19615.html#a4c74d53fe029d02df9652dbb87a09242", null ],
-    [ "JustSummoned", "d9/d51/a19615.html#af266d40889fbecd50a118a579b711757", null ],
-    [ "KilledUnit", "d9/d51/a19615.html#a266ef5135e09ee6a0b0b9ae0aaac822b", null ],
-    [ "PullChamberAdds", "d9/d51/a19615.html#a0d68b84c035bb8b4b16075116a6d7992", null ],
-    [ "Reset", "d9/d51/a19615.html#a6bd34fcdcfa47b19f366ba85e7f420cb", null ],
-    [ "UpdateAI", "d9/d51/a19615.html#aafd79debbe76b02a1478c03daf235b05", null ],
-    [ "dropSludgeTimer", "d9/d51/a19615.html#a5fdcf157f498b8e47d6380b03fe819d6", null ]
+    [ "boss_four_horsemenAI", "d9/d51/a19615.html#a828a858c3337791bd2acb3d6ba730233", null ],
+    [ "AttackStart", "d9/d51/a19615.html#aeb7e82fe20d4f6c4c5379c060beee161", null ],
+    [ "EnterEvadeMode", "d9/d51/a19615.html#a86f458f0413cab4c8129affff1b73a70", null ],
+    [ "JustDied", "d9/d51/a19615.html#a3ba69ed84d129a1a48952880c77bcf53", null ],
+    [ "JustEngagedWith", "d9/d51/a19615.html#a17b8ca30ceb0efb87be77f970c526444", null ],
+    [ "KilledUnit", "d9/d51/a19615.html#a87bdde27a69a020a26da31f01286593a", null ],
+    [ "MovementInform", "d9/d51/a19615.html#aa900c075c04673341b3100488c45f9e7", null ],
+    [ "MoveToCorner", "d9/d51/a19615.html#a7891dc79980c67d82867f6181685b359", null ],
+    [ "Reset", "d9/d51/a19615.html#a8f41a8eadb6b01d32b177640b91d929f", null ],
+    [ "UpdateAI", "d9/d51/a19615.html#ac3a1f33bf9823e2171180c3311f647f1", null ],
+    [ "currentWaypoint", "d9/d51/a19615.html#ab3c2643e1b3c58452661255979e67e63", null ],
+    [ "events", "d9/d51/a19615.html#a5c135d69b30853e2eb8a52a1a5e230f7", null ],
+    [ "horsemanId", "d9/d51/a19615.html#ab0c4162177096e7bd007996e8677fd8b", null ],
+    [ "movementPhase", "d9/d51/a19615.html#a09b826c28e9bf6c417a650dfe710a2dd", null ]
 ];

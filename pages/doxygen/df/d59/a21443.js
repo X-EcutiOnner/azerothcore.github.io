@@ -1,7 +1,7 @@
 var a21443 =
 [
-    [ "HandleScript", "df/d59/a21443.html#ac8d984ac87f51050113f7ac1a4625785", null ],
-    [ "PrepareSpellScript", "df/d59/a21443.html#a34f6166e27cb99e424dd081ffce704a5", null ],
-    [ "Register", "df/d59/a21443.html#a0dd5b7a8cf086ee3b5a6f30326874ee3", null ],
-    [ "Validate", "df/d59/a21443.html#a364c96f7253fde59e1a9a59a42c4d3a5", null ]
+    [ "HandleOnEffectRemove", "df/d59/a21443.html#acccd790c53f567f93e64afa7b7d1fe6f", null ],
+    [ "PrepareAuraScript", "df/d59/a21443.html#a72e6468602d40eb479a80c611d60eb2e", null ],
+    [ "Register", "df/d59/a21443.html#a213b50ebb7ce248a36dd78167d1190bb", null ],
+    [ "Validate", "df/d59/a21443.html#a8f3ec40c0c2e38dc32db30ce36129684", null ]
 ];

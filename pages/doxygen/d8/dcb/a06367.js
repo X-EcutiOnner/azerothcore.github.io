@@ -1,12 +1,11 @@
 var a06367 =
 [
-    [ "RBACPermission", "d8/dcb/a06367.html#ab7e942f35ee798e52b6e44b5eb35957d", null ],
-    [ "AddLinkedPermission", "d8/dcb/a06367.html#abadc5213769b1aa15ed3fea56087760e", null ],
-    [ "GetId", "d8/dcb/a06367.html#ac9626c0aae11a3189fc15d086fb0bd96", null ],
-    [ "GetLinkedPermissions", "d8/dcb/a06367.html#aabdbec412cd1a1192c8fb4089ab268aa", null ],
-    [ "GetName", "d8/dcb/a06367.html#a39784b6e1cb1018dd47a1f223bcf8ac3", null ],
-    [ "RemoveLinkedPermission", "d8/dcb/a06367.html#a31dcbc98d2a850f5924c0183c90fd58a", null ],
-    [ "_id", "d8/dcb/a06367.html#ab467166c941c8dc01d3d2bd3ce7a06fc", null ],
-    [ "_name", "d8/dcb/a06367.html#ae02a379ae6f8bee804942a4ca6d98aba", null ],
-    [ "_perms", "d8/dcb/a06367.html#a2c9bd034968018bb631f4d5145c16fff", null ]
+    [ "SQLOperation", "d8/dcb/a06367.html#a0f69657715b7d24458227b22a3b40b1a", null ],
+    [ "~SQLOperation", "d8/dcb/a06367.html#afa21cafba57dd35ed2b132ef3d18c71b", null ],
+    [ "SQLOperation", "d8/dcb/a06367.html#a91b34b81ed99ca0da54d825fec98ab6e", null ],
+    [ "call", "d8/dcb/a06367.html#ae56c06a313c4be5d0e45f5481996f1d1", null ],
+    [ "Execute", "d8/dcb/a06367.html#aff1090554bc4a6fe7a33270e63416e19", null ],
+    [ "operator=", "d8/dcb/a06367.html#ac31349ed45ea051540ac345bd4b814d5", null ],
+    [ "SetConnection", "d8/dcb/a06367.html#a52cbd1d9b8a298ab3eade0010b5e3166", null ],
+    [ "m_conn", "d8/dcb/a06367.html#adf322db48064fcf4528f713f857f1b40", null ]
 ];

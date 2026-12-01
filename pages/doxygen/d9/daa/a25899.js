@@ -1,6 +1,7 @@
 var a25899 =
 [
-    [ "CheckCast", "d9/daa/a25899.html#ac1bc3f881c31c5ab90785a62a5f5b5ae", null ],
-    [ "PrepareSpellScript", "d9/daa/a25899.html#a2a9c657ccffbacfc661c6bb1dc41d9de", null ],
-    [ "Register", "d9/daa/a25899.html#a4b34bd5ce9d3e948d6c712d71ed71b2d", null ]
+    [ "HandleScript", "d9/daa/a25899.html#ad96e346cec62c6466d43ab157908409d", null ],
+    [ "PrepareSpellScript", "d9/daa/a25899.html#aad779216c99bdc657fc87224af74f2c4", null ],
+    [ "Register", "d9/daa/a25899.html#a52f59cbba6220bf740584a97f36637ed", null ],
+    [ "Validate", "d9/daa/a25899.html#aca096e7953462a318dd72277f321e1f3", null ]
 ];

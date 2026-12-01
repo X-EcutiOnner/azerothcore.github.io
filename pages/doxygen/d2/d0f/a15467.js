@@ -1,6 +1,8 @@
 var a15467 =
 [
-    [ "NpcRunToHome", "d2/d0f/a15467.html#ac190e89b494554e391e6ebd878d7f8e8", null ],
-    [ "Execute", "d2/d0f/a15467.html#a0da766e3bae0d8d97a46ef82b3873cc0", null ],
-    [ "_owner", "d2/d0f/a15467.html#a7dd38171a6e55665fc28a74212313e51", null ]
+    [ "npc_arthasAI", "d3/dbc/a15471.html", "d3/dbc/a15471" ],
+    [ "npc_arthas", "d2/d0f/a15467.html#a87c280ff9861187b0a713f795e657266", null ],
+    [ "GetAI", "d2/d0f/a15467.html#a4a613dd76cde27f7df834b9bb837ab6c", null ],
+    [ "OnGossipHello", "d2/d0f/a15467.html#a4bd3d5dd8eebe48b525e2bd162787172", null ],
+    [ "OnGossipSelect", "d2/d0f/a15467.html#aeca2f4baa3c943281c676c6498393165", null ]
 ];

@@ -1,14 +1,11 @@
 var a19891 =
 [
-    [ "boss_magus_telestra", "d6/d43/a19891.html#ac8ee0c8ac0bafa479ef6c3669c8aa430", null ],
-    [ "AttackStart", "d6/d43/a19891.html#a9ef67f8a53c5dceaf74bc156e0c6edad", null ],
-    [ "GetData", "d6/d43/a19891.html#a713f93edc709edabe003c305efdd709c", null ],
-    [ "JustDied", "d6/d43/a19891.html#ac69759755637749a58f712b86d3bf9ac", null ],
-    [ "JustEngagedWith", "d6/d43/a19891.html#a91b4569027b3414814bf1f2e86441fc6", null ],
-    [ "JustSummoned", "d6/d43/a19891.html#a1fc0f30287916d6606829987d29d9387", null ],
-    [ "KilledUnit", "d6/d43/a19891.html#a85b333905e5dcd34dbe001306924529a", null ],
-    [ "Reset", "d6/d43/a19891.html#a82dd720fe591ac1e72ce302087ea64c7", null ],
-    [ "SpellHit", "d6/d43/a19891.html#ac48bb325de6641a1f2f980f15b8e3eb4", null ],
-    [ "UpdateAI", "d6/d43/a19891.html#acd365d6bcc1e526e59344c1a907d0eeb", null ],
-    [ "achievement", "d6/d43/a19891.html#a00c4e862101679d5aa36b8e5dba4e5a2", null ]
+    [ "npc_hover_disk", "d6/d43/a19891.html#af6f8ef0df4b64540f99adebdd709b00e", null ],
+    [ "AttackStart", "d6/d43/a19891.html#a3ea3d44f74f26115f0a29fad134fcfc8", null ],
+    [ "DoAction", "d6/d43/a19891.html#ae4141e5aed3cfdbf8d76ad55ce4463d9", null ],
+    [ "MoveInLineOfSight", "d6/d43/a19891.html#a0ad97e511bd01c269c04d2ccfe007f91", null ],
+    [ "MovementInform", "d6/d43/a19891.html#a9d1c7ac28f2c597864cf2c70ab0fb943", null ],
+    [ "PassengerBoarded", "d6/d43/a19891.html#ab7e712a9d5aec7c3112796316a7fe534", null ],
+    [ "UpdateAI", "d6/d43/a19891.html#add98702312084df553e24bcd4b632bb3", null ],
+    [ "events", "d6/d43/a19891.html#a073e1161eda3b714ad0d7ea96f865b6d", null ]
 ];

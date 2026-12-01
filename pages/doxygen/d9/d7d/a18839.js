@@ -1,6 +1,7 @@
 var a18839 =
 [
-    [ "npc_valkyr_shadowguardAI", "d3/d38/a18843.html", "d3/d38/a18843" ],
-    [ "npc_valkyr_shadowguard", "d9/d7d/a18839.html#a8ee90e21499eebf240c57419454c3829", null ],
-    [ "GetAI", "d9/d7d/a18839.html#ad84cb094a17e4fb88d3e883c98ce7f5a", null ]
+    [ "OnRemove", "d9/d7d/a18839.html#ac1a58d605156c03d05eb99605287e762", null ],
+    [ "PrepareAuraScript", "d9/d7d/a18839.html#a2db820022631647e942b5ec84e63717e", null ],
+    [ "Register", "d9/d7d/a18839.html#adfd213ccf8c5596fcd6dc69e53740376", null ],
+    [ "Validate", "d9/d7d/a18839.html#aa498d4669f67eba4b904b203daeb5a7d", null ]
 ];

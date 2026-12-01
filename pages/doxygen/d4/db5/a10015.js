@@ -1,16 +1,8 @@
 var a10015 =
 [
-    [ "GuildBankRightsAndSlots", "d4/db5/a10015.html#ae00a8b8f227d7afdcf08847e3787ee0d", null ],
-    [ "GuildBankRightsAndSlots", "d4/db5/a10015.html#af5f0087090a7145a22baa1396822318b", null ],
-    [ "GuildBankRightsAndSlots", "d4/db5/a10015.html#a4bdf40d99704211b9e80b554ebade54f", null ],
-    [ "GetRights", "d4/db5/a10015.html#a19b76bebdb62434191189ba789c2810f", null ],
-    [ "GetSlots", "d4/db5/a10015.html#a51780060b5699bed6b78cc9ba4e95371", null ],
-    [ "GetTabId", "d4/db5/a10015.html#a6ba7c49480a1c5325d3702fb61d397cc", null ],
-    [ "SetGuildMasterValues", "d4/db5/a10015.html#a1399f191b3b0a44dc1e76fc49adc1412", null ],
-    [ "SetRights", "d4/db5/a10015.html#abf4e1f1556554e7f756dc566fbdd7f40", null ],
-    [ "SetSlots", "d4/db5/a10015.html#a8ed33a4e1d2a957d61c5f7556533f225", null ],
-    [ "SetTabId", "d4/db5/a10015.html#abe84f6bcdfd48d70b894470d025f3aae", null ],
-    [ "rights", "d4/db5/a10015.html#a2a8f5acf21828bfa15d0b3dd6874b5cb", null ],
-    [ "slots", "d4/db5/a10015.html#a5a327399d94704bc290199baa21ff8d7", null ],
-    [ "tabId", "d4/db5/a10015.html#ab09825a02a7a21a4915595230d2a5839", null ]
+    [ "AllDeadCreaturesInRange", "d4/db5/a10015.html#a31b4976c3ea6203b9a1e7f7970a97977", null ],
+    [ "operator()", "d4/db5/a10015.html#a3638a8d3c5791b590ec717e4f1ba9cef", null ],
+    [ "_obj", "d4/db5/a10015.html#a4ca7fcf9945e698a790d01d3fadae98e", null ],
+    [ "_range", "d4/db5/a10015.html#a431ada86a2b864d53773a85b05d8da4f", null ],
+    [ "_reqAlive", "d4/db5/a10015.html#aefd0d77b69b5df9b99c148e0254fda09", null ]
 ];

@@ -1,4 +1,7 @@
 var a29347 =
 [
-    [ "cost", "d4/dda/a29347.html#a624313c8b56b9755593b2f4bacd306d7", null ]
+    [ "Class", "d4/dda/a29347.html#abaaa0cd4d1b7f3ef5b297c5afdbc99fe", null ],
+    [ "Gender", "d4/dda/a29347.html#aba6251a7020c6e66b9fc7a21859df271", null ],
+    [ "ItemId", "d4/dda/a29347.html#a7d17ef6151f6b746223e44164ab5c20d", null ],
+    [ "Race", "d4/dda/a29347.html#aee768679c4b8ee7cd28ea3fa899206e3", null ]
 ];

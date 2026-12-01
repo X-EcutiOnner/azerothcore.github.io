@@ -1,6 +1,7 @@
 var a25187 =
 [
-    [ "PrepareSpellScript", "dc/da3/a25187.html#acfa320b33c00883a78c3696bbbeb7eb0", null ],
-    [ "Register", "dc/da3/a25187.html#a6d251ba1e88d4349dcffa96978389a7f", null ],
-    [ "SelectTarget", "dc/da3/a25187.html#a0d95f8ad8d05d2c0b100dc10988d00c9", null ]
+    [ "HandleProc", "dc/da3/a25187.html#a43704e8ddf8eb94adf27225eb02135bd", null ],
+    [ "PrepareAuraScript", "dc/da3/a25187.html#a626ebecdbb7e431af364fa9bcde38644", null ],
+    [ "Register", "dc/da3/a25187.html#ab56bed8649452b9ae7ac07bf6ee16641", null ],
+    [ "Validate", "dc/da3/a25187.html#a3699a230042bd646d459bd7dcf73e3b6", null ]
 ];

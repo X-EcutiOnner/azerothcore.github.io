@@ -1,14 +1,11 @@
 var a01088 =
 [
-    [ "BattlegroundData", "df/d6f/a07805.html", "df/d6f/a07805" ],
-    [ "BattlegroundTemplate", "d2/d63/a07809.html", "d2/d63/a07809" ],
-    [ "BattlegroundMgr", "d1/d8a/a07813.html", "d1/d8a/a07813" ],
-    [ "sBattlegroundMgr", "da/db7/a01088.html#abe50926a988d0fff4ee6ba0358c6b278", null ],
-    [ "BattlegroundClientIdsContainer", "da/db7/a01088.html#aa4d7efc49483e1820c6d759f0f3613f2", null ],
-    [ "BattlegroundContainer", "da/db7/a01088.html#a33858c5514cd62b25f056e4ba170de59", null ],
-    [ "BattleMastersMap", "da/db7/a01088.html#a0167dc8561c0fb4a41f0eaa6bea38980", null ],
-    [ "BGFreeSlotQueueContainer", "da/db7/a01088.html#a356842317f4215b2ee31abb25b4d54e7", null ],
-    [ "bgMapRef", "da/db7/a01088.html#a91490e6276f571e959bcc65a1a7e4007", null ],
-    [ "bgRef", "da/db7/a01088.html#a1d8c1781106a97335f700c82ac98e915", null ],
-    [ "bgTypeRef", "da/db7/a01088.html#ab13257a97cde6f35eb3aed651e61e20c", null ]
+    [ "BaseGain", "da/db7/a01088.html#ada8e56c81ab672d85f2ff274d109e477", null ],
+    [ "Gain", "da/db7/a01088.html#ab923dd9a0df7d75127965b40539d4a10", null ],
+    [ "GetColorCode", "da/db7/a01088.html#a812c722ab7eb34807d8cad9659d34245", null ],
+    [ "GetGrayLevel", "da/db7/a01088.html#a9c310a4423fd5ada14fac549e4b1a6fd", null ],
+    [ "GetZeroDifference", "da/db7/a01088.html#a4152e9ef9972f6a20cbc990dce953c36", null ],
+    [ "hk_honor_at_level", "da/db7/a01088.html#ad25519337dcc6370a39a072c53386f55", null ],
+    [ "hk_honor_at_level_f", "da/db7/a01088.html#a218866625f1b3b8224fb44f5a0c8b416", null ],
+    [ "xp_in_group_rate", "da/db7/a01088.html#a304088bebc0743c764589112d2ba3b7f", null ]
 ];

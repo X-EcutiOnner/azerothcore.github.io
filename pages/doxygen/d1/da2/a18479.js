@@ -1,5 +1,7 @@
 var a18479 =
 [
-    [ "RotfaceHeightCheck", "d1/da2/a18479.html#aabdeaee465989c339fc7a3f186e20498", null ],
-    [ "operator()", "d1/da2/a18479.html#a585743e0e76c64a5caa37acab46d04d5", null ]
+    [ "HandleDummy", "d1/da2/a18479.html#aa61db53d7395fd45b8569e12978fed0b", null ],
+    [ "PrepareSpellScript", "d1/da2/a18479.html#ab63054debe6763027ab52ad122277719", null ],
+    [ "Register", "d1/da2/a18479.html#a6dee5fc9fafd7faa3eadbf9431568dcc", null ],
+    [ "Validate", "d1/da2/a18479.html#adb7e30d10c2071de5d5070b64a10af30", null ]
 ];

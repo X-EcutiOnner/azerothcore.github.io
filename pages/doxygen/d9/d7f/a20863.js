@@ -1,6 +1,7 @@
 var a20863 =
 [
-    [ "npc_razorscale_spawner", "d9/d7f/a20863.html#afbc71f46d2ac919dae274c7581357d34", null ],
-    [ "Reset", "d9/d7f/a20863.html#afdfee27c6933d00f3e8d8fb1d8381e19", null ],
-    [ "UpdateAI", "d9/d7f/a20863.html#a0de302ea1ace44cc2f065cae130166cb", null ]
+    [ "HandleEffectPeriodic", "d9/d7f/a20863.html#a0fc0cf6cd635249a10aefd284d9ae789", null ],
+    [ "PrepareAuraScript", "d9/d7f/a20863.html#af432e810a46e35f95bb0b3b2eaada132", null ],
+    [ "Register", "d9/d7f/a20863.html#a41c3846c03ce1e37fc6858a676f61c48", null ],
+    [ "Validate", "d9/d7f/a20863.html#ac8e9521a6b8ab9a4642361085dbe517d", null ]
 ];

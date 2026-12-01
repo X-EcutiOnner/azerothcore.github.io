@@ -1,5 +1,5 @@
 var a29019 =
 [
-    [ "id", "da/ddf/a29019.html#a22e48015dd880199e131089e35b1ce05", null ],
-    [ "spellId", "da/ddf/a29019.html#a956d683b42f34eae3a1ea3f8882716fd", null ]
+    [ "npc_harrowmeiser", "da/ddf/a29019.html#a30a44ae739447e14ded0c0af6c73e76e", null ],
+    [ "OnGossipHello", "da/ddf/a29019.html#a3d4b6bc9a85315b0f31347068b3c5317", null ]
 ];

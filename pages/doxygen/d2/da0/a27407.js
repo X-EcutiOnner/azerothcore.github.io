@@ -1,7 +1,5 @@
 var a27407 =
 [
-    [ "HandleDummy", "d2/da0/a27407.html#a4c837e7342603519d1f23ab8702c3160", null ],
-    [ "PrepareSpellScript", "d2/da0/a27407.html#ae9d6ab0c9b9cf87f7b86f28e9bb25371", null ],
-    [ "Register", "d2/da0/a27407.html#a16a5ca3ec9a8c463c9a2975fa29eb1e9", null ],
-    [ "Validate", "d2/da0/a27407.html#ad742f4ce0d0db70427f7ba849a4526df", null ]
+    [ "spell_q11515_fel_siphon_dummy", "d2/da0/a27407.html#a80fa790a716d1ae950f43f9a298afd66", null ],
+    [ "GetSpellScript", "d2/da0/a27407.html#a0d122972fc036d1f1e49c49acda58be3", null ]
 ];

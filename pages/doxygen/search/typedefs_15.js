@@ -1,14 +1,14 @@
 var searchData=
 [
-  ['uint16_0',['uint16',['../da/dee/a00383.html#ad9c79638db63f1dfe2b085743b5cbf7b',1,'uint16():&#160;Define.h'],['../de/d4d/a31459.html#ac2a9e79eb120216f855626495b7bd18a',1,'uint16():&#160;loadlib.h']]],
-  ['uint32_1',['uint32',['../da/dee/a00383.html#a22f78cc9780bf32aff91ae17c3101c8d',1,'uint32():&#160;Define.h'],['../de/d4d/a31459.html#acbd4acd0d29e2d6c43104827f77d9cd2',1,'uint32():&#160;loadlib.h']]],
-  ['uint32counter_2',['UInt32Counter',['../d6/d6a/a05200.html#adebd21803156b193f9b8a733b6cbd3c7',1,'Movement']]],
-  ['uint64_3',['uint64',['../da/dee/a00383.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b',1,'uint64():&#160;Define.h'],['../de/d4d/a31459.html#abc0f5bc07737e498f287334775dff2b6',1,'uint64():&#160;loadlib.h']]],
-  ['uint8_4',['uint8',['../da/dee/a00383.html#a15a8d014fadf85c99a2268d8cbd00767',1,'uint8():&#160;Define.h'],['../de/d4d/a31459.html#a33a5e996e7a90acefb8b1c0bea47e365',1,'uint8():&#160;loadlib.h']]],
-  ['uniqueentrymap_5',['UniqueEntryMap',['../d5/d9c/a05152.html#a3424b44a092b5f3d8074649ae11ee481',1,'VMAP']]],
-  ['unitlist_6',['UnitList',['../d7/d02/a01808.html#abbe331960980fa852a0be15ccebef947',1,'Unit.h']]],
-  ['updatableobjectlist_7',['UpdatableObjectList',['../dc/db6/a10361.html#aa42c0d09457694f91dc5f29d61ac394c',1,'Map']]],
-  ['updatedatamaptype_8',['UpdateDataMapType',['../de/d0f/a01727.html#ac58dd2c514e262c6b68700fb72c69231',1,'Object.h']]],
-  ['usedposlist_9',['UsedPosList',['../db/d9a/a08965.html#a76a3553e006171560baf7aa7cc2bc163',1,'ObjectPosSelector']]],
-  ['usedspellmods_10',['UsedSpellMods',['../d3/ddf/a11997.html#aa315cdc2ffad0c4cbc8e27a54aa0b7b2',1,'Spell']]]
+  ['uint16_0',['uint16',['../dc/d4d/a00620.html#ad9c79638db63f1dfe2b085743b5cbf7b',1,'uint16():&#160;Define.h'],['../db/dd6/a31553.html#ac2a9e79eb120216f855626495b7bd18a',1,'uint16():&#160;loadlib.h']]],
+  ['uint32_1',['uint32',['../dc/d4d/a00620.html#a22f78cc9780bf32aff91ae17c3101c8d',1,'uint32():&#160;Define.h'],['../db/dd6/a31553.html#acbd4acd0d29e2d6c43104827f77d9cd2',1,'uint32():&#160;loadlib.h']]],
+  ['uint32counter_2',['UInt32Counter',['../d2/d3b/a05229.html#adebd21803156b193f9b8a733b6cbd3c7',1,'Movement']]],
+  ['uint64_3',['uint64',['../dc/d4d/a00620.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b',1,'uint64():&#160;Define.h'],['../db/dd6/a31553.html#abc0f5bc07737e498f287334775dff2b6',1,'uint64():&#160;loadlib.h']]],
+  ['uint8_4',['uint8',['../dc/d4d/a00620.html#a15a8d014fadf85c99a2268d8cbd00767',1,'uint8():&#160;Define.h'],['../db/dd6/a31553.html#a33a5e996e7a90acefb8b1c0bea47e365',1,'uint8():&#160;loadlib.h']]],
+  ['uniqueentrymap_5',['UniqueEntryMap',['../d7/d64/a05180.html#a3424b44a092b5f3d8074649ae11ee481',1,'VMAP']]],
+  ['unitlist_6',['UnitList',['../d0/d78/a01745.html#abbe331960980fa852a0be15ccebef947',1,'Unit.h']]],
+  ['updatableobjectlist_7',['UpdatableObjectList',['../dd/da9/a10395.html#aa42c0d09457694f91dc5f29d61ac394c',1,'Map']]],
+  ['updatedatamaptype_8',['UpdateDataMapType',['../d2/d45/a01826.html#ac58dd2c514e262c6b68700fb72c69231',1,'Object.h']]],
+  ['usedposlist_9',['UsedPosList',['../dc/dbe/a09003.html#a76a3553e006171560baf7aa7cc2bc163',1,'ObjectPosSelector']]],
+  ['usedspellmods_10',['UsedSpellMods',['../db/d98/a12031.html#aa315cdc2ffad0c4cbc8e27a54aa0b7b2',1,'Spell']]]
 ];

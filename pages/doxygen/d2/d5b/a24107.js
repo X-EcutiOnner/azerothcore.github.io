@@ -1,6 +1,6 @@
 var a24107 =
 [
-    [ "HandleAfterRemove", "d2/d5b/a24107.html#ac9756a8f206c114ff6443331ca266184", null ],
-    [ "PrepareAuraScript", "d2/d5b/a24107.html#a2f67291e6e4291c9d01cdbcbe04a7db7", null ],
-    [ "Register", "d2/d5b/a24107.html#ac36d76ad8a5ecb2e437dcb8f1248386d", null ]
+    [ "OnApply", "d2/d5b/a24107.html#a472220f22165c6d21eab5f4b5f75921e", null ],
+    [ "PrepareAuraScript", "d2/d5b/a24107.html#a12dba24d5aa3d41671980d8dd509d6f2", null ],
+    [ "Register", "d2/d5b/a24107.html#aa8530071a4053e6c6f8b194a9cc723e2", null ]
 ];

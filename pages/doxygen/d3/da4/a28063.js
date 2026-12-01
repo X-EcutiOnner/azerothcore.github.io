@@ -1,7 +1,10 @@
 var a28063 =
 [
-    [ "HandleEffect", "d3/da4/a28063.html#a83b2bd3a3f9a9027766f15f23cae95f0", null ],
-    [ "PrepareSpellScript", "d3/da4/a28063.html#a7645af1c876e1f6ad91ef92884d220ac", null ],
-    [ "Register", "d3/da4/a28063.html#a15d4ce9c947ca2f25e29f97119c4106e", null ],
-    [ "Validate", "d3/da4/a28063.html#ab6d78ecb650f13df3376baced8c40a63", null ]
+    [ "CheckProc", "d3/da4/a28063.html#a257202ac9b80a67ce58d9e3491164d22", null ],
+    [ "HandleProc", "d3/da4/a28063.html#aa3c74b25fbe63ac77e10260159adb8ca", null ],
+    [ "HandleTick", "d3/da4/a28063.html#a5e436c530e5ef70bc4de4305676ed196", null ],
+    [ "PrepareAuraScript", "d3/da4/a28063.html#aef7d1a2bbd59af36cc130f07e1204081", null ],
+    [ "Register", "d3/da4/a28063.html#a11b0120ea8c8ccf1c96e5d1053d64895", null ],
+    [ "RemoveEffect", "d3/da4/a28063.html#a333ad80d8478f59713ee049f935d7885", null ],
+    [ "Validate", "d3/da4/a28063.html#aed3cb37f0230463978b210add84bd31d", null ]
 ];

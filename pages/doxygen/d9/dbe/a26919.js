@@ -1,8 +1,6 @@
 var a26919 =
 [
-    [ "CheckProc", "d9/dbe/a26919.html#a14978c8908b7a928459c2f6ef9adfac2", null ],
-    [ "HandleProc", "d9/dbe/a26919.html#ac888d49403a03aaf9a37432c3c119241", null ],
-    [ "PrepareAuraScript", "d9/dbe/a26919.html#ab63e1f31dbc34dd2f44a6771631a2330", null ],
-    [ "Register", "d9/dbe/a26919.html#ad88268da8fae421f76a5e644aae6b296", null ],
-    [ "Validate", "d9/dbe/a26919.html#a0cdb80ee885922a9a38c0e2bea4d33af", null ]
+    [ "CheckEffectProc", "d9/dbe/a26919.html#af7756cdb71cc2acc15c56fffc49609f4", null ],
+    [ "PrepareAuraScript", "d9/dbe/a26919.html#a1025c7edec455f647c5c37ffebdf7576", null ],
+    [ "Register", "d9/dbe/a26919.html#a282d4aced8b34e5d800e13dc8e71ef7b", null ]
 ];

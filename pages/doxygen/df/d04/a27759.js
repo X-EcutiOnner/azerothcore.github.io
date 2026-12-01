@@ -1,6 +1,7 @@
 var a27759 =
 [
-    [ "PeriodicTick", "df/d04/a27759.html#a8765e8f662c4279669c955108ff356e3", null ],
-    [ "PrepareAuraScript", "df/d04/a27759.html#a15f077618950e4526ffcee9ee172d89f", null ],
-    [ "Register", "df/d04/a27759.html#aeeca3a2be368025147702c4aa8c518ce", null ]
+    [ "HandleDummy", "df/d04/a27759.html#a96c5064738653ce16f06634196218a88", null ],
+    [ "PrepareSpellScript", "df/d04/a27759.html#a2fa51a29d2c8ce74c8a4351712ccdeb9", null ],
+    [ "Register", "df/d04/a27759.html#a080969e035143ac8527443025dbacef2", null ],
+    [ "Validate", "df/d04/a27759.html#a66fd30d7cffdc7307b4c9dc821ccdf92", null ]
 ];

@@ -1,7 +1,6 @@
 var a24103 =
 [
-    [ "HandleDamage", "d5/d35/a24103.html#add7e78111217d00bfa3dfa5b3eb490f9", null ],
-    [ "HandleTargets", "d5/d35/a24103.html#ac9e455d4ef5cc7b7ce424b70b4387c78", null ],
-    [ "PrepareSpellScript", "d5/d35/a24103.html#a46b62a09ea23cb102b0e5cf075c727d4", null ],
-    [ "Register", "d5/d35/a24103.html#a8873614ae22c908cb2cf49129fc53be2", null ]
+    [ "HandleCast", "d5/d35/a24103.html#a912dc3b17ab7d0818089c32610d82a16", null ],
+    [ "PrepareSpellScript", "d5/d35/a24103.html#a6590aab70049aa5e94ed48aeb99ab1d0", null ],
+    [ "Register", "d5/d35/a24103.html#a09d4af96e2d5a69b1b61a6055bcb04d4", null ]
 ];

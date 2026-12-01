@@ -1,7 +1,6 @@
 var a17363 =
 [
-    [ "HandlePeriodicTick", "d1/dbc/a17363.html#abe9cc0a87d84504ee029cc565dd97ef5", null ],
-    [ "PrepareAuraScript", "d1/dbc/a17363.html#a93e894c642101160dd51f30952c82d24", null ],
-    [ "Register", "d1/dbc/a17363.html#a49172ede0f888e391b9b4a835475220a", null ],
-    [ "Validate", "d1/dbc/a17363.html#a3b9998ef5ee0931afbe5b04430da10a0", null ]
+    [ "boss_trollgoreAI", "d5/dd6/a17367.html", "d5/dd6/a17367" ],
+    [ "boss_trollgore", "d1/dbc/a17363.html#a95102f1fae6c667e0780b8b388fc156b", null ],
+    [ "GetAI", "d1/dbc/a17363.html#a6da1349da296a3dc3d29527a8e3c2b7d", null ]
 ];

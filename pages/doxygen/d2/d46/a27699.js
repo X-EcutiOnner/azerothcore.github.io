@@ -1,6 +1,6 @@
 var a27699 =
 [
-    [ "HandleDummy", "d2/d46/a27699.html#af5bccd5dfb9aa37215b083438b6749ea", null ],
-    [ "PrepareSpellScript", "d2/d46/a27699.html#a6c2b858c893ed215d1192073b06db81d", null ],
-    [ "Register", "d2/d46/a27699.html#a1b23dc4a7a04e4c910bb738d45a8df1f", null ]
+    [ "FilterTargets", "d2/d46/a27699.html#a34ca370993295225a779ee6537295112", null ],
+    [ "PrepareSpellScript", "d2/d46/a27699.html#a523cf0c9aa9b3cf81c0cadd39252dd0f", null ],
+    [ "Register", "d2/d46/a27699.html#a0c23c8b0fe938fd7556663880f40b9ef", null ]
 ];

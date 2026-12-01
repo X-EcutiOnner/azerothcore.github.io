@@ -1,9 +1,6 @@
 var a24759 =
 [
-    [ "CheckCast", "db/d8e/a24759.html#ad68a099d3167534be3d9978d1fc2b4fe", null ],
-    [ "EntryCheck", "db/d8e/a24759.html#a8e8578447aafeea4a62e028dbe6c7419", null ],
-    [ "HandleBaseDummy", "db/d8e/a24759.html#a8534cc52f42f0598088bf8500dd5e0e5", null ],
-    [ "HandleDummy", "db/d8e/a24759.html#a34d9f5699f306b27830ced2129be506c", null ],
-    [ "PrepareSpellScript", "db/d8e/a24759.html#af7aff878540dd34138aa479f532611b6", null ],
-    [ "Register", "db/d8e/a24759.html#a78321d1589e8d7f7fe8957a4939b6197", null ]
+    [ "HandleEffectRemove", "db/d8e/a24759.html#a9472b79a272aff36be657b66883d822f", null ],
+    [ "PrepareAuraScript", "db/d8e/a24759.html#ad46fedf6ef019d1b5e93d98e7bba8417", null ],
+    [ "Register", "db/d8e/a24759.html#ace15e1f5c158f1f203862b40da2cf8fc", null ]
 ];

@@ -1,7 +1,6 @@
 var a20267 =
 [
-    [ "OnRemove", "d2/db2/a20267.html#a4d7ec990112b4ed602bcacf5a6de6722", null ],
-    [ "PrepareAuraScript", "d2/db2/a20267.html#a7cc9f0d6882b713c7b0a2585d6008437", null ],
-    [ "Register", "d2/db2/a20267.html#ad3a66fdfb2a159461bb3deeab6f71c13", null ],
-    [ "Validate", "d2/db2/a20267.html#a8bd121743d1153ae3fd8eb124e475d0f", null ]
+    [ "go_celestial_planetarium_accessAI", "d4/d67/a20271.html", "d4/d67/a20271" ],
+    [ "go_celestial_planetarium_access", "d2/db2/a20267.html#a20b7c895dd0fc2cb37bf3c113bf91278", null ],
+    [ "GetAI", "d2/db2/a20267.html#a4fc9ac64f7dceefbdda02297f7dfc42b", null ]
 ];

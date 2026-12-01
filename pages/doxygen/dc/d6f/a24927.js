@@ -1,7 +1,6 @@
 var a24927 =
 [
-    [ "HandleProc", "dc/d6f/a24927.html#ae8764fc6c284a13f610e55933b24102e", null ],
-    [ "PrepareAuraScript", "dc/d6f/a24927.html#a9ea55387324cbcecc72b82a58bcd9a48", null ],
-    [ "Register", "dc/d6f/a24927.html#ae65e0a22aab9802ed869b7fb6e823d9e", null ],
-    [ "Validate", "dc/d6f/a24927.html#aafa30eef7a8c8aac3699edc4afb97f19", null ]
+    [ "CheckTargets", "dc/d6f/a24927.html#abb6ffb41731b05b868f82498b373d8b9", null ],
+    [ "PrepareSpellScript", "dc/d6f/a24927.html#a4ce2790448bd39c19daf8caae7ef5a9d", null ],
+    [ "Register", "dc/d6f/a24927.html#aeefc7910c2960dbf3a49da6ed3c15523", null ]
 ];

@@ -1,7 +1,8 @@
 var a24899 =
 [
-    [ "CalculateAmount", "d3/d0d/a24899.html#a44c3c1c97f0b87b261614e7eb0ce7d4d", null ],
-    [ "PrepareAuraScript", "d3/d0d/a24899.html#aaf070525419cc8af56cd0002bbef2391", null ],
-    [ "Register", "d3/d0d/a24899.html#ad37c82f88ebfb8c68aef2e574c0c4dcf", null ],
-    [ "Validate", "d3/d0d/a24899.html#a3b8d5d04ec015240d941790bd02598f8", null ]
+    [ "HandleEffectApply", "d3/d0d/a24899.html#a88e98bcb11fb16696f789878f79c665c", null ],
+    [ "HandleEffectRemove", "d3/d0d/a24899.html#ab2d5f1dccd9bdf9f087ee3203b0d18c2", null ],
+    [ "PrepareAuraScript", "d3/d0d/a24899.html#a64f9e0f3d0376342767b912e32642c6c", null ],
+    [ "Register", "d3/d0d/a24899.html#a72d6639589588282ea15cfe83c9e9b76", null ],
+    [ "Validate", "d3/d0d/a24899.html#ac936c92c3a24fba95505243cd3e79c21", null ]
 ];

@@ -1,8 +1,5 @@
 var a12863 =
 [
-    [ "boss_drakkisath", "d1/dee/a12863.html#a77fdb667d0dc262dcacc5e988cf5fc8e", null ],
-    [ "JustEngagedWith", "d1/dee/a12863.html#a502ca053bb96215c8386ee694a963cfa", null ],
-    [ "UpdateAI", "d1/dee/a12863.html#a90bf913d6d94e5fc6d982049dd96e3b1", null ],
-    [ "_conflagrateTarget", "d1/dee/a12863.html#aec0bd29626d8b59e33bfba370788ac40", null ],
-    [ "_conflagrateThreat", "d1/dee/a12863.html#ac1cb21a95bbfcfbffc5a3046b233c183", null ]
+    [ "go_shadowforge_brazier", "d1/dee/a12863.html#a35a7aa318b20bc2b0e3081be506e835e", null ],
+    [ "GossipHello", "d1/dee/a12863.html#a1bbe1da11b4a15bb2ced7df0ae614626", null ]
 ];

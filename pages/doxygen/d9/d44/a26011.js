@@ -1,7 +1,10 @@
 var a26011 =
 [
-    [ "CalculateDamageAmount", "d9/d44/a26011.html#a2f608e8391e61434ef1b164c023854fe", null ],
-    [ "CalculateManaLeechAmount", "d9/d44/a26011.html#a8a4946d1718d8045a72c92355ff38ecb", null ],
-    [ "PrepareAuraScript", "d9/d44/a26011.html#a63d24d3ca4b2de1aa7f67376ded7bc59", null ],
-    [ "Register", "d9/d44/a26011.html#aa6e74e89930fd3cc564c3cba86e3687e", null ]
+    [ "CheckPeriodicProc", "d9/d44/a26011.html#abd7673f268b80681b27a862bd8013de3", null ],
+    [ "CheckProc", "d9/d44/a26011.html#a439aa5395d222291fbd5943f853d8961", null ],
+    [ "CheckTrapProc", "d9/d44/a26011.html#a0cbe419bde5ebc30dc599bbdd99d04eb", null ],
+    [ "HandleProc", "d9/d44/a26011.html#a70fbabc5f07bfff080fe9af6f12d440e", null ],
+    [ "PrepareAuraScript", "d9/d44/a26011.html#a475320d20875b2d710ed3734b78f4645", null ],
+    [ "Register", "d9/d44/a26011.html#aca7649a87ace4e22793ca33705b1500c", null ],
+    [ "Validate", "d9/d44/a26011.html#a45630b6dc703996321286ff16a17e3e3", null ]
 ];

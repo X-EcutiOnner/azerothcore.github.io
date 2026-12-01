@@ -1,4 +1,4 @@
 var a00932 =
 [
-    [ "GetDebugPermissionString", "d8/dbb/a00932.html#ad45fe4229235a57fc4952a69ede78410", null ]
+    [ "lfg::LfgGroupData", "d9/da0/a08463.html", "d9/da0/a08463" ]
 ];

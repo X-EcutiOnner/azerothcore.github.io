@@ -1,9 +1,9 @@
 var a15131 =
 [
-    [ "HandlePeriodic", "d4/d6a/a15131.html#ae5f611f0643cdfc3d403cee89667b0f6", null ],
-    [ "Load", "d4/d6a/a15131.html#aa90cfb5fdb96e8670fa35dd3c16350c0", null ],
-    [ "PrepareAuraScript", "d4/d6a/a15131.html#afeb65196cbafc813bb02eb3907e59fc2", null ],
-    [ "Register", "d4/d6a/a15131.html#ac331de3219ae7da9e35e962011540bdf", null ],
-    [ "Validate", "d4/d6a/a15131.html#a7de36e3ee777b02ab6fc4671e4e9f5ab", null ],
-    [ "_buffGiven", "d4/d6a/a15131.html#aec2476ad5e046213b90af04ad91f0230", null ]
+    [ "npc_love_in_air_snivel", "d4/d6a/a15131.html#ab04596fb96292f54cf2a10f662dc94a3", null ],
+    [ "AllowAction", "d4/d6a/a15131.html#af1097317f62bbb8f8456124001c73576", null ],
+    [ "MoveInLineOfSight", "d4/d6a/a15131.html#ae6537707109b95fad20e521d07867cdd", null ],
+    [ "Reset", "d4/d6a/a15131.html#a2385ea44d9f44735b193add4a0d0485b", null ],
+    [ "UpdateAI", "d4/d6a/a15131.html#a9e712994663e3442359d2f574ebc812c", null ],
+    [ "delay", "d4/d6a/a15131.html#a548db6245ef875ec47279246e437934c", null ]
 ];

@@ -1,22 +1,12 @@
 var a11995 =
 [
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#acc0d26e24a5bc6a319d93595479ad5a7", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#aa04558f6c057199be6e2a29757415a33", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#a4a17c18662901b27dac8f8d13ee9135c", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#a51557cea86937c12a0b17348cba2ced8", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#a357b88e94fc54c52c677f248d5d679ed", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#a7f5e5133a161e38b890b4c3987656ccf", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#a8a88c84c5e59e6e2321a47d0d19f3e4b", null ],
-    [ "CastSpellExtraArgs", "dd/d78/a11995.html#ab3f36c827883d9d3fee7855d2ba7cdba", null ],
-    [ "AddSpellBP0", "dd/d78/a11995.html#a6a2107d1c9ab21b51e810a32a5c6f165", null ],
-    [ "AddSpellMod", "dd/d78/a11995.html#a8678546c5b7f2e9df5f6bdab8ecaa3d5", null ],
-    [ "SetCastItem", "dd/d78/a11995.html#ab17825377e5a0e07b99d72fbec4e2a27", null ],
-    [ "SetOriginalCaster", "dd/d78/a11995.html#a6344b91798c84a8462da40cc87a26852", null ],
-    [ "SetTriggerFlags", "dd/d78/a11995.html#a69a2dd620aa1df727931451ea0db48ac", null ],
-    [ "SetTriggeringAura", "dd/d78/a11995.html#a3b6b9c02778e0b5a6be0f8feddbb21a9", null ],
-    [ "CastItem", "dd/d78/a11995.html#a9908c55d024699d2c6caa3af941c6ade", null ],
-    [ "OriginalCaster", "dd/d78/a11995.html#a8d0b1a195529e936707382b6137a7236", null ],
-    [ "SpellValueOverrides", "dd/d78/a11995.html#a08601ff6f3454775b3502c0f872a5287", null ],
-    [ "TriggerFlags", "dd/d78/a11995.html#a2f222ea6cb2fd04134c5e6200e6f8d4c", null ],
-    [ "TriggeringAura", "dd/d78/a11995.html#aa7fbeb6c0f2d4062874214c9844f9fc3", null ]
+    [ "UnitAura", "dd/d78/a11995.html#ada4033955271dfb21d16a95b316087f5", null ],
+    [ "_ApplyForTarget", "dd/d78/a11995.html#a920549cf55c8def37149b00ae971127d", null ],
+    [ "_UnapplyForTarget", "dd/d78/a11995.html#af4d453cee6758e633bdcae0049581898", null ],
+    [ "FillTargetMap", "dd/d78/a11995.html#add5ce04446338e078c5986420abfd16e", null ],
+    [ "GetDiminishGroup", "dd/d78/a11995.html#a8ebf7b01e7f324938f68ad4ce74d56b5", null ],
+    [ "Remove", "dd/d78/a11995.html#a28f714404942bb5c614ac844cf937546", null ],
+    [ "SetDiminishGroup", "dd/d78/a11995.html#a6d858a153c5d3046574f3387ab852050", null ],
+    [ "Aura::Create", "dd/d78/a11995.html#ae2c0fdfb409846fec5e861de60797112", null ],
+    [ "m_AuraDRGroup", "dd/d78/a11995.html#a4b413c5e62eee76875a22345059e6124", null ]
 ];

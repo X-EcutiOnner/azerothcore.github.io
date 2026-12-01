@@ -1,7 +1,9 @@
 var a01061 =
 [
-    [ "ScriptObject", "da/d84/a11017.html", "da/d84/a11017" ],
-    [ "UpdatableScript< TObject >", "df/d3b/a11021.html", "df/d3b/a11021" ],
-    [ "MapScript< TMap >", "d0/d60/a11025.html", "d0/d60/a11025" ],
-    [ "VISIBLE_RANGE", "de/d9e/a01061.html#ac7e3013df774904b0d331e5b0c6e93ad", null ]
+    [ "AchievementVisitor", "da/d9e/a08107.html", "da/d9e/a08107" ],
+    [ "GameTeleVisitor", "d9/d69/a08111.html", "d9/d69/a08111" ],
+    [ "ItemTemplateVisitor", "d6/d96/a08115.html", "d6/d96/a08115" ],
+    [ "SpellInfoVisitor", "db/de1/a08119.html", "db/de1/a08119" ],
+    [ "QuestVisitor", "de/d7d/a08123.html", "de/d7d/a08123" ],
+    [ "ChatCommandResult", "de/d9e/a01061.html#ad9c9d483b96ed400318aed8441ebe7f1", null ]
 ];

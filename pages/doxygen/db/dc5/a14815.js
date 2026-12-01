@@ -1,6 +1,6 @@
 var a14815 =
 [
-    [ "HandleAfterHit", "db/dc5/a14815.html#a4a3122d1b69baeae76f1ae3b6818bfb5", null ],
-    [ "PrepareSpellScript", "db/dc5/a14815.html#a284796ec70bdfaea9919f54da94f0021", null ],
-    [ "Register", "db/dc5/a14815.html#a30dcb608c20df17de9597ece1930d59d", null ]
+    [ "HandleOnHit", "db/dc5/a14815.html#a36909ef786940eb1a05539c968d78e80", null ],
+    [ "PrepareSpellScript", "db/dc5/a14815.html#a4bc6792c99b40834ec1a8a9764589e24", null ],
+    [ "Register", "db/dc5/a14815.html#ad1d60c5f747f8ec16cbf2402567cfebd", null ]
 ];

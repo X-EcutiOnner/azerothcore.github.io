@@ -1,8 +1,6 @@
 var a13871 =
 [
-    [ "OnPeriodic", "d5/d48/a13871.html#acd400b0a061d1814591e33d16bf4180a", null ],
-    [ "OnRemove", "d5/d48/a13871.html#a3da85c726007690220e9b4f81d30f185", null ],
-    [ "PrepareAuraScript", "d5/d48/a13871.html#a216d723f309ffa46df4bba7af79752c8", null ],
-    [ "Register", "d5/d48/a13871.html#a43fe84c2717d73e20a2562f596a84f36", null ],
-    [ "Validate", "d5/d48/a13871.html#a4ab8e285bae57560eee85d3a837ac2f5", null ]
+    [ "HandleActivateObject", "d5/d48/a13871.html#afd73a7f5ec26c9ecb0424ee09ce638fe", null ],
+    [ "PrepareSpellScript", "d5/d48/a13871.html#ad55914fdc6771e09a508572d59ad30ed", null ],
+    [ "Register", "d5/d48/a13871.html#a6a0fe507ca7a382122d55e04d3c021d9", null ]
 ];

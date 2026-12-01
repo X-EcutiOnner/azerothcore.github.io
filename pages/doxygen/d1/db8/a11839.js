@@ -1,5 +1,7 @@
 var a11839 =
 [
-    [ "amountCounter", "d1/db8/a11839.html#af652ffc837bde625aa39e913ec2e2eec", null ],
-    [ "lastReceiveTime", "d1/db8/a11839.html#ae0f3f2a90a24b48d239e3df3525f8fdc", null ]
+    [ "OpcodeHandler", "d4/d69/a05166.html#gad7dc8101b537abe699b18ae8de444a81", null ],
+    [ "~OpcodeHandler", "d4/d69/a05166.html#ga5400057a3d849035aedda259828a5af5", null ],
+    [ "Name", "d4/d69/a05166.html#ga0f1d1acde7c65e2b5c29357b232a7061", null ],
+    [ "Status", "d4/d69/a05166.html#gace7959058ad5b5e617c7b043f5c63b7c", null ]
 ];

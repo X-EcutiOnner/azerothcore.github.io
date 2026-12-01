@@ -1,7 +1,5 @@
 var a28655 =
 [
-    [ "npc_riggle_bassbaitAI", "d0/dfc/a28655.html#ad7a1a7a6f4c4ebb7ab93878ebb3a9a5b", null ],
-    [ "CheckTournamentState", "d0/dfc/a28655.html#aa7b4393b93be92fbb595648cede832be", null ],
-    [ "UpdateAI", "d0/dfc/a28655.html#ad0fca96e2c770ef179d98dcdd9aaca6e", null ],
-    [ "m_uiTimer", "d0/dfc/a28655.html#aec45a971a5b7aa574e905e9a2338fe90", null ]
+    [ "item_incendiary_explosives", "d0/dfc/a28655.html#a3a10f4e40374cae75a5ed320385a67f9", null ],
+    [ "OnUse", "d0/dfc/a28655.html#a1e566a6a5b6cfb8b7e331a6ea94f77b4", null ]
 ];

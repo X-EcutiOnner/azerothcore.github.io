@@ -1,5 +1,5 @@
 var a11783 =
 [
-    [ "SocketIPBytes", "dd/dbf/a11783.html#aa10551a3c7371bafa9b27919e37b16ff", null ],
-    [ "SocketPort", "dd/dbf/a11783.html#a6e6fb49cad093530f6ba650ca2ff57af", null ]
+    [ "QuestGiverQuestAutoLaunch", "dd/dbf/a11783.html#a802f7bba88a650bc577cfc1fa29cb016", null ],
+    [ "Read", "dd/dbf/a11783.html#a8e5d0c7821d7055fd7ad9f3f83589f57", null ]
 ];

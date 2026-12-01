@@ -1,8 +1,7 @@
 var a26599 =
 [
-    [ "HandleProc", "d6/dbe/a26599.html#ad470545a3c3f1ffaad2d895f122522e1", null ],
-    [ "OnRemove", "d6/dbe/a26599.html#adc9b9b988aa1342c34a49622f54d8484", null ],
-    [ "PrepareAuraScript", "d6/dbe/a26599.html#ab3008bcdeb90825213d2352812ff21d5", null ],
-    [ "Register", "d6/dbe/a26599.html#a9ee52d89eeff45a4f9df1982da6f7d78", null ],
-    [ "Validate", "d6/dbe/a26599.html#a0ea66a92b78e59b50181b54ab285b9db", null ]
+    [ "HandleScript", "d6/dbe/a26599.html#a1f5993561f68ab1f540fcc18fe309b7c", null ],
+    [ "PrepareSpellScript", "d6/dbe/a26599.html#a91a04a3baa074b228371c6220e67f3f8", null ],
+    [ "Register", "d6/dbe/a26599.html#a4f5cf691ed45724ef113e121f146c9d0", null ],
+    [ "Validate", "d6/dbe/a26599.html#ae618fdfd0aa5f77e841c6992f7bc9d80", null ]
 ];

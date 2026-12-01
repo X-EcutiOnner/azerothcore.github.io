@@ -1,7 +1,8 @@
 var a05455 =
 [
-    [ "WModelRayCallBack", "d3/dd4/a05455.html#ac19908f21c5b0ab0b2ee756a14c0f9bc", null ],
-    [ "operator()", "d3/dd4/a05455.html#a72cdf8414d32846375122393b9911861", null ],
-    [ "hit", "d3/dd4/a05455.html#a014e322fc087c2f07617361e0bc585e3", null ],
-    [ "models", "d3/dd4/a05455.html#aaad14391ed1379dc3c367e6e522b1150", null ]
+    [ "LocationInfo", "d3/dd4/a05455.html#ae2e70dc65cd3b0379600a67dce7de6ba", null ],
+    [ "ground_Z", "d3/dd4/a05455.html#a0ffbfcfc677809dda6250855d9594ca5", null ],
+    [ "hitInstance", "d3/dd4/a05455.html#ab59b10bde437cca895b69c2035174b6d", null ],
+    [ "hitModel", "d3/dd4/a05455.html#a17eef5c7a0ebf9b9963740a10fca459f", null ],
+    [ "rootId", "d3/dd4/a05455.html#aae82d7d8518db5e131d6a327927c75a2", null ]
 ];

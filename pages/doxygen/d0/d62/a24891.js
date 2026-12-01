@@ -1,6 +1,7 @@
 var a24891 =
 [
-    [ "HandleScriptEffect", "d0/d62/a24891.html#ad9863535a38094779e765fe65450ce55", null ],
-    [ "PrepareSpellScript", "d0/d62/a24891.html#a653061d36c204fbd0d2dc1f983864bf1", null ],
-    [ "Register", "d0/d62/a24891.html#a5019887a078af86682eea3974bacf6dc", null ]
+    [ "CalcDamage", "d0/d62/a24891.html#a5e06d1aa2864c296b2680a83a9f2187f", null ],
+    [ "PrepareSpellScript", "d0/d62/a24891.html#a80a748b6a18d26004b04a4486df1ebe3", null ],
+    [ "Register", "d0/d62/a24891.html#a857a010e6426e931ca872f66803b99b9", null ],
+    [ "Validate", "d0/d62/a24891.html#ab64625ce305efb9dc92780c945b4fd62", null ]
 ];

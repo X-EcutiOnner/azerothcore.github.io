@@ -1,8 +1,10 @@
 var a11811 =
 [
-    [ "PacketFilter", "d9/d91/a11811.html#accfa43359c62d2e9d6c38086c77374bd", null ],
-    [ "~PacketFilter", "d9/d91/a11811.html#a669531cfd9c06d5cf525986069117687", null ],
-    [ "Process", "d9/d91/a11811.html#a03679e3c241a535757608c63ca933ac9", null ],
-    [ "ProcessUnsafe", "d9/d91/a11811.html#a3e2bdc6d15cfd5cac1b9c130937599e3", null ],
-    [ "m_pSession", "d9/d91/a11811.html#ad3723289ea93f1095cf82584268335d9", null ]
+    [ "WorldStateInfo", "d2/d5f/a11815.html", "d2/d5f/a11815" ],
+    [ "InitWorldStates", "d9/d91/a11811.html#a9b1f27c7a07df6629473a6e9d6aa45b5", null ],
+    [ "Write", "d9/d91/a11811.html#ad40588a16c7430a633c0537c82ea3a5b", null ],
+    [ "AreaID", "d9/d91/a11811.html#a98ac08c68b5c004fd352f38c7084531f", null ],
+    [ "MapID", "d9/d91/a11811.html#a657c3043204c6957e8438c3c3c7068f3", null ],
+    [ "Worldstates", "d9/d91/a11811.html#a29ffba2a130f0b93d61b2025255502fb", null ],
+    [ "ZoneID", "d9/d91/a11811.html#add07a226b1fe8ea752306b0e04d4ef71", null ]
 ];

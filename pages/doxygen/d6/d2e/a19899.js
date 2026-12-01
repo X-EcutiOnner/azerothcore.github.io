@@ -1,7 +1,7 @@
 var a19899 =
 [
-    [ "HandlePull", "d6/d2e/a19899.html#a05e6155abeb2720923ddf0d8cae54feb", null ],
-    [ "PrepareSpellScript", "d6/d2e/a19899.html#ac192245513e162a2842e47f5b0d64338", null ],
-    [ "Register", "d6/d2e/a19899.html#af6c7a881c2fcf07461006fef63074e5e", null ],
-    [ "SelectTarget", "d6/d2e/a19899.html#aabee5b6b8f3ba7e2cf91bcb05ce7929d", null ]
+    [ "npc_eoe_wyrmrest_skytalon", "d6/d2e/a19899.html#a8a2c264c200336b9f49f2a86f6953ff6", null ],
+    [ "IsSummonedBy", "d6/d2e/a19899.html#a647ba18085c9522d8075c62ed9ce5b18", null ],
+    [ "JustDied", "d6/d2e/a19899.html#a65df31829e801154ee20d55ad1c15721", null ],
+    [ "PassengerBoarded", "d6/d2e/a19899.html#a350828bdc56029dcbfb863efef4d9d8e", null ]
 ];

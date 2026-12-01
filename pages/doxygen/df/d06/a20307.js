@@ -1,7 +1,5 @@
 var a20307 =
 [
-    [ "HandleScriptEffect", "df/d06/a20307.html#a96033c335117fa39e96a2dd70c44616a", null ],
-    [ "PrepareSpellScript", "df/d06/a20307.html#abf5f28d0fdb86a55b5b6f545a1fec633", null ],
-    [ "Register", "df/d06/a20307.html#a0acb0e31242fda06456081ef2937157e", null ],
-    [ "Validate", "df/d06/a20307.html#a648ce84276009cdee91c921b99193aea", null ]
+    [ "achievement_algalon_he_feeds_on_your_tears", "df/d06/a20307.html#a91f4ddbce55a50e563df701eb0bcfff7", null ],
+    [ "OnCheck", "df/d06/a20307.html#affea33614581545c65513bfe533d7246", null ]
 ];

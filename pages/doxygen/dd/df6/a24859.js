@@ -1,6 +1,7 @@
 var a24859 =
 [
-    [ "CheckProc", "dd/df6/a24859.html#a4e1d93c20d0926d3ac93c23d9c139df6", null ],
-    [ "PrepareAuraScript", "dd/df6/a24859.html#a2e572b677ad3b754316066f3e53edbbb", null ],
-    [ "Register", "dd/df6/a24859.html#acecdc9e5079c49b312521a65682b602a", null ]
+    [ "CorpseExplosionCheck", "dd/df6/a24859.html#aa8b7957705df1d878f5123ffa31a7fd7", null ],
+    [ "operator()", "dd/df6/a24859.html#aeab379880a8d912d6d0f7b41639edbd4", null ],
+    [ "_allowGhoul", "dd/df6/a24859.html#abd42a0731af969ceccdfceae722ba276", null ],
+    [ "_casterGUID", "dd/df6/a24859.html#a497df87745f452716c652e9b1be6d46f", null ]
 ];

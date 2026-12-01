@@ -1,6 +1,5 @@
 var a27363 =
 [
-    [ "HandleTriggerSpell", "de/df4/a27363.html#acd2d96959b0d8e9bf9968662218f36a1", null ],
-    [ "PrepareAuraScript", "de/df4/a27363.html#afea43ae4a9b9e64ed8e85627d5523a1e", null ],
-    [ "Register", "de/df4/a27363.html#ace951b4fcd48b7d4434a387d666bed9b", null ]
+    [ "PrepareSpellScript", "de/df4/a27363.html#aee9595d4716fb2ea1bd9e2a66d26c39e", null ],
+    [ "Register", "de/df4/a27363.html#a6318da4bfeb63dee75a971106bdc2146", null ]
 ];

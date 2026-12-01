@@ -1,8 +1,10 @@
 var a09755 =
 [
-    [ "PlayerListSearcher", "da/d7f/a09755.html#a82520531c26a6c9645956739538cd286", null ],
-    [ "Visit", "da/d7f/a09755.html#a5cec285c685fce6ac215ac0cde740168", null ],
-    [ "Visit", "da/d7f/a09755.html#a87980d05e12069a42baea27ee0e937d3", null ],
-    [ "i_check", "da/d7f/a09755.html#ad49658237a1e6bf54852d4fc127ea660", null ],
-    [ "i_phaseMask", "da/d7f/a09755.html#ae61e586baa621b0dbd15d453d1320091", null ]
+    [ "AIRelocationNotifier", "da/d7f/a09755.html#a05c1f74272dff612eeda6c50d1c6fb43", null ],
+    [ "Visit", "da/d7f/a09755.html#a06dd774a24d4a1da36a2a862c0ad97df", null ],
+    [ "Visit", "da/d7f/a09755.html#a0ec9a2499d73516dd2d4a0319990924a", null ],
+    [ "Visit", "da/d7f/a09755.html#a3cbdb164a6239614ef6ade13ddb5d33c", null ],
+    [ "i_unit", "da/d7f/a09755.html#ab1dd814e4d94ed2989bb07012a24d40e", null ],
+    [ "includePlayers", "da/d7f/a09755.html#ac7985b8f0282180a063ccfba7583917e", null ],
+    [ "isCreature", "da/d7f/a09755.html#a199f4b91d00dd4db90855e5521d87a95", null ]
 ];

@@ -1,5 +1,6 @@
 var a11623 =
 [
-    [ "RequestPetInfo", "d3/dfe/a11623.html#ae0861d1fb77fe39bb48c26505e36ed2b", null ],
-    [ "Read", "d3/dfe/a11623.html#a5cc9bb57bce7dc7f24243fdc63e17870", null ]
+    [ "InvalidStringValueException", "d3/dfe/a11623.html#a4b5442d97f2bc8005cb20eefa6c13dc8", null ],
+    [ "GetInvalidValue", "d3/dfe/a11623.html#a5ef59243610de6d0a9db22ddb9cd7bdd", null ],
+    [ "_value", "d3/dfe/a11623.html#a8a8c86a63c34789ab7cce999455eb4bb", null ]
 ];

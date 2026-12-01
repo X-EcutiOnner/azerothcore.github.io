@@ -1,16 +1,17 @@
 var a05851 =
 [
-    [ "difference_type", "dd/d01/a05851.html#aeb2086c6034a734b92b3cb8d0382a293", null ],
-    [ "iterator_category", "dd/d01/a05851.html#a60f6936503d386c555d012e8763611ca", null ],
-    [ "pointer", "dd/d01/a05851.html#aa25ef6456bed8f4e599a48c7c1448363", null ],
-    [ "reference", "dd/d01/a05851.html#a95fa5b0dac0017e43bc5683fb040836d", null ],
-    [ "value_type", "dd/d01/a05851.html#ab19bfdfea57f6de2bbef93aff14481ec", null ],
-    [ "CheckedBufferOutputIterator", "dd/d01/a05851.html#a49de38fe9f4e296bcd229d486864c65e", null ],
-    [ "check", "dd/d01/a05851.html#ab8414d5a971d77718de7f610bb000443", null ],
-    [ "operator*", "dd/d01/a05851.html#a2d4635aa952b03df738046667197b6f9", null ],
-    [ "operator++", "dd/d01/a05851.html#a1bdbf99823ee46a88094480b5040211b", null ],
-    [ "operator++", "dd/d01/a05851.html#a8a72bd229fb92e389ec311142ca2a139", null ],
-    [ "remaining", "dd/d01/a05851.html#ae804b558c6912a00405070e170572407", null ],
-    [ "_buf", "dd/d01/a05851.html#abee1c6def8872acea5f34f0ae22aa467", null ],
-    [ "_end", "dd/d01/a05851.html#a83a86f648edeeaf34b01581b972b2f1d", null ]
+    [ "LockedQueue", "dd/d01/a05851.html#a5ce001c1fba3468b513aa7e345113128", null ],
+    [ "~LockedQueue", "dd/d01/a05851.html#a259a03cc68a36181edebe088ef669c46", null ],
+    [ "add", "dd/d01/a05851.html#a1c63880c3df79c1b93e9e4a3b2fbbb3d", null ],
+    [ "cancel", "dd/d01/a05851.html#ab3d04497f8a07c5c6b6208b136a297a4", null ],
+    [ "cancelled", "dd/d01/a05851.html#af9e2adfcd3800e9e9fa858fcacf22e2e", null ],
+    [ "empty", "dd/d01/a05851.html#a8d62ae6a4bb93f89816714ccbb519753", null ],
+    [ "next", "dd/d01/a05851.html#ac818ec56d60e2ec059857e0aaa99f8a4", null ],
+    [ "next", "dd/d01/a05851.html#acaade33a01794600c72efbf389fe7664", null ],
+    [ "peek", "dd/d01/a05851.html#af1de22fd872bb07a5ad42779d2ddbac3", null ],
+    [ "pop_front", "dd/d01/a05851.html#aa57d3a3964071fd3e0ba6b7840041c65", null ],
+    [ "readd", "dd/d01/a05851.html#a4eb9aea8b399a2acc2dd893e83d16120", null ],
+    [ "_canceled", "dd/d01/a05851.html#a175454f5bf20f3a312d83e2dd5fc5d7c", null ],
+    [ "_lock", "dd/d01/a05851.html#a64be27c5d4ab7cc4a8c559dd6e1d4ebb", null ],
+    [ "_queue", "dd/d01/a05851.html#a55ced2abb0a6dd64554597347b61ebf1", null ]
 ];

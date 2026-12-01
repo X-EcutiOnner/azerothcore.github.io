@@ -1,9 +1,8 @@
 var a11411 =
 [
-    [ "EnchantmentLog", "d6/d15/a11411.html#a4427184d166b18e984dc301a6786aac3", null ],
-    [ "Write", "d6/d15/a11411.html#a17752d3e862c1915f8479058a4be1eb7", null ],
-    [ "Caster", "d6/d15/a11411.html#ae35a0c689357cf4b5a031f40314a7045", null ],
-    [ "EnchantId", "d6/d15/a11411.html#a72a85b9f0d40c9406d64a9bf0b06581e", null ],
-    [ "ItemId", "d6/d15/a11411.html#ad393d5f227bb81738582572bd2601650", null ],
-    [ "Target", "d6/d15/a11411.html#a9ef981f750bee2101c1f886fa2514913", null ]
+    [ "SetDungeonDifficulty", "d6/d15/a11411.html#a3adea4e58ba48bc438e11056cb49e5ab", null ],
+    [ "Write", "d6/d15/a11411.html#a9e3eaebd002b3ed9599c9c2671f9b78e", null ],
+    [ "Difficulty", "d6/d15/a11411.html#a5e216ba7ada0d073b5aebaaa3f221752", null ],
+    [ "IsInGroup", "d6/d15/a11411.html#aff9bae997a9ff6dc64b7b60f736527d7", null ],
+    [ "Unk", "d6/d15/a11411.html#aea436cf338c4bd6b0d2dbc11edda9e3e", null ]
 ];

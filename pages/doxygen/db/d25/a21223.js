@@ -1,7 +1,11 @@
 var a21223 =
 [
-    [ "HandleScriptEffect", "db/d25/a21223.html#a173ee086127655cdfcca507fd5b15b2e", null ],
-    [ "PrepareSpellScript", "db/d25/a21223.html#a005d47b18a820c35ec596b5539db94eb", null ],
-    [ "Register", "db/d25/a21223.html#a20a0d554e80707c1517422cb747f38e8", null ],
-    [ "Validate", "db/d25/a21223.html#a5ca44686e26def56adc2b98d88145235", null ]
+    [ "boss_yoggsaron_voice", "db/d25/a21223.html#ae9baa030c275b7f80d084f4e5d44aed2", null ],
+    [ "DoAction", "db/d25/a21223.html#a094522e81d1d19de660b75fb06ea4224", null ],
+    [ "Reset", "db/d25/a21223.html#a05a59e5c1e05f40fed219a2927e8006d", null ],
+    [ "SpellHitTarget", "db/d25/a21223.html#aae3b82dbb871f0f297bdacf975958492", null ],
+    [ "UpdateAI", "db/d25/a21223.html#aa3570bf74b7caee5dcf844853a73d7e5", null ],
+    [ "_current", "db/d25/a21223.html#a2c4eccdfa3eeb4ac7851e43bbd75b55b", null ],
+    [ "_targets", "db/d25/a21223.html#a52bf7b9b560f600b5b3647fefb3830bf", null ],
+    [ "events", "db/d25/a21223.html#abd4829f72aea74d3f9be6df3e40b08b5", null ]
 ];

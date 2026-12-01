@@ -1,6 +1,6 @@
 var a24147 =
 [
-    [ "npc_deaths_fel_cannonAI", "de/d91/a24151.html", "de/d91/a24151" ],
-    [ "npc_deaths_fel_cannon", "d6/d2b/a24147.html#a87ecaca75061928600b5114d3913dd26", null ],
-    [ "GetAI", "d6/d2b/a24147.html#a4cf91cd1f28637f359e06bccd30e0338", null ]
+    [ "HandlePeriodic", "d6/d2b/a24147.html#aec3f36e2c5fedddd84478b9e3a59e6f4", null ],
+    [ "PrepareAuraScript", "d6/d2b/a24147.html#a2b809a60626119f6bcf595bd3581c2be", null ],
+    [ "Register", "d6/d2b/a24147.html#a299f84e9c12406c79a56999a13de5c1c", null ]
 ];

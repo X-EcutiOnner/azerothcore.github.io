@@ -1,11 +1,7 @@
 var a20663 =
 [
-    [ "npc_ulduar_iron_construct", "d5/d77/a20663.html#ab44bf86ea4a50f365e37ba888d0b2f6d", null ],
-    [ "JustDied", "d5/d77/a20663.html#ae102f4c7b9bc4246e0720287739e419a", null ],
-    [ "JustReachedHome", "d5/d77/a20663.html#a77609f7939725001d7a31c4d92f00358", null ],
-    [ "MoveInLineOfSight", "d5/d77/a20663.html#a6f8bfc52f6f8b6fbd4b8fb01bc827b8a", null ],
-    [ "Reset", "d5/d77/a20663.html#a2fcec0917d5266b286cbb0995ef6ee34", null ],
-    [ "SpellHit", "d5/d77/a20663.html#a0c786f44d9f255464fadb1c53b6fc004", null ],
-    [ "UpdateAI", "d5/d77/a20663.html#afc56384db98a225a223c9214414508ea", null ],
-    [ "timer", "d5/d77/a20663.html#a397277972454f710d7236ba36a67c977", null ]
+    [ "HandleEffectPeriodic", "d5/d77/a20663.html#a428d1251465cc9947e7474eab83494e3", null ],
+    [ "PrepareAuraScript", "d5/d77/a20663.html#aa6bfb37f305531f67fa5fad67c83acb9", null ],
+    [ "Register", "d5/d77/a20663.html#a3ccee6d2c8ac244f5370d11b6a4492b6", null ],
+    [ "Validate", "d5/d77/a20663.html#a7d4ede9af946be71bbc5531164ed3f17", null ]
 ];

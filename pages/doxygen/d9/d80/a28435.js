@@ -1,5 +1,7 @@
 var a28435 =
 [
-    [ "go_tablet_of_the_seven", "d9/d80/a28435.html#aa5bcd36c6d0250571f6721f71864ab59", null ],
-    [ "OnGossipHello", "d9/d80/a28435.html#a54d27dc2a52d69d8fd9605c358a855fc", null ]
+    [ "FilterTargets", "d9/d80/a28435.html#a5ee420ce696d23d836ff6e9e1def6405", null ],
+    [ "HandleEffect", "d9/d80/a28435.html#a064fdac9158e35f290b51ecf9bf537b1", null ],
+    [ "PrepareSpellScript", "d9/d80/a28435.html#a53b5772c87574beb5b295c26fe983b76", null ],
+    [ "Register", "d9/d80/a28435.html#a5e93d0d708d2304d9166c47ad285ada5", null ]
 ];

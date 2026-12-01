@@ -1,6 +1,6 @@
 var a25979 =
 [
-    [ "HandleScriptEffect", "d6/dcc/a25979.html#a61ce8d26205af3a35a69646fa0b5454b", null ],
-    [ "PrepareSpellScript", "d6/dcc/a25979.html#ab9ff7007cdaad8d6432ef0cae134f653", null ],
-    [ "Register", "d6/dcc/a25979.html#a80fe694c669aa86494bd73bfa7b8ffc8", null ]
+    [ "OnRemove", "d6/dcc/a25979.html#ac3a6d7bdc95605e3c73f8115b4a68da0", null ],
+    [ "PrepareAuraScript", "d6/dcc/a25979.html#ab1e3a55a35dbbb4bd781ac8c51608e6a", null ],
+    [ "Register", "d6/dcc/a25979.html#aecd068248e174c4b676ff9f43dd0856f", null ]
 ];

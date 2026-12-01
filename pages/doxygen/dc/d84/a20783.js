@@ -1,9 +1,6 @@
 var a20783 =
 [
-    [ "npc_ulduar_bot_summon_trigger", "dc/d84/a20783.html#a16d36c154b6851c0081cc05f838b0fed", null ],
-    [ "DoAction", "dc/d84/a20783.html#a776782a85892d2d674773573be25bfa0", null ],
-    [ "Reset", "dc/d84/a20783.html#a4ec8487028b188347cf0c9a080076fe6", null ],
-    [ "UpdateAI", "dc/d84/a20783.html#a788d3eaba382e3af897678f6709a0242", null ],
-    [ "_option", "dc/d84/a20783.html#a39c909b67fcdc81542470b6e96256fd5", null ],
-    [ "_timer", "dc/d84/a20783.html#a2530742a19275efe92eeded4dce67567", null ]
+    [ "OnRemoveStun", "dc/d84/a20783.html#a67aeca34d32c43ff647dc2dbe83cbb7f", null ],
+    [ "PrepareAuraScript", "dc/d84/a20783.html#a0be1d9a7dcba0bff75d59aed926efe55", null ],
+    [ "Register", "dc/d84/a20783.html#a3166cfcd2acdcd4460217503d4008367", null ]
 ];

@@ -1,7 +1,6 @@
 var a26447 =
 [
-    [ "HandleProc", "de/df0/a26447.html#a682a80e8abf8c7dc94921389eb0a15b1", null ],
-    [ "PrepareAuraScript", "de/df0/a26447.html#af0d99e25521ece82c1179ec033ba4216", null ],
-    [ "Register", "de/df0/a26447.html#a6ad6a77042b9a48b5017980b2fddefce", null ],
-    [ "Validate", "de/df0/a26447.html#a147bfdbb7339eb47989f84ed6be86862", null ]
+    [ "HandleDummy", "de/df0/a26447.html#aeda7eba9ab0b80b549976a4db6e9712c", null ],
+    [ "PrepareSpellScript", "de/df0/a26447.html#a251e93768ff684d1586286ce040a611b", null ],
+    [ "Register", "de/df0/a26447.html#ad1d4fa3d7bda8f4354325cc4df623b65", null ]
 ];

@@ -1,5 +1,6 @@
 var a21835 =
 [
-    [ "npc_steam_powered_auctioneerAI", "db/d26/a21835.html#a5ef3dfd385ee3e5a49bd5c0e165103fc", null ],
-    [ "CanBeSeen", "db/d26/a21835.html#a3352588abda326f7c72d0764a3f53370", null ]
+    [ "npc_warmage_coldarraAI", "d2/dbd/a21839.html", "d2/dbd/a21839" ],
+    [ "npc_warmage_coldarra", "db/d26/a21835.html#a358f8ab26991798ff076ac764cd7abe2", null ],
+    [ "GetAI", "db/d26/a21835.html#aa29181e0ad61b44eff685267f3231382", null ]
 ];

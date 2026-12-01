@@ -1,9 +1,6 @@
 var a15611 =
 [
-    [ "npc_buru_egg", "df/d63/a15611.html#a6aa2896342b802caecde1c1dffcf4907", null ],
-    [ "JustDied", "df/d63/a15611.html#a3de169b252374f0b2daed3ecb5a11502", null ],
-    [ "JustEngagedWith", "df/d63/a15611.html#a8cde6848569671876a17b00d75228ebe", null ],
-    [ "JustSummoned", "df/d63/a15611.html#abebb96dcb3d653bddd4210da6567fb87", null ],
-    [ "UpdateAI", "df/d63/a15611.html#a4d77f8b40ea8e936c9388aeff4927420", null ],
-    [ "_instance", "df/d63/a15611.html#a5b168226755a57368f17827e3457a0ca", null ]
+    [ "npc_onyxian_lair_guard", "df/d63/a15611.html#ae72d86cddafd8829fc9edd479a01ab1d", null ],
+    [ "JustEngagedWith", "df/d63/a15611.html#a7b1d3bc68684202f9b4b95f6dc078be0", null ],
+    [ "UpdateAI", "df/d63/a15611.html#ac8649636d5847813e49d2ada05f78645", null ]
 ];

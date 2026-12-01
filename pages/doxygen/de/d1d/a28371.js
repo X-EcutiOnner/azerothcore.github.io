@@ -1,6 +1,5 @@
 var a28371 =
 [
-    [ "go_heatAI", "d3/d76/a28375.html", "d3/d76/a28375" ],
-    [ "go_heat", "de/d1d/a28371.html#a6c3d6919652159e4fd265b6d63f59c16", null ],
-    [ "GetAI", "de/d1d/a28371.html#a9f19009a78c7abd349d2e2e7bf98c1a0", null ]
+    [ "AreaTrigger_at_sentry_point", "de/d1d/a28371.html#a9c27f669aba3be1a83fdd1c99a8af4cf", null ],
+    [ "OnTrigger", "de/d1d/a28371.html#ab59fb74f4f988c208359855d2e4d9918", null ]
 ];

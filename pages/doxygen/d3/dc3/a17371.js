@@ -1,15 +1,7 @@
 var a17371 =
 [
-    [ "boss_devourer_of_souls", "d3/dc3/a17371.html#a8d089de7236e18003bfd484e34f77ea3", null ],
-    [ "CanAIAttack", "d3/dc3/a17371.html#a6e84fb1104ce99448f2aea819fc7748f", null ],
-    [ "EnterEvadeMode", "d3/dc3/a17371.html#adce881b46c1a9de4f0eee8dd2cbadff1", null ],
-    [ "GetData", "d3/dc3/a17371.html#a6df46af55679a009c7f6a30d1f1185f6", null ],
-    [ "JustDied", "d3/dc3/a17371.html#a8d58c994b2a0428b723bd2528c312f72", null ],
-    [ "JustEngagedWith", "d3/dc3/a17371.html#a25af638ab8e5c8348e5e910cfb52a1fd", null ],
-    [ "JustSummoned", "d3/dc3/a17371.html#ac985b112bf87341b4c0b132502517bfb", null ],
-    [ "KilledUnit", "d3/dc3/a17371.html#ae8ba70f003d792e499b095f2030b58b1", null ],
-    [ "Reset", "d3/dc3/a17371.html#a57cc2f21324c38cdc9c87adf3b425ed4", null ],
-    [ "SpellHitTarget", "d3/dc3/a17371.html#ad8215797d3bbd05efd93b04ae8b3cad2", null ],
-    [ "UpdateAI", "d3/dc3/a17371.html#a47b6ff4e3edad4f1d5a4974a5a84696a", null ],
-    [ "AchievementCompleted", "d3/dc3/a17371.html#a7f19641d3c3496e8cf4c86e736607441", null ]
+    [ "HandleScriptEffect", "d3/dc3/a17371.html#a62cef31900cd61167823f3e66aa2d64b", null ],
+    [ "PrepareSpellScript", "d3/dc3/a17371.html#aff3fc5d7d6185bcb09d14f1408a67aad", null ],
+    [ "Register", "d3/dc3/a17371.html#ac73b3f568ce54f9b59b2b23f069da3c1", null ],
+    [ "Validate", "d3/dc3/a17371.html#aab4d84e896c8225d8d131558aaa71dbe", null ]
 ];

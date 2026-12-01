@@ -1,6 +1,11 @@
 var a12735 =
 [
-    [ "boss_drektharAI", "d8/da1/a12739.html", "d8/da1/a12739" ],
-    [ "boss_drekthar", "db/d54/a12735.html#ac9296654b10191ac9d58219ba36f57b3", null ],
-    [ "GetAI", "db/d54/a12735.html#adeacbbc81ab675260c2cac1a6c76d3fe", null ]
+    [ "pet_commandscript", "db/d54/a12735.html#a84595dcb908398e80deee0b0aa47e335", null ],
+    [ "GetCommands", "db/d54/a12735.html#a01026a4936774d2225d10e0f6e27b08c", null ],
+    [ "HandlePetCreateCommand", "db/d54/a12735.html#a993d06169aa0b0c4bbda38e124b6eea9", null ],
+    [ "HandlePetDeleteCommand", "db/d54/a12735.html#a728201526e905b025aba5e6b030c288b", null ],
+    [ "HandlePetLearnCommand", "db/d54/a12735.html#a59a2a6bd9af23fe3a775319216337bda", null ],
+    [ "HandlePetListCommand", "db/d54/a12735.html#aeaa05b073553c0c0758ea99d982ce1cc", null ],
+    [ "HandlePetRenameCommand", "db/d54/a12735.html#a556529bfe267eb618410b63065b7096c", null ],
+    [ "HandlePetUnlearnCommand", "db/d54/a12735.html#ae6d785cdde773b107ba5e619b039f7b8", null ]
 ];

@@ -1,8 +1,5 @@
 var a20383 =
 [
-    [ "FilterTargets", "d5/d08/a20383.html#a93b41db0e89710c6e0e3c764d51d37ad", null ],
-    [ "HandleScript", "d5/d08/a20383.html#a0c7d9007a9401b96a3c1f8614dc1a2db", null ],
-    [ "PrepareSpellScript", "d5/d08/a20383.html#aea46762f43b31923617f740e0545fe98", null ],
-    [ "Register", "d5/d08/a20383.html#a6ccde780ea9fba273b96d6fd9558a2d1", null ],
-    [ "Validate", "d5/d08/a20383.html#af526a7a7a82ec7621f8842e884d7b14f", null ]
+    [ "achievement_auriaya_crazy_cat_lady", "d5/d08/a20383.html#a1eb5d931c7c520b7cd6f516bfcb819e4", null ],
+    [ "OnCheck", "d5/d08/a20383.html#a905b9a4389521fde6d26d3c19a0fe21c", null ]
 ];

@@ -1,6 +1,5 @@
 var a20903 =
 [
-    [ "HandleHit", "d0/d92/a20903.html#adbb57403c65e84ab217788ee3a9261b7", null ],
-    [ "PrepareSpellScript", "d0/d92/a20903.html#a324717ff0843627151dd23fe565a80ab", null ],
-    [ "Register", "d0/d92/a20903.html#a30c67c5c533add48412d6a9e1f6fc6b0", null ]
+    [ "achievement_mimiron_set_up_us_the_bomb_12", "d0/d92/a20903.html#adc7f5769894c59710fa70604878b1e2c", null ],
+    [ "OnCheck", "d0/d92/a20903.html#ad604fa41b8c8d34b996dbdc709faac66", null ]
 ];

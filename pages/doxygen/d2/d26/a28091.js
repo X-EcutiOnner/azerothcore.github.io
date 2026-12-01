@@ -1,7 +1,8 @@
 var a28091 =
 [
-    [ "HandleScript", "d2/d26/a28091.html#ab3f88b7443eb4f32339c3b687431fda2", null ],
-    [ "PrepareSpellScript", "d2/d26/a28091.html#ab363d596d2d1e030f0cc07126b40e921", null ],
-    [ "Register", "d2/d26/a28091.html#ab9041b811e80e220828d5db59b724682", null ],
-    [ "Validate", "d2/d26/a28091.html#a1b9a4c78a43cf406f1db75c518a343ea", null ]
+    [ "CheckProc", "d2/d26/a28091.html#a4713f3cdce1ee793a8f2232202314ff7", null ],
+    [ "HandleProc", "d2/d26/a28091.html#ab892bc268feccba594a5b4b0be3e86f7", null ],
+    [ "PrepareAuraScript", "d2/d26/a28091.html#a92a141fcf24f63bc41f6f828f72bf277", null ],
+    [ "Register", "d2/d26/a28091.html#a93806efcc1e5976cca2eab57c9e55a7e", null ],
+    [ "Validate", "d2/d26/a28091.html#a28801b99335380a7e366e766b6aaea2c", null ]
 ];

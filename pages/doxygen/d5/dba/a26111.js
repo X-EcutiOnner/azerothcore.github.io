@@ -1,6 +1,7 @@
 var a26111 =
 [
-    [ "CalculateAmount", "d5/dba/a26111.html#ad80edf403addb2d907d0d3d778b6745f", null ],
-    [ "PrepareAuraScript", "d5/dba/a26111.html#a96c2e2cdd259d96bb7aa12eb42856cf4", null ],
-    [ "Register", "d5/dba/a26111.html#a538ab0fdebbafa3c96183f639fe8968b", null ]
+    [ "CheckProc", "d5/dba/a26111.html#a41c451e31b84a72af3a17bfa29ca02fe", null ],
+    [ "HandleProc", "d5/dba/a26111.html#a5cf9cea911ead2f261522e55e94c745a", null ],
+    [ "PrepareAuraScript", "d5/dba/a26111.html#a3f2b20607f90ad641769eb284ddfab85", null ],
+    [ "Register", "d5/dba/a26111.html#a55557026689613e91aeabce1af442237", null ]
 ];

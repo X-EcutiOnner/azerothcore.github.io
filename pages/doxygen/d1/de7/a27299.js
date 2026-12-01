@@ -1,7 +1,6 @@
 var a27299 =
 [
-    [ "HandleDummy", "d1/de7/a27299.html#ad2367c1fd551187b6f19f795abb15ea6", null ],
-    [ "PrepareSpellScript", "d1/de7/a27299.html#a125f7550ce826f74ac14902bc82d5021", null ],
-    [ "Register", "d1/de7/a27299.html#a35e9132e2414383caafbde699de6061d", null ],
-    [ "Validate", "d1/de7/a27299.html#a530489a10287a6dd281d518683b1a3f3", null ]
+    [ "HandleFinish", "d1/de7/a27299.html#a53263ce51581f36c2df80b49c93fa9d3", null ],
+    [ "PrepareSpellScript", "d1/de7/a27299.html#a8113f61816473399f0ceab18b104d058", null ],
+    [ "Register", "d1/de7/a27299.html#a36bf50cdb7be7ba03eafd4848c6ceced", null ]
 ];

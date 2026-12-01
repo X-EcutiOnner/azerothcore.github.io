@@ -1,14 +1,9 @@
 var a09131 =
 [
-    [ "SocialMap", "d5/dd9/a09131.html#a2b80fa18a6f1ed54fda7719867f45ebd", null ],
-    [ "SocialMgr", "d5/dd9/a09131.html#a3cff8262ce10d2e8c8c38dc834230545", null ],
-    [ "~SocialMgr", "d5/dd9/a09131.html#aef859e6c923a6ba4bb7ac0049f17463d", null ],
-    [ "BroadcastToFriendListers", "d5/dd9/a09131.html#a55b35ea17ebfea4ff31710186b87865f", null ],
-    [ "GetFriendInfo", "d5/dd9/a09131.html#a7d0c4638b6fde1bf614d90492160ee55", null ],
-    [ "instance", "d5/dd9/a09131.html#a223f3d7811d8c360da7f467b70af808f", null ],
-    [ "LoadFromDB", "d5/dd9/a09131.html#aab17f5c27494cfdf2b1c5d5038f446a0", null ],
-    [ "MakeFriendStatusPacket", "d5/dd9/a09131.html#af30fe2f3223dc7ad9094e44393420d3a", null ],
-    [ "RemovePlayerSocial", "d5/dd9/a09131.html#af537c83cc3d481dde68d0a60aa122289", null ],
-    [ "SendFriendStatus", "d5/dd9/a09131.html#acf245ca689bd5c0efe4a791b9e0e3c5f", null ],
-    [ "m_socialMap", "d5/dd9/a09131.html#a2f8a276598ad01d350aa245fcef82a7a", null ]
+    [ "areaFlag", "d5/dd9/a09131.html#ac6244004ed093c1a3d83749cbc20bfe9", null ],
+    [ "areaID", "d5/dd9/a09131.html#a455a890a1d82d31873873ac497cb83b7", null ],
+    [ "x1", "d5/dd9/a09131.html#a7624a89c7eac16955dbebb47f0c721d6", null ],
+    [ "x2", "d5/dd9/a09131.html#aebdb021c0b9c40d624d5115b24616a12", null ],
+    [ "y1", "d5/dd9/a09131.html#a04a84fe41ba2bc9996eb0bd70248222a", null ],
+    [ "y2", "d5/dd9/a09131.html#a84f612cf6d1905e948c7c9a6cb870e31", null ]
 ];

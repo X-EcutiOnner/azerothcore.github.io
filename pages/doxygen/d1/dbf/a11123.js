@@ -1,9 +1,6 @@
 var a11123 =
 [
-    [ "GuildInfoResponse", "d1/dbf/a11123.html#a256cb81ad2e08050be99c9e1061c2009", null ],
-    [ "Write", "d1/dbf/a11123.html#a3222d0018c9593400d3d01258b82371e", null ],
-    [ "CreateDate", "d1/dbf/a11123.html#a1a0acf334d88751e94257ff76c9e3fd8", null ],
-    [ "GuildName", "d1/dbf/a11123.html#ad8efc926197e955ed0cf8df6a74b41e8", null ],
-    [ "NumAccounts", "d1/dbf/a11123.html#a21b42f1654aa10f7872d87635fea66ac", null ],
-    [ "NumMembers", "d1/dbf/a11123.html#a7e748a70029e867ba8c90eaba85bf8c9", null ]
+    [ "ShowingHelm", "d1/dbf/a11123.html#a67e25a4a39b14e488b5176b02e8dc995", null ],
+    [ "Read", "d1/dbf/a11123.html#a9e6d525a7104f2a8f81564d3796c6211", null ],
+    [ "ShowHelm", "d1/dbf/a11123.html#a9f3d52d5d6a6fa76b29afbd5a56d5622", null ]
 ];

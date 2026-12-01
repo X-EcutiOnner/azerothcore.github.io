@@ -1,8 +1,8 @@
 var a11331 =
 [
-    [ "SetDungeonDifficulty", "da/d3a/a11331.html#a3adea4e58ba48bc438e11056cb49e5ab", null ],
-    [ "Write", "da/d3a/a11331.html#a9e3eaebd002b3ed9599c9c2671f9b78e", null ],
-    [ "Difficulty", "da/d3a/a11331.html#a5e216ba7ada0d073b5aebaaa3f221752", null ],
-    [ "IsInGroup", "da/d3a/a11331.html#aff9bae997a9ff6dc64b7b60f736527d7", null ],
-    [ "Unk", "da/d3a/a11331.html#aea436cf338c4bd6b0d2dbc11edda9e3e", null ]
+    [ "GuildBankQueryTab", "da/d3a/a11331.html#a29fc27016b597f051898db7bb30214c8", null ],
+    [ "Read", "da/d3a/a11331.html#ab4e17c592b05ce041f5f52f2bc711d41", null ],
+    [ "Banker", "da/d3a/a11331.html#af21ec3aa4cf912fd5b82e6ae16459e06", null ],
+    [ "FullUpdate", "da/d3a/a11331.html#a4f9758c10f7c7294dffaa01b8e0b723f", null ],
+    [ "Tab", "da/d3a/a11331.html#a949488c1696f92cb0a081cf28bffb48f", null ]
 ];

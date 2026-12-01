@@ -1,6 +1,6 @@
 var a15843 =
 [
-    [ "HandleOnHit", "da/d31/a15843.html#a65818c4421ea83869d36a116d1bc6d2c", null ],
-    [ "PrepareSpellScript", "da/d31/a15843.html#a9e568a1608715973fc438ff5e4356714", null ],
-    [ "Register", "da/d31/a15843.html#a752d697aada626440fdff2bd889f890f", null ]
+    [ "FilterTargets", "da/d31/a15843.html#a3ec2840ab1d853a1546c64a2d158e75f", null ],
+    [ "PrepareSpellScript", "da/d31/a15843.html#a511e54100036307aa5d37bc959405c73", null ],
+    [ "Register", "da/d31/a15843.html#a31d1d590f0e6fc2e56322d606961828f", null ]
 ];

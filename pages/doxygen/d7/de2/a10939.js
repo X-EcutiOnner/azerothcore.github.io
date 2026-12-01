@@ -1,10 +1,12 @@
 var a10939 =
 [
-    [ "VehicleScript", "d7/de2/a10939.html#a35a301eed5615f07831eb840ca48d469", null ],
-    [ "OnAddPassenger", "d7/de2/a10939.html#a4495f8900ecb85546ac23ebe4783ae7c", null ],
-    [ "OnInstall", "d7/de2/a10939.html#abbb42dcbc5fad97ed1df45ea7b3afe54", null ],
-    [ "OnInstallAccessory", "d7/de2/a10939.html#ad59ae4c47404abb86e05ae983704f6ea", null ],
-    [ "OnRemovePassenger", "d7/de2/a10939.html#ad4094366aba1fb6a1ff19361d1be9210", null ],
-    [ "OnReset", "d7/de2/a10939.html#a38fca3fec8785f015084b832f9e3b08c", null ],
-    [ "OnUninstall", "d7/de2/a10939.html#a7d4bafe42756ee73b5ce79783842c243", null ]
+    [ "GroupScript", "d7/de2/a10939.html#a6fd439e90bee7e42c2bd493497eb418c", null ],
+    [ "CanGroupJoinBattlegroundQueue", "d7/de2/a10939.html#a931b4a94a2f95958579b37c0af6ece03", null ],
+    [ "IsDatabaseBound", "d7/de2/a10939.html#acb561e8a2d5b3542e228a7beb8122fbf", null ],
+    [ "OnAddMember", "d7/de2/a10939.html#adb279c4c0ba60ffea994f35cd7e91ad1", null ],
+    [ "OnChangeLeader", "d7/de2/a10939.html#a64a1441fd3db3f25236691efcff4a80b", null ],
+    [ "OnCreate", "d7/de2/a10939.html#a18973a7e5f260712f032ca1129d4a0bc", null ],
+    [ "OnDisband", "d7/de2/a10939.html#a3cb94966ba1d02180fb3e7cf95000e5f", null ],
+    [ "OnInviteMember", "d7/de2/a10939.html#a2ae925dc27708fdaa4d5909b582b77a7", null ],
+    [ "OnRemoveMember", "d7/de2/a10939.html#a55410c643fdeed3fd270d6f3a7826d4d", null ]
 ];

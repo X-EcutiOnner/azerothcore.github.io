@@ -1,6 +1,8 @@
 var a26251 =
 [
-    [ "HandleDummy", "d5/db6/a26251.html#ab146c4026bc8ad129bb3d421891d344b", null ],
-    [ "PrepareSpellScript", "d5/db6/a26251.html#aa9743f357b9800ab2990fb584011b0a6", null ],
-    [ "Register", "d5/db6/a26251.html#a3ca7b1dd1187fd39e362b3451b246a4c", null ]
+    [ "HandleProc", "d5/db6/a26251.html#ad92c7804b26bd29d135e55c8adad9093", null ],
+    [ "OnRemove", "d5/db6/a26251.html#afa8e065ed835243f3ebb95c10792adf8", null ],
+    [ "PrepareAuraScript", "d5/db6/a26251.html#a5e986f77b23fd0402089ea36f0360c79", null ],
+    [ "Register", "d5/db6/a26251.html#a29d66b9790e3f7dfffb5dc398f26f9fb", null ],
+    [ "Validate", "d5/db6/a26251.html#a51f81afec6ff0918530208d9de9dae24", null ]
 ];

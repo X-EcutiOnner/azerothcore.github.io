@@ -1,7 +1,5 @@
 var a28319 =
 [
-    [ "HandlePeriodic", "d9/ddb/a28319.html#a3da4cc5322f2e34244729fe3b3876482", null ],
-    [ "PrepareAuraScript", "d9/ddb/a28319.html#aab7f5c5bdfdd2b440f59f16ab321765a", null ],
-    [ "Register", "d9/ddb/a28319.html#a53b6067f46912648413fc6d6f107b0d8", null ],
-    [ "Validate", "d9/ddb/a28319.html#aa03222717b3c06316b232a6ac0270ec0", null ]
+    [ "achievement_not_even_a_scratch", "d9/ddb/a28319.html#a0d025c09d35c3640016ab42e11dd96eb", null ],
+    [ "OnCheck", "d9/ddb/a28319.html#a81f6c9bd36e5a3eea3fe0af24c9f1649", null ]
 ];

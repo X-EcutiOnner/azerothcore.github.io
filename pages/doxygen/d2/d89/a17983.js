@@ -1,6 +1,6 @@
 var a17983 =
 [
-    [ "PrepareAuraScript", "d2/d89/a17983.html#abbcd0a9a63908a875bcdbc66fb5e1218", null ],
-    [ "RecalculateHook", "d2/d89/a17983.html#a829e96cabbb565922f7183adb3edf13c", null ],
-    [ "Register", "d2/d89/a17983.html#a7ded7cbe8c5cbffd6798bbb66d8a5d1a", null ]
+    [ "FilterTargets", "d2/d89/a17983.html#a59255a2cee0f9d8a75ca183647851779", null ],
+    [ "PrepareSpellScript", "d2/d89/a17983.html#af8d1cc9c709aeb3a68d1f452bb605c71", null ],
+    [ "Register", "d2/d89/a17983.html#a6b6dbeaa8feb8eac4441a87cdf371a36", null ]
 ];

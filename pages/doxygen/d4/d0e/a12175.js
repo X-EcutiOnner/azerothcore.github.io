@@ -1,6 +1,7 @@
 var a12175 =
 [
-    [ "EffectCalcSpellModHandler", "d4/d0e/a12175.html#abe81396a3f1c1b3b07c10cf0e191546c", null ],
-    [ "Call", "d4/d0e/a12175.html#a5ca2a9c329a7dbbb7e835849ca4479aa", null ],
-    [ "pEffectHandlerScript", "d4/d0e/a12175.html#a15c0b24641cb04f31bb3d651dae59448", null ]
+    [ "maxvalue", "d4/d0e/a12175.html#a1dd2289b0d3505cb50e8613595ad8c8e", null ],
+    [ "skill", "d4/d0e/a12175.html#a8bcbe05ff6a3220f9f05f52b16925f5d", null ],
+    [ "step", "d4/d0e/a12175.html#a1c882f7d43c65954cb99566225660312", null ],
+    [ "value", "d4/d0e/a12175.html#a064fece53cdaf07b072510b14200a968", null ]
 ];

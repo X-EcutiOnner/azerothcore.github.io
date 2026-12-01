@@ -1,6 +1,6 @@
 var a24611 =
 [
-    [ "CheckProc", "d6/db9/a24611.html#a5c7245398c005a133576493366010e58", null ],
-    [ "PrepareAuraScript", "d6/db9/a24611.html#ac2a2d20470e7fa3df8491c7c81330a52", null ],
-    [ "Register", "d6/db9/a24611.html#a4f6bcdb58b02d351aee9efcd37af3492", null ]
+    [ "npc_unkor_the_ruthlessAI", "d1/dd0/a24615.html", "d1/dd0/a24615" ],
+    [ "npc_unkor_the_ruthless", "d6/db9/a24611.html#a4eb173932f39c5503d1db91d55f3a5b7", null ],
+    [ "GetAI", "d6/db9/a24611.html#a552a19b9a48e90f3b093e2b9e16ec867", null ]
 ];

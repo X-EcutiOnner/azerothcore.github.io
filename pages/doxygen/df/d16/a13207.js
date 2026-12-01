@@ -1,9 +1,9 @@
 var a13207 =
 [
-    [ "npc_mc_core_hound", "df/d16/a13207.html#a4768b06f344d6bbf7e3d0cef16e1b75d", null ],
-    [ "DamageTaken", "df/d16/a13207.html#a1b9cd2776b1a3f363915fc91e1e34414", null ],
-    [ "Reset", "df/d16/a13207.html#ab2bfa697f694b5b35129b361e171e2a4", null ],
-    [ "UpdateAI", "df/d16/a13207.html#a9c5081e9c622eb0679cd396caed002b9", null ],
-    [ "instance", "df/d16/a13207.html#a54da081c07184ebd5eed1ffe9a1dd8ee", null ],
-    [ "serratedBiteTimer", "df/d16/a13207.html#afbe528a9f7d2afc6d33bf11f589d9dea", null ]
+    [ "HandleAfterApply", "df/d16/a13207.html#ab5dea2b9154ea73e9f159f6899f71d1d", null ],
+    [ "HandleAfterRemove", "df/d16/a13207.html#a07bfb9395c738a197bafbaa0a43b9d48", null ],
+    [ "PeriodicTick", "df/d16/a13207.html#a1ea9275cf310f95e9f8351892dce0a21", null ],
+    [ "PrepareAuraScript", "df/d16/a13207.html#a8f13734ec4eb2dfda64be4ed3410e9a7", null ],
+    [ "Register", "df/d16/a13207.html#a778da1e0ae7d5cab576b55bff93c923f", null ],
+    [ "Validate", "df/d16/a13207.html#a205b4cc0f5c513680573b41a786a0b5e", null ]
 ];

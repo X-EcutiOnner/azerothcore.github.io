@@ -1,7 +1,16 @@
 var a19283 =
 [
-    [ "HandleEvent", "d2/d1d/a19283.html#a7aea0f5c4cd3765a8266e5478322910b", null ],
-    [ "PrepareSpellScript", "d2/d1d/a19283.html#a2e59f7f9eb67790c59c2e94cf877b4f3", null ],
-    [ "Register", "d2/d1d/a19283.html#a96c6a479141f765b9c0f96b5f148a428", null ],
-    [ "Validate", "d2/d1d/a19283.html#aa86d2cea5cb41b1e0a86248d95b5bfdb", null ]
+    [ "DarkFallenAI", "d2/d1d/a19283.html#a0be0c32a52d954700c0677d111b82694", null ],
+    [ "DoAction", "d2/d1d/a19283.html#a5c1ba5dde31aa4d1f2f1e5fc45eb4b48", null ],
+    [ "EnterEvadeMode", "d2/d1d/a19283.html#a365a5d5aa68ce35963e180f36b23ffe9", null ],
+    [ "JustDied", "d2/d1d/a19283.html#a59df972ab6f5a00df0217a984f5904de", null ],
+    [ "JustEngagedWith", "d2/d1d/a19283.html#a21705f88c5a6e25709b6f0db049379bd", null ],
+    [ "Reset", "d2/d1d/a19283.html#acaf883142e1620a84f8bf29801dd860c", null ],
+    [ "ScheduleSpells", "d2/d1d/a19283.html#adafce856498f47b13a8ed9438b2a00c7", null ],
+    [ "SetGUID", "d2/d1d/a19283.html#a4cb8e0efdc9e5b96fd6a43f3488cf41e", null ],
+    [ "UpdateAI", "d2/d1d/a19283.html#a3f5eedc3dc2acc99022986d60884db2f", null ],
+    [ "AttackSpellId", "d2/d1d/a19283.html#a9bca7b1181e8227009d6b6403cc319e5", null ],
+    [ "IsDoingEmotes", "d2/d1d/a19283.html#a458d3c30754219de8a4a0e9acd661d11", null ],
+    [ "Scheduler", "d2/d1d/a19283.html#a3c91e48243ed3f35ba2951ed6e63b116", null ],
+    [ "TriggerGuid", "d2/d1d/a19283.html#a7ac28f3199786f5e75f11f19c8353cbc", null ]
 ];

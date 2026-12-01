@@ -1,5 +1,5 @@
 var a29403 =
 [
-    [ "ID", "dc/de8/a29403.html#a65acb5af9a688346cbb7dc144710c768", null ],
-    [ "inventoryIcon", "dc/de8/a29403.html#a26b43ee179bd546c6e956dd797fc0842", null ]
+    [ "BitIndex", "dc/de8/a29403.html#a55fdf966aec0ca687cd6074683af6e7f", null ],
+    [ "ItemId", "dc/de8/a29403.html#a998c1f6dadb823fbba56bb2154396635", null ]
 ];

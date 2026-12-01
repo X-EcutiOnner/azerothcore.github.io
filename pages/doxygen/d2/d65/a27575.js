@@ -1,6 +1,6 @@
 var a27575 =
 [
-    [ "FilterTargets", "d2/d65/a27575.html#a34ca370993295225a779ee6537295112", null ],
-    [ "PrepareSpellScript", "d2/d65/a27575.html#a523cf0c9aa9b3cf81c0cadd39252dd0f", null ],
-    [ "Register", "d2/d65/a27575.html#a0c23c8b0fe938fd7556663880f40b9ef", null ]
+    [ "HandleSendEvent", "d2/d65/a27575.html#a8126102215aa6eedd638b89d1a6b7110", null ],
+    [ "PrepareSpellScript", "d2/d65/a27575.html#abc57ba05637e2c51bf2d1fb918a93667", null ],
+    [ "Register", "d2/d65/a27575.html#ac37abad48c398bdb22529c1a44327d34", null ]
 ];

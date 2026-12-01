@@ -1,15 +1,50 @@
 var a04922 =
 [
-    [ "Path", "de/de4/a04922.html#a46d4fe7df18a42b31a3e2c1d50288507", null ],
-    [ "Apply", "de/de4/a04922.html#a60aa8fdb745a17f1b3c03e87caf89cd5", null ],
-    [ "ApplyFile", "de/de4/a04922.html#a38e70e24d58d7876f42d954d769852b2", null ],
-    [ "ApplyFile", "de/de4/a04922.html#a1335aaca4f7fbac6a07960fa8d9c8e62", null ],
-    [ "CreateDatabase", "de/de4/a04922.html#a23cdd10a64e2e376416e93949b5644ea", null ],
-    [ "PopulateDatabase", "de/de4/a04922.html#a656a0a6d93f58d7d4cc2b1f99edb0c44", null ],
-    [ "Retrieve", "de/de4/a04922.html#a3d6c6331ddb1b77d420f04cdb0d47c17", null ],
-    [ "UpdateDatabase", "de/de4/a04922.html#abb1541bb142924d077074a145a6dc9d1", null ],
-    [ "UpdateDatabase", "de/de4/a04922.html#ad9151ad93918459d42b5b2e92f5240c4", null ],
-    [ "DBUpdater< CharacterDatabaseConnection >", "de/de4/a04922.html#a753e207671f7af3815a056247f2de3ce", null ],
-    [ "DBUpdater< LoginDatabaseConnection >", "de/de4/a04922.html#a16a33693c8570aff221401b100547fb7", null ],
-    [ "DBUpdater< WorldDatabaseConnection >", "de/de4/a04922.html#ace05c45d1df6cb7f16487ef1aa8bc9f7", null ]
+    [ "npc_gilthares", "d9/def/a16335.html", "d9/def/a16335" ],
+    [ "npc_gilthares::npc_giltharesAI", "d0/d34/a16339.html", "d0/d34/a16339" ],
+    [ "npc_taskmaster_fizzule", "de/d77/a16343.html", "de/d77/a16343" ],
+    [ "npc_taskmaster_fizzule::npc_taskmaster_fizzuleAI", "de/d2e/a16347.html", "de/d2e/a16347" ],
+    [ "npc_twiggy_flathead", "dc/d0d/a16351.html", "dc/d0d/a16351" ],
+    [ "npc_twiggy_flathead::npc_twiggy_flatheadAI", "df/d88/a16355.html", "df/d88/a16355" ],
+    [ "npc_wizzlecrank_shredder", "dd/d29/a16359.html", "dd/d29/a16359" ],
+    [ "npc_wizzlecrank_shredder::npc_wizzlecrank_shredderAI", "d8/d62/a16363.html", "d8/d62/a16363" ],
+    [ "Gilthares", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716", [
+      [ "SAY_GIL_START", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716a9cc558649c398869a908d76e46580a55", null ],
+      [ "SAY_GIL_AT_LAST", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716a74625b1d5af887cffe07cc6889f66f94", null ],
+      [ "SAY_GIL_PROCEED", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716a83573efbb4a65334a79436dadb172c25", null ],
+      [ "SAY_GIL_FREEBOOTERS", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716add548aa464c97165ed4e9a07e2d26b76", null ],
+      [ "SAY_GIL_AGGRO", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716a189c2478bea56968035dc5626a361ad9", null ],
+      [ "SAY_GIL_ALMOST", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716af98466d2079315f8451fe5fd010cfd86", null ],
+      [ "SAY_GIL_SWEET", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716a53a6c4cad1fc536662a170117dab1f9b", null ],
+      [ "SAY_GIL_FREED", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716af0bf3f928b89fe85bfd73f9973f02046", null ],
+      [ "QUEST_FREE_FROM_HOLD", "de/de4/a04922.html#aa3e172c8a560dd0d92fb1d8f79b90716a406ffd8f7c4e1a504188c50f2743b36a", null ]
+    ] ],
+    [ "TaskmasterFizzule", "de/de4/a04922.html#a75148097e6b48058f314d1f1d4fc4ed0", [
+      [ "FACTION_FRIENDLY_F", "de/de4/a04922.html#a75148097e6b48058f314d1f1d4fc4ed0a31d50866a36abfe970a3514cb06962ea", null ],
+      [ "SPELL_FLARE", "de/de4/a04922.html#a75148097e6b48058f314d1f1d4fc4ed0a8046626c29fcfd2e2491ac4f74af6eba", null ],
+      [ "SPELL_FOLLY", "de/de4/a04922.html#a75148097e6b48058f314d1f1d4fc4ed0a736760d92e40d0f4387af0951d3ef13a", null ]
+    ] ],
+    [ "TwiggyFlathead", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658", [
+      [ "NPC_BIG_WILL", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658a52b94fa0523183a46082d10748f5c26e", null ],
+      [ "NPC_AFFRAY_CHALLENGER", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658aa3eb3b7d13bad2106f352684e916714e", null ],
+      [ "SAY_TWIGGY_FLATHEAD_BEGIN", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658a28f41773e448294cb2b7bdb0e2196423", null ],
+      [ "SAY_TWIGGY_FLATHEAD_FRAY", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658a1e039ea737b8aaa19f4293172019e7bd", null ],
+      [ "SAY_TWIGGY_FLATHEAD_DOWN", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658a0a41b6c14d5e6d0fa171a6ce3571243b", null ],
+      [ "SAY_TWIGGY_FLATHEAD_OVER", "de/de4/a04922.html#aa59efdc816049c3fc44f4f97e12a5658afcef9e183c118b65e0e78c8b503eabaa", null ]
+    ] ],
+    [ "Wizzlecrank", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24d", [
+      [ "SAY_MERCENARY", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24daf5cf9a9b244c85c38bd02b6148fe9217", null ],
+      [ "SAY_START", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da2eae21cbf7d110ee89a9798ef6f00239", null ],
+      [ "SAY_STARTUP1", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da38e6de67604407821fa452a13ee74da2", null ],
+      [ "SAY_STARTUP2", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da23d6a197b8495317fae68ebc5426bfd7", null ],
+      [ "SAY_PROGRESS_1", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24dac7ef023ed2cd6e71dcfa4b57f34ffb21", null ],
+      [ "SAY_PROGRESS_2", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da967473f354dae95832b5e82733f4cced", null ],
+      [ "SAY_PROGRESS_3", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da25cbd1006b2e610756fbd3227fb87dcc", null ],
+      [ "SAY_END", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da40884932ffbbf14d6c380b9022bcfe97", null ],
+      [ "QUEST_ESCAPE", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24dac283b4a9a83bbf1c8f03006b37d75208", null ],
+      [ "NPC_PILOT_WIZZ", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24dabea7d3cfb3795470ea680285a2de300b", null ],
+      [ "NPC_MERCENARY", "de/de4/a04922.html#ac43046d19bb8d15ff051d8b88111a24da3fe4be631c0b988a493e3867b76fab3f", null ]
+    ] ],
+    [ "AddSC_the_barrens", "de/de4/a04922.html#a89bb85fa847a65b610f6b4d1f9f0214c", null ],
+    [ "AffrayChallengerLoc", "de/de4/a04922.html#a0e553820217161ed24e533b560f8ab03", null ]
 ];

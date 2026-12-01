@@ -1,9 +1,7 @@
 var a01640 =
 [
-    [ "DynamicObject", "d4/d38/a08657.html", "d4/d38/a08657" ],
-    [ "DynamicObjectType", "de/d14/a01640.html#aee85c2f840289bcf773609333ee91131", [
-      [ "DYNAMIC_OBJECT_PORTAL", "de/d14/a01640.html#aee85c2f840289bcf773609333ee91131a241a99bd67606cb106b003bab51e3a5b", null ],
-      [ "DYNAMIC_OBJECT_AREA_SPELL", "de/d14/a01640.html#aee85c2f840289bcf773609333ee91131a7fb219efa9ce6ad8dc94e20c1feff546", null ],
-      [ "DYNAMIC_OBJECT_FARSIGHT_FOCUS", "de/d14/a01640.html#aee85c2f840289bcf773609333ee91131a59fbc7f63f5d2715fbc29110f393168d", null ]
-    ] ]
+    [ "LoadPlayerSettings", "de/d14/a01640.html#a070b072e62079e512137662a87d710f6", null ],
+    [ "ParseSettingsData", "de/d14/a01640.html#aeaa79bb46d98ab2f4f5f3674d52f6745", null ],
+    [ "SerializeSettingsData", "de/d14/a01640.html#a2e2d73056f0c30ed8b22419fed1c3d6a", null ],
+    [ "UpdateSetting", "de/d14/a01640.html#ab725e991f09f03e0413ffe44fa807ead", null ]
 ];

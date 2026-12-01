@@ -1,6 +1,6 @@
 var a21275 =
 [
-    [ "instance_ulduar_InstanceMapScript", "d6/d38/a21279.html", "d6/d38/a21279" ],
-    [ "instance_ulduar", "d5/df0/a21275.html#a32c2a76d1cd20f2ad1ab441eafe1b682", null ],
-    [ "GetInstanceScript", "d5/df0/a21275.html#ae263428f4229c75b22f990dabe6b3c06", null ]
+    [ "ModSanityStacks", "d5/df0/a21275.html#a38b8425689f91b91e23096d658b462cf", null ],
+    [ "PrepareSpellScript", "d5/df0/a21275.html#a43362033f7422a0b9918ddd3b7e480cc", null ],
+    [ "Register", "d5/df0/a21275.html#a6d5e27f728ee3980d33d417fb437c9c6", null ]
 ];

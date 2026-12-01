@@ -1,12 +1,12 @@
 var a16327 =
 [
-    [ "DialogueHelper", "da/de1/a16327.html#a3566655e8781bf5f9dff514fcd659421", null ],
-    [ "DialogueUpdate", "da/de1/a16327.html#aaac3463d91a0cdbe2622b4fd85b34ed0", null ],
-    [ "DoNextDialogueStep", "da/de1/a16327.html#a6e23a56ba5c5e4d4ab3b4c6be5cb09af", null ],
-    [ "GetSpeakerByEntry", "da/de1/a16327.html#a50e652ca2cff035d8c79517fdbcfc67a", null ],
-    [ "JustDidDialogueStep", "da/de1/a16327.html#a79e80634f1780895669f5c810958fd4f", null ],
-    [ "StartNextDialogueText", "da/de1/a16327.html#ac16b8b9b50e8b35980d21f161bf33340", null ],
-    [ "_actionTimer", "da/de1/a16327.html#a33b8551c136bcbc896b29d935c155a75", null ],
-    [ "_currentEntry", "da/de1/a16327.html#a89ca5e8d25372bd8ab32322a0a9999f2", null ],
-    [ "_dialogueArray", "da/de1/a16327.html#a489b8cd1c75ced0ec8e34b8051899dd7", null ]
+    [ "npc_toogaAI", "da/de1/a16327.html#a4db363c7e787f5fbbd61b418cfa87367", null ],
+    [ "MoveInLineOfSight", "da/de1/a16327.html#aff15508b97bce5f5fad9cf9750e89ff1", null ],
+    [ "MovementInform", "da/de1/a16327.html#a9315e8ba2688903aaf5b871a7490a700", null ],
+    [ "Reset", "da/de1/a16327.html#acfedaf5cc989451a4259a65661685f66", null ],
+    [ "UpdateFollowerAI", "da/de1/a16327.html#a742791e714be1ff713ab87e7d515bd9e", null ],
+    [ "CheckSpeechTimer", "da/de1/a16327.html#a938852d834c5eb8ba4abceaf49e9a5da", null ],
+    [ "PhasePostEvent", "da/de1/a16327.html#a4996291afa64e35f3604b2a85ea03dda", null ],
+    [ "PostEventTimer", "da/de1/a16327.html#abea9fa4d2623dab4f14978a7f94b595f", null ],
+    [ "TortaGUID", "da/de1/a16327.html#a4531aa0e2c7fe7f3207e56fc2ed67c25", null ]
 ];

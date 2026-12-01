@@ -1,19 +1,11 @@
 var a13327 =
 [
-    [ "boss_malchezaar", "d1/d7c/a13327.html#a68adb0f05177316f9e39a48669f60829", null ],
-    [ "clearweapons", "d1/d7c/a13327.html#a354e07cb1f9ae86d96d07cb80f911474", null ],
-    [ "EnfeebleResetHealth", "d1/d7c/a13327.html#a7fcaec7c991f9d6df816aef650e53855", null ],
-    [ "Initialize", "d1/d7c/a13327.html#a1b48e2c117ac4c60f11310e43d34264b", null ],
-    [ "JustDied", "d1/d7c/a13327.html#aee066b4a67c61ae70fc487adf0be00e0", null ],
-    [ "JustEngagedWith", "d1/d7c/a13327.html#a5cfd1284c572f72ecde9d9ad94922d2b", null ],
-    [ "KilledUnit", "d1/d7c/a13327.html#a0d91be1d9ad3a0876bec8b694edd44be", null ],
-    [ "MaxSpawns", "d1/d7c/a13327.html#a25ef9558fcccee430ef92703af903d91", null ],
-    [ "PickTarget", "d1/d7c/a13327.html#a2c825f7f116891601ef2c3809c7db15c", null ],
-    [ "Reset", "d1/d7c/a13327.html#a72b54fd786c064114df3b8a09835e841", null ],
-    [ "SpawnInfernal", "d1/d7c/a13327.html#a58d1823940988f6f55aec8a5da44fd54", null ],
-    [ "SpellHitTarget", "d1/d7c/a13327.html#a9eb75b54ea480b38590695635a9cb4fe", null ],
-    [ "_enfeebleTargets", "d1/d7c/a13327.html#adc405cdbcc17eabade5794a7801c5323", null ],
-    [ "_phase", "d1/d7c/a13327.html#a94be6cf7bb8cd7857fe82638d0d0e853", null ],
-    [ "infernalTargets", "d1/d7c/a13327.html#a55b8c2dd25af193e078fdb0315863783", null ],
-    [ "relays", "d1/d7c/a13327.html#a7695c12779ada381cb04085dcf8dbb2c", null ]
+    [ "boss_mr_smiteAI", "d1/d7c/a13327.html#a277e52b7086db7e6447c4ad07ff8c8a2", null ],
+    [ "JustEngagedWith", "d1/d7c/a13327.html#a3b2e5636b6c13bc243a067cacc7ab529", null ],
+    [ "MovementInform", "d1/d7c/a13327.html#ade54a8fa42cbbf9febecf1a3eee00fd3", null ],
+    [ "Reset", "d1/d7c/a13327.html#a8b90bbc2a0cdfdb09a3f8ddde2bf4108", null ],
+    [ "UpdateAI", "d1/d7c/a13327.html#aa1693c8cc5bcc60a256f5d61f81cce1a", null ],
+    [ "events", "d1/d7c/a13327.html#a3471692c39233f3c25cdc875c0078f2c", null ],
+    [ "health34", "d1/d7c/a13327.html#adc83683c2f6a7073469cd2f5aa325717", null ],
+    [ "health67", "d1/d7c/a13327.html#af30c26b46b14e9e16fe5d48d4dcf23de", null ]
 ];

@@ -1,8 +1,6 @@
 var a11695 =
 [
-    [ "QuestUpdateAddPvPKill", "d6/dae/a11695.html#a22b1143d1ee7c28f0ae63c0d215e64ce", null ],
-    [ "Write", "d6/dae/a11695.html#ab58c8dc6918834caa654e05992abde6a", null ],
-    [ "CurrentCount", "d6/dae/a11695.html#a4c6df4b5647d8b71084c4495548cdd58", null ],
-    [ "QuestId", "d6/dae/a11695.html#ae80d16619ecac6b381b89483ce96b810", null ],
-    [ "RequiredCount", "d6/dae/a11695.html#a95d2c68a8383bcac985a891de7771274", null ]
+    [ "PetLearnedSpell", "d6/dae/a11695.html#a5d105cca08515b9550998f2c86b13a1a", null ],
+    [ "Write", "d6/dae/a11695.html#a6fd7d4bc907b0bb78c438e6a9159dc69", null ],
+    [ "SpellID", "d6/dae/a11695.html#a6ab11b614f13d518a2a007adfbe00ab7", null ]
 ];

@@ -1,8 +1,6 @@
 var a27823 =
 [
-    [ "CheckProc", "da/d2e/a27823.html#aa78fae71c932b791104d7d2e6f4fb489", null ],
-    [ "HandleProc", "da/d2e/a27823.html#a6fc689cee1b24bbd227beafd774c7fa0", null ],
-    [ "PrepareAuraScript", "da/d2e/a27823.html#a32cfe704365230d40b02567c8a365e89", null ],
-    [ "Register", "da/d2e/a27823.html#a252f09e27d1a9f17d1a6bb2ceb76cb68", null ],
-    [ "Validate", "da/d2e/a27823.html#a74420515d0f05ae1414db1059effb3c0", null ]
+    [ "HandleDummy", "da/d2e/a27823.html#af5bccd5dfb9aa37215b083438b6749ea", null ],
+    [ "PrepareSpellScript", "da/d2e/a27823.html#a6c2b858c893ed215d1192073b06db81d", null ],
+    [ "Register", "da/d2e/a27823.html#a1b23dc4a7a04e4c910bb738d45a8df1f", null ]
 ];

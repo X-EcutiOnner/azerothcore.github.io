@@ -1,8 +1,8 @@
 var a21179 =
 [
-    [ "FilterTargets", "d3/d9e/a21179.html#a3d92ca79a15efaff3c4dd28f0c7ede2c", null ],
-    [ "HandleDummyEffect", "d3/d9e/a21179.html#afbf3aab6724d12426ab0197fb9459562", null ],
-    [ "PrepareSpellScript", "d3/d9e/a21179.html#a7ec441904bc100c6b15ee219617489ff", null ],
-    [ "Register", "d3/d9e/a21179.html#a2796cc02d7c029f3f99264162a19e1d2", null ],
-    [ "Validate", "d3/d9e/a21179.html#a85388adbc15d449e687f9f463cce3833", null ]
+    [ "boss_yoggsaron_death_ray", "d3/d9e/a21179.html#a03a5a1845d217c2e59fc491f1f0a36a2", null ],
+    [ "IsSummonedBy", "d3/d9e/a21179.html#a631bb4727b876c0ce782c1d3d206ae13", null ],
+    [ "UpdateAI", "d3/d9e/a21179.html#a424f116aa76fa470cb393250e571c021", null ],
+    [ "_movementLegs", "d3/d9e/a21179.html#ac548ed487090506768236ff1519d4938", null ],
+    [ "events", "d3/d9e/a21179.html#af79f0ec03cc3eb6c803c4793842b0c71", null ]
 ];

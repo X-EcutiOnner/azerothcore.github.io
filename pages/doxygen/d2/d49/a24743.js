@@ -1,7 +1,9 @@
 var a24743 =
 [
-    [ "CorpseExplosionCheck", "d2/d49/a24743.html#aa8b7957705df1d878f5123ffa31a7fd7", null ],
-    [ "operator()", "d2/d49/a24743.html#aeab379880a8d912d6d0f7b41639edbd4", null ],
-    [ "_allowGhoul", "d2/d49/a24743.html#abd42a0731af969ceccdfceae722ba276", null ],
-    [ "_casterGUID", "d2/d49/a24743.html#a497df87745f452716c652e9b1be6d46f", null ]
+    [ "npc_pet_shaman_earth_elemental", "d2/d49/a24743.html#a07f3792cb3b5264d209f1b4726867773", null ],
+    [ "InitializeAI", "d2/d49/a24743.html#a8bbca6686ae324a50cd1598125280446", null ],
+    [ "JustEngagedWith", "d2/d49/a24743.html#ad9b48901b1d96e59ce60af6411a8baaf", null ],
+    [ "UpdateAI", "d2/d49/a24743.html#ab28951b483cab31bf5672fc74e7323e1", null ],
+    [ "_events", "d2/d49/a24743.html#ab7f72d0d574322965f1d0b23f144f1be", null ],
+    [ "_initAttack", "d2/d49/a24743.html#a2af73c97ef60b5b0ade26c9760b8b379", null ]
 ];

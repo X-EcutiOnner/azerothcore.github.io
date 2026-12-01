@@ -1,8 +1,10 @@
 var a16703 =
 [
-    [ "OnApply", "df/dbd/a16703.html#a96321003a002be0e4838901f03f8a5d8", null ],
-    [ "OnRemove", "df/dbd/a16703.html#af616afe7bf87eb7fdb44bf15e9ad85d4", null ],
-    [ "PrepareAuraScript", "df/dbd/a16703.html#ae5c880210cb50cf5320ee3595791eaa8", null ],
-    [ "Register", "df/dbd/a16703.html#aaa2a16cff2e9aae77cdc1bb75c38f26a", null ],
-    [ "Validate", "df/dbd/a16703.html#ad09a31813a7a03f8abf6dc9c151bb002", null ]
+    [ "instance_obsidian_sanctum_InstanceMapScript", "df/dbd/a16703.html#a17e64475b7433b3dc0d87028c11c9c7f", null ],
+    [ "CheckAchievementCriteriaMeet", "df/dbd/a16703.html#a62a5603b9063b4cbb773eb177aa2d0bc", null ],
+    [ "DoAction", "df/dbd/a16703.html#abc08b37f23721ff2ce7a6662605a66ab", null ],
+    [ "GetGuidData", "df/dbd/a16703.html#a01da8216f57e19b5bf8697700089118c", null ],
+    [ "OnPlayerLeave", "df/dbd/a16703.html#a293c30b03dce5a7aaebd04a9830e976f", null ],
+    [ "m_uiPortalGUID", "df/dbd/a16703.html#a166db22fd409d0387085053852e5ad30", null ],
+    [ "portalCount", "df/dbd/a16703.html#ab7cec8a8a80713e436e4e4e80c5c1383", null ]
 ];

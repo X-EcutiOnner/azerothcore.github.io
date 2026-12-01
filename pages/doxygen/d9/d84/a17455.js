@@ -1,10 +1,6 @@
 var a17455 =
 [
-    [ "boss_frostsworn_general", "d9/d84/a17455.html#adae1b1d60e78a33b875ac08312a454cf", null ],
-    [ "EnterEvadeMode", "d9/d84/a17455.html#a20949ffa7c4a308fbcafbdec6602e623", null ],
-    [ "JustDied", "d9/d84/a17455.html#a14741cafce857fa819418ec3208c62fc", null ],
-    [ "JustEngagedWith", "d9/d84/a17455.html#aaeb45f61ee90fc231e893bc83a01e2ff", null ],
-    [ "Reset", "d9/d84/a17455.html#a1576562e5fe2247235b152029aa8edce", null ],
-    [ "UpdateAI", "d9/d84/a17455.html#ab1378c39cdfeccda862a4ccc093ffd97", null ],
-    [ "instance", "d9/d84/a17455.html#ab04347cee4d7542171d622cfde936cb1", null ]
+    [ "instance_forge_of_souls_InstanceScript", "df/d8f/a17459.html", "df/d8f/a17459" ],
+    [ "instance_forge_of_souls", "d9/d84/a17455.html#a504896f6e191c87ce77231c4ef267b27", null ],
+    [ "GetInstanceScript", "d9/d84/a17455.html#a64982b527cfa6057315b8e628549480b", null ]
 ];

@@ -1,8 +1,8 @@
 var a25411 =
 [
-    [ "AchievementCredit", "dc/dcd/a25411.html#ab0ec836feb53875de355330e05367fe8", null ],
-    [ "Load", "dc/dcd/a25411.html#ae48c67f363e399f076122cb6eee10ffb", null ],
-    [ "PrepareSpellScript", "dc/dcd/a25411.html#af0bb22c618af5dca7f534bea32e7ee7f", null ],
-    [ "Register", "dc/dcd/a25411.html#a793921687c96a39f7dd872b9721096ca", null ],
-    [ "Validate", "dc/dcd/a25411.html#a5be222c322714ec62f8beaf69faab257", null ]
+    [ "HandleEffectCalcPeriodic", "dc/dcd/a25411.html#a78c46695cab8da2280686ea49d88f036", null ],
+    [ "HandleEffectPeriodic", "dc/dcd/a25411.html#a65b8a9dcd836cb538d5d2bec3d03d4a2", null ],
+    [ "HandleOnEffectRemove", "dc/dcd/a25411.html#af722cf30e478802784178a9346bd1bdd", null ],
+    [ "PrepareAuraScript", "dc/dcd/a25411.html#a6352d1ab3dd67efd9be171f7db20a62d", null ],
+    [ "Register", "dc/dcd/a25411.html#ae6c2b365463345c71ed1a4acdee04a15", null ]
 ];

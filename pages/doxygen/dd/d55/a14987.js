@@ -1,8 +1,11 @@
 var a14987 =
 [
-    [ "CalcPeriodic", "dd/d55/a14987.html#ae2ce9c161a25385c6de1f4b7607c9935", null ],
-    [ "HandleEffectApply", "dd/d55/a14987.html#a4321da69ee59416bd50e621b804e5423", null ],
-    [ "HandleEffectPeriodicUpdate", "dd/d55/a14987.html#a3f23e4a8fecf83ba580c904f15e1e98b", null ],
-    [ "PrepareAuraScript", "dd/d55/a14987.html#a956136be8cb484efc9af2429d8779a03", null ],
-    [ "Register", "dd/d55/a14987.html#a1d4b1c43305b3133e4ac7f8b6ce70727", null ]
+    [ "npc_snowfall_glade_playmate", "dd/d55/a14987.html#aa31b472ad55b240faff4bc2c1ee02ebc", null ],
+    [ "MoveInLineOfSight", "dd/d55/a14987.html#a92143d0bd0eb57b59069ca7a66e16195", null ],
+    [ "Reset", "dd/d55/a14987.html#a89040d9843852b01123e102b49509857", null ],
+    [ "UpdateAI", "dd/d55/a14987.html#a6dedc1cae1e568a792341842e8a922e8", null ],
+    [ "orphanGUID", "dd/d55/a14987.html#ad9bdbee8ec178b0a6c7ff125dc698279", null ],
+    [ "phase", "dd/d55/a14987.html#a9a5b2348313063bc389b99158fc72e3f", null ],
+    [ "playerGUID", "dd/d55/a14987.html#a4ca4198fdbf3c98291255916ee53c637", null ],
+    [ "timer", "dd/d55/a14987.html#ac3d736f2cd62289b88940e0a6ddcd957", null ]
 ];

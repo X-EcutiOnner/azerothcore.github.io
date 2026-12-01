@@ -1,7 +1,7 @@
 var a17991 =
 [
-    [ "FilterTargets", "d0/d43/a17991.html#aeae290d20ade37eb839c1bf3c9ae59bf", null ],
-    [ "Load", "d0/d43/a17991.html#a38bf6d96c6a78e5105d0369eb993e58c", null ],
-    [ "PrepareSpellScript", "d0/d43/a17991.html#a815c99e9ef570287af5d45c32bdc5b8c", null ],
-    [ "Register", "d0/d43/a17991.html#a33342cc676adaabe5e3896fa559631b7", null ]
+    [ "achievement_once_bitten_twice_shy", "d0/d43/a17991.html#a20cefbd70b242168bbfb1228eb8b4f9b", null ],
+    [ "OnCheck", "d0/d43/a17991.html#aa2e3ac3e8a14b06446174e475ac18af3", null ],
+    [ "_spawnMode", "d0/d43/a17991.html#a6f02f5ab07143ddff553279049714902", null ],
+    [ "_wasVampire", "d0/d43/a17991.html#a297cf6da45b0cddb4dc9fc888919bdda", null ]
 ];

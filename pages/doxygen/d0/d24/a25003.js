@@ -1,6 +1,7 @@
 var a25003 =
 [
-    [ "FilterTargets", "d0/d24/a25003.html#ac01bb4bac4f041318937cfc09ed603cd", null ],
-    [ "PrepareSpellScript", "d0/d24/a25003.html#a3eb1d8c26653477bed5b7ae0c69b34e9", null ],
-    [ "Register", "d0/d24/a25003.html#a658a476f5c2229715a8949aa6ba4f99c", null ]
+    [ "HandleProc", "d0/d24/a25003.html#afc5208979ec0ce81e2bb88b3bd429012", null ],
+    [ "PrepareAuraScript", "d0/d24/a25003.html#a9eebffe3b716f7de63bfd6617e6ecf3b", null ],
+    [ "Register", "d0/d24/a25003.html#a1f364414b053ffc92c2a219b713e8c38", null ],
+    [ "Validate", "d0/d24/a25003.html#a12912ba28210850b8bc0b568357794af", null ]
 ];

@@ -1,6 +1,6 @@
 var a00947 =
 [
-    [ "FlyByCamera", "da/dc2/a08393.html", "da/dc2/a08393" ],
-    [ "GetFlyByCameras", "d3/d29/a00947.html#a8079cfd87f117ce26e31f3da14e63cf9", null ],
-    [ "LoadM2Cameras", "d3/d29/a00947.html#a9971ebb80eba223b5767bcfa8f713267", null ]
+    [ "ConcatenateDungeons", "d3/d29/a00947.html#aeaebe53b818ad905c96d2cc56c18b7ca", null ],
+    [ "GetRolesString", "d3/d29/a00947.html#adc336ffd636b51b0052448739671d46b", null ],
+    [ "GetStateString", "d3/d29/a00947.html#a9d097d73fe8f096de2098ac74022b643", null ]
 ];

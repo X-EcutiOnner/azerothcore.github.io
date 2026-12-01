@@ -1,9 +1,11 @@
 var a06391 =
 [
-    [ "AddonInfo", "d8/db2/a06391.html#a60ea66ed93b64c9e182226954a514f53", null ],
-    [ "CRC", "d8/db2/a06391.html#a7f0f2d817a2189b3acee5999f154ba60", null ],
-    [ "Enabled", "d8/db2/a06391.html#ace9f109c395ed84cc01ca4381222c25b", null ],
-    [ "Name", "d8/db2/a06391.html#a45692257c72286e670ab8c9c50014335", null ],
-    [ "State", "d8/db2/a06391.html#a5301b19e44d68540434574f023e62f46", null ],
-    [ "UsePublicKeyOrCRC", "d8/db2/a06391.html#a75e016fa7abee24757c89b97330a6192", null ]
+    [ "AppenderDB", "d8/db2/a06391.html#af8e48076d47a06c73f6b8ae054955a83", null ],
+    [ "~AppenderDB", "d8/db2/a06391.html#a7da848083d02833acc632051a2d938bf", null ],
+    [ "_write", "d8/db2/a06391.html#af38ab76e4d3ea9ebe864582c0030c49a", null ],
+    [ "getType", "d8/db2/a06391.html#a96221ceed23435556df03c5f7ffab61e", null ],
+    [ "setRealmId", "d8/db2/a06391.html#a769ff59f4dbbff1b77398dd20c016ace", null ],
+    [ "enabled", "d8/db2/a06391.html#a55e70394d0a7f321e0cf75a9b822b482", null ],
+    [ "realmId", "d8/db2/a06391.html#a5c9bf2ae429c0903cffe9a01c03b6028", null ],
+    [ "type", "d8/db2/a06391.html#a8d9968c073ee16a8fe082254ec232ebb", null ]
 ];

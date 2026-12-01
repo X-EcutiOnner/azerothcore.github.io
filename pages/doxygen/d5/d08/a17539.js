@@ -1,7 +1,8 @@
 var a17539 =
 [
-    [ "HandlePeriodicTick", "d5/d08/a17539.html#ac8b3f1a826e3491d4315983a89d23d2e", null ],
-    [ "PrepareAuraScript", "d5/d08/a17539.html#ad54c3014195c5b848ab1f9cc978f72b3", null ],
-    [ "Register", "d5/d08/a17539.html#af8e1ee8ddf7ed8290eb71fb7697428fb", null ],
-    [ "Validate", "d5/d08/a17539.html#a6de2140f17790b63314f653b7dd0ddd3", null ]
+    [ "npc_hor_lumbering_abomination", "d5/d08/a17539.html#a08ae4bc9025a4bfbe91d39d256e34060", null ],
+    [ "JustDied", "d5/d08/a17539.html#ae8fca8b5f86fe5cba1b4de2aaac6cf61", null ],
+    [ "JustEngagedWith", "d5/d08/a17539.html#a5380771abba095749e1e0b30fe070a73", null ],
+    [ "Reset", "d5/d08/a17539.html#afd56b698fac5f7f13e718d645608213f", null ],
+    [ "UpdateAI", "d5/d08/a17539.html#a79e99c86f54a4fc7cbcf98e2a08e62ed", null ]
 ];

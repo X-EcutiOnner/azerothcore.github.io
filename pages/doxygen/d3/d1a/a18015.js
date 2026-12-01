@@ -1,17 +1,16 @@
 var a18015 =
 [
-    [ "boss_festergutAI", "d3/d1a/a18015.html#a7649f45cfc8bf05bf46b4e50319b4fb3", null ],
-    [ "EnterEvadeMode", "d3/d1a/a18015.html#a001e00435bb01b464573dbff8338c64a", null ],
-    [ "GetData", "d3/d1a/a18015.html#aea4509b130c9b5a8a5dd054ac8783312", null ],
-    [ "JustDied", "d3/d1a/a18015.html#abd0f4f55cfb026d0e25ff7a825d390d1", null ],
-    [ "JustEngagedWith", "d3/d1a/a18015.html#ad5538ae8933a4fd492ab45560dea785e", null ],
-    [ "JustReachedHome", "d3/d1a/a18015.html#a7e371063b84df1f8fe1df1a5bff38ca9", null ],
-    [ "KilledUnit", "d3/d1a/a18015.html#a3af6cacb219928c3c89f7ce3d980ae88", null ],
-    [ "RemoveBlight", "d3/d1a/a18015.html#a5807cd013ebe935f69bc1824386afd72", null ],
-    [ "Reset", "d3/d1a/a18015.html#aeb046d9ef4aa9b7b94aa1ee1727ab1be", null ],
-    [ "SetData", "d3/d1a/a18015.html#af8678cd7e9ddd7ef8095217e4820e7af", null ],
-    [ "UpdateAI", "d3/d1a/a18015.html#ac2b9e850d425336f2bdc6a1d9a707fa0", null ],
-    [ "_gasDummyGUID", "d3/d1a/a18015.html#a742b6ab0990d54e011ac36fde2c2cca2", null ],
-    [ "_inhaleCounter", "d3/d1a/a18015.html#aed5b7fce1ebf9f76fffa2ba682c54b4e", null ],
-    [ "_maxInoculatedStack", "d3/d1a/a18015.html#aeda8f6f959f7b7bd311aabde940a05ca", null ]
+    [ "npc_muradin_bronzebeard_iccAI", "d3/d1a/a18015.html#a4313164857ebd174fe33a9a16340b332", null ],
+    [ "DoAction", "d3/d1a/a18015.html#a16eeb7d0ed6c943c088285462131cd51", null ],
+    [ "MovementInform", "d3/d1a/a18015.html#a9a2e367f30ee16ca55e634de8e22551e", null ],
+    [ "Reset", "d3/d1a/a18015.html#ad5d5a9de05e472d24fe399b4de79a3d0", null ],
+    [ "SpellHit", "d3/d1a/a18015.html#a19b42ca678e7bf93c86891b4ea0a2dce", null ],
+    [ "UpdateAI", "d3/d1a/a18015.html#a1ae2393871e0f4ebeb86521f06959a7a", null ],
+    [ "_events", "d3/d1a/a18015.html#ae7079b335373cc06a040756328e7f714", null ],
+    [ "_guardList", "d3/d1a/a18015.html#a394b54fde0f1336fdf161482ea4d1115", null ],
+    [ "_instance", "d3/d1a/a18015.html#af1d8694678b10e5393c658ba0b20f47a", null ],
+    [ "_outroJainaGUID", "d3/d1a/a18015.html#a21a44922a06bd3105a0aeb12ffda0d4a", null ],
+    [ "_outroSaurfangGUID", "d3/d1a/a18015.html#abbff68eecae6764afcb3ec1178c1777c", null ],
+    [ "_outroVarianGUID", "d3/d1a/a18015.html#a78cf107f8fc698ac30167d1bdbc8c617", null ],
+    [ "_outroZeppelinWait", "d3/d1a/a18015.html#ab7e0deb9d6c786c224fac2e274f516c8", null ]
 ];

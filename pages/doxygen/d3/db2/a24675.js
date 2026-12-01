@@ -1,6 +1,8 @@
 var a24675 =
 [
-    [ "PrepareSpellScript", "d3/db2/a24675.html#ad6190cf9ab80ebfd982c1b166d950656", null ],
-    [ "Register", "d3/db2/a24675.html#a4b349a325759517c35d04202e5df9cec", null ],
-    [ "SetDest", "d3/db2/a24675.html#a951f733ab2452655a3b579f8ed190fb0", null ]
+    [ "npc_pet_gen_gnomish_flame_turret", "d3/db2/a24675.html#a6e79c0ad6219d0beb23cfb086e6d3eaf", null ],
+    [ "AttackStart", "d3/db2/a24675.html#a2aab464c099e8e5e760a9ae4f28ac33f", null ],
+    [ "Reset", "d3/db2/a24675.html#a46fe5703a5859d5583e7df3a57b3910a", null ],
+    [ "UpdateAI", "d3/db2/a24675.html#ae3db08323af4b82009ffd660b3e78474", null ],
+    [ "checkTimer", "d3/db2/a24675.html#ac6705f4980ca561a5fd33c2917488439", null ]
 ];

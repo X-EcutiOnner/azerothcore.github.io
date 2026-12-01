@@ -1,14 +1,16 @@
 var a00155 =
 [
-    [ "SpellProcTargetResolutionTest", "de/dcc/a30273.html", null ],
-    [ "ResolveProcTriggerTarget", "d3/df8/a00155.html#ae0ceced3da7b46834d403b94be7bd498", null ],
-    [ "TEST_F", "d3/df8/a00155.html#a94bb580a1521b12b0dc26d91b4d9e3ca", null ],
-    [ "TEST_F", "d3/df8/a00155.html#adc4f7536f5fbc531ee25c5e2e8aa823c", null ],
-    [ "TEST_F", "d3/df8/a00155.html#a6349a6956dcb722f54714e939b3ccb12", null ],
-    [ "TEST_F", "d3/df8/a00155.html#a8d1c35ebc225b6f64d08e5748e6adbfe", null ],
-    [ "TEST_F", "d3/df8/a00155.html#ac01a72b5a8b9e24ce8306b05cca87dbb", null ],
-    [ "TEST_F", "d3/df8/a00155.html#adc3e9713f51dc9d0659472c769da1073", null ],
-    [ "TEST_F", "d3/df8/a00155.html#a65154972e92d7ebcbd52504ba1d20322", null ],
-    [ "FAKE_ENEMY", "d3/df8/a00155.html#a44641e393e88c869080a70e5d49c017c", null ],
-    [ "FAKE_ROGUE", "d3/df8/a00155.html#aa56828182e47a5c051cfcc0318167b79", null ]
+    [ "CalcFullTime", "d3/df8/a00155.html#acf515241ac86050cd79d68b509c5ea29", null ],
+    [ "NewResetFormula", "d3/df8/a00155.html#aae298365d32c23f29d12e5f81b91db99", null ],
+    [ "OldResetFormula", "d3/df8/a00155.html#ab75ddecb6b6e4a6ea3bd62e8a45d2ba2", null ],
+    [ "TEST", "d3/df8/a00155.html#aa46aba4f46e0c4cf1611bf2ff0b11f53", null ],
+    [ "TEST", "d3/df8/a00155.html#a9bf8b2c46faea4396f67f27c689c7d65", null ],
+    [ "TEST", "d3/df8/a00155.html#ab956bb191fe7eb20bc88e43c071e07b5", null ],
+    [ "TEST", "d3/df8/a00155.html#a819dde76e3b5bd1171dc3fb7e37c3a53", null ],
+    [ "TEST", "d3/df8/a00155.html#af1c4cf8b997d096dc906ccd5c846e90e", null ],
+    [ "TEST", "d3/df8/a00155.html#acbd23a84fa5f4c2b09dbe42a501443be", null ],
+    [ "TEST", "d3/df8/a00155.html#a1835c78c8476bbaf740ca65e27ab5c03", null ],
+    [ "TEST", "d3/df8/a00155.html#a582b8801c33d3f605c91bf0aab1f699c", null ],
+    [ "TEST", "d3/df8/a00155.html#a1abe08c7becc5f8bc2d034cf7312a1b1", null ],
+    [ "TEST", "d3/df8/a00155.html#af92bca5e60d83a245a06403f58a9360c", null ]
 ];

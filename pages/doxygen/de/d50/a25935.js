@@ -1,8 +1,7 @@
 var a25935 =
 [
-    [ "HandleRapidFireProc", "de/d50/a25935.html#a174eb1d766c0ae7f59fabdefe565e1de", null ],
-    [ "HandleRapidKillingProc", "de/d50/a25935.html#a12f24814d41837c8ddb8a42c8e932077", null ],
-    [ "PrepareAuraScript", "de/d50/a25935.html#aa75ea03f718a90a49d81ff49d765c74d", null ],
-    [ "Register", "de/d50/a25935.html#af1d93d8ea32a74f7bb6c115f21c5c6c3", null ],
-    [ "Validate", "de/d50/a25935.html#a01598fbd355dfdd4517d4221ad5ae323", null ]
+    [ "HandleScriptEffect", "de/d50/a25935.html#ab1d476e7a07da5db80908fb669b6fa6b", null ],
+    [ "PrepareSpellScript", "de/d50/a25935.html#acf30d245bab2e7a1ee1121008345e667", null ],
+    [ "Register", "de/d50/a25935.html#a303a38a41f3d9be6e3083690b234e51f", null ],
+    [ "Validate", "de/d50/a25935.html#a77a3256cdea185ce0ea95d88283c55d7", null ]
 ];

@@ -1,6 +1,5 @@
 var a14691 =
 [
-    [ "OnRemove", "d5/d3a/a14691.html#a2a745fd8afa0d3d18684a9b8b091eb7e", null ],
-    [ "PrepareAuraScript", "d5/d3a/a14691.html#a01eb4b37925b9c2fb8ce82d9808c270f", null ],
-    [ "Register", "d5/d3a/a14691.html#ad2ae9bfa13c625608af9042584a9bfb8", null ]
+    [ "at_zulgurub_entrance_speech", "d5/d3a/a14691.html#afef11c6a7e97befd07072826fa13be55", null ],
+    [ "_OnTrigger", "d5/d3a/a14691.html#a7f719eab3ca9fa7d5e7a26f721dc9f50", null ]
 ];

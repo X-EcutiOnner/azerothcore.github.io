@@ -1,8 +1,8 @@
 var a30227 =
 [
-    [ "prepareLoadedData", "dd/df2/a30227.html#a696cfebd8fe66840b316919519e9b319", null ],
-    [ "fcc", "dd/df2/a30227.html#a83cb69fb9eb6eff82a513c75301e5bf6", null ],
-    [ "fcc_txt", "dd/df2/a30227.html#a9c7e27f948978d771115ca4f88f70b5d", null ],
-    [ "height_map", "dd/df2/a30227.html#a50a7fa80b59ba9c0fcd8d93bd924a13f", null ],
-    [ "size", "dd/df2/a30227.html#add2809c6e520cf4aa43807d61f973f0e", null ]
+    [ "CreateCCEffect", "dd/df2/a30227.html#a90bb496c51cd49d187389e714360afca", null ],
+    [ "SetUp", "dd/df2/a30227.html#af90043fc0fe122bcbb1c60efcb56a92b", null ],
+    [ "TearDown", "dd/df2/a30227.html#a7c3946d9acc7dbcc36c56071e165f6d9", null ],
+    [ "_originalWorld", "dd/df2/a30227.html#a2006a12966a8875132c3a2c0b905e1f8", null ],
+    [ "_worldMock", "dd/df2/a30227.html#ad18ef661fd5ab748c1c2c5d193b2a7d0", null ]
 ];

@@ -1,5 +1,6 @@
 var a21843 =
 [
-    [ "npc_mei_francis_mountAI", "d6/d0f/a21843.html#aa9886ead02754faebff8b21eeb85dee6", null ],
-    [ "CanBeSeen", "d6/d0f/a21843.html#ad5e33495339a0315bc7b01351810157e", null ]
+    [ "npc_hidden_cultistAI", "d0/de6/a21847.html", "d0/de6/a21847" ],
+    [ "npc_hidden_cultist", "d6/d0f/a21843.html#ab455b35fea966360e01fb8975adad989", null ],
+    [ "GetAI", "d6/d0f/a21843.html#a4897006d9416f1177b0bc0e41df60293", null ]
 ];

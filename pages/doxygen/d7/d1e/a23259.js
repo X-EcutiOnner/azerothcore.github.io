@@ -1,7 +1,12 @@
 var a23259 =
 [
-    [ "PrepareAuraScript", "d7/d1e/a23259.html#a30ec063aa1ddbc3a32066e1f868bf742", null ],
-    [ "Register", "d7/d1e/a23259.html#a1e62c60bfc2b72811950b627ce1202c3", null ],
-    [ "Update", "d7/d1e/a23259.html#a3f98767367564734c9877d1870aac31b", null ],
-    [ "Validate", "d7/d1e/a23259.html#a450460769e0e54e06f1b64b3c63ba0de", null ]
+    [ "npc_creature_generator_akama", "d7/d1e/a23259.html#a8e91cadea7f135ff692635e4d39923e0", null ],
+    [ "DoAction", "d7/d1e/a23259.html#a01efeecd374056da287e4a1e468472b6", null ],
+    [ "JustSummoned", "d7/d1e/a23259.html#af58d7b130ed3b6c209c08ae14444bfe3", null ],
+    [ "Reset", "d7/d1e/a23259.html#a23cf08661802f247147bb23cff30eeab", null ],
+    [ "SummonedCreatureDies", "d7/d1e/a23259.html#a35b7ecfa659d80a869868b9a2732d92b", null ],
+    [ "UpdateAI", "d7/d1e/a23259.html#a8c6e3ca67691e7625700f22c5b1c09c5", null ],
+    [ "instance", "d7/d1e/a23259.html#a109aea7bb0747f8572c1d46e9df2d2a5", null ],
+    [ "spawnCounter", "d7/d1e/a23259.html#a02d8acace195438fe6e8d4705a043078", null ],
+    [ "summons", "d7/d1e/a23259.html#a3d532e607c48298ca0464ee630dd27b3", null ]
 ];

@@ -1,7 +1,7 @@
 var a14539 =
 [
-    [ "HandleEffect", "de/d05/a14539.html#a8cda8eff109af7441d6990a236a52b80", null ],
-    [ "PrepareSpellScript", "de/d05/a14539.html#acc2698ba702be211bef63cefa41005f4", null ],
-    [ "Register", "de/d05/a14539.html#a5d6dccbb44a5d95055755673ad70707f", null ],
-    [ "Validate", "de/d05/a14539.html#a0b106298aa550e4fe9e8a449ed7eaa51", null ]
+    [ "HandleDispel", "de/d05/a14539.html#a415977576283972ce4a1050c70826d7c", null ],
+    [ "PrepareAuraScript", "de/d05/a14539.html#a95dfbfe631e8ec9213a32c6f52d3feb1", null ],
+    [ "Register", "de/d05/a14539.html#a1bbb71eeb2273c2ecd0eb774b68735dc", null ],
+    [ "Validate", "de/d05/a14539.html#ac496e7bef875ca46660217e74fc3bc74", null ]
 ];

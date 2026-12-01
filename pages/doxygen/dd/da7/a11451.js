@@ -1,9 +1,9 @@
 var a11451 =
 [
-    [ "LevelUpInfo", "dd/da7/a11451.html#ae856bb717d6ae4b03775b7bfb026850d", null ],
-    [ "Write", "dd/da7/a11451.html#af09dd1c6470516ea9422d22ed22e6d10", null ],
-    [ "HealthDelta", "dd/da7/a11451.html#ab654fc42947c0c783d3a26e6df32b29d", null ],
-    [ "Level", "dd/da7/a11451.html#a1765f693918fdd1f51d7b8dc7b2494a2", null ],
-    [ "PowerDelta", "dd/da7/a11451.html#a697da64ac234c24fe73e68d408697ee6", null ],
-    [ "StatDelta", "dd/da7/a11451.html#a580e4a3cd77631e960b7753542375d6d", null ]
+    [ "SwapItem", "dd/da7/a11451.html#a603871bfd69a2bcc2083de350f48875a", null ],
+    [ "Read", "dd/da7/a11451.html#a475122a155c96446ecad1b92ef5c7a19", null ],
+    [ "DestinationBag", "dd/da7/a11451.html#a30a5a1fccf9c028fa207e58dd0ff82b6", null ],
+    [ "DestinationSlot", "dd/da7/a11451.html#a0cf0b21ebfccb843ee23831e17982081", null ],
+    [ "SourceBag", "dd/da7/a11451.html#a19d0895bf7a25da8d8bdaceed14ff0a1", null ],
+    [ "SourceSlot", "dd/da7/a11451.html#ab080d55f63eb07c8db090123260bee23", null ]
 ];

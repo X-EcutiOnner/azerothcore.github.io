@@ -1,7 +1,9 @@
 var a06575 =
 [
-    [ "ReactorAI", "d8/dd8/a06575.html#aaea292c46945399cf7c855e642941c2d", null ],
-    [ "MoveInLineOfSight", "d8/dd8/a06575.html#a224608a62a15d679863d68d7d0e32dde", null ],
-    [ "Permissible", "d8/dd8/a06575.html#a1b0845464b0d356be7bf38e65ab5eb19", null ],
-    [ "UpdateAI", "d8/dd8/a06575.html#a10c4c10d9ac942990d1a1ef9eb6603ad", null ]
+    [ "AddonInfo", "d8/dd8/a06575.html#a60ea66ed93b64c9e182226954a514f53", null ],
+    [ "CRC", "d8/dd8/a06575.html#a7f0f2d817a2189b3acee5999f154ba60", null ],
+    [ "Enabled", "d8/dd8/a06575.html#ace9f109c395ed84cc01ca4381222c25b", null ],
+    [ "Name", "d8/dd8/a06575.html#a45692257c72286e670ab8c9c50014335", null ],
+    [ "State", "d8/dd8/a06575.html#a5301b19e44d68540434574f023e62f46", null ],
+    [ "UsePublicKeyOrCRC", "d8/dd8/a06575.html#a75e016fa7abee24757c89b97330a6192", null ]
 ];

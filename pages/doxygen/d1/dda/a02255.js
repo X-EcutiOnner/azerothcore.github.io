@@ -1,5 +1,4 @@
 var a02255 =
 [
-    [ "BattlefieldMgr", "d5/d58/a07665.html", "d5/d58/a07665" ],
-    [ "sBattlefieldMgr", "d1/dda/a02255.html#a4545b2a440043037e8dad52c0f644f48", null ]
+    [ "UPDATE_TARGET", "d1/dda/a02255.html#a7147e15125e75e9e1624cd480f4afb5f", null ]
 ];

@@ -1,16 +1,14 @@
 var a13823 =
 [
-    [ "boss_felmyst", "d0/d17/a13823.html#a96aa8f038e3f93aa7628ce3f28ef39ff", null ],
-    [ "InitializeAI", "d0/d17/a13823.html#af29021c428a9c7ffcea517d91b1d4b39", null ],
-    [ "JustDied", "d0/d17/a13823.html#a2269784b565f6a9d18bd9124cf4b8472", null ],
-    [ "JustEngagedWith", "d0/d17/a13823.html#a6fc19cd8b8c7891a912a50fcd673d96f", null ],
-    [ "KilledUnit", "d0/d17/a13823.html#a0233ebbcbb21d100425ac76223e839be", null ],
-    [ "MovementInform", "d0/d17/a13823.html#adf8cd17c20be6acbe381777e8c0efdba", null ],
-    [ "Reset", "d0/d17/a13823.html#ae5181c789809a859edb40488e206c0d3", null ],
-    [ "ScheduleGroundAbilities", "d0/d17/a13823.html#a2d77aab0f9c403e130f0513a0b3013ce", null ],
-    [ "SpellHitTarget", "d0/d17/a13823.html#a511e7741b10087cc9bb2be68042898e7", null ],
-    [ "StartIntro", "d0/d17/a13823.html#a55e6defd1bc7f8f1dfd2376cb4589356", null ],
-    [ "UpdateAI", "d0/d17/a13823.html#a0e429d8cf49946c0232b9c405c340356", null ],
-    [ "_currentLane", "d0/d17/a13823.html#a7b4230a28ad7d8136ae16ada9d471a39", null ],
-    [ "_strafeCount", "d0/d17/a13823.html#adc58c6e8aef0debe6689e42cebff5aa2", null ]
+    [ "boss_jarien", "d0/d17/a13823.html#a19e07a3da93e487b5984a8de0c7f26c9", null ],
+    [ "DoAction", "d0/d17/a13823.html#a8b9f1f2e7e45adf8df436b5c71555272", null ],
+    [ "IsSummonedBy", "d0/d17/a13823.html#a2e54c5ae404be944eeff3a57c96aa8ca", null ],
+    [ "JustDied", "d0/d17/a13823.html#a418380b56f3432b5aec84737012f4693", null ],
+    [ "JustEngagedWith", "d0/d17/a13823.html#afac9580c14dcc057aecfcaa50d52c1aa", null ],
+    [ "Reset", "d0/d17/a13823.html#ac85ca96b42aa5115500bd24454f84209", null ],
+    [ "UpdateAI", "d0/d17/a13823.html#acf7157ec7af7356beddc8a2429177b95", null ],
+    [ "_phase", "d0/d17/a13823.html#aa88435f313dc2b7880bca8f4cdb7a537", null ],
+    [ "_scheduler", "d0/d17/a13823.html#abce9540798dbae1026d1c74bfeb111a6", null ],
+    [ "_sothosDied", "d0/d17/a13823.html#a06b02c7f7dff885a86609e0116f2fd96", null ],
+    [ "_talked", "d0/d17/a13823.html#ae0c943c970990b055ebc8c31d81a7198", null ]
 ];

@@ -1,13 +1,7 @@
 var a30571 =
 [
-    [ "ConfigPolicy", "d8/d58/a05389.html", "d8/d58/a05389" ],
-    [ "ConfigMgr", "d0/dc6/a05393.html", "d0/dc6/a05393" ],
-    [ "ConfigException", "d8/d87/a05397.html", "d8/d87/a05397" ],
-    [ "sConfigMgr", "d1/da8/a30571.html#a7236988e98bdd405bf435a029b70a26f", null ],
-    [ "ConfigSeverity", "d1/da8/a30571.html#a05eaca858744a1f9f0e309e7867383e3", [
-      [ "Skip", "d1/da8/a30571.html#a05eaca858744a1f9f0e309e7867383e3a72ef2b9b6965d078e3c7f95487a82d1c", null ],
-      [ "Warn", "d1/da8/a30571.html#a05eaca858744a1f9f0e309e7867383e3a56525ae64d370c0b448ac0d60710ef17", null ],
-      [ "Error", "d1/da8/a30571.html#a05eaca858744a1f9f0e309e7867383e3a902b0d55fddef6f8d651fe1035b7d4bd", null ],
-      [ "Fatal", "d1/da8/a30571.html#a05eaca858744a1f9f0e309e7867383e3a882384ec38ce8d9582b57e70861730e4", null ]
-    ] ]
+    [ "walkableClimb", "d1/da8/a30571.html#af8d2e9bccb8f6bbb36065e686ea39626", null ],
+    [ "walkableHeight", "d1/da8/a30571.html#a32f39a07562c47be0a311d7959678044", null ],
+    [ "walkableRadius", "d1/da8/a30571.html#a6e708a591e7b5597e129a653e1379a1e", null ],
+    [ "walkableSlopeAngle", "d1/da8/a30571.html#a9b880e84fa1d07e414e9a9a62a20969c", null ]
 ];

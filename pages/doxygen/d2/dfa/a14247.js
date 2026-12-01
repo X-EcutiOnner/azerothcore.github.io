@@ -1,6 +1,6 @@
 var a14247 =
 [
-    [ "HandleScriptEffect", "d2/dfa/a14247.html#a430d6f41e8533cbade64ea46aaa9ec2e", null ],
-    [ "PrepareSpellScript", "d2/dfa/a14247.html#ad110e0dba330acde845c47501256cf5d", null ],
-    [ "Register", "d2/dfa/a14247.html#ab6971aa466055a1280cd258e26645157", null ]
+    [ "OnEffect", "d2/dfa/a14247.html#a41903586310ec274dd10537ccb8655f3", null ],
+    [ "PrepareSpellScript", "d2/dfa/a14247.html#a17240b9d80e5f30cd4638e2ec5b92d0b", null ],
+    [ "Register", "d2/dfa/a14247.html#a64ef9effcdeaf13b58aeef889d777f22", null ]
 ];

@@ -1,7 +1,6 @@
 var a27179 =
 [
-    [ "if", "de/d11/a27179.html#ab8b37bc08a05d5369ce6ecdfd835404c", null ],
-    [ "PrepareAuraScript", "de/d11/a27179.html#aa31810077c241e77193e378cb297b7de", null ],
-    [ "Register", "de/d11/a27179.html#a7b8f537719a4155d1cd95a6f49cf6a3a", null ],
-    [ "AuraEffectHandleModes", "de/d11/a27179.html#a3113d8e7ec296fdf13c8f386ae74e0f3", null ]
+    [ "FilterTargets", "de/d11/a27179.html#a23c7b977f7e213322b3702367d6a28c7", null ],
+    [ "PrepareSpellScript", "de/d11/a27179.html#a7000b2fd940c914933c486e847932b62", null ],
+    [ "Register", "de/d11/a27179.html#a870ee08d0341f6640710a87c97a6b98b", null ]
 ];

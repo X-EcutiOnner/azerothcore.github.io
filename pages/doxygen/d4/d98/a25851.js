@@ -1,9 +1,7 @@
 var a25851 =
 [
-    [ "CheckIfCorpseNear", "d4/d98/a25851.html#a9b512f84f1d728e24845b6aaa28bdd6b", null ],
-    [ "HandleDummy", "d4/d98/a25851.html#a913c0137d2a13c810bbae869cc6cf734", null ],
-    [ "Load", "d4/d98/a25851.html#a3f36968d10bde12c7e2eda8db4145252", null ],
-    [ "PrepareSpellScript", "d4/d98/a25851.html#acc7d6f489c34c3cc26f37bc94f8727e8", null ],
-    [ "Register", "d4/d98/a25851.html#a736c4fe39e947ad98df19b3b001bdc29", null ],
-    [ "Validate", "d4/d98/a25851.html#a51b075f95211025b2a7719a3ee70a6be", null ]
+    [ "HandleScript", "d4/d98/a25851.html#a4788a8ce7c88378c8b55d1fe60200b71", null ],
+    [ "PrepareSpellScript", "d4/d98/a25851.html#a3317bfc299c6c8c81ef6dfd75ff773f0", null ],
+    [ "Register", "d4/d98/a25851.html#a1a44bfb68010c34470ee72c9dcdfc3b4", null ],
+    [ "Validate", "d4/d98/a25851.html#ad242bd4bb5f9be8767b170fd2cc9c444", null ]
 ];

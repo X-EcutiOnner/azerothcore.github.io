@@ -1,19 +1,10 @@
 var a00458 =
 [
-    [ "VMAP::AreaAndLiquidData", "df/d8b/a05357.html", "df/d8b/a05357" ],
-    [ "VMAP::AreaAndLiquidData::AreaInfo", "d9/d1e/a05361.html", "d9/d1e/a05361" ],
-    [ "VMAP::AreaAndLiquidData::LiquidInfo", "d2/d8f/a05365.html", "d2/d8f/a05365" ],
-    [ "VMAP::IVMapMgr", "d0/deb/a05369.html", "d0/deb/a05369" ],
-    [ "VMAP_INVALID_HEIGHT", "da/d65/a00458.html#aa3e862468079e7d1ca850fab429fb316", null ],
-    [ "VMAP_INVALID_HEIGHT_VALUE", "da/d65/a00458.html#a6d0d846568e1fbb60e05aacfa9c1c73c", null ],
-    [ "LoadResult", "da/d65/a00458.html#a3ca4e45c9be5012fb1af06ea12b759c2", [
-      [ "Success", "da/d65/a00458.html#a3ca4e45c9be5012fb1af06ea12b759c2a505a83f220c02df2f85c3810cd9ceb38", null ],
-      [ "FileNotFound", "da/d65/a00458.html#a3ca4e45c9be5012fb1af06ea12b759c2a2767828026039e8ba7b38973cbb701f2", null ],
-      [ "VersionMismatch", "da/d65/a00458.html#a3ca4e45c9be5012fb1af06ea12b759c2a2d50084f04994afa70d78b604a22dd31", null ]
-    ] ],
-    [ "VMAP_LOAD_RESULT", "da/d65/a00458.html#a70f18a0d29fcdc21e145ab8306987b18", [
-      [ "VMAP_LOAD_RESULT_ERROR", "da/d65/a00458.html#a70f18a0d29fcdc21e145ab8306987b18a514fc6255627123117d881d4968bf663", null ],
-      [ "VMAP_LOAD_RESULT_OK", "da/d65/a00458.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b", null ],
-      [ "VMAP_LOAD_RESULT_IGNORED", "da/d65/a00458.html#a70f18a0d29fcdc21e145ab8306987b18addac30ca7168c74f716b6923498e0165", null ]
+    [ "VMAP::ModelSpawn", "d0/d2f/a05507.html", "d0/d2f/a05507" ],
+    [ "VMAP::ModelInstance", "d4/da8/a05511.html", "d4/da8/a05511" ],
+    [ "ModelFlags", "da/d65/a00458.html#ac540ff16efadcc07eeb9d8511b94ccce", [
+      [ "MOD_M2", "da/d65/a00458.html#ac540ff16efadcc07eeb9d8511b94ccceadfad2b6f6278e720b00314cd5117b673", null ],
+      [ "MOD_WORLDSPAWN", "da/d65/a00458.html#ac540ff16efadcc07eeb9d8511b94cccea3a6165ebc7b838e28ef59670dc84dc46", null ],
+      [ "MOD_HAS_BOUND", "da/d65/a00458.html#ac540ff16efadcc07eeb9d8511b94ccceaa47940cd802c5225d2babb37d24c7f09", null ]
     ] ]
 ];

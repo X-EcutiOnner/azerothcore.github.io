@@ -1,5 +1,7 @@
 var a16223 =
 [
-    [ "npc_steward_of_time", "d9/d9c/a16223.html#ad49973464c96f44506033b73a85f6360", null ],
-    [ "OnQuestAccept", "d9/d9c/a16223.html#a53d552282da49e8246089b2799fff9ca", null ]
+    [ "npc_giant_spotlightAI", "d9/d9c/a16223.html#ae0f6686aaeacafce193e0d4590cf8c09", null ],
+    [ "Reset", "d9/d9c/a16223.html#a79f6703107eed52a3aeae30393507c0f", null ],
+    [ "UpdateAI", "d9/d9c/a16223.html#a8567f936dd15933300497d5abe80a272", null ],
+    [ "events", "d9/d9c/a16223.html#a20d1087e59daae9189d78f04ea2b2d05", null ]
 ];

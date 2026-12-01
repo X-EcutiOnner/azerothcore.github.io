@@ -1,6 +1,7 @@
 var a26795 =
 [
-    [ "CheckEffectProc", "d1/dec/a26795.html#af7756cdb71cc2acc15c56fffc49609f4", null ],
-    [ "PrepareAuraScript", "d1/dec/a26795.html#a1025c7edec455f647c5c37ffebdf7576", null ],
-    [ "Register", "d1/dec/a26795.html#a282d4aced8b34e5d800e13dc8e71ef7b", null ]
+    [ "HandleDummy", "d1/dec/a26795.html#a870b9834d0860a2d017b74fbf33ae668", null ],
+    [ "Load", "d1/dec/a26795.html#ae971bd1dccc9280620b6ea44dd552bd4", null ],
+    [ "PrepareSpellScript", "d1/dec/a26795.html#aac68e0f75f39ab25cf490dc381414b96", null ],
+    [ "Register", "d1/dec/a26795.html#ad2840c719abd010c629747da138e9e32", null ]
 ];

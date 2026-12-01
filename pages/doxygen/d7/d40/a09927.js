@@ -1,8 +1,9 @@
 var a09927 =
 [
-    [ "AllCreaturesMatchingOneEntryInRange", "d7/d40/a09927.html#a440899ae5e52fedea316b7caa550455e", null ],
-    [ "operator()", "d7/d40/a09927.html#a95c87356617b135cc3ab0aec74e9f9c9", null ],
-    [ "m_fRange", "d7/d40/a09927.html#ac3ca671167fe5dbc8f9798327a8a3fcf", null ],
-    [ "m_pObject", "d7/d40/a09927.html#a1a7b27a1b2f0d623829605e42bf98900", null ],
-    [ "m_uiEntries", "d7/d40/a09927.html#a8411b275c6aad74eac83147a6d06fb0b", null ]
+    [ "AnyGroupedUnitInObjectRangeCheck", "d7/d40/a09927.html#a2c775f62eeabcb8af5306cbcedae322e", null ],
+    [ "operator()", "d7/d40/a09927.html#a3c316eacdd1c74c69d8297871f84d7b9", null ],
+    [ "_raid", "d7/d40/a09927.html#a6a9cffd02435913a5d7ee53cd1e8cc0b", null ],
+    [ "_range", "d7/d40/a09927.html#a01b4592ac61d58ff39e5bb2eb1a1b997", null ],
+    [ "_refUnit", "d7/d40/a09927.html#ad083243ef5487aa374b19e3c82b0457c", null ],
+    [ "_source", "d7/d40/a09927.html#a91de967d2376ea96b1fc0838094915cf", null ]
 ];

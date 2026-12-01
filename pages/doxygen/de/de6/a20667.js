@@ -1,18 +1,10 @@
 var a20667 =
 [
-    [ "boss_ignis", "de/de6/a20667.html#a0e254ab7aadb175bdbeac0cffd7044f7", null ],
-    [ "DoAction", "de/de6/a20667.html#a5b93db8acc8e938ff4784858beeb44b3", null ],
-    [ "EnterEvadeMode", "de/de6/a20667.html#a738218ee23e2e0d1f3338f958a77aabc", null ],
-    [ "GetData", "de/de6/a20667.html#a90c4bf03b702264356f5826030ac16de", null ],
-    [ "JustDied", "de/de6/a20667.html#ae82a27c0483beae93d2386ff9af3377f", null ],
-    [ "JustEngagedWith", "de/de6/a20667.html#a3abac1b16ae9f42d0349d6472f2e1071", null ],
-    [ "JustReachedHome", "de/de6/a20667.html#a07e03344eb0f47fe9791e6273c04b3ea", null ],
-    [ "KilledUnit", "de/de6/a20667.html#a43ab13fd49fbc98fd6c81b38cd6e6f1d", null ],
-    [ "MoveInLineOfSight", "de/de6/a20667.html#af5873189f7e2d8c27e709d04a4cbee13", null ],
-    [ "Reset", "de/de6/a20667.html#ab3519e58bcf9feb942412a370fa0e205", null ],
-    [ "SpellHit", "de/de6/a20667.html#af9a8dc94e2aeead55ab824dee7a63578", null ],
-    [ "UpdateAI", "de/de6/a20667.html#af8b0ccfce6876b85b12e51328d4ec39f", null ],
-    [ "bShattered", "de/de6/a20667.html#a4dca823efebb77be49e52df5ce45f42e", null ],
-    [ "counter", "de/de6/a20667.html#a5efc99a75040decc5fddb83e64cb3930", null ],
-    [ "lastShatterMSTime", "de/de6/a20667.html#a8b1e02c682f5d14fc03f439180265407", null ]
+    [ "HandleEffectPeriodic", "de/de6/a20667.html#aa62be73e00d9cb512806787eaf1c4144", null ],
+    [ "Load", "de/de6/a20667.html#ab31989a4abd6b5cb08818b0e082c7d9f", null ],
+    [ "PrepareAuraScript", "de/de6/a20667.html#ad9664bff267b330565d3c706e1752e9d", null ],
+    [ "Register", "de/de6/a20667.html#ad971837f4f0da07b21271fb2b5ac1715", null ],
+    [ "Validate", "de/de6/a20667.html#a3f6653b4ca202d9b0971189930e8b463", null ],
+    [ "_counter", "de/de6/a20667.html#a3e7343f124b66a55d9a6cbf0ab085309", null ],
+    [ "_prev", "de/de6/a20667.html#a9dd8f32c8ec709a14be15b46745b692b", null ]
 ];

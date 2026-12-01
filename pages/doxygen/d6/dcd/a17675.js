@@ -1,6 +1,6 @@
 var a17675 =
 [
-    [ "boss_drakkari_colossusAI", "d2/d27/a17679.html", "d2/d27/a17679" ],
-    [ "boss_drakkari_colossus", "d6/dcd/a17675.html#abe1bf28b9147b72c81e5c5efcdeeaf84", null ],
-    [ "GetAI", "d6/dcd/a17675.html#a75c6c9c56fe11342dd8aece031059e77", null ]
+    [ "npc_pos_freed_slaveAI", "d6/dcd/a17675.html#ad5728e427f9f4a65cea13ec2c5a01453", null ],
+    [ "CanAIAttack", "d6/dcd/a17675.html#a76818ee5fcfcc5678fa9d0957a424d9b", null ],
+    [ "EnterEvadeMode", "d6/dcd/a17675.html#a234135e6bea0d91611fbdbae4dec2ea1", null ]
 ];

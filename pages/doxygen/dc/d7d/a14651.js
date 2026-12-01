@@ -1,9 +1,6 @@
 var a14651 =
 [
-    [ "npc_shade_of_jindo", "dc/d7d/a14651.html#a86fa95e806aea21fd6db332ea3f18a02", null ],
-    [ "IsSummonedBy", "dc/d7d/a14651.html#aaf4eed2de98601844a32fec159f2f5fc", null ],
-    [ "JustEngagedWith", "dc/d7d/a14651.html#a450f887c97cfa3ebce91ebd058ed9849", null ],
-    [ "Reset", "dc/d7d/a14651.html#abc18dabb6f4f0b85a3b5b2e6f830804f", null ],
-    [ "UpdateAI", "dc/d7d/a14651.html#a1aca8192c0655c0ab359f49448f8fafd", null ],
-    [ "_scheduler", "dc/d7d/a14651.html#a1d74d8113f5ef117b2968f8f864fcaf4", null ]
+    [ "npc_zulian_prowlerAI", "d3/dde/a14655.html", "d3/dde/a14655" ],
+    [ "npc_zulian_prowler", "dc/d7d/a14651.html#a27ae990985976d02bb221b6d669fa849", null ],
+    [ "GetAI", "dc/d7d/a14651.html#a7e7d4f8164bbb728a1b83244c1e356f9", null ]
 ];

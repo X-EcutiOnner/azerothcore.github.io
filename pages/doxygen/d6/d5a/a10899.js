@@ -1,6 +1,5 @@
 var a10899 =
 [
-    [ "OutdoorPvPScript", "d6/d5a/a10899.html#a1dfe19b5cc4e1eb2ad02ad8773aff290", null ],
-    [ "GetOutdoorPvP", "d6/d5a/a10899.html#aa213974f384c88ab65f7b7308dadb026", null ],
-    [ "IsDatabaseBound", "d6/d5a/a10899.html#ac22c6a9945738270452848f997d2818f", null ]
+    [ "GenericCreatureScript", "d6/d5a/a10899.html#a52157430320e253a5897612623eb796c", null ],
+    [ "GetAI", "d6/d5a/a10899.html#a9e8eb28ece41af0c4159710c6eb51395", null ]
 ];

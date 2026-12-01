@@ -1,6 +1,7 @@
 var a26075 =
 [
-    [ "HandleSummon", "da/d29/a26075.html#aadfea4a2238754473a8abbc487fd7f7b", null ],
-    [ "PrepareSpellScript", "da/d29/a26075.html#a4974a3687df394d51db322210ebb5ddb", null ],
-    [ "Register", "da/d29/a26075.html#a89146ab41d1408c18ce2bff403ae8e4e", null ]
+    [ "OnDummyEffect", "da/d29/a26075.html#a333c11c7ee2821bcc4d74d316f55bf5a", null ],
+    [ "PrepareSpellScript", "da/d29/a26075.html#aa15334f23b837a005a34a12d238fc9d5", null ],
+    [ "Register", "da/d29/a26075.html#a1b83195bdc148434f10a6c1ba3c0af0d", null ],
+    [ "Validate", "da/d29/a26075.html#a359fba1475e52b24635cc8dda51cc922", null ]
 ];

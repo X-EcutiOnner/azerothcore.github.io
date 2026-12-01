@@ -1,12 +1,5 @@
 var a29915 =
 [
-    [ "SetUp", "d1/dd3/a29915.html#a67c12a7a60e9c4a17ddddd7f2825b029", null ],
-    [ "TearDown", "d1/dd3/a29915.html#aaf740c51d0319f7116097a94fa55b8be", null ],
-    [ "PERM_BAN", "d1/dd3/a29915.html#a865f9650e6ce11f3feb66ee87969d402", null ],
-    [ "PERM_KICK", "d1/dd3/a29915.html#a5ac4c3503b0daa3280b097858380e8b5", null ],
-    [ "PERM_MUTE", "d1/dd3/a29915.html#a467f6ed1f2c9296bc6d630a13860c09b", null ],
-    [ "PERM_SHUTDOWN", "d1/dd3/a29915.html#a1b891d364bcc7786a9a3f3f8c2dbccf4", null ],
-    [ "rbacData", "d1/dd3/a29915.html#ace7a8836853498b4785b85eca7c71e96", null ],
-    [ "ROLE_ADMIN", "d1/dd3/a29915.html#a2f66e37c22a953a8f9c8cd831a7e6b93", null ],
-    [ "ROLE_MOD", "d1/dd3/a29915.html#ac9e1278f18b05d1ed0be1f277813c939", null ]
+    [ "auraHasDisableProcAttr", "d1/dd3/a29915.html#aec81d4f80c7cb7749f860601c9e5aac8", null ],
+    [ "triggeringSpellIsProcDisabled", "d1/dd3/a29915.html#a38c3523c80d30ed10b8c3b5e19c083f6", null ]
 ];

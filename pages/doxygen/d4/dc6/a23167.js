@@ -1,6 +1,8 @@
 var a23167 =
 [
-    [ "PrepareSpellScript", "d4/dc6/a23167.html#ad786920d6180b8e2829f3a56ec50c488", null ],
-    [ "Register", "d4/dc6/a23167.html#a857be9f0017e0013f3e30e1d026eaf5a", null ],
-    [ "SetDest", "d4/dc6/a23167.html#a0ea9f9513ad607f639b28d5f8162e629", null ]
+    [ "boss_mother_shahraz", "d4/dc6/a23167.html#adba94363f74975301472d79f24894df8", null ],
+    [ "JustDied", "d4/dc6/a23167.html#ab69d81acde4e6e2a3f6adb032090b958", null ],
+    [ "JustEngagedWith", "d4/dc6/a23167.html#a021c702e7eff266308fee8a4220a6ec7", null ],
+    [ "KilledUnit", "d4/dc6/a23167.html#a81ed314ae9737c0989b62c27c9ce4cc9", null ],
+    [ "Reset", "d4/dc6/a23167.html#ab9e4162ac92e786b84b6497c37251386", null ]
 ];

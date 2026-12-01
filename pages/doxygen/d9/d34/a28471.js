@@ -1,5 +1,5 @@
 var a28471 =
 [
-    [ "go_arcane_prison", "d9/d34/a28471.html#ad73ac33d843027de0e516de8f90c45a0", null ],
-    [ "OnGossipHello", "d9/d34/a28471.html#a0f9d414ce1f3f3e734cb79a554f7523e", null ]
+    [ "go_ethereum_stasis", "d9/d34/a28471.html#aaa8fc5733678a17a37c60c9853f91e62", null ],
+    [ "OnGossipHello", "d9/d34/a28471.html#ac36da8dccbebcaee605a878df3904c60", null ]
 ];

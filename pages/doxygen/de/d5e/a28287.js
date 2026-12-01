@@ -1,6 +1,5 @@
 var a28287 =
 [
-    [ "npc_spirit_shadeAI", "da/de2/a28291.html", "da/de2/a28291" ],
-    [ "npc_spirit_shade", "de/d5e/a28287.html#a891ede5651789274496d6426daf9937d", null ],
-    [ "GetAI", "de/d5e/a28287.html#a166f6a9abf7c0e33374c2f998c0524c3", null ]
+    [ "achievement_bg_ic_mowed_down", "de/d5e/a28287.html#ab05387d1e14958e87123bd0fc2188445", null ],
+    [ "OnCheck", "de/d5e/a28287.html#a385e09c605084900f374090e5e19c24f", null ]
 ];

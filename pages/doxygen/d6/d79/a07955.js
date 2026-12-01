@@ -1,10 +1,8 @@
 var a07955 =
 [
-    [ "ChannelRights", "d6/d79/a07955.html#a7fbfd84470bf1b4bf564eec0315f6c8d", null ],
-    [ "ChannelRights", "d6/d79/a07955.html#a7beaed8c82905e7c019c799153e862c4", null ],
-    [ "flags", "d6/d79/a07955.html#ad7fdc943a5a97c3c812108243192f6ae", null ],
-    [ "joinMessage", "d6/d79/a07955.html#af8797ef8c642f3a954b1581fb54ed545", null ],
-    [ "moderators", "d6/d79/a07955.html#ac80f92b9e633bf309970179b32e29cee", null ],
-    [ "speakDelay", "d6/d79/a07955.html#a9883582d36b8cc67ab5d649670441000", null ],
-    [ "speakMessage", "d6/d79/a07955.html#a4b7dc06e8839da5a6d50b5d4dae76c1b", null ]
+    [ "NodeId", "d6/d79/a07955.html#a09d4904c622dd7810e154bc0f3bd7eaf", null ],
+    [ "TextAllianceTaken", "d6/d79/a07955.html#a20cb8eaefa0e45b45a57645c62409ba4", null ],
+    [ "TextAssaulted", "d6/d79/a07955.html#a2e49a6d7f8ca935800062d98f1c660de", null ],
+    [ "TextDefended", "d6/d79/a07955.html#a27ee2d5be23a110943438a8888b14202", null ],
+    [ "TextHordeTaken", "d6/d79/a07955.html#a835c00ebdc2fe61f7e7757b0ed26bd1d", null ]
 ];

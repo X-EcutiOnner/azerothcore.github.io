@@ -1,13 +1,19 @@
 var a15791 =
 [
-    [ "boss_sartura", "df/d7a/a15791.html#a7faaf16a1a56badd1e65a3364d425f02", null ],
-    [ "DamageTaken", "df/d7a/a15791.html#a9a404743ac8491a9efc7091259706e0f", null ],
-    [ "InitializeAI", "df/d7a/a15791.html#ae86d0a6b0cd591b3bb18333195109c22", null ],
-    [ "JustDied", "df/d7a/a15791.html#aceff44022b8d53da41ecfcb1e2317e01", null ],
-    [ "JustEngagedWith", "df/d7a/a15791.html#ab1c024908117e8460eb89c062d3825dc", null ],
-    [ "KilledUnit", "df/d7a/a15791.html#a516a75910e872718a519c2a5c9805770", null ],
-    [ "Reset", "df/d7a/a15791.html#ab3514ad48f622f65d67063723601f8de", null ],
-    [ "UpdateAI", "df/d7a/a15791.html#af3d093dab3f5191d5da2df36ca9c4a11", null ],
-    [ "berserked", "df/d7a/a15791.html#a8ad40cee9667500cb0e9533256d216c6", null ],
-    [ "enraged", "df/d7a/a15791.html#af916ff3f6468b1e48d5b1944442594e5", null ]
+    [ "boss_bug_trio", "df/d7a/a15791.html#acfef187b77a745686cb64bec64398dd4", null ],
+    [ "CheckInRoom", "df/d7a/a15791.html#a9b78f1f7beee555460bd24338a25506d", null ],
+    [ "DamageTaken", "df/d7a/a15791.html#a41e1d62badcad8d360983f07b4101f7e", null ],
+    [ "DoAction", "df/d7a/a15791.html#a808939fbc1a9f2bc9e3a6dda5dce02f4", null ],
+    [ "DoFinalSpell", "df/d7a/a15791.html#a46b943e5d5f5b0972b42edc4134c1f98", null ],
+    [ "EnterCombatWithTrio", "df/d7a/a15791.html#af7d3159f505f5f3dd6e273d47fd9bc80", null ],
+    [ "EnterEvadeMode", "df/d7a/a15791.html#ae6809cc35969618ecfaf1767e8c9ae92", null ],
+    [ "EvadeAllBosses", "df/d7a/a15791.html#a09c60b117f2cb194eeb1a2b13b7e5d37", null ],
+    [ "JustDied", "df/d7a/a15791.html#a2d4d6a43de7ce16b6cf5b7603fbacd87", null ],
+    [ "MovementInform", "df/d7a/a15791.html#aa24ae95cbe50f24abef4ab4ac30278b8", null ],
+    [ "Reset", "df/d7a/a15791.html#a8f07a98ed21c3e362bec3c8d3bd5ea09", null ],
+    [ "UpdateAI", "df/d7a/a15791.html#a26896dd5f3f2e0ca6251bd96f8199e10", null ],
+    [ "_creatureDying", "df/d7a/a15791.html#a89dbaf8c1bba75369b978dd366806bb4", null ],
+    [ "_dying", "df/d7a/a15791.html#a4ad80d1c623a86396d180bc6a6f14bb5", null ],
+    [ "_isEating", "df/d7a/a15791.html#a331eb32e0713aee8d5a84ed32c72de12", null ],
+    [ "_scheduler", "df/d7a/a15791.html#a121d3abe2854c5b798ee1eebdaea699f", null ]
 ];

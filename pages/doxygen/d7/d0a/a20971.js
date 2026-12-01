@@ -1,5 +1,6 @@
 var a20971 =
 [
-    [ "go_thorim_lever", "d7/d0a/a20971.html#a7641a89c3c369d26753a6e97dd435802", null ],
-    [ "OnGossipHello", "d7/d0a/a20971.html#aa48cd4d5728bd2d012a91f51299827a0", null ]
+    [ "HandleHit", "d7/d0a/a20971.html#adbb57403c65e84ab217788ee3a9261b7", null ],
+    [ "PrepareSpellScript", "d7/d0a/a20971.html#a324717ff0843627151dd23fe565a80ab", null ],
+    [ "Register", "d7/d0a/a20971.html#a30c67c5c533add48412d6a9e1f6fc6b0", null ]
 ];

@@ -1,8 +1,7 @@
 var a12431 =
 [
-    [ "chatfilter_commandscript", "d4/d4f/a12431.html#a7b8b95f9b418496d0f9aa39af55410a3", null ],
-    [ "GetCommands", "d4/d4f/a12431.html#aa7553c0fc74103773edeaac9195e4414", null ],
-    [ "HandleChatFilterAddCommand", "d4/d4f/a12431.html#a8cbe0819f09b43a32e594a67010d63ee", null ],
-    [ "HandleChatFilterListCommand", "d4/d4f/a12431.html#ab59bd95ca2b9319fb175c0592074f9ff", null ],
-    [ "HandleChatFilterRemoveCommand", "d4/d4f/a12431.html#ad628fb21fc3bb06c6108c6c731793ad6", null ]
+    [ "PlayerDumpReader", "d4/d4f/a12431.html#ad630b61e298fb1ddf165481c9a14e077", null ],
+    [ "LoadDump", "d4/d4f/a12431.html#a62ca90cbcb0d03ec0da52651d8c5f783", null ],
+    [ "LoadDumpFromFile", "d4/d4f/a12431.html#ae1ed88a6f181cf6ad952edb1285e192e", null ],
+    [ "LoadDumpFromString", "d4/d4f/a12431.html#abd4ce2c50a74922792a7b00d803f03b2", null ]
 ];

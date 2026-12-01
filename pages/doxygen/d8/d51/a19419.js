@@ -1,5 +1,6 @@
 var a19419 =
 [
-    [ "npc_icc_buff_switcher", "d8/d51/a19419.html#aeabc3d97c88bf12177b824524af3ae1d", null ],
-    [ "OnGossipSelect", "d8/d51/a19419.html#abb3310d3eb5cf4f1c2a0a3ac46ddd7ba", null ]
+    [ "npc_icc_skybreaker_marksmanAI", "de/d1e/a19423.html", "de/d1e/a19423" ],
+    [ "npc_icc_skybreaker_marksman", "d8/d51/a19419.html#a1d870b78e1acf2d17782265e28698d1c", null ],
+    [ "GetAI", "d8/d51/a19419.html#a374017d37da15705d51ab8edc75683ff", null ]
 ];

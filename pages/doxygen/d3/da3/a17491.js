@@ -1,7 +1,8 @@
 var a17491 =
 [
-    [ "HandleEffectPeriodic", "d3/da3/a17491.html#aaefcf8ace7c109648c9220fb0ff9d4de", null ],
-    [ "PrepareAuraScript", "d3/da3/a17491.html#ae0ccb7d4566777e52b71e99a908d13fa", null ],
-    [ "Register", "d3/da3/a17491.html#a73e8ef9dbd3dd3dc332d4b3a2eb2c5ea", null ],
-    [ "Validate", "d3/da3/a17491.html#ab3fcbe5386e9529824228e8f3b6be797", null ]
+    [ "npc_phantom_hallucination", "d3/da3/a17491.html#a55dc1bf20a0714bbe3bd2bf98978c127", null ],
+    [ "EnterEvadeMode", "d3/da3/a17491.html#a0e45cbe40a3118d17f403c48c91f630e", null ],
+    [ "JustDied", "d3/da3/a17491.html#a14c91f9f3a1f654fed3fc11685d41da7", null ],
+    [ "UpdateAI", "d3/da3/a17491.html#af03cb9c2f062e14e6333c8c889d3c8df", null ],
+    [ "numOfUpd", "d3/da3/a17491.html#a2cc47caafdc22de25f820a78f632ee4b", null ]
 ];

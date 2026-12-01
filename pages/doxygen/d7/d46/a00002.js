@@ -1,14 +1,11 @@
 var a00002 =
 [
-    [ "_CRT_SECURE_NO_DEPRECATE", "d7/d46/a00002.html#a411c46599e926f8cdf49c63957255359", null ],
-    [ "isHole", "d7/d46/a00002.html#a3a7e248f31dc8d832dc118d469a98bd4", null ],
-    [ "holetab_h", "d7/d46/a00002.html#a7424dd5c858116f845a676e31fe5ae5d", null ],
-    [ "holetab_v", "d7/d46/a00002.html#a2b1bf69bcdb58ff1605821d486da3acb", null ],
-    [ "MCINMagic", "d7/d46/a00002.html#a6f946547b65d321100fd6efa2966180c", null ],
-    [ "MCLQMagic", "d7/d46/a00002.html#a35ae9924cb4e3ad0020167b89d5ea86f", null ],
-    [ "MCNKMagic", "d7/d46/a00002.html#aa2d85d3b667d3755f6f7a993e60c574b", null ],
-    [ "MCVTMagic", "d7/d46/a00002.html#a32010e610a970d3891ae5effca03de37", null ],
-    [ "MFBOMagic", "d7/d46/a00002.html#a329d005a0989137286469e197dc0c812", null ],
-    [ "MH2OMagic", "d7/d46/a00002.html#aaeaf747e4bc5c25257f9e0ef1153b5a7", null ],
-    [ "MHDRMagic", "d7/d46/a00002.html#ac97bd684dd5bacba0e790f355a3bdddf", null ]
+    [ "ADT::MDDF", "d7/db9/a30615.html", "d7/db9/a30615" ],
+    [ "ADT::MODF", "da/d58/a30619.html", "da/d58/a30619" ],
+    [ "ADTFile", "db/d1d/a30623.html", "db/d1d/a30623" ],
+    [ "fixname2", "d7/d46/a00002.html#ac0029be4572a61d00eb1435db5526a74", null ],
+    [ "fixnamen", "d7/d46/a00002.html#abdc56edc46e0804c456749761cff8daf", null ],
+    [ "GetExtension", "d7/d46/a00002.html#ac3f75fc482c41471364c2c3e8bd1dd96", null ],
+    [ "GetPlainName", "d7/d46/a00002.html#a5e577b4c8e75312883ba4e8c571908ca", null ],
+    [ "GetPlainName", "d7/d46/a00002.html#a939d4568b4058bf826a517f55cb963af", null ]
 ];

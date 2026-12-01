@@ -1,6 +1,7 @@
 var a14395 =
 [
-    [ "npc_tapoke_slim_jahnAI", "d0/d41/a14399.html", "d0/d41/a14399" ],
-    [ "npc_tapoke_slim_jahn", "d7/de1/a14395.html#a61e36b57f8ba78c371d454efb1512579", null ],
-    [ "GetAI", "d7/de1/a14395.html#a397629742eace1b96dfd9d4a2e55cc32", null ]
+    [ "OnApply", "d7/de1/a14395.html#a21450cd59487a927bbc0a5a5e1ffa72b", null ],
+    [ "OnRemove", "d7/de1/a14395.html#a810203874163cf04798c3edbe69b747e", null ],
+    [ "PrepareAuraScript", "d7/de1/a14395.html#a3c17a7366acd9bd1863bae0f9218930a", null ],
+    [ "Register", "d7/de1/a14395.html#af2ad52165de188897fdeb8d62646b7cc", null ]
 ];

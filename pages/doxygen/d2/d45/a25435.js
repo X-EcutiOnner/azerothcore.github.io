@@ -1,7 +1,6 @@
 var a25435 =
 [
-    [ "HandleDummy", "d2/d45/a25435.html#af5d0fc4e596c04c6ca3faf4079f6b602", null ],
-    [ "Load", "d2/d45/a25435.html#a4098aa621012c5e3623ee905d2d2c8eb", null ],
-    [ "PrepareSpellScript", "d2/d45/a25435.html#ad9d1823fa4302334419e6f9a01f0a728", null ],
-    [ "Register", "d2/d45/a25435.html#a4d683270dc086454630475d39f0105e8", null ]
+    [ "HandleScript", "d2/d45/a25435.html#aa6104370d5700e43223c7138e941ba05", null ],
+    [ "PrepareSpellScript", "d2/d45/a25435.html#ae4177c84bf0c63aadaa7486603df04d0", null ],
+    [ "Register", "d2/d45/a25435.html#a88a8534a1dd825a14fd6b10933986eb7", null ]
 ];

@@ -1,6 +1,6 @@
 var a17867 =
 [
-    [ "OnAbsorb", "da/d1d/a17867.html#aa6582457cd0502ca263433d04b40b64f", null ],
-    [ "PrepareAuraScript", "da/d1d/a17867.html#a0b6916dd3f6172e59edf477f203c85b1", null ],
-    [ "Register", "da/d1d/a17867.html#a945ec4037120992e8a2986e7fd2e2c96", null ]
+    [ "npc_dark_nucleusAI", "d0/dc2/a17871.html", "d0/dc2/a17871" ],
+    [ "npc_dark_nucleus", "da/d1d/a17867.html#a14459f4f41ef568decbc952fdcd4ffd5", null ],
+    [ "GetAI", "da/d1d/a17867.html#a1f59ae45c1a84a6faca5a8bb62fc16fc", null ]
 ];

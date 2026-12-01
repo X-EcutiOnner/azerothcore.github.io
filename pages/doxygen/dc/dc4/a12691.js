@@ -1,11 +1,14 @@
 var a12691 =
 [
-    [ "spectator_commandscript", "dc/dc4/a12691.html#a1bf79d739a6af02405bc268c9bb50c26", null ],
-    [ "GetCommands", "dc/dc4/a12691.html#a3451bcda07b51a33fd8368cf00ac190f", null ],
-    [ "HandleSpectatorCommand", "dc/dc4/a12691.html#aaf331e54c3c19b5d16d9d5f5c9d28721", null ],
-    [ "HandleSpectatorLeaveCommand", "dc/dc4/a12691.html#a15e661891f4e08c3efa0bd844c3954aa", null ],
-    [ "HandleSpectatorResetCommand", "dc/dc4/a12691.html#a23a1a3740609a6d0caa6e0f10c7e8653", null ],
-    [ "HandleSpectatorSpectateCommand", "dc/dc4/a12691.html#ad1f117a77c0154fc25e937dfe21870a2", null ],
-    [ "HandleSpectatorVersionCommand", "dc/dc4/a12691.html#aaf7c57603d263f7ab919f12d9680f058", null ],
-    [ "HandleSpectatorWatchCommand", "dc/dc4/a12691.html#a1ee822e332374b375962d1ae87adbc61", null ]
+    [ "list_commandscript", "dc/dc4/a12691.html#a5a85953a46afe08fe05a11fe69c934dc", null ],
+    [ "GetCommands", "dc/dc4/a12691.html#a949c6e6f372afb50e1116b6414acdd7c", null ],
+    [ "HandleListAllAurasCommand", "dc/dc4/a12691.html#a93f1fe9131b917c813058899efede2a5", null ],
+    [ "HandleListAurasByIdCommand", "dc/dc4/a12691.html#a3c59e8b85175ef056b07f566c231c221", null ],
+    [ "HandleListAurasByNameCommand", "dc/dc4/a12691.html#a78d6be53ddae80068e2d9c04ea494e24", null ],
+    [ "HandleListCreatureCommand", "dc/dc4/a12691.html#a48388f1c839cec6597c74740ec49fa68", null ],
+    [ "HandleListItemCommand", "dc/dc4/a12691.html#a7d0aadb081f25c3d533951bd9841f103", null ],
+    [ "HandleListObjectCommand", "dc/dc4/a12691.html#ac8b32be8650c9e54388320d650c9761b", null ],
+    [ "HandleListRespawnsCommand", "dc/dc4/a12691.html#a463e9471442ef3fa465d3d223876a2db", null ],
+    [ "ListAurasCommand", "dc/dc4/a12691.html#a98c9f6fb42e8030d76f234cdb02a72fb", null ],
+    [ "ShouldListAura", "dc/dc4/a12691.html#afc42154ec5e978b366780fb600b17e8d", null ]
 ];

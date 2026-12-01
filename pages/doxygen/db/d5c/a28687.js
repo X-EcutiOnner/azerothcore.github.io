@@ -1,6 +1,6 @@
 var a28687 =
 [
-    [ "npc_dancing_flamesAI", "df/def/a28691.html", "df/def/a28691" ],
-    [ "npc_dancing_flames", "db/d5c/a28687.html#adec0401f876ddf159f28fdda8bc4d563", null ],
-    [ "GetAI", "db/d5c/a28687.html#a1000d0b95dab3a6e73efa0ca088ce4e6", null ]
+    [ "npc_innkeeper", "db/d5c/a28687.html#a006f27d898ead8827d8b98d8b93d430d", null ],
+    [ "OnGossipHello", "db/d5c/a28687.html#ae65c5cd7d3e270b2e50f80c0e12a72ff", null ],
+    [ "OnGossipSelect", "db/d5c/a28687.html#ab6cf511f5b032050336a77d1e4598dda", null ]
 ];

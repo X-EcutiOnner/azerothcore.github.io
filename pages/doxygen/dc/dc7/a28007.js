@@ -1,6 +1,6 @@
 var a28007 =
 [
-    [ "HandleCast", "dc/dc7/a28007.html#ac6afa94be0da1f99b12afebe935bcb5d", null ],
-    [ "PrepareSpellScript", "dc/dc7/a28007.html#aa784c7af6fe38069fca4dcff9a09a22b", null ],
-    [ "Register", "dc/dc7/a28007.html#a81bc86c83ffc70602410912870e61700", null ]
+    [ "FilterTargets", "dc/dc7/a28007.html#a2bcc808d5869442e4c2e78be2d2a16af", null ],
+    [ "PrepareSpellScript", "dc/dc7/a28007.html#a51d7035477ba4e3994ef3161edc4cc69", null ],
+    [ "Register", "dc/dc7/a28007.html#adcc2ed25659208d0eeaec6d9673df3c6", null ]
 ];

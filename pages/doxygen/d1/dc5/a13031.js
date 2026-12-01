@@ -1,10 +1,12 @@
 var a13031 =
 [
-    [ "npc_corrupted_totem", "d1/dc5/a13031.html#a5e0c58b341fe25a5d682b68e9eee207f", null ],
-    [ "IsSummonedBy", "d1/dc5/a13031.html#ae8314903c9006b7bca94a47115a0d05b", null ],
-    [ "JustDied", "d1/dc5/a13031.html#aa3c6b1a3df61c9e98c62efadff637578", null ],
-    [ "Reset", "d1/dc5/a13031.html#a0bc8df2b8266b7b3a5f40f1ede0e10b4", null ],
-    [ "SetAura", "d1/dc5/a13031.html#a509688befda49f789f77ee0e4170a74e", null ],
-    [ "UpdateAI", "d1/dc5/a13031.html#ac128625268820d2e9b1f0ef5ead975e9", null ],
-    [ "_auraAdded", "d1/dc5/a13031.html#a953cf5af625b9b5a4ab6704d5b1b664c", null ]
+    [ "boss_the_beast", "d1/dc5/a13031.html#ab98bce804078b4184b1bf6e844db9c67", null ],
+    [ "FindNearbyOrcs", "d1/dc5/a13031.html#a46da3f960ea3c38791c23a3e282db9c7", null ],
+    [ "JustEngagedWith", "d1/dc5/a13031.html#a0c8a69f40d6f9aa209060f48fd5ff6ab", null ],
+    [ "Reset", "d1/dc5/a13031.html#a7a72f5aeb54fe6de6c71dfac2c906881", null ],
+    [ "SetData", "d1/dc5/a13031.html#a8ceb3a1c53c2c5385d4a779b2ac283da", null ],
+    [ "UpdateAI", "d1/dc5/a13031.html#ad7db422aefc711b437176b729c6ac151", null ],
+    [ "_beastReached", "d1/dc5/a13031.html#a7345b0091bcfd894ce8fdff9431254f6", null ],
+    [ "_nearbyOrcsGUIDs", "d1/dc5/a13031.html#a20b867be394f3c5d9bbf851ba724ca3a", null ],
+    [ "_orcYelled", "d1/dc5/a13031.html#a7079c59c50343f460e2aac2bcf19709c", null ]
 ];

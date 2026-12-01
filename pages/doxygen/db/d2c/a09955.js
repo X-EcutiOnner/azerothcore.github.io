@@ -1,7 +1,9 @@
 var a09955 =
 [
-    [ "ObjectGUIDCheck", "db/d2c/a09955.html#a4932b3610ddc148ee5a30a6ce91c6f27", null ],
-    [ "operator()", "db/d2c/a09955.html#a0f3f6e89a9e621a208cd6795722ae4ef", null ],
-    [ "_equals", "db/d2c/a09955.html#a413d991eeee0294a54f3c803e296c3ac", null ],
-    [ "_GUID", "db/d2c/a09955.html#a0e97bfe0e160177549a831df8e9b4555", null ]
+    [ "NearestHostileUnitCheck", "db/d2c/a09955.html#aa1d706a1eb1de6168b568e70008e2d3b", null ],
+    [ "NearestHostileUnitCheck", "db/d2c/a09955.html#a2fe620370289850eb0362823de2072d1", null ],
+    [ "operator()", "db/d2c/a09955.html#a04c85a77d660bbc74279d1062dabc375", null ],
+    [ "i_playerOnly", "db/d2c/a09955.html#a64c5fce466521a6d6d78eeda0708d65e", null ],
+    [ "m_range", "db/d2c/a09955.html#a801d56a180e196943cfc2cefb6c5dda5", null ],
+    [ "me", "db/d2c/a09955.html#a67cef25e6f725ea42f0377df34d48495", null ]
 ];

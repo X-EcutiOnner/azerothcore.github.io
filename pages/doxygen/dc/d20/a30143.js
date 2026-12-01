@@ -1,9 +1,10 @@
 var a30143 =
 [
-    [ "defaultHitMask", "dc/d20/a30143.html#a1b72ebb54d9b7e2543dd41779978fa70", null ],
-    [ "defaultSpellPhaseMask", "dc/d20/a30143.html#af927bd441959e8e122648de610398c65", null ],
-    [ "defaultSpellTypeMask", "dc/d20/a30143.html#aa64e6ad192c41998b368b908c499574d", null ],
-    [ "name", "dc/d20/a30143.html#a3916a9a0f1cb0b599b35619c1a89f6eb", null ],
-    [ "procFlag", "dc/d20/a30143.html#ab9d59a0be623f0d7e732ed2974178d88", null ],
-    [ "requiresSpellPhase", "dc/d20/a30143.html#a37a3ef1c3b19cf7a7ff70a0ca09bfcd9", null ]
+    [ "SetUp", "dc/d20/a30143.html#a59657ac0b1eef5636d297ef3fd72f81e", null ],
+    [ "TearDown", "dc/d20/a30143.html#a3e60f8d66a4d2ade8a844cd273079799", null ],
+    [ "_creatureA", "dc/d20/a30143.html#a9b8fd602bcafd1e7da74d84ff650bb8d", null ],
+    [ "_creatureB", "dc/d20/a30143.html#a013f2803435327693032f6bf23728219", null ],
+    [ "_map", "dc/d20/a30143.html#aff1204f57b91638d6f2513bfec515b88", null ],
+    [ "_previousWorld", "dc/d20/a30143.html#a4f5f721748aaae7fc00172049fe75639", null ],
+    [ "_worldMock", "dc/d20/a30143.html#a3f59d709f3f43cb7b7a86b4370350982", null ]
 ];

@@ -1,4 +1,5 @@
 var a05249 =
 [
-    [ "Strand", "dc/d42/a05249.html#afd0efbcfbbd1ff7ef26d7f8c476380dc", null ]
+    [ "SAttackStop", "d8/d21/a11179.html", "d8/d21/a11179" ],
+    [ "SetSheathed", "d6/d74/a11175.html", "d6/d74/a11175" ]
 ];

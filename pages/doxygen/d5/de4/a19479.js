@@ -1,7 +1,6 @@
 var a19479 =
 [
-    [ "DelayedCastMincharEvent", "d5/de4/a19479.html#a76d8a08ca273eec5b2e083d136336a15", null ],
-    [ "Execute", "d5/de4/a19479.html#a12aeff246d07e541ed192974320842cb", null ],
-    [ "_spellId", "d5/de4/a19479.html#af4ea90407b2c8a283f137d213ffe97be", null ],
-    [ "_trigger", "d5/de4/a19479.html#a9f3cd02e77ad35b98a6753b792383548", null ]
+    [ "npc_icc_nerubar_broodkeeperAI", "da/ddf/a19483.html", "da/ddf/a19483" ],
+    [ "npc_icc_nerubar_broodkeeper", "d5/de4/a19479.html#adf9c3bfb444fed50420c2e780b373f34", null ],
+    [ "GetAI", "d5/de4/a19479.html#ad12186da36f7bbf99275a746bc874bfc", null ]
 ];

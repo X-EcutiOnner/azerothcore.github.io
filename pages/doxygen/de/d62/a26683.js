@@ -1,7 +1,7 @@
 var a26683 =
 [
-    [ "CalculateAmount", "de/d62/a26683.html#a0934aa8eaf442314aa6050d85304c15b", null ],
-    [ "CalculateSpellAmount", "de/d62/a26683.html#a4ec8eb1000a32fe3909e0ce32f5a83cd", null ],
-    [ "PrepareAuraScript", "de/d62/a26683.html#a627c6a88ed6ce051b0d6a06d94288498", null ],
-    [ "Register", "de/d62/a26683.html#ae1b5265f817f1f4ec011d4e2607686eb", null ]
+    [ "HandleProc", "de/d62/a26683.html#aed93f4b7af2194f765375b8f5e0318f7", null ],
+    [ "PrepareAuraScript", "de/d62/a26683.html#a10e7c8e5df3cc2e13450fc6ee9f30342", null ],
+    [ "Register", "de/d62/a26683.html#afb0a37d7f0e8dac4a2aa4bf4d35f470a", null ],
+    [ "Validate", "de/d62/a26683.html#a690f78253492b2d509d0ce1cf7807ffa", null ]
 ];

@@ -1,5 +1,5 @@
 var a12951 =
 [
-    [ "at_dragonspire_hall", "d1/df2/a12951.html#a6adb22f328a7324b2ecf70204ab26a6d", null ],
-    [ "OnTrigger", "d1/df2/a12951.html#a1a7bd95653e84b7fd436d71c162c087e", null ]
+    [ "boss_gloomrel", "d1/df2/a12951.html#a2fe4ce0ddf75725dcb388a346ee13af8", null ],
+    [ "sGossipSelect", "d1/df2/a12951.html#a28b2c02b2a4195c90ce313324f056131", null ]
 ];

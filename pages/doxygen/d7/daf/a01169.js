@@ -1,4 +1,4 @@
 var a01169 =
 [
-    [ "ScriptRegistry< AllBattlegroundScript >", "d7/daf/a01169.html#a4a1c5c34c42d3aaca9edc12feb3f7575", null ]
+    [ "GridCell< GRID_OBJECT_TYPES, FAR_VISIBLE_OBJECT_TYPES >", "d5/d3c/a09643.html", "d5/d3c/a09643" ]
 ];

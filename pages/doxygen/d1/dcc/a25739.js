@@ -1,7 +1,7 @@
 var a25739 =
 [
-    [ "HandleProc", "d1/dcc/a25739.html#a5a658d1feb1e1ae1d4866bab40ca03e6", null ],
-    [ "PrepareAuraScript", "d1/dcc/a25739.html#ab424a5c9da846e0b7ac93620163140fb", null ],
-    [ "Register", "d1/dcc/a25739.html#a2258b59fc50468dd5c8fa97e1fcb2dd9", null ],
-    [ "Validate", "d1/dcc/a25739.html#a8466306b9a95f8a57e1998c57ba10ca2", null ]
+    [ "HandleDummy", "d1/dcc/a25739.html#a704a2f1c36b32809b22bc3edc87b3414", null ],
+    [ "PrepareSpellScript", "d1/dcc/a25739.html#aad01f2888176e8a555fe7acd1bc3fd8b", null ],
+    [ "Register", "d1/dcc/a25739.html#ae12fa2b2f9859b465a64fbec04345c9e", null ],
+    [ "Validate", "d1/dcc/a25739.html#ad4bb369ef46122cd45c38d876884d350", null ]
 ];

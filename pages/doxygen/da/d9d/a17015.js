@@ -1,6 +1,7 @@
 var a17015 =
 [
-    [ "npc_toc_shadow_priestAI", "d8/d34/a17019.html", "d8/d34/a17019" ],
-    [ "npc_toc_shadow_priest", "da/d9d/a17015.html#a05020cd5c5363933dcea7a5901d1ac21", null ],
-    [ "GetAI", "da/d9d/a17015.html#a93b38d23759da3b7417dbb94b4a951da", null ]
+    [ "HandleAfterHit", "da/d9d/a17015.html#a6fc446385881ddb4c94de73199649816", null ],
+    [ "PrepareSpellScript", "da/d9d/a17015.html#acaed5d5902194f8ba9d2b286cd47d8d0", null ],
+    [ "Register", "da/d9d/a17015.html#aaae368b2f647aa6a56827550e50dafe1", null ],
+    [ "Validate", "da/d9d/a17015.html#ad4c84071b538b657fa1302982f8799b4", null ]
 ];

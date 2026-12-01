@@ -1,5 +1,5 @@
 var a09107 =
 [
-    [ "bgQueueTypeId", "de/dda/a09107.html#a171a9be34883429a97f6f2e3035b5fca", null ],
-    [ "invitedToInstance", "de/dda/a09107.html#a5efaf8479d7afb8c24e7f3389ad9c8cf", null ]
+    [ "PlayerLevelInfo", "de/dda/a09107.html#af0d716577a3645fe1cef95968382ec80", null ],
+    [ "stats", "de/dda/a09107.html#a796af7d07604474adebf5a6f3518ca30", null ]
 ];

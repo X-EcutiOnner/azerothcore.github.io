@@ -1,7 +1,8 @@
 var a26839 =
 [
-    [ "HandleDummy", "da/de6/a26839.html#a82ff05f6150750ecb6ef3b5f8c40f703", null ],
-    [ "PrepareSpellScript", "da/de6/a26839.html#a6856f05f2cc25267f1d3023d3cb48dc2", null ],
-    [ "Register", "da/de6/a26839.html#adadd0254d68281ac1063bcc57574ed77", null ],
-    [ "Validate", "da/de6/a26839.html#a61923f636ad8b3d48eb2dbc6a1803527", null ]
+    [ "OnRemove", "da/de6/a26839.html#a992c78ac4ce2a94c4f38c7a81f2a9c45", null ],
+    [ "PrepareAuraScript", "da/de6/a26839.html#ad06dbe9207315484cbb886fcc75bb958", null ],
+    [ "PrepareProc", "da/de6/a26839.html#a2f4b562be28420d25d09b81ad72af17f", null ],
+    [ "Register", "da/de6/a26839.html#a04d9c48f8842392a4d318677537ac248", null ],
+    [ "Validate", "da/de6/a26839.html#ab15a75ec708d8c683166bd73fab29701", null ]
 ];

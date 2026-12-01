@@ -1,6 +1,8 @@
 var a09259 =
 [
-    [ "BuildValuesCachedBuffer", "d2/d61/a09259.html#a87a3167ae060c8556700e4a137294053", null ],
-    [ "buffer", "d2/d61/a09259.html#add7150533a48434b0e606add9cff04d2", null ],
-    [ "posPointers", "d2/d61/a09259.html#affa098684782f15383a7df063b178cf1", null ]
+    [ "DiminishingReturn", "d2/d61/a09259.html#acd4828637710636d0164fced285c854d", null ],
+    [ "DRGroup", "d2/d61/a09259.html#add3ab95d65e283a326e1922129941ae4", null ],
+    [ "hitCount", "d2/d61/a09259.html#a94b1fdc8e8d51b1c6f5e723e697ed323", null ],
+    [ "hitTime", "d2/d61/a09259.html#ae3f5eecc2bc88fe236fe4c7c297b68c5", null ],
+    [ "stack", "d2/d61/a09259.html#aeb40601df7e6507c7fd83e3152541ba5", null ]
 ];

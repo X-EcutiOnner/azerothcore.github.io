@@ -1,24 +1,8 @@
 var a20263 =
 [
-    [ "boss_stormcaller_brundir", "d8/d37/a20263.html#a4f7ea635632887930bc856630ad7b122", null ],
-    [ "GetData", "d8/d37/a20263.html#a977a1c9fbfa0c36100330569f6c5dbff", null ],
-    [ "JustDied", "d8/d37/a20263.html#a7bbcb8f27eb6548549108f405f9be938", null ],
-    [ "JustEngagedWith", "d8/d37/a20263.html#aacf0780ae29ea543afd13727e06bdbf2", null ],
-    [ "JustReachedHome", "d8/d37/a20263.html#ac18c8fde64f2eb1ca6e53b0387056cdd", null ],
-    [ "KilledUnit", "d8/d37/a20263.html#ade6a772b83078dc826c1e4357ccdba3e", null ],
-    [ "MovementInform", "d8/d37/a20263.html#ad26e466b0aa3c04960245816df3e9041", null ],
-    [ "OnChannelFinished", "d8/d37/a20263.html#a6dbf87c92553af4c3a1362104d0b0f28", null ],
-    [ "OnSpellCast", "d8/d37/a20263.html#a642cbda0721e2bea3c3abcaae653073c", null ],
-    [ "OnSpellFailed", "d8/d37/a20263.html#a73a7d68337abd85629cf4abe478c1398", null ],
-    [ "Reset", "d8/d37/a20263.html#aac20b08efbbea66aa59a48ebfa5a447d", null ],
-    [ "SpellHit", "d8/d37/a20263.html#a3948aa8499f32cc0c49c495a1ff64b0e", null ],
-    [ "SpellHitTarget", "d8/d37/a20263.html#aa4c09c7e76ab84d15a953dfa87060bce", null ],
-    [ "UpdateAI", "d8/d37/a20263.html#aed4d71e804f389664199e1a9431d27dd", null ],
-    [ "UpdatePhase", "d8/d37/a20263.html#a8d0ae42a81038073b2438e0761142132", null ],
-    [ "_channelTimer", "d8/d37/a20263.html#a88bdcdd0b085c51ce18fb6a0e8990c5b", null ],
-    [ "_flyTargetGUID", "d8/d37/a20263.html#ab817c2f55bf4ed81199a27315877ab9b", null ],
-    [ "_phase", "d8/d37/a20263.html#afdbef71fd252ee8d38b9cf1d2a1a4c04", null ],
-    [ "_stunnedAchievement", "d8/d37/a20263.html#ae3ab50d835339a6260790901a935c914", null ],
-    [ "events", "d8/d37/a20263.html#a5ccf7577ce546363abb14ba351ff7b7c", null ],
-    [ "pInstance", "d8/d37/a20263.html#af9e151488987fb04ec887dde8a421f93", null ]
+    [ "npc_algalon_worm_hole", "d8/d37/a20263.html#a546bd0ede2586fcbe3812698b68528d4", null ],
+    [ "JustSummoned", "d8/d37/a20263.html#a077425b35d86c007daa93fc8b1fd9717", null ],
+    [ "Reset", "d8/d37/a20263.html#a363814abdee714faddfd966b11a4fddc", null ],
+    [ "UpdateAI", "d8/d37/a20263.html#a16f644be53169adc67fc971bdeaa7263", null ],
+    [ "_summonTimer", "d8/d37/a20263.html#a033382dbd57714e815eed8ef6e4adfaf", null ]
 ];

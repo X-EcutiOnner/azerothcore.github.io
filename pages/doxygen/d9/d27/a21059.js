@@ -1,9 +1,5 @@
 var a21059 =
 [
-    [ "OnProc", "d9/d27/a21059.html#a94de5901e43000e99b478e9194d59ecd", null ],
-    [ "PrepareAuraScript", "d9/d27/a21059.html#a1b4efd5e774d4bd561a30830c3be8045", null ],
-    [ "Register", "d9/d27/a21059.html#acc8a07807e5c306af285cb5889ef2c41", null ],
-    [ "Validate", "d9/d27/a21059.html#ad17cfc0369da547475e43bd2970cf3f2", null ],
-    [ "_lastOrbTime", "d9/d27/a21059.html#a4522510d836abf625b019674c1c5281f", null ],
-    [ "OrbCooldown", "d9/d27/a21059.html#a4a0204623a0db8d1474d0e72e71226eb", null ]
+    [ "achievement_thorim_lose_your_illusion", "d9/d27/a21059.html#a449dda8a7a3f19d0aabaf9ca353d70bb", null ],
+    [ "OnCheck", "d9/d27/a21059.html#a322df4f30445a84085615925f74a8a6b", null ]
 ];

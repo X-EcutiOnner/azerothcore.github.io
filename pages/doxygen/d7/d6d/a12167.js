@@ -1,6 +1,8 @@
 var a12167 =
 [
-    [ "EffectCalcAmountHandler", "d7/d6d/a12167.html#a4fe66bbf0433e80b602683a278e3a709", null ],
-    [ "Call", "d7/d6d/a12167.html#a4b5af2593dcb80930c6a45b7035767ca", null ],
-    [ "pEffectHandlerScript", "d7/d6d/a12167.html#aa52c8c780dcc157e16d11f8222706f7a", null ]
+    [ "first", "d7/d6d/a12167.html#a49aea8bfed353c2c552f6195b8e9f60a", null ],
+    [ "last", "d7/d6d/a12167.html#a05a8077c7ec39bcca66fe84aa1da7040", null ],
+    [ "next", "d7/d6d/a12167.html#a0a7791b7069912a013299e7afaf4142f", null ],
+    [ "prev", "d7/d6d/a12167.html#ae27b7d0aa5a2ae5cb75a7f0d397c849f", null ],
+    [ "rank", "d7/d6d/a12167.html#a0b58cef8fc18f91fa59b8c7d7b9f9872", null ]
 ];

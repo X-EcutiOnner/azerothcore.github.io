@@ -1,7 +1,5 @@
 var a00989 =
 [
-    [ "CompareThreatLessThan", "df/d98/a08357.html", "df/d98/a08357" ],
-    [ "ThreatManager", "d0/d94/a08361.html", "d0/d94/a08361" ],
-    [ "ThreatManager::ThreatListIterator", "d9/de0/a08365.html", "d9/de0/a08365" ],
-    [ "ThreatReference", "d7/d25/a08369.html", "d7/d25/a08369" ]
+    [ "AVAILABLE_MAPS_ALL_MAPS", "d4/d95/a00989.html#a3ce088496ac6391921eb6558a8bfa534", null ],
+    [ "HandleMonitoringRequest", "d4/d95/a00989.html#abdac64925d58546fe47fef3f63e42404", null ]
 ];

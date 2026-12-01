@@ -1,7 +1,6 @@
 var a25359 =
 [
-    [ "HandleScript", "da/db2/a25359.html#a9fb69011ce5245925eb6a4fd011d18b2", null ],
-    [ "PrepareSpellScript", "da/db2/a25359.html#ab9300ff0efc4a36d652a1b56c031dc2f", null ],
-    [ "Register", "da/db2/a25359.html#aa0828fa1a3cf75e8222607a4f2fff950", null ],
-    [ "Validate", "da/db2/a25359.html#a9469ebca2d40dd2944f2fb7286fc64ff", null ]
+    [ "PrepareAuraScript", "da/db2/a25359.html#a8a60db6939ba71ddcf723fb4e48b3146", null ],
+    [ "Register", "da/db2/a25359.html#a8ab913cf84f55428d2b0615172f3da3b", null ],
+    [ "AuraEffectHandleModes", "da/db2/a25359.html#aed1cfe63d82450b526e154678fb97ac4", null ]
 ];

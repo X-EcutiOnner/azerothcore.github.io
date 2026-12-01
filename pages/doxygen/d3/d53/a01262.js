@@ -1,15 +1,10 @@
 var a01262 =
 [
-    [ "AllMapScript", "d9/d75/a10813.html", "d9/d75/a10813" ],
-    [ "AllMapHook", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92", [
-      [ "ALLMAPHOOK_ON_PLAYER_ENTER_ALL", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92afd97726f6bef6f766e85787ec7f03dfa", null ],
-      [ "ALLMAPHOOK_ON_PLAYER_LEAVE_ALL", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92acb0a85f676691164c5745f89720426ae", null ],
-      [ "ALLMAPHOOK_ON_BEFORE_CREATE_INSTANCE_SCRIPT", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92aaedb63ed509b91e62a54f71648956182", null ],
-      [ "ALLMAPHOOK_ON_DESTROY_INSTANCE", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92aed47c964869552afdecaa285111a2ac0", null ],
-      [ "ALLMAPHOOK_ON_CREATE_MAP", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92ae8c905ed5a1df193a9dd91640d43de02", null ],
-      [ "ALLMAPHOOK_ON_DESTROY_MAP", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92a2bd9320aa3f2418da854778f1dbbc3b5", null ],
-      [ "ALLMAPHOOK_ON_MAP_UPDATE", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92a192adf70dc3f5a3873df8e56a2c3dcfb", null ],
-      [ "ALLMAPHOOK_CAN_SEND_OBJECT_UPDATES_TO_PLAYER", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92ab71f788a9cdc8f8d9168caa5584d9a47", null ],
-      [ "ALLMAPHOOK_END", "d3/d53/a01262.html#a78db4e64fe232d8b547270090d8e3b92a51af3c739d320ca228fb73e3d7c48b95", null ]
-    ] ]
+    [ "CALL_ENABLED_BOOLEAN_HOOKS", "d3/d53/a01262.html#a6ed5893c246e1f2c46b3d33ef8729a64", null ],
+    [ "CALL_ENABLED_BOOLEAN_HOOKS_WITH_DEFAULT_FALSE", "d3/d53/a01262.html#a370083225ad9db5b05a730ce4fb26d2f", null ],
+    [ "CALL_ENABLED_HOOKS", "d3/d53/a01262.html#a9662d12a9f13490594165729108aa0b1", null ],
+    [ "ExecuteScript", "d3/d53/a01262.html#a80951f767a7c77417a671490893db073", null ],
+    [ "GetReturnAIScript", "d3/d53/a01262.html#aceff01aa3f5ab68a0253704ef30041df", null ],
+    [ "IsValidBoolScript", "d3/d53/a01262.html#a9dedac0cb410c9d87f0470ffd0eb6c66", null ],
+    [ "ReturnValidBool", "d3/d53/a01262.html#a670fda94f7e41c38816a1e12f9efec7c", null ]
 ];

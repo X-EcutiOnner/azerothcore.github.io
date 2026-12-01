@@ -1,21 +1,14 @@
 var a15671 =
 [
-    [ "npc_general_andorov", "dd/d7d/a15671.html#ac3bbdeaad9c7bb303a5de6773916dcff", null ],
-    [ "GetData", "dd/d7d/a15671.html#adf1b6a0767c3633c96d41d6a8c59e670", null ],
-    [ "InitializeAI", "dd/d7d/a15671.html#a701221e8fd8830a3586d9791fd8eca56", null ],
-    [ "JustDied", "dd/d7d/a15671.html#ae6342cc5d033bc2900594cabccaf7233", null ],
-    [ "JustEngagedWith", "dd/d7d/a15671.html#a9f1261cde233466b814b53be03406370", null ],
-    [ "JustSummoned", "dd/d7d/a15671.html#a3add3fa13ffae3cd688eaf564c3f835d", null ],
-    [ "KilledUnit", "dd/d7d/a15671.html#a728b73ed109ee6b2b45eb3f1415b4744", null ],
-    [ "MoveInLineOfSight", "dd/d7d/a15671.html#a230803b7f29829118d105ec768941ffa", null ],
-    [ "sGossipSelect", "dd/d7d/a15671.html#a38eadfe7e465c276f7496c5b51f60d03", null ],
-    [ "UpdateEscortAI", "dd/d7d/a15671.html#ab5f5af15cf76071dcce833514bb8c867", null ],
-    [ "WaypointReached", "dd/d7d/a15671.html#ab9edc924b6e5ade56e3f6443a7454eaa", null ],
-    [ "WaypointReached", "dd/d7d/a15671.html#a0d1122895c25211ca4c71cb651f13cef", null ],
-    [ "_initialAttackTimer", "dd/d7d/a15671.html#a38dd94fea45cf2c1821cb01e3d3e70d8", null ],
-    [ "_paused", "dd/d7d/a15671.html#aa0708d2c1e4829371b93697744fb10b7", null ],
-    [ "_summons", "dd/d7d/a15671.html#ac8cb94b3870f655b61a52cdb5076fc4c", null ],
-    [ "Endwaypoint", "dd/d7d/a15671.html#a6897bb1ed63743ce8b225786d63910df", null ],
-    [ "events", "dd/d7d/a15671.html#aa7eace59bc5f630cafba513f9e2ec0f8", null ],
-    [ "instance", "dd/d7d/a15671.html#ae79d42dc7fa334ace67f07651ce4720a", null ]
+    [ "boss_ayamiss", "dd/d7d/a15671.html#a0e923d4fa8bd6623ec58d7f64b5ea261", null ],
+    [ "DoAction", "dd/d7d/a15671.html#a0114a79274c34fe3dfbc8a34f39920bc", null ],
+    [ "EnterEvadeMode", "dd/d7d/a15671.html#a52f584da6d3d1b87fe91528dc25b8c5e", null ],
+    [ "JustDied", "dd/d7d/a15671.html#acddcbb06b7d5980e199ef11103fabf7c", null ],
+    [ "JustEngagedWith", "dd/d7d/a15671.html#aaaf1b765256f4a6342d16bd7767f92cf", null ],
+    [ "JustSummoned", "dd/d7d/a15671.html#a4281f761256cd93c19aea0a76239512d", null ],
+    [ "MovementInform", "dd/d7d/a15671.html#a6bc1f0767785efb5a5fb005b49338032", null ],
+    [ "Reset", "dd/d7d/a15671.html#a10111f97236c2846181aa20f7d9b64fd", null ],
+    [ "ScheduleTasks", "dd/d7d/a15671.html#a166238b9395a426a7333cf71a38c6c5c", null ],
+    [ "_swarmers", "dd/d7d/a15671.html#aa6dd99f8085d1424acf07cc124ac210c", null ],
+    [ "homePos", "dd/d7d/a15671.html#ab098ee0f8872d1cf9d34993c01971921", null ]
 ];

@@ -1,6 +1,7 @@
 var a23731 =
 [
-    [ "instance_blood_furnace_InstanceMapScript", "de/dca/a23735.html", "de/dca/a23735" ],
-    [ "instance_blood_furnace", "d4/d92/a23731.html#a925a045fa518e72c1eff02fe3c66202b", null ],
-    [ "GetInstanceScript", "d4/d92/a23731.html#a885ba94e1777dfd6586daca304622d3d", null ]
+    [ "HandleScript", "d4/d92/a23731.html#a8933535f9507b90b54032c17985cc3c6", null ],
+    [ "PrepareSpellScript", "d4/d92/a23731.html#acadb563eaeffac47b3f883f9d8c37994", null ],
+    [ "Register", "d4/d92/a23731.html#a797ae84dcb0fc13b0799934bde71809c", null ],
+    [ "Validate", "d4/d92/a23731.html#afba2983f5be230dd3b77b3b49fee8a38", null ]
 ];

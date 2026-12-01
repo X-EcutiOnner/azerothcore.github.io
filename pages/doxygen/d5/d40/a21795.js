@@ -1,6 +1,7 @@
 var a21795 =
 [
-    [ "PrepareSpellScript", "d5/d40/a21795.html#a072a5228690b929af3b65d771bf5f485", null ],
-    [ "Register", "d5/d40/a21795.html#a87235eb9494edd94221f0380e815aa6b", null ],
-    [ "SetDest", "d5/d40/a21795.html#abe2c48bf2d276871f3e4146d1358ea4c", null ]
+    [ "npc_lurgglbrAI", "dd/dc8/a21799.html", "dd/dc8/a21799" ],
+    [ "npc_lurgglbr", "d5/d40/a21795.html#a7df52667e4d789391820a4c2182db8d2", null ],
+    [ "GetAI", "d5/d40/a21795.html#a2795346371e7b474c53dcacb9daf2001", null ],
+    [ "OnQuestAccept", "d5/d40/a21795.html#a1b3ba7b0782dc91ff268b7044cf13e82", null ]
 ];

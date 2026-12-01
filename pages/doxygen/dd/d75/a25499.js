@@ -1,6 +1,8 @@
 var a25499 =
 [
-    [ "HandleScript", "dd/d75/a25499.html#af6d3dd97d3254dbfcd6b611b26e0e61d", null ],
-    [ "PrepareSpellScript", "dd/d75/a25499.html#a59b5637aa8a29611463fbaabc6db2bb8", null ],
-    [ "Register", "dd/d75/a25499.html#a54bb0fe145f99ea484724052c8bb1227", null ]
+    [ "OnApply", "dd/d75/a25499.html#a6aa83e925a93dc7ff89c0357debc75d1", null ],
+    [ "OnRemove", "dd/d75/a25499.html#a3ced5941c25fce087699aa095cd487c9", null ],
+    [ "PrepareAuraScript", "dd/d75/a25499.html#a497776c6ffdda8670fa255b76057bf2c", null ],
+    [ "Register", "dd/d75/a25499.html#ac05f2898ebbb78bf55d70d8a660fb22d", null ],
+    [ "Validate", "dd/d75/a25499.html#a44fc9ff07b9db5b2a1263d244916c79f", null ]
 ];

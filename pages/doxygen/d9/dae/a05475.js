@@ -1,15 +1,11 @@
 var a05475 =
 [
-    [ "WorldModel", "d9/dae/a05475.html#a42116d73362e248de40a88f49d95a0f4", null ],
-    [ "GetGroupModels", "d9/dae/a05475.html#ae739dd33c5fcfdf4129ec0f9292eb885", null ],
-    [ "GetLocationInfo", "d9/dae/a05475.html#ac21283b75ba9cc5f1bdf3c12f4dd4856", null ],
-    [ "IntersectRay", "d9/dae/a05475.html#acbbf59cbe5c6a9fcb0d31cc6b2b5f3b2", null ],
-    [ "readFile", "d9/dae/a05475.html#af3daef8196713ae776e1f39f347f8074", null ],
-    [ "setGroupModels", "d9/dae/a05475.html#aadf13de73aee68848ea6082418e625b0", null ],
-    [ "setRootWmoID", "d9/dae/a05475.html#a5d6daa757304ceb69e578a6b9ae519d4", null ],
-    [ "writeFile", "d9/dae/a05475.html#ab1ea1da284c39d66a4c89e161f3272af", null ],
-    [ "Flags", "d9/dae/a05475.html#aea4d1e085733b0bbfbb389d7c4ac9bd1", null ],
-    [ "groupModels", "d9/dae/a05475.html#ae44c57520cea5da5a5f082167e9f818d", null ],
-    [ "groupTree", "d9/dae/a05475.html#a101692f46ae752cbde7b264b02e23168", null ],
-    [ "RootWMOID", "d9/dae/a05475.html#a5a8745b313b1417e9dbb1d571fb173dd", null ]
+    [ "ModelPosition", "d9/dae/a05475.html#ac611d964ae36e4ccd5a3bf385457a0ac", null ],
+    [ "init", "d9/dae/a05475.html#a5b7df306c28a7985fd3ab17d48350a27", null ],
+    [ "moveToBasePos", "d9/dae/a05475.html#adb4da027178ca086fe72b4ccf4ea327a", null ],
+    [ "transform", "d9/dae/a05475.html#a7e72fc425ad6aae4844090760c1938df", null ],
+    [ "iDir", "d9/dae/a05475.html#a24ba62281166e60036ac8a57b26c6abd", null ],
+    [ "iPos", "d9/dae/a05475.html#a36a3bd930273e0313e3b09c1289e9317", null ],
+    [ "iRotation", "d9/dae/a05475.html#ae53c5b044021f5ef04ecb5d8898fd8b3", null ],
+    [ "iScale", "d9/dae/a05475.html#a81bb029dce2aadec2f147a1329ee285e", null ]
 ];

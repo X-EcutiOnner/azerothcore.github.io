@@ -1,6 +1,6 @@
 var a16843 =
 [
-    [ "FilterTargets", "d5/d1f/a16843.html#a40c4d2b624fe87e21263d1b137994cc3", null ],
-    [ "PrepareSpellScript", "d5/d1f/a16843.html#a697a52cbc50eafd2b0377621afb01557", null ],
-    [ "Register", "d5/d1f/a16843.html#a3d523f92cb8123f30cb068cbac39a9c3", null ]
+    [ "PrepareSpellScript", "d5/d1f/a16843.html#a743f910c3854e2c4e726e97c55fa7038", null ],
+    [ "Register", "d5/d1f/a16843.html#a3b9b2ffa90f58a5da93fd369e11c6216", null ],
+    [ "RemoveNotBetween", "d5/d1f/a16843.html#aba462e5b8e9336a508d19606f98750b5", null ]
 ];

@@ -1,13 +1,8 @@
 var a10003 =
 [
-    [ "GroupReference", "d6/df5/a10003.html#ab1a008e85d413c67696d4d568a98bde7", null ],
-    [ "~GroupReference", "d6/df5/a10003.html#ab586405a850b0985e6b9f08cc6bdf32e", null ],
-    [ "getSubGroup", "d6/df5/a10003.html#a8217ca810bc251005dfe8a2e3b810e1e", null ],
-    [ "next", "d6/df5/a10003.html#a6f8f406f1209dd7060904d40f5424b41", null ],
-    [ "next", "d6/df5/a10003.html#ac913ec0703c28cda068375d01c9cd72d", null ],
-    [ "setSubGroup", "d6/df5/a10003.html#a303caf55ea463398237e6a825f30b143", null ],
-    [ "sourceObjectDestroyLink", "d6/df5/a10003.html#a458157654c27def9b36b68ae099ca7b3", null ],
-    [ "targetObjectBuildLink", "d6/df5/a10003.html#aa7c8acd113fefc7b6d2b9dff94bb047c", null ],
-    [ "targetObjectDestroyLink", "d6/df5/a10003.html#a4c15e8dbb9f990f9ab66c5e1466d0616", null ],
-    [ "iSubGroup", "d6/df5/a10003.html#a528073b16a119cfa81e6f37c6e72cc03", null ]
+    [ "AllCreaturesOfEntryInRange", "d6/df5/a10003.html#a02aca6b65bd5ea49d510bb8d901e1322", null ],
+    [ "operator()", "d6/df5/a10003.html#a99f472f33c0e5a6a76d6ffc08af2783b", null ],
+    [ "m_fRange", "d6/df5/a10003.html#a0cb7d140b51d52e0db5b8d9f70250ced", null ],
+    [ "m_pObject", "d6/df5/a10003.html#ade8cc66e1cd421550d2674e3ad960f48", null ],
+    [ "m_uiEntry", "d6/df5/a10003.html#abf653360d2ee482728fb137a37fe0512", null ]
 ];

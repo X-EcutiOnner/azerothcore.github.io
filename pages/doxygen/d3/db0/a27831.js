@@ -1,6 +1,7 @@
 var a27831 =
 [
-    [ "HandleSchoolDMG", "d3/db0/a27831.html#a8f3ff0a48d5de4dcd33831400de0ba28", null ],
-    [ "PrepareSpellScript", "d3/db0/a27831.html#a42bb397aa53fb43ba1b1799a7f162d9b", null ],
-    [ "Register", "d3/db0/a27831.html#ac1271959fe8de3c11403b1e76acdbf15", null ]
+    [ "PeriodicTick", "d3/db0/a27831.html#a0093da1cb71f87bb7302bf6ccc9a255c", null ],
+    [ "PrepareAuraScript", "d3/db0/a27831.html#afd362a7dd0373e9480445a99023a5c8c", null ],
+    [ "Register", "d3/db0/a27831.html#a0332788648661d5c2665c5d1431e4ca7", null ],
+    [ "Validate", "d3/db0/a27831.html#aecb5c0c9f5258a3ce7ff18cf08f89845", null ]
 ];

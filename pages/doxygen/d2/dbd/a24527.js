@@ -1,5 +1,5 @@
 var a24527 =
 [
-    [ "npc_pet_dk_risen_ally", "d2/dbd/a24527.html#ae7ea70827f339d3968ef08dc242b1f03", null ],
-    [ "OnCharmed", "d2/dbd/a24527.html#ac3927becc1ed929c384b3413bfee9330", null ]
+    [ "go_crystal_prison", "d2/dbd/a24527.html#a0faca8b76f9650ee5cc7825b90463365", null ],
+    [ "OnQuestAccept", "d2/dbd/a24527.html#ad19d8bdf8361d5d7fca2917a6bf0977a", null ]
 ];

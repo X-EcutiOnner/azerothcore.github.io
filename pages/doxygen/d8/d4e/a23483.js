@@ -1,13 +1,11 @@
 var a23483 =
 [
-    [ "npc_earthen_ring_flamecaller", "d8/d4e/a23483.html#ab402dd321fa0df641b674324386d7591", null ],
-    [ "DoAction", "d8/d4e/a23483.html#af745c83529a34a89c430d6113703fff5", null ],
-    [ "LookOpening", "d8/d4e/a23483.html#adfc752e7700a816b66b639007a1a90fa", null ],
-    [ "MovementInform", "d8/d4e/a23483.html#a2e6337402c07413ed9aa39c2de58e0d9", null ],
-    [ "Reset", "d8/d4e/a23483.html#ac7be4763e09cb9ce1a4a0774f4c02237", null ],
-    [ "SpellHit", "d8/d4e/a23483.html#ab9c5ad7e56033997042031566748ee2b", null ],
-    [ "UpdateAI", "d8/d4e/a23483.html#aa9aaf58b67108a934a756afdfc2bc734", null ],
-    [ "_events", "d8/d4e/a23483.html#a79829a993048f8678b5f7c1dfe55eafb", null ],
-    [ "_instance", "d8/d4e/a23483.html#a79aa6e628a50ed485cc55513c28362dc", null ],
-    [ "_mySpot", "d8/d4e/a23483.html#a18b476dfdf65ca7e84856b31027b11f1", null ]
+    [ "boss_leotheras_the_blind", "d8/d4e/a23483.html#a9229850f996812366a20508931965a87", null ],
+    [ "AttackStart", "d8/d4e/a23483.html#a678ed3eba7d53976fd6efa9051d11124", null ],
+    [ "DemonTime", "d8/d4e/a23483.html#af62091f4c045b1a85ef022fdc81b6d30", null ],
+    [ "DoAction", "d8/d4e/a23483.html#a4f3fd791f12b3f176ce109237c516889", null ],
+    [ "ElfTime", "d8/d4e/a23483.html#a52f101530de8883231faa7f5fe689691", null ],
+    [ "MoveToTargetIfOutOfRange", "d8/d4e/a23483.html#a3481cfa1883988b8c1c3f65b9009860d", null ],
+    [ "Reset", "d8/d4e/a23483.html#a5d4be42da1c7ae15c98b608f39ef82db", null ],
+    [ "UpdateAI", "d8/d4e/a23483.html#a89deeb1888046d1f4756bcb6447d8f0d", null ]
 ];

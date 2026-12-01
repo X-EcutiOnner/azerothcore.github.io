@@ -1,11 +1,8 @@
 var a00071 =
 [
-    [ "SpellCritDamageBonusOrderTest", "da/d0e/a30173.html", null ],
-    [ "CorrectCritOrder", "d0/d89/a00071.html#ab55aeffce172b7e667fdcb86ba06d954", null ],
-    [ "OldWrongCritOrder", "d0/d89/a00071.html#ae0ad4b3cd3c2381976fd6106fc4f8088", null ],
-    [ "TEST_F", "d0/d89/a00071.html#aa932f572f1a8831ecf4bc5475b7598fb", null ],
-    [ "TEST_F", "d0/d89/a00071.html#a2f98b8f734392902e0cd2dc96a8ef637", null ],
-    [ "TEST_F", "d0/d89/a00071.html#ae30b40dccd8a24d78d006e8e9ac63f19", null ],
-    [ "TEST_F", "d0/d89/a00071.html#a4172aa23985d10af03e6a92c7fa9dd2e", null ],
-    [ "TEST_F", "d0/d89/a00071.html#ad8c6026ca0167ae177e227997c8e2388", null ]
+    [ "wdt_MPHD", "de/d90/a30535.html", "de/d90/a30535" ],
+    [ "wdt_MAIN", "d9/d48/a30543.html", "d9/d48/a30543" ],
+    [ "wdt_MAIN::adtData", "da/d01/a30551.html", "da/d01/a30551" ],
+    [ "WDT_file", "da/d6d/a30555.html", "da/d6d/a30555" ],
+    [ "WDT_MAP_SIZE", "d0/d89/a00071.html#a0cf0c1d4bd3ed48612ab2a5e36b8cf10", null ]
 ];

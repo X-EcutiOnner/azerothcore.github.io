@@ -1,6 +1,6 @@
 var a26043 =
 [
-    [ "OnRemove", "d9/d88/a26043.html#adcdc87bcfb9aee5eaa227ba66ad5f010", null ],
-    [ "PrepareAuraScript", "d9/d88/a26043.html#a9b3985c6f2b1b88ab86ec38c8508fc16", null ],
-    [ "Register", "d9/d88/a26043.html#a0bc1dae33d0a780623f4551b1dfb1fbf", null ]
+    [ "HandleFinish", "d9/d88/a26043.html#a97cef2944f3fcc11aa6898bc8455ab21", null ],
+    [ "PrepareSpellScript", "d9/d88/a26043.html#a62920503172dc58ac864a23e90a98dd9", null ],
+    [ "Register", "d9/d88/a26043.html#ab40419508a1903869aa2b36a590301ba", null ]
 ];

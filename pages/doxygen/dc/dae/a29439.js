@@ -1,7 +1,19 @@
 var a29439 =
 [
-    [ "ID", "dc/dae/a29439.html#a3af48dd3f6b92ad7f5950d99ca6dd379", null ],
-    [ "Index", "dc/dae/a29439.html#aa58e046529aae0d1d6201c08ec8107e2", null ],
-    [ "Skill", "dc/dae/a29439.html#aed5e58cf605d3c28cd0d26015722be03", null ],
-    [ "Type", "dc/dae/a29439.html#a39b0b548efd795c162926bddcdd301b5", null ]
+    [ "FactionRespondsToCallForHelp", "dc/dae/a29439.html#af0d102e7e7ae480b2c61cf121bcd012a", null ],
+    [ "IsContestedGuardFaction", "dc/dae/a29439.html#a52d5e1e5b01946a3d6d66158910e9f6d", null ],
+    [ "IsFriendlyTo", "dc/dae/a29439.html#ac70cef62b2ec646d593d8742a3c02f08", null ],
+    [ "IsHostileTo", "dc/dae/a29439.html#a1aadbf23c1c81a958665d96e5bf76093", null ],
+    [ "IsHostileToAlliancePlayers", "dc/dae/a29439.html#a4d3bfc9845c9d20f2e9e42f3247e1977", null ],
+    [ "IsHostileToHordePlayers", "dc/dae/a29439.html#a1734226996b76623df70f6fd0fe8a1c0", null ],
+    [ "IsHostileToPlayers", "dc/dae/a29439.html#a349650c7af717e3c67392a0b9d1970e1", null ],
+    [ "IsNeutralToAll", "dc/dae/a29439.html#a99cb471bcc9071a3c152266caa4579ae", null ],
+    [ "enemyFaction", "dc/dae/a29439.html#ae53f6799be5ae4bf7ab047fd97a4a969", null ],
+    [ "faction", "dc/dae/a29439.html#a2cb03ed38c15f6e6db7b556200282541", null ],
+    [ "factionFlags", "dc/dae/a29439.html#af20e4983d34c419b4a14c60d8049d9f4", null ],
+    [ "friendFaction", "dc/dae/a29439.html#a9c89b58067e28de89cedf2572b5e0e31", null ],
+    [ "friendlyMask", "dc/dae/a29439.html#a6842badfb5e7e0ad3a26d250426c64b6", null ],
+    [ "hostileMask", "dc/dae/a29439.html#ab395ab86c3e553ea4a9b1ae901c6e7cb", null ],
+    [ "ID", "dc/dae/a29439.html#a22657898486c71df39da27b968e405d5", null ],
+    [ "ourMask", "dc/dae/a29439.html#a822685376430441eeb85c24fd26473b0", null ]
 ];

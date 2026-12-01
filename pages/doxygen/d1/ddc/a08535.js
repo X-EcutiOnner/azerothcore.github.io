@@ -1,9 +1,9 @@
 var a08535 =
 [
-    [ "VendorItem", "d1/ddc/a08535.html#ae79c26c304bee575a722f8a82fc79fd2", null ],
-    [ "IsGoldRequired", "d1/ddc/a08535.html#a5f335ffdb5d82418cdb4eb7a606692c1", null ],
-    [ "ExtendedCost", "d1/ddc/a08535.html#a18234f38ff242b8687265f9acf70dbe0", null ],
-    [ "incrtime", "d1/ddc/a08535.html#afe3bb3324faf1beae6ee17c223678e9b", null ],
-    [ "item", "d1/ddc/a08535.html#a6b26a96440c885684c173ee17d788896", null ],
-    [ "maxcount", "d1/ddc/a08535.html#a98be1e0499d9ae9cfb176063991f72ee", null ]
+    [ "LFGPlayerScript", "d1/ddc/a08535.html#ad27ca48d9e573ad0ba155a3f7eb1ae88", null ],
+    [ "OnPlayerBindToInstance", "d1/ddc/a08535.html#aeb3fd4e39ed8ba345cf3c76a232f241d", null ],
+    [ "OnPlayerLevelChanged", "d1/ddc/a08535.html#afd530a2823a7187b49645c9d0625c8ba", null ],
+    [ "OnPlayerLogin", "d1/ddc/a08535.html#a3b4e8775787feb8266edc52fddc7ab3a", null ],
+    [ "OnPlayerLogout", "d1/ddc/a08535.html#a13c365770c90d1a44f72ab4cb8c7f903", null ],
+    [ "OnPlayerMapChanged", "d1/ddc/a08535.html#ab3022d19b8d32bf0f269b2e991150a1c", null ]
 ];

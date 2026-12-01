@@ -1,6 +1,7 @@
 var a29907 =
 [
-    [ "SetUp", "d5/dbd/a29907.html#a30e0c9430db1751806a4af2042f6543c", null ],
-    [ "TearDown", "d5/dbd/a29907.html#aeac080e02cbd13c708e22cf93bf2d1d9", null ],
-    [ "rbacData", "d5/dbd/a29907.html#a64b87a54a5210ff2bb1c9a72c1be3736", null ]
+    [ "flatModifier", "d5/dbd/a29907.html#a781485dfaede63716eddba66971600e3", null ],
+    [ "hasSpellModOwner", "d5/dbd/a29907.html#aa80132f8b5cb980a4a703810fe3fa1a4", null ],
+    [ "hasSpellProto", "d5/dbd/a29907.html#a96607da311b5774eeaa01674d32ab22e", null ],
+    [ "pctModifier", "d5/dbd/a29907.html#aaf5a1e1118b0dcd155529978bdc172db", null ]
 ];

@@ -1,11 +1,8 @@
 var a00875 =
 [
-    [ "SpellEvent", "d0/d39/a11969.html", "d0/d39/a11969" ],
-    [ "DEBUG_TRAJ", "d1/d93/a00875.html#ac27bc73435b380df600d6da0b753a144", null ],
-    [ "GCDLimits", "d1/d93/a00875.html#aea36520bcbaa2ebe9c062b9c5d9df777", [
-      [ "MIN_GCD", "d1/d93/a00875.html#aea36520bcbaa2ebe9c062b9c5d9df777a08310e07fc7bc96f8485dbcc9487785f", null ],
-      [ "MAX_GCD", "d1/d93/a00875.html#aea36520bcbaa2ebe9c062b9c5d9df777accf1639a1cf684725784e02ddf1aef8c", null ]
-    ] ],
-    [ "tangent", "d1/d93/a00875.html#a885f76b28cf9930383ddf099d75ccef1", null ],
-    [ "SpellEffects", "d1/d93/a00875.html#a294b5954f08aebdafe9e5a6f00e2dc82", null ]
+    [ "CliThread", "d3/dbb/a05165.html#ga2a2e263e5224262317a4728b5a4c18ac", null ],
+    [ "commandFinished", "d3/dbb/a05165.html#gaf86bc63df807e80b7a14688e48340fea", null ],
+    [ "PrintCliPrefix", "d3/dbb/a05165.html#ga6553c1ff0337c88fb9f9d94a97f49b9a", null ],
+    [ "utf8print", "d3/dbb/a05165.html#gacf6bc075c8e41c95b5633526721136ce", null ],
+    [ "CLI_PREFIX", "d3/dbb/a05165.html#ga77eabd925e8f9aa379616b264e287cea", null ]
 ];

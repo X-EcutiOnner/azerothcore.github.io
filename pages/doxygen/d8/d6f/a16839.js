@@ -1,6 +1,6 @@
 var a16839 =
 [
-    [ "FilterTargets", "d8/d6f/a16839.html#a79d34d7e517b27e44c6a91d6056dfec7", null ],
-    [ "PrepareSpellScript", "d8/d6f/a16839.html#a5ede43deece629a38f5482280983b59a", null ],
-    [ "Register", "d8/d6f/a16839.html#aec3d0ed996e9cbfed9fb78c5f16e254f", null ]
+    [ "HandlePeriodic", "d8/d6f/a16839.html#a7753587518171689f86f3f76269c1b8a", null ],
+    [ "PrepareAuraScript", "d8/d6f/a16839.html#aa73351e7200bee94b0068fb8dabfada5", null ],
+    [ "Register", "d8/d6f/a16839.html#ab126fe8d4387609e8834898c3b3a67ea", null ]
 ];

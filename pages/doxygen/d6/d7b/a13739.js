@@ -1,6 +1,7 @@
 var a13739 =
 [
-    [ "instance_sunken_temple_InstanceMapScript", "d7/d1f/a13743.html", "d7/d1f/a13743" ],
-    [ "instance_sunken_temple", "d6/d7b/a13739.html#a123b052c1cd1487588c88bf2611bc53b", null ],
-    [ "GetInstanceScript", "d6/d7b/a13739.html#a1a783056b681f1f3b90e2e33e6a4a86d", null ]
+    [ "HandleEffectApply", "d6/d7b/a13739.html#a710536e0a3bacf173d037041e755bd82", null ],
+    [ "HandleEffectRemove", "d6/d7b/a13739.html#a16623b3187e98fc50f5a3b8e0297b0ea", null ],
+    [ "PrepareAuraScript", "d6/d7b/a13739.html#ab1d5eb39b503f7e08a404cf172b8de96", null ],
+    [ "Register", "d6/d7b/a13739.html#a9092818bdb15a12163aae633049cb7f6", null ]
 ];

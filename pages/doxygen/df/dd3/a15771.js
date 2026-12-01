@@ -1,6 +1,6 @@
 var a15771 =
 [
-    [ "OnRemove", "df/dd3/a15771.html#a85595fed0e9b6a2ced18aeb4acffcf81", null ],
-    [ "PrepareAuraScript", "df/dd3/a15771.html#a47849d8241ed17ad0fb541c1178b0760", null ],
-    [ "Register", "df/dd3/a15771.html#aa23231c5c324e73930fdf8d784b0edb4", null ]
+    [ "instance_ruins_of_ahnqiraj_InstanceMapScript", "df/d47/a15775.html", "df/d47/a15775" ],
+    [ "instance_ruins_of_ahnqiraj", "df/dd3/a15771.html#adeacb1c68e4b12995a335d1bedde075a", null ],
+    [ "GetInstanceScript", "df/dd3/a15771.html#a6a661e961c2599498de0ccd41c0763b4", null ]
 ];

@@ -1,7 +1,6 @@
 var a25987 =
 [
-    [ "HandleScriptEffect", "da/d23/a25987.html#acbcc05fa433f5bf75998b15e4e25fdad", null ],
-    [ "PrepareSpellScript", "da/d23/a25987.html#adf5a3b94012ac871c70f5782d57ae1cd", null ],
-    [ "Register", "da/d23/a25987.html#a00596a3f8f0699c25e52a5778d59a2b2", null ],
-    [ "SelectTarget", "da/d23/a25987.html#a6a59b7ce696f959b2026cf8088079e89", null ]
+    [ "HandleStackDrop", "da/d23/a25987.html#a9a1409c505aff1fd1021aea683c1aa8e", null ],
+    [ "PrepareAuraScript", "da/d23/a25987.html#afdb5f1df2e88976bb62efd0f8859e3da", null ],
+    [ "Register", "da/d23/a25987.html#ae67ab53e9c82a054e21a1242b5f50b4b", null ]
 ];

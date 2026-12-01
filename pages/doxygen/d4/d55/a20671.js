@@ -1,7 +1,6 @@
 var a20671 =
 [
-    [ "HandleEffectPeriodic", "d4/d55/a20671.html#a8d2e75ee2869dc135fe83c782ec6e223", null ],
-    [ "PrepareAuraScript", "d4/d55/a20671.html#a0996c661dbc4e9a4bd35c1368247c7eb", null ],
-    [ "Register", "d4/d55/a20671.html#aed86a298340cc05fbe2a8a68396423bb", null ],
-    [ "Validate", "d4/d55/a20671.html#a1c3ecaebf11d1040fde4ce5cb80f315c", null ]
+    [ "FilterTargets", "d4/d55/a20671.html#a4f77f654ef8bb589fbb81e8cb1ec6ce6", null ],
+    [ "PrepareSpellScript", "d4/d55/a20671.html#a52c6b32ab01a68b258d4fe89730ec32b", null ],
+    [ "Register", "d4/d55/a20671.html#a2e9ee7705a950d6a500ac472ff783b3a", null ]
 ];

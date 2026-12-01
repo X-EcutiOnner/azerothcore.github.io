@@ -1,8 +1,8 @@
 var a18735 =
 [
-    [ "HeightDifferenceCheck", "d0/d62/a18735.html#aa8b61811e435cce456e5cb1d798be66e", null ],
-    [ "operator()", "d0/d62/a18735.html#a1db203642683f85176f2a35eb3d10c34", null ],
-    [ "_baseObject", "d0/d62/a18735.html#a7c274be02ca58429dffaee2ea34153c6", null ],
-    [ "_difference", "d0/d62/a18735.html#af95e2bf67c8316dda982896978c45a68", null ],
-    [ "_reverse", "d0/d62/a18735.html#a89074844d5fd8b02ed99c09ac4cc5b85", null ]
+    [ "FilterTargets", "d0/d62/a18735.html#a14e392760361b95578bc95de10cdd8aa", null ],
+    [ "HandleForcedCast", "d0/d62/a18735.html#afbf6d0ee66d192a81ed12f2e28e195f1", null ],
+    [ "PrepareSpellScript", "d0/d62/a18735.html#a8bb53a933c5a2ec33966c6acd1a6da65", null ],
+    [ "Register", "d0/d62/a18735.html#ac2105e66f692c6a991ac9190b1901505", null ],
+    [ "Validate", "d0/d62/a18735.html#a1746786ad6daaac11aefd32e00c8d1ea", null ]
 ];

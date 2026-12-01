@@ -1,6 +1,7 @@
 var a24871 =
 [
-    [ "HandleEffectCalcSpellMod", "d5/daa/a24871.html#afbeb38535f9330cb1e74345f0c3a833a", null ],
-    [ "PrepareAuraScript", "d5/daa/a24871.html#a911a292f535abda7b56d837a05c66d0d", null ],
-    [ "Register", "d5/daa/a24871.html#a46493bf3521a0427a63596734d592c61", null ]
+    [ "CheckClass", "d5/daa/a24871.html#a931d7a6aa2f1b574c225d3e803edbab4", null ],
+    [ "HandleScript", "d5/daa/a24871.html#a4f4f7004be5629efdc48b52b6667edba", null ],
+    [ "PrepareSpellScript", "d5/daa/a24871.html#a599ce758681c5196bd40e4c7b86635cc", null ],
+    [ "Register", "d5/daa/a24871.html#ab184b23aa446c826db39928eb3ff3ecc", null ]
 ];

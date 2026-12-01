@@ -1,7 +1,6 @@
 var a17835 =
 [
-    [ "HandleDummyTick", "d5/d51/a17835.html#ac0aba414bc0f9f947b7bba9bd41f47b8", null ],
-    [ "PrepareAuraScript", "d5/d51/a17835.html#a0e61ac6aa03aaad08d91883e587f1c40", null ],
-    [ "Register", "d5/d51/a17835.html#a626900d1d0c8a471f4d100b2c2883a52", null ],
-    [ "Validate", "d5/d51/a17835.html#aa6ea31d8757b42bdea42d30b758a9c6d", null ]
+    [ "boss_prince_kelesethAI", "d9/d6f/a17839.html", "d9/d6f/a17839" ],
+    [ "boss_prince_keleseth_icc", "d5/d51/a17835.html#a0df14bbfc96b1d6eff19633716cea9f9", null ],
+    [ "GetAI", "d5/d51/a17835.html#ae5a03bbe1d85b9bc865026f05a99545e", null ]
 ];

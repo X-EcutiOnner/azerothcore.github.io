@@ -1,15 +1,16 @@
 var a14523 =
 [
-    [ "npc_amanishi_tempest", "da/de2/a14523.html#a8e15b39501998e9f8c45baef0963d160", null ],
-    [ "DoAction", "da/de2/a14523.html#a50963cc0aac2560f6ddbf81000943ac3", null ],
-    [ "EnterEvadeMode", "da/de2/a14523.html#a66c787bd318fdcad83b7b5008b4979f9", null ],
-    [ "JustDied", "da/de2/a14523.html#aadda903d17a5f4560ce2db896bd7b257", null ],
-    [ "JustEngagedWith", "da/de2/a14523.html#af277f5d1f73cf79ea8cfcb1e4fc744e3", null ],
-    [ "JustSummoned", "da/de2/a14523.html#aac72fdc33051370c3cffa388f466b6be", null ],
-    [ "Reset", "da/de2/a14523.html#aa921f85142f9103bea839bdc0330e1cc", null ],
-    [ "ScheduleEvents", "da/de2/a14523.html#a09ba0ce51ad981578adcc1950c89d5ae", null ],
-    [ "SummonedCreatureEvade", "da/de2/a14523.html#a61eebb122c9288c826cdf352c17e0590", null ],
-    [ "UpdateAI", "da/de2/a14523.html#ad8f6b32c3f08eb2a4ac36a8d91434a4d", null ],
-    [ "_instance", "da/de2/a14523.html#ab88e1d1ad979192f0519045d8ed2e14f", null ],
-    [ "_summons", "da/de2/a14523.html#a4337b2bc417d8dafc4a6d5d10bbd0db9", null ]
+    [ "boss_halazzi", "da/de2/a14523.html#aed961a9e12b44dfd97bd31c981184be5", null ],
+    [ "AttackStart", "da/de2/a14523.html#a000c3b6b8a73fd8f858b87724dfcf123", null ],
+    [ "DamageTaken", "da/de2/a14523.html#aaa698dfa4d4a991968eebee3330e967a", null ],
+    [ "DoAction", "da/de2/a14523.html#a1685c7c99a797ec332b67797a294d83a", null ],
+    [ "EnterPhase", "da/de2/a14523.html#a951a0c9fc4fc737abbaaae77dfd4e43b", null ],
+    [ "JustDied", "da/de2/a14523.html#aa607a13fef1b8c195ba0aa09fafdaaae", null ],
+    [ "JustEngagedWith", "da/de2/a14523.html#a1dd4992bfca0bf658bd7a385300578ae", null ],
+    [ "JustSummoned", "da/de2/a14523.html#a152267cb31912106443ceea9488fee0a", null ],
+    [ "KilledUnit", "da/de2/a14523.html#a4d69fa8e754f823a599c52e227361600", null ],
+    [ "Reset", "da/de2/a14523.html#a9d9a82e5ae8dadfefcf2c929325cb60e", null ],
+    [ "SpellHit", "da/de2/a14523.html#a36141673391a423174db874ca425ea07", null ],
+    [ "_phase", "da/de2/a14523.html#a1f76fd0c02eec20aa2c222b278420dd8", null ],
+    [ "_transformCount", "da/de2/a14523.html#a9a86487f20e48d6be123bd61aaf13f7f", null ]
 ];

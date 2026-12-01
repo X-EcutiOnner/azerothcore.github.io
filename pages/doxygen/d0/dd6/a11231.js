@@ -1,5 +1,5 @@
 var a11231 =
 [
-    [ "GuildLeave", "d0/dd6/a11231.html#a6a09ab5c50b7185a91e76f428e28f402", null ],
-    [ "Read", "d0/dd6/a11231.html#a0ea07ca846a92b5357276b5868d98e5f", null ]
+    [ "AcceptGuildInvite", "d0/dd6/a11231.html#a4453fc550871082f6295d9229eef265a", null ],
+    [ "Read", "d0/dd6/a11231.html#a3d39b917ca2650f645ccce12cdc1a1e0", null ]
 ];

@@ -1,14 +1,14 @@
 var a07763 =
 [
-    [ "ArenaLogEntryData", "d0/d17/a07763.html#a8f3ec057dd930d2f2acd7961e0cf4e5e", null ],
-    [ "Fill", "d0/d17/a07763.html#aa3cca4521431bf152550611549bf4bbe", null ],
-    [ "SaveStats", "d0/d17/a07763.html#a2f612b3623ad77bc5e25ac0fdad4197b", null ],
-    [ "Acc", "d0/d17/a07763.html#aa8983930063298c86f4635d2ae3078fe", null ],
-    [ "ArenaTeamId", "d0/d17/a07763.html#ac764620c3c8a986286fd74062dac4645", null ],
-    [ "DamageDone", "d0/d17/a07763.html#a7c4c458a7128e869dbf207655b52c7ee", null ],
-    [ "Guid", "d0/d17/a07763.html#a03b32cd44c655dcc9104aead3b76454e", null ],
-    [ "HealingDone", "d0/d17/a07763.html#af026544d31252e10035364540b96b5b0", null ],
-    [ "IP", "d0/d17/a07763.html#ab9f80eacfe24025a2d4947085d3f6dd7", null ],
-    [ "KillingBlows", "d0/d17/a07763.html#a6acec2f17b65a994ee6eba3304fe9ce2", null ],
-    [ "Name", "d0/d17/a07763.html#a5c18d554adb9e38ab10baf36c9b3fdd7", null ]
+    [ "ArenaTeamScore", "d0/d17/a07763.html#a017cd1a4d90a466b42aeab8ff1a12f3a", null ],
+    [ "~ArenaTeamScore", "d0/d17/a07763.html#ade081f31c498ee03a80f73fe70a56cc7", null ],
+    [ "Assign", "d0/d17/a07763.html#a28c3a055e1ad69693470f38fe676f0c6", null ],
+    [ "BuildRatingInfoBlock", "d0/d17/a07763.html#ae3e2b8e8a29c50ca20a42a0364349764", null ],
+    [ "BuildTeamInfoBlock", "d0/d17/a07763.html#aa876e0cf0b36f8fdb9efe8989092f143", null ],
+    [ "Reset", "d0/d17/a07763.html#a90611fd5e656d2d62917003ff0a5ff00", null ],
+    [ "Arena", "d0/d17/a07763.html#a5f488c25aa439166d145713c67e7d085", null ],
+    [ "Battleground", "d0/d17/a07763.html#a0c4048053f5f5cabe5bfbfdde8eded86", null ],
+    [ "MatchmakerRating", "d0/d17/a07763.html#a1e82169562a459371f973932d22e2f15", null ],
+    [ "RatingChange", "d0/d17/a07763.html#a61c85f158b767a6c81de87d7ad5007db", null ],
+    [ "TeamName", "d0/d17/a07763.html#ab99de3b9213f3ccab1791858df6aa3e8", null ]
 ];

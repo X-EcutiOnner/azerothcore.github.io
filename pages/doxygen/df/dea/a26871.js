@@ -1,7 +1,8 @@
 var a26871 =
 [
-    [ "HandleScriptEffect", "df/dea/a26871.html#a6c1ac025fa93caa08737387a18003612", null ],
-    [ "PrepareSpellScript", "df/dea/a26871.html#acb5ad05212399b06ed9bb64bb9203069", null ],
-    [ "Register", "df/dea/a26871.html#afbf989d514c308f466ecfd9957d2d177", null ],
-    [ "Validate", "df/dea/a26871.html#a2f48b1903edef1a5bb8beeddc8879aa4", null ]
+    [ "HandleProc", "df/dea/a26871.html#ab98571b7f614d66c44c25d0d2c6aa738", null ],
+    [ "PrepareAuraScript", "df/dea/a26871.html#a194c83ebc29c4522b5fc313a3ab4d1dd", null ],
+    [ "Register", "df/dea/a26871.html#a6dfd4dc774e58a8881b20a31d4c1be56", null ],
+    [ "Validate", "df/dea/a26871.html#a886d2b1a2bf2f25bde5248edcef9733d", null ],
+    [ "_critStreak", "df/dea/a26871.html#a4a8e3c9d8754844d74e72cb328c44221", null ]
 ];

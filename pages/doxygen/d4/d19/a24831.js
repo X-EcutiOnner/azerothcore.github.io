@@ -1,10 +1,8 @@
 var a24831 =
 [
-    [ "Absorb", "d4/d19/a24831.html#a5ab2041dcc342b087d8c6fd9b8d2635f", null ],
-    [ "CalculateAmount", "d4/d19/a24831.html#aed6e525b71f18dafb6f458bc255a6495", null ],
-    [ "Load", "d4/d19/a24831.html#af73fcf4a73ba60e214c045471569f7b0", null ],
-    [ "PrepareAuraScript", "d4/d19/a24831.html#a884927612b8ab2712a057da72f8180c6", null ],
-    [ "Register", "d4/d19/a24831.html#a380b63aec7c567c8db60f4c69a4e6043", null ],
-    [ "Validate", "d4/d19/a24831.html#af58ba552be9c91e8885ef1ccd567c96a", null ],
-    [ "absorbPct", "d4/d19/a24831.html#a64e8bcde6ee27dd00e77d7bfa0864e81", null ]
+    [ "CheckProc", "d4/d19/a24831.html#aaba070a16ff0ba45b4062abe30c79cf5", null ],
+    [ "HandleProc", "d4/d19/a24831.html#a7682ed37759329da8e4e475e98a23161", null ],
+    [ "PrepareAuraScript", "d4/d19/a24831.html#ac4cc997ddd92e741f9f105bda4ec00b9", null ],
+    [ "Register", "d4/d19/a24831.html#a5ab16c8eb40822679739e15a2ceac715", null ],
+    [ "Validate", "d4/d19/a24831.html#a34919ab1f3b2d4e98536c3ded56cf5fc", null ]
 ];

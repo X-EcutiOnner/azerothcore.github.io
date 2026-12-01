@@ -1,11 +1,9 @@
 var a08539 =
 [
-    [ "AddItem", "d2/d4c/a08539.html#a46f6533323fd15632c3f9a8b96ef6f3f", null ],
-    [ "Clear", "d2/d4c/a08539.html#a70c7400c4bc60923fd538890774445de", null ],
-    [ "Empty", "d2/d4c/a08539.html#ab55fa73ab327294de2c5f6906fc1fbdb", null ],
-    [ "FindItemCostPair", "d2/d4c/a08539.html#a61dc4394afdd3a360559ffec1655c343", null ],
-    [ "GetItem", "d2/d4c/a08539.html#aa764da5b4647c84813e3aa6b46de7593", null ],
-    [ "GetItemCount", "d2/d4c/a08539.html#ae80634592ce705c77c5aa53960f89c24", null ],
-    [ "RemoveItem", "d2/d4c/a08539.html#a974925f2979910348a0af795893b310b", null ],
-    [ "m_items", "d2/d4c/a08539.html#aa16668e54fce8fffe8651644cdef4335", null ]
+    [ "LFGGroupScript", "d2/d4c/a08539.html#adb7730ba67910121a255a6da535d2fc2", null ],
+    [ "OnAddMember", "d2/d4c/a08539.html#a43c29f1c4b0f78b203a8798e34e9bc4c", null ],
+    [ "OnChangeLeader", "d2/d4c/a08539.html#a3616c537eb39fe130c8fb24d93a0ead9", null ],
+    [ "OnDisband", "d2/d4c/a08539.html#a7d8d28f1919e407ed93474d970733d86", null ],
+    [ "OnInviteMember", "d2/d4c/a08539.html#a25add922fa708babe08c3bdaaa0c0d92", null ],
+    [ "OnRemoveMember", "d2/d4c/a08539.html#a1385adec817221a83653a6fa03e57858", null ]
 ];

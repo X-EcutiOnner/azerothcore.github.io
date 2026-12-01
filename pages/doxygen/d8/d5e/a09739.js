@@ -1,9 +1,12 @@
 var a09739 =
 [
-    [ "CreatureLastSearcher", "d8/d5e/a09739.html#a422c7a5a2cd4e93f7b0ad31cc4c6555d", null ],
-    [ "Visit", "d8/d5e/a09739.html#ae6774df4ffff18cd4f3b4c07724db4f4", null ],
-    [ "Visit", "d8/d5e/a09739.html#a08635cefbba5dca34734569816d2edb8", null ],
-    [ "i_check", "d8/d5e/a09739.html#a2b9afe2c43af6e68f7fa5ba661790ef9", null ],
-    [ "i_object", "d8/d5e/a09739.html#ab8a14acb8d0fc9835d1325430fa1a367", null ],
-    [ "i_phaseMask", "d8/d5e/a09739.html#a9dd25e3437e1c1e5e4c8d68ab3548500", null ]
+    [ "VisibleNotifier", "d8/d5e/a09739.html#ae449b96de3eff1759869438dd90f6513", null ],
+    [ "SendToSelf", "d8/d5e/a09739.html#a95d1c60911cfed9e4f0e034afbf11482", null ],
+    [ "Visit", "d8/d5e/a09739.html#a77d110af6b97c2a4d93ff53a8771273d", null ],
+    [ "Visit", "d8/d5e/a09739.html#a8dafcbc64e004aea196aec47fb2bb175", null ],
+    [ "Visit", "d8/d5e/a09739.html#a49da99cbbcf8f839d810d6ac6a2502e0", null ],
+    [ "i_data", "d8/d5e/a09739.html#a6cfba0f042e117cfdb7bdf1f1168c0ce", null ],
+    [ "i_gobjOnly", "d8/d5e/a09739.html#a019182fa8a629d796982f9cc565d9bc3", null ],
+    [ "i_player", "d8/d5e/a09739.html#aaa324b9a9cffd59c7cbab0c08cf68395", null ],
+    [ "i_visibleNow", "d8/d5e/a09739.html#a34d766816baaad7b1b3623360ec9abeb", null ]
 ];

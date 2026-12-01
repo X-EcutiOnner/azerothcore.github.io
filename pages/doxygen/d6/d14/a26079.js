@@ -1,6 +1,5 @@
 var a26079 =
 [
-    [ "HandleSummon", "d6/d14/a26079.html#ad1ee0eb347454d50216610a266226d68", null ],
-    [ "PrepareSpellScript", "d6/d14/a26079.html#a15a545ee3ec4a926f1330ce0ad975d3e", null ],
-    [ "Register", "d6/d14/a26079.html#aa145041af68291f107c3ff11ce15b85e", null ]
+    [ "PrepareSpellScript", "d6/d14/a26079.html#a999d5173e12b643e0bdcefcd099f65d1", null ],
+    [ "Register", "d6/d14/a26079.html#afd92511fb578c1df33248dba5055315e", null ]
 ];

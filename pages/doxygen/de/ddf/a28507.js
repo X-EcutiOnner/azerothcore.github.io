@@ -1,6 +1,7 @@
 var a28507 =
 [
-    [ "go_bellsAI", "d4/d32/a28511.html", "d4/d32/a28511" ],
-    [ "go_bells", "de/ddf/a28507.html#a9f40a13aa1aaee28ebd1254d428c0519", null ],
-    [ "GetAI", "de/ddf/a28507.html#a4f1272fb8856310d7924f8e7be1e39f8", null ]
+    [ "go_bear_trapAI", "de/ddf/a28507.html#ad97484d73bcea6a84909004c099eec34", null ],
+    [ "Initialize", "de/ddf/a28507.html#a89c76f1563f541c572c48f8cf633aa6a", null ],
+    [ "UpdateAI", "de/ddf/a28507.html#a8901922d736bb0391da5618593ced5c5", null ],
+    [ "_events", "de/ddf/a28507.html#a59f37a130326818dd922763ae9058fe7", null ]
 ];

@@ -1,5 +1,7 @@
 var a14383 =
 [
-    [ "npc_andorhal_towerAI", "dd/d8d/a14383.html#ad2f8a14f2adfe1418a23de274493f85e", null ],
-    [ "MoveInLineOfSight", "dd/d8d/a14383.html#a1165ee0e066dcaeb300096e55758389b", null ]
+    [ "CheckCast", "dd/d8d/a14383.html#a3fe12c32e49232c2ea80095e62b4f981", null ],
+    [ "HandleScriptEffect", "dd/d8d/a14383.html#af265f0bba7028f45763a7f9afea2d051", null ],
+    [ "PrepareSpellScript", "dd/d8d/a14383.html#a27518fd5482e65e0324100057e747d68", null ],
+    [ "Register", "dd/d8d/a14383.html#a07789d7d092eb1b6633200442466c52b", null ]
 ];

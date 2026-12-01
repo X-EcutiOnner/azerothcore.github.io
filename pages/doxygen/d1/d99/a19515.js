@@ -1,6 +1,9 @@
 var a19515 =
 [
-    [ "boss_isle_of_conquestAI", "d2/d89/a19519.html", "d2/d89/a19519" ],
-    [ "boss_isle_of_conquest", "d1/d99/a19515.html#ad4052d1b6865585d32016e1240449659", null ],
-    [ "GetAI", "d1/d99/a19515.html#ae14201c4f8654bf2c0cd9ac8a82f3800", null ]
+    [ "spell_trigger_spell_from_caster", "d1/d99/a19515.html#a0dc389ab8bd51fcfd839250a3bbc2dcd", null ],
+    [ "HandleTrigger", "d1/d99/a19515.html#afc11c9408ea11cb04e476999a9bdf522", null ],
+    [ "PrepareSpellScript", "d1/d99/a19515.html#a24a9bd70a58f051cd6c4ceaff5d7fffe", null ],
+    [ "Register", "d1/d99/a19515.html#ae44cc1a87267c1d08603d1aff2384957", null ],
+    [ "Validate", "d1/d99/a19515.html#a3aace9a309bc848b887b03c949c921bd", null ],
+    [ "_triggerId", "d1/d99/a19515.html#a29af52a9035f18936515a464889fefe5", null ]
 ];

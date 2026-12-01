@@ -1,6 +1,12 @@
 var a02687 =
 [
-    [ "ToCloud9Sidecar", "de/d51/a12281.html", "de/d51/a12281" ],
-    [ "MAX_MAP_ID", "d5/d25/a02687.html#a913ea4496407eed4f786059d99f61b95", null ],
-    [ "sToCloud9Sidecar", "d5/d25/a02687.html#a269ff175e81e59511267ed3605cb45cb", null ]
+    [ "WaypointNode", "da/df5/a10711.html", "da/df5/a10711" ],
+    [ "WaypointPath", "da/d86/a10715.html", "da/d86/a10715" ],
+    [ "WaypointMoveType", "d5/d25/a02687.html#ac26115060a1cd0169937b206edddd863", [
+      [ "WAYPOINT_MOVE_TYPE_WALK", "d5/d25/a02687.html#ac26115060a1cd0169937b206edddd863acc641c64fa11ca399fe52e963d2ad1ff", null ],
+      [ "WAYPOINT_MOVE_TYPE_RUN", "d5/d25/a02687.html#ac26115060a1cd0169937b206edddd863a1a68f8f06e0a7c3d6f9b007c79630f55", null ],
+      [ "WAYPOINT_MOVE_TYPE_LAND", "d5/d25/a02687.html#ac26115060a1cd0169937b206edddd863a3190ebe456b4d1effe17f57ecc3379fa", null ],
+      [ "WAYPOINT_MOVE_TYPE_TAKEOFF", "d5/d25/a02687.html#ac26115060a1cd0169937b206edddd863a6c91e1f2cbadf7be7393f34b5de1b843", null ],
+      [ "WAYPOINT_MOVE_TYPE_MAX", "d5/d25/a02687.html#ac26115060a1cd0169937b206edddd863a32847b8584f9ff3ce07eb01923c37188", null ]
+    ] ]
 ];

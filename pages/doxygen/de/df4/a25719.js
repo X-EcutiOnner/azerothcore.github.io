@@ -1,5 +1,6 @@
 var a25719 =
 [
-    [ "PrepareSpellScript", "de/df4/a25719.html#a939db3d626f3451edd605ced6d9b2ebe", null ],
-    [ "Register", "de/df4/a25719.html#a5b356ca08e33c8eb127bec763f105792", null ]
+    [ "HandleScriptEffect", "de/df4/a25719.html#a78a131bdf6a1406604edd130c28d664b", null ],
+    [ "PrepareSpellScript", "de/df4/a25719.html#a3b2d739227e57667a284ae4600ec1bb6", null ],
+    [ "Register", "de/df4/a25719.html#a8a70913369aa733160366f37ff1c3470", null ]
 ];

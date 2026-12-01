@@ -1,7 +1,5 @@
 var a28583 =
 [
-    [ "npc_prof_leather", "d6/d18/a28583.html#a4a96f0c41a2a75ed26f52b1b0377c800", null ],
-    [ "HasLeatherSpecialty", "d6/d18/a28583.html#aefbf75b4109f8013335f36cd2d6e84de", null ],
-    [ "OnGossipHello", "d6/d18/a28583.html#a1a0dc1574c814af5e4f992c7fb199215", null ],
-    [ "OnGossipSelect", "d6/d18/a28583.html#afdf3a42c20903efd7f45ab0042f79de0", null ]
+    [ "go_scourge_cage", "d6/d18/a28583.html#a76dfa458a52c950fbc0a86412e1ad490", null ],
+    [ "OnGossipHello", "d6/d18/a28583.html#ab4e97cd290342d623d212cc7cec227d5", null ]
 ];

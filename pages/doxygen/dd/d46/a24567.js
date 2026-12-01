@@ -1,6 +1,9 @@
 var a24567 =
 [
-    [ "PrepareSpellScript", "dd/d46/a24567.html#ae915f8f6522f0a8d308b2a5f43b8884f", null ],
-    [ "RecalculateDamage", "dd/d46/a24567.html#af01757d0968da2a096d800782ed7e66e", null ],
-    [ "Register", "dd/d46/a24567.html#a62b6613707a2a9b78d52bffe92de604e", null ]
+    [ "npc_kservantAI", "dd/d46/a24567.html#a0687712690f2bacd24da1c94d222e761", null ],
+    [ "IsSummonedBy", "dd/d46/a24567.html#a6aa9c1544fffdd9916eda7a0941dc828", null ],
+    [ "Reset", "dd/d46/a24567.html#a0756ffacb97c83a3028afc620b32f349", null ],
+    [ "UpdateAI", "dd/d46/a24567.html#a0f2b37f4575f32d9ce0a441157a80a8b", null ],
+    [ "WaypointReached", "dd/d46/a24567.html#a577a2ebb91c08bfe2e09bc67eeebb4ef", null ],
+    [ "WaypointReached", "dd/d46/a24567.html#a0d1122895c25211ca4c71cb651f13cef", null ]
 ];

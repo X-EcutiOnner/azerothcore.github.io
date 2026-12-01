@@ -1,7 +1,11 @@
 var a17503 =
 [
-    [ "UtherBatteredHiltEvent", "da/dee/a17503.html#a7bb34b75a3e371260a231aea72f75b40", null ],
-    [ "Execute", "da/dee/a17503.html#ad2eb37877155b6dbc9916338e30d0306", null ],
-    [ "_eventId", "da/dee/a17503.html#a5045e057b2c5d468aa579751d2c799b8", null ],
-    [ "_owner", "da/dee/a17503.html#a588974708f4a48f5a7b097a63a0c0899", null ]
+    [ "npc_tortured_rifleman", "da/dee/a17503.html#a5ab42b048c14838b6992716f62200c57", null ],
+    [ "AttackStart", "da/dee/a17503.html#a82f84e5b66d8cbcb25267e0eeb5ce65c", null ],
+    [ "DoAction", "da/dee/a17503.html#aafd02b19ba0280db3eacc21b24d3ceaa", null ],
+    [ "EnterEvadeMode", "da/dee/a17503.html#a1eddbbfa45174c05a24ad01f200983e3", null ],
+    [ "JustDied", "da/dee/a17503.html#abb8349f4f1c19a60c7566f1801ae3087", null ],
+    [ "JustEngagedWith", "da/dee/a17503.html#ab60cf1d4e6a58613a032b25b043aceea", null ],
+    [ "Reset", "da/dee/a17503.html#a04210cb211db92a1be6de7bc28953953", null ],
+    [ "UpdateAI", "da/dee/a17503.html#aa794584f9a842f9725f1f926b4099181", null ]
 ];

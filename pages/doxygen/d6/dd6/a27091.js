@@ -1,7 +1,7 @@
 var a27091 =
 [
-    [ "HandleApplyEffect", "d6/dd6/a27091.html#af95120b26a165196e0310956c245f36f", null ],
-    [ "HandleRemoveEffect", "d6/dd6/a27091.html#a59e7d23c969b03aa75ef1da3bf42f6e9", null ],
-    [ "PrepareAuraScript", "d6/dd6/a27091.html#ae19e002407db1466f0655db3d14fe0d7", null ],
-    [ "Register", "d6/dd6/a27091.html#ae776a5e913fcf1553b7e2a00374a1ee6", null ]
+    [ "HandleProc", "d6/dd6/a27091.html#ac85ee0780894f16c8760ede0fa555bd8", null ],
+    [ "PrepareAuraScript", "d6/dd6/a27091.html#a6583928e441d418130df561962518deb", null ],
+    [ "Register", "d6/dd6/a27091.html#a9548fa0c523182c58e0dcc76b2db7f69", null ],
+    [ "Validate", "d6/dd6/a27091.html#a652e134d79d4e4a229b723c8d388cf5d", null ]
 ];

@@ -1,6 +1,10 @@
 var a25927 =
 [
-    [ "CheckCast", "d9/d42/a25927.html#a1fbbba8bdc9f775963a999aa00a5a256", null ],
-    [ "PrepareSpellScript", "d9/d42/a25927.html#a481f9d36567607697c3ad5d9501bba48", null ],
-    [ "Register", "d9/d42/a25927.html#afff66ccf4f6596475f4b58c529472f26", null ]
+    [ "Load", "d9/d42/a25927.html#a04526f30ad35af3f629cdd0c8312e33c", null ],
+    [ "OnApply", "d9/d42/a25927.html#a83d922c434442e22482410d61aa0198f", null ],
+    [ "OnPetApply", "d9/d42/a25927.html#a6df5e59e29cb89310a1c78bf93029545", null ],
+    [ "OnRemove", "d9/d42/a25927.html#aa4efa4ed7d98c63989353c398bb2b128", null ],
+    [ "PrepareAuraScript", "d9/d42/a25927.html#a1b4d8f636c01f01bc9380c290de91a0e", null ],
+    [ "Register", "d9/d42/a25927.html#a265726c9bfa180c3b8f470eb1eee837b", null ],
+    [ "Validate", "d9/d42/a25927.html#ab318472ea9f4aaa79e45f18783586eed", null ]
 ];

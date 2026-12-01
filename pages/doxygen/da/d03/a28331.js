@@ -1,5 +1,5 @@
 var a28331 =
 [
-    [ "go_seer_of_zebhalak", "da/d03/a28331.html#a423f16e878d67f7dc6ec3860afabacf4", null ],
-    [ "OnGossipHello", "da/d03/a28331.html#a84009789ce8e8d0d7c42996fde161135", null ]
+    [ "achievement_fa_la_la_la_ogrila", "da/d03/a28331.html#ab98a8ab33fec62936bf3c235659c1445", null ],
+    [ "OnCheck", "da/d03/a28331.html#ad9f33606fcacfd698ed3a9fa22545022", null ]
 ];

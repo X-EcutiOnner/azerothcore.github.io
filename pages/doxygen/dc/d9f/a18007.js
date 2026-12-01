@@ -1,7 +1,12 @@
 var a18007 =
 [
-    [ "HandleProc", "dc/d9f/a18007.html#a235f04bd360ba7219aa2e1bc1a249047", null ],
-    [ "PrepareAuraScript", "dc/d9f/a18007.html#a7cfa73ed3280d518baee1b0fa6bb4e76", null ],
-    [ "Register", "dc/d9f/a18007.html#acc0881cf7379525a0841426867d2d850", null ],
-    [ "Validate", "dc/d9f/a18007.html#a9be1b3b57bd2ee5995ad101369dac17c", null ]
+    [ "npc_high_overlord_saurfangAI", "dc/d9f/a18007.html#a5c31259d9eb26e09d2b645d826e75328", null ],
+    [ "DoAction", "dc/d9f/a18007.html#a4a372a14c960c48c51a1c8e34ebffc53", null ],
+    [ "MovementInform", "dc/d9f/a18007.html#a6a46f99ffb67a699ef9adb2a1afcbe13", null ],
+    [ "Reset", "dc/d9f/a18007.html#a28899c61f9b4d3612535d1a01dc05f4a", null ],
+    [ "SpellHit", "dc/d9f/a18007.html#a6399e9c9ecdb8c01fbd2bcd1b081811f", null ],
+    [ "UpdateAI", "dc/d9f/a18007.html#a92124e7490a066bf63836397a3bdc71b", null ],
+    [ "_events", "dc/d9f/a18007.html#a12bbe13cf8fd1eda0cb8aa75ecafddc4", null ],
+    [ "_guardList", "dc/d9f/a18007.html#ac1496627bdf326163256045bd068bc4f", null ],
+    [ "_instance", "dc/d9f/a18007.html#a4181022e52fc10e2d5d98dcffe9ced62", null ]
 ];

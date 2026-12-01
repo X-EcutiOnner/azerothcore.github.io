@@ -1,7 +1,7 @@
 var a27783 =
 [
-    [ "HandleBonus", "d7/d2d/a27783.html#a2bf167d8561f2ef36e44fa9754f0d9a3", null ],
-    [ "PrepareAuraScript", "d7/d2d/a27783.html#aebf4afa25b50be9b99900ef830f26f04", null ],
-    [ "Register", "d7/d2d/a27783.html#ad69315b8eca4173a1e0db21cd98e9c3c", null ],
-    [ "Validate", "d7/d2d/a27783.html#aef0e4a0474718f61f89ff4c825923fc1", null ]
+    [ "CheckProc", "d7/d2d/a27783.html#a4efa486733390dea566e1169902db915", null ],
+    [ "PrepareAuraScript", "d7/d2d/a27783.html#a241b65bdcb6aefa4e37b61c5007149f6", null ],
+    [ "Register", "d7/d2d/a27783.html#a5c70bb3ff8d2c3d9a2ab8aad729917bb", null ],
+    [ "Validate", "d7/d2d/a27783.html#a7c5d82eba0bba896294cffc94843414c", null ]
 ];

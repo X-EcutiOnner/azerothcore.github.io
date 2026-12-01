@@ -1,6 +1,7 @@
 var a15343 =
 [
-    [ "boss_mal_ganisAI", "de/d07/a15347.html", "de/d07/a15347" ],
-    [ "boss_mal_ganis", "d3/d99/a15343.html#a604becb65e766f4fb71d2ae168d1be4e", null ],
-    [ "GetAI", "d3/d99/a15343.html#aa747abd11310c3535ea2ea37e4aac28b", null ]
+    [ "PeriodicTick", "d3/d99/a15343.html#aa94e4d6a31a08959a5287b863737c2e2", null ],
+    [ "PrepareAuraScript", "d3/d99/a15343.html#a59a9c4dfe06859daac5bb69fa5d20e95", null ],
+    [ "Register", "d3/d99/a15343.html#a24058b120f4fa06b89f6d582c53a365a", null ],
+    [ "Validate", "d3/d99/a15343.html#a093b09be5abde91a1487d67a7a554d30", null ]
 ];
