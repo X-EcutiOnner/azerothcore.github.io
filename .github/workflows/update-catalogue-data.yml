@@ -23,18 +23,19 @@ permissions:
   pages: write      # to deploy to Pages
   id-token: write   # to verify the deployment originates from an appropriate source
 
+concurrency:
+  group: catalogue-update
+  cancel-in-progress: true
+
 jobs:
-  update-catalogue:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    concurrency:
-      group: catalogue-update
-      cancel-in-progress: true
+    outputs:
+      total-repos: ${{ steps.fetch-repos.outputs.total-repos }}
+      organizations: ${{ steps.defaults.outputs.organizations }}
     steps:
       - name: Checkout azerothcore.github.io
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0  # Full history so we can rebase before pushing
@@ -105,7 +106,7 @@ jobs:
       # Build and deploy the entire site via GitHub Pages so
       # the generated JSON is published without committing it.
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Setup Ruby for Jekyll
         uses: ruby/setup-ruby@v1
@@ -127,18 +128,28 @@ jobs:
           JEKYLL_ENV: production
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
+  # deploy in its own job: in the same job deploy-pages can look for the
+  # artifact before the upload shows up and fail with 'No artifacts named
+  # "github-pages" were found'
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Summary
         run: |
           echo "## 📊 Catalogue Update Summary" >> $GITHUB_STEP_SUMMARY
-          echo "- **Total Repositories:** ${{ steps.fetch-repos.outputs.total-repos }}" >> $GITHUB_STEP_SUMMARY
-          echo "- **Organizations:** ${{ steps.defaults.outputs.organizations }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Total Repositories:** ${{ needs.build.outputs.total-repos }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Organizations:** ${{ needs.build.outputs.organizations }}" >> $GITHUB_STEP_SUMMARY
           echo "- **Generated At:** $(date -u '+%Y-%m-%d %H:%M:%S UTC')" >> $GITHUB_STEP_SUMMARY
           echo "- **Published To:** ${{ steps.deployment.outputs.page_url }}data/catalogue.json" >> $GITHUB_STEP_SUMMARY
